@@ -22,7 +22,7 @@ const json=filename=>JSON.parse(fs.readFileSync(filename,'utf8').replace(/^\uFEF
 const manifest=json(path.join(dir,'manifest.json'));
 const read=part=>JSON.parse(gunzipSync(fs.readFileSync(path.join(dir,part.path))));
 const reader=manifest.reader.parts.flatMap(read);
-const terms=read(manifest.reader.shared).taxonomy;
+const terms=[...read(manifest.reader.shared).taxonomy,...manifest.research.fields.settingTaxonomy.parts.flatMap(read)];
 const byId=new Map(reader.map(c=>[c.id,c]));
 const dictionaries=new Set(terms.map(t=>t.name));
 const fullParts=manifest.research.fields.characters.parts;
@@ -34,13 +34,14 @@ for(const branch of ['appearance','personality','roles']){
     if(!submitted.has(key))submitted.set(key,[]);
     submitted.get(key).push(row);
     assert.ok(dictionaries.has(row.tag),row.tag);
-    assert.ok(byId.get(row.id)?.tags.some(t=>t.name===row.tag),key);
+    const c=byId.get(row.id);
+    assert.ok(c?.tags.some(t=>t.name===row.tag)||c?.settings?.includes(row.tag),key);
   }
 }
 for(const part of fullParts) for(const c of read(part)){
   const brief=byId.get(c.id);
   assert.equal(c.tags.length,brief.tags.length,c.id);
-  for(const t of c.tags){
+  for(const t of [...c.tags,...c.settings||[]]){
     const key=c.id+'|'+t.name;
     const checks=submitted.get(key);
     if(!checks)continue;

@@ -22,6 +22,7 @@ const censusDir=path.join(root,'scripts','atlas-census');
 const censusNames=fs.readdirSync(censusDir).filter(file=>file.endsWith('.json')).sort();
 for(const required of ['anime.json','games.json','bangumi.json','supplement.json'])if(!censusNames.includes(required))throw Error('Missing census source: '+required);
 const versionInputs = [
+  path.join(root,'scripts','atlas-moe.mjs'),
   fileURLToPath(import.meta.url),
   ...['atlas-census.mjs','atlas-census-page.mjs'].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
   path.join(root,'scripts','merge-atlas-traits.mjs'),path.join(root,'scripts','atlas-trait-glosses.json'),...traitInputs,
@@ -79,6 +80,7 @@ function splitArray(label,rows,{countLimit=Infinity,byteLimit=SHARD_BYTES}={}){
 function lean(c){
  const row={};for(const k of ['id','name','nameKorean','nameOriginal','aliases','media','works','displayWorks','workAliases','searchTerms','gender','recordKind','recordType','imageKind','imageUrl','originalImageUrl'])if(c[k]!==undefined)row[k]=c[k];
  row.tags=(c.tags||[]).map(t=>typeof t==='string'?t:{name:t.name,status:t.status});
+ if(c.settings?.length)row.settings=c.settings.map(t=>typeof t==='string'?t:t.name);
  row.workPeriods=(c.workPeriods||[]).map(p=>typeof p==='string'?p:p.period).filter(Boolean);
  if (c.media === 'anime') {
    row.appearanceFilters = (c.workDetails || []).map(d => [c.works.indexOf(d.name), d.period, d.characterRole]);
@@ -113,6 +115,8 @@ manifest.traitCensus = census;
 manifest.censusFiles = censusFiles;
 write('data.js',loader);
 let app=fs.readFileSync(path.join(source,'app.js'),'utf8');
+app=app.replace("+'</div>'+(names.length>1?", "+'</div>'+(c.settings?.length?'<h3>캐릭터 설정</h3><p>'+c.settings.map(esc).join(' · ')+'</p>':'')+(names.length>1?");
+app=app.replace("lastRouteHash=location.hash;applyingRoute=false;}","lastRouteHash=location.hash;applyingRoute=false;if(params.getAll('tag').some(t=>!state.tags.includes(t)))writeRoute();}");
 app=app.replace('new URL(v)','new URL(v,location.href)');
 app=app.replace("const safeUrl=v=>{try", "const safeUrl=v=>{if(typeof v!=='string'||!v.trim())return '';try");
 app=app.replace("const original=safeUrl(c.originalImageUrl),url=(", "const original=safeUrl(c.fallbackAsset)||safeUrl(c.originalImageUrl),url=safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)||(");

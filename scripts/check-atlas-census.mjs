@@ -9,7 +9,7 @@ import {gunzipSync} from 'node:zlib';
 const scripts=path.dirname(fileURLToPath(import.meta.url));
 const levels=['profile','excerpt','roster','unavailable'];
 const levelLabels={profile:'인물 소개·정보표',excerpt:'문단·필드 발췌',roster:'등장 명단만 확인',unavailable:'자료 미확보'};
-const headers=['ID','이름','분류','대표 작품','자료 확인 수준','수록 모에속성','이번에 추가한 속성','조사 자료 주소'];
+const headers=['ID','이름','분류','대표 작품','자료 확인 수준','수록 모에속성','이번에 추가한 속성','조사 자료 주소','캐릭터 설정'];
 const tagName=t=>typeof t==='string'?t:t.name;
 const rank=l=>levels.indexOf(l);
 const hash=b=>createHash('sha256').update(b).digest('hex');
@@ -97,13 +97,17 @@ async function main(){
   return plain;
  }
  function readPart(meta){const value=JSON.parse(asset(meta).toString('utf8').replace(/^\uFEFF/,''));if(meta.records!==undefined)assert.equal(value.length,meta.records,'Shard row count '+meta.path);return value;}
- const shared=readPart(manifest.reader.shared),taxonomy=new Map(shared.taxonomy.map(t=>[t.name,t]));
+ const shared=readPart(manifest.reader.shared),settingTerms=manifest.research.fields.settingTaxonomy.parts.flatMap(readPart),moeNames=new Set(shared.taxonomy.map(t=>t.name));
+ const taxonomy=new Map([...shared.taxonomy,...settingTerms].map(t=>[t.name,t]));
+ for(const fact of settingTerms)must(!moeNames.has(fact.name),'Setting also in moe dictionary '+fact.name);
+ for(const name of ['학우','사제 관계','대결 상대','교사','퇴마사'])must(!moeNames.has(name),'Ordinary setting in moe filters '+name);
  unique(shared.taxonomy.map(t=>t.name),'Duplicate dictionary names');
  const briefs=new Map(),readerOrder=[],readerCounts={anime:0,game:0};
  for(const part of manifest.reader.parts)for(const c of readPart(part)){
   must(c.id&&!briefs.has(c.id),'Duplicate/missing reader ID '+c.id);must(c.media in readerCounts,'Unknown reader media '+c.id);
   unique(c.tags.map(tagName),'Repeated reader tag '+c.id);readerCounts[c.media]++;readerOrder.push(c.id);
-  briefs.set(c.id,{media:c.media,tags:c.tags.map(t=>typeof t==='string'?{name:t}:{name:t.name,status:t.status})});
+  must(c.tags.every(t=>moeNames.has(tagName(t))),'Non-moe tag in reader '+c.id);
+  briefs.set(c.id,{media:c.media,settings:c.settings||[],tags:c.tags.map(t=>typeof t==='string'?{name:t}:{name:t.name,status:t.status})});
  }
  assert.equal(briefs.size,manifest.counts.characters,'Reader denominator');
  assert.equal(readerCounts.anime,manifest.counts.anime,'Anime denominator');assert.equal(readerCounts.game,manifest.counts.games,'Game denominator');
@@ -149,7 +153,8 @@ async function main(){
   for(const source of survey.sources){must(validUrl(source.url),'Unsafe survey source '+c.id);assert.equal(source.level,wanted.sources.get(source.url),'Lost or changed audit source '+c.id+' '+source.url);}
   unique(survey.added,'Duplicate added tag '+c.id);
   for(const name of survey.added){must(c.tags.some(t=>tagName(t)===name),'Added tag absent from full '+c.id+' '+name);must(submitted.has(c.id+'|'+name),'Added tag lacks census input '+c.id+' '+name);}
-  for(const tag of c.tags){
+  assert.deepEqual((c.settings||[]).map(tagName),brief.settings,'Reader/full settings '+c.id);
+  for(const tag of [...c.tags,...c.settings||[]]){
    const key=c.id+'|'+tagName(tag),rows=submitted.get(key);if(!rows)continue;
    for(const a of rows){must(proofContains(tag,a),'Lost exact evidence '+key+' '+a.source.url);preservedEvidence++;}
    submitted.delete(key);
@@ -157,7 +162,7 @@ async function main(){
   addCount(actual.total,c);addCount(actual.media[c.media],c);
   const work=c.displayWorks?.[0]||shared.labels?.works?.[c.works?.[0]]||c.works?.[0]||'작품 미상';
   if(c.media==='game'){if(!actual.games.has(work))actual.games.set(work,counters());addCount(actual.games.get(work),c);}
-  expectedCsv.set(c.id,[c.id,c.nameKorean||c.nameOriginal||c.name,c.media==='anime'?'애니':'모바일 게임',work,levelLabels[survey.level],c.tags.map(tagName).join(' | '),survey.added.join(' | '),survey.sources.map(s=>s.url).join(' | ')].map(safeCsvValue));
+  expectedCsv.set(c.id,[c.id,c.nameKorean||c.nameOriginal||c.name,c.media==='anime'?'애니':'모바일 게임',work,levelLabels[survey.level],c.tags.map(tagName).join(' | '),survey.added.join(' | '),survey.sources.map(s=>s.url).join(' | '),(c.settings||[]).map(tagName).join(' | ')].map(safeCsvValue));
  }
  assert.equal(fullIds.size,briefs.size,'Full denominator');assert.equal(cursor,readerOrder.length,'Full/reader order length');
  assert.equal(submitted.size,0,'Input tags missing from full records: '+[...submitted.keys()].slice(0,8).join(', '));

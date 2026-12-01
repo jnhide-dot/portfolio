@@ -7,7 +7,7 @@ function validReference(ref) {
   catch { return false; }
 }
 
-function coverage(characters) {
+export function coverage(characters) {
   const total = {anime:0, game:0, tags:0, confirmed:0, distinct:0};
   const names = new Set();
   for (const c of characters) {

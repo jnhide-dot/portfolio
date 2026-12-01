@@ -2,7 +2,8 @@ const levelNames={"profile":"인물 소개·정보표","excerpt":"문단·필드
 function characterSurveySection(c,escape,link){
   const s=c.traitSurvey;
   if(!s)return '';
-  return '<h3>이번 전수조사</h3><p>'+escape(levelNames[s.level])+
+  const facts=(c.settings||[]).map(t=>typeof t==='string'?'<li>'+escape(t)+'</li>':'<li><b>'+escape(t.name)+'</b> · '+escape(t.category)+'<p>'+escape(t.evidence||'')+' '+(t.sourceUrl?link(t.sourceUrl,t.sourceTitle||'설정 근거'):'')+'</p></li>').join('');
+  return (facts?'<h3>캐릭터 설정과 근거</h3><ul>'+facts+'</ul>':'')+'<h3>이번 전수조사</h3><p>'+escape(levelNames[s.level])+
     (s.added.length?' · 추가한 속성 '+escape(s.added.join(' · ')):'')+'</p>'+
     (s.sources.length?'<ul>'+s.sources.map(source=>'<li>'+link(source.url,levelNames[source.level]+' · '+new URL(source.url).hostname)+'</li>').join('')+'</ul>':'')+
     '<p><a href="census.html">전체 조사 결과 보기</a></p>';
