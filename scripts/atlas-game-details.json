@@ -1,0 +1,2822 @@
+{
+  "game-genshin-albedo": {
+    "facts": {
+      "원소": "바위",
+      "무기": "한손검",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%8C%EB%B2%A0%EB%8F%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-alhaitham": {
+    "facts": {
+      "원소": "풀",
+      "무기": "한손검",
+      "소속": "수메르 아카데미아"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%8C%ED%95%98%EC%9D%B4%ED%83%90&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-aloy": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "활",
+      "소속": "방랑하는 여걸"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%97%90%EC%9D%BC%EB%A1%9C%EC%9D%B4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-arlecchino": {
+    "facts": {
+      "원소": "불",
+      "무기": "장병기",
+      "소속": "우인단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%84%EB%A5%BC%EB%A0%88%ED%82%A4%EB%85%B8&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-baizhu": {
+    "facts": {
+      "원소": "풀",
+      "무기": "법구",
+      "소속": "불복려"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B0%B1%EC%B6%9C&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-chasca": {
+    "facts": {
+      "원소": "바람",
+      "무기": "활",
+      "소속": "틀라로칸"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%B0%A8%EC%8A%A4%EC%B9%B4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-chasca.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/abe1192cc7aad45f6b273478dd5fa88a_4799372826012752249.png"
+  },
+  "game-genshin-chiori": {
+    "facts": {
+      "원소": "바위",
+      "무기": "한손검",
+      "소속": "폰타인성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%B9%98%EC%98%A4%EB%A6%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-citlali": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "법구",
+      "소속": "믹틀란"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8B%9C%ED%8B%80%EB%9D%BC%EB%A6%AC&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-citlali.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/27/c4ab2530bb8bbe3c0e811684f97ec124_6688582217610741079.png"
+  },
+  "game-genshin-clorinde": {
+    "facts": {
+      "원소": "번개",
+      "무기": "한손검",
+      "소속": "심판청"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%81%B4%EB%A1%9C%EB%A6%B0%EB%93%9C&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-columbina": {
+    "facts": {
+      "원소": "물",
+      "무기": "법구",
+      "소속": "달빛 정원"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%BD%9C%EB%A1%AC%EB%B9%84%EB%82%98&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-columbina.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png"
+  },
+  "game-genshin-cyno": {
+    "facts": {
+      "원소": "번개",
+      "무기": "장병기",
+      "소속": "침묵의 신전"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%82%AC%EC%9D%B4%EB%85%B8&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-dehya": {
+    "facts": {
+      "원소": "불",
+      "무기": "양손검",
+      "소속": "도금 여단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8D%B0%ED%9E%88%EC%95%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-diluc": {
+    "facts": {
+      "원소": "불",
+      "무기": "양손검",
+      "소속": "다운 와이너리"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8B%A4%EC%9D%B4%EB%A3%A8%ED%81%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-durin": {
+    "facts": {
+      "원소": "불",
+      "무기": "한손검",
+      "소속": "마녀회"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%91%90%EB%A6%B0&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-durin.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/11/28/e3e2b8fcbff2f2f3cdcec6bbf04efa84_3327367670955368711.png"
+  },
+  "game-genshin-emilie": {
+    "facts": {
+      "원소": "풀",
+      "무기": "장병기",
+      "소속": "폰타인성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%97%90%EB%B0%80%EB%A6%AC&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-emilie.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/07/31/87ad30965e0c1b45364fdccc51b3429d_6108610286145583716.png"
+  },
+  "game-genshin-escoffier": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "장병기",
+      "소속": "폰타인"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%97%90%EC%8A%A4%EC%BD%94%ED%94%BC%EC%97%90&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-escoffier.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ddbc128157d69479f61747f0918f9e72_2470321636402108639.png"
+  },
+  "game-genshin-eula": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "양손검",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9C%A0%EB%9D%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-flins": {
+    "facts": {
+      "원소": "번개",
+      "무기": "장병기",
+      "소속": "등지기"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%94%8C%EB%A6%B0%EC%8A%A4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-flins.png",
+    "portraitSource": "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png"
+  },
+  "game-genshin-furina": {
+    "facts": {
+      "원소": "물",
+      "무기": "한손검",
+      "소속": "폰타인성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%91%B8%EB%A6%AC%EB%82%98&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-ganyu": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "활",
+      "소속": "월해정"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EA%B0%90%EC%9A%B0&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-hutao": {
+    "facts": {
+      "원소": "불",
+      "무기": "장병기",
+      "소속": "왕생당"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%98%B8%EB%91%90&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-ineffa": {
+    "facts": {
+      "원소": "번개",
+      "무기": "장병기",
+      "소속": "뚝딱뚝딱 크룸카케 공방"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9D%B4%EB%84%A4%ED%8C%8C&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-ineffa.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png"
+  },
+  "game-genshin-jean": {
+    "facts": {
+      "원소": "바람",
+      "무기": "한손검",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%A7%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-keqing": {
+    "facts": {
+      "원소": "번개",
+      "무기": "한손검",
+      "소속": "리월 칠성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EA%B0%81%EC%B2%AD&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-kinich": {
+    "facts": {
+      "원소": "풀",
+      "무기": "양손검",
+      "소속": "위칠틀란"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%82%A4%EB%8B%88%EC%B9%98&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-kinich.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/12/0099e74b4d0c919f6feab4bade3ab748_5795733017114624391.png"
+  },
+  "game-genshin-klee": {
+    "facts": {
+      "원소": "불",
+      "무기": "법구",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%81%B4%EB%A0%88&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-lauma": {
+    "facts": {
+      "원소": "풀",
+      "무기": "법구",
+      "소속": "서리달 아이"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%9D%BC%EC%9A%B0%EB%A7%88&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-lauma.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png"
+  },
+  "game-genshin-linnea": {
+    "facts": {
+      "원소": "바위",
+      "무기": "활",
+      "소속": "모험가 길드"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A6%B0%EB%84%A4%EC%95%84&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-linnea.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png"
+  },
+  "game-genshin-lohen": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "장병기",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A1%9C%EC%97%94&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-lohen.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/05/7fced903c930ab16fd333755c1aef7e9_9169127423158726160.png"
+  },
+  "game-genshin-lyney": {
+    "facts": {
+      "원소": "불",
+      "무기": "활",
+      "소속": "부프 데테 저택"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A6%AC%EB%8B%88&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-mavuika": {
+    "facts": {
+      "원소": "불",
+      "무기": "양손검",
+      "소속": "위칠틀란"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A7%88%EB%B9%84%EC%B9%B4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-mavuika.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/30/2f098b1f15854fd9dafc54998795a59e_864981592196815761.png"
+  },
+  "game-genshin-mona": {
+    "facts": {
+      "원소": "물",
+      "무기": "법구",
+      "소속": "몬드성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%AA%A8%EB%82%98&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-mualani": {
+    "facts": {
+      "원소": "물",
+      "무기": "법구",
+      "소속": "메즈틀리"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A7%90%EB%9D%BC%EB%8B%88&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-mualani.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/f4c75caad42923eb91ee760aa2eb473a_7439123622315070718.png"
+  },
+  "game-genshin-nahida": {
+    "facts": {
+      "원소": "풀",
+      "무기": "법구",
+      "소속": "수메르성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%82%98%ED%9E%88%EB%8B%A4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-navia": {
+    "facts": {
+      "원소": "바위",
+      "무기": "양손검",
+      "소속": "가시 장미회"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%82%98%EB%B9%84%EC%95%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-nefer": {
+    "facts": {
+      "원소": "풀",
+      "무기": "법구",
+      "소속": "비밀의 집"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%84%A4%ED%8E%98%EB%A5%B4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-nefer.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png"
+  },
+  "game-genshin-neuvillette": {
+    "facts": {
+      "원소": "물",
+      "무기": "법구",
+      "소속": "폰타인성"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8A%90%EB%B9%84%EC%98%88%ED%8A%B8&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-nicole": {
+    "facts": {
+      "원소": "불",
+      "무기": "법구",
+      "소속": "마녀회"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8B%88%EC%BD%9C&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-nicole.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/18/5e875ee63bca70ebeda64e6fa409d31b_5921156294699298125.png"
+  },
+  "game-genshin-nilou": {
+    "facts": {
+      "원소": "물",
+      "무기": "한손검",
+      "소속": "주바이르 극장"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8B%90%EB%A3%A8&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-odette": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "한손검",
+      "소속": "코롤료프스키 극단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%98%A4%EB%8D%B0%ED%8A%B8&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-odette.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/963982ad49601f7de6a5ab1a364989f7_3689152522029267720.png"
+  },
+  "game-genshin-qiqi": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "한손검",
+      "소속": "불복려"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%B9%98%EC%B9%98&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-sandrone": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "양손검",
+      "소속": "우인단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%82%B0%EB%93%9C%EB%A1%9C%EB%84%A4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-sandrone.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/29/4ee285b198b7bb8dba2a0a63aa9ffc9f_7866102664638374858.png"
+  },
+  "game-genshin-shenhe": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "장병기",
+      "소속": "류운차풍진군 선계"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8B%A0%ED%95%99&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-sigewinne": {
+    "facts": {
+      "원소": "물",
+      "무기": "활",
+      "소속": "메로피드 요새"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8B%9C%EA%B7%B8%EC%9C%88&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-skirk": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "한손검",
+      "소속": "우주적 재앙"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8A%A4%EC%BB%A4%ED%81%AC&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-skirk.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/48dba0c10560a3ef573f17d97408b5a0_2527001828446746987.png"
+  },
+  "game-genshin-tighnari": {
+    "facts": {
+      "원소": "풀",
+      "무기": "활",
+      "소속": "간다르바 성곽"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%83%80%EC%9D%B4%EB%82%98%EB%A6%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-varesa": {
+    "facts": {
+      "원소": "번개",
+      "무기": "법구",
+      "소속": "테테오칸"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B0%94%EB%A0%88%EC%82%AC&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-varesa.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/a54efe1bb7e82a589b9af44683a696ca_8635138146175164187.png"
+  },
+  "game-genshin-varka": {
+    "facts": {
+      "원소": "바람",
+      "무기": "양손검",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B0%94%EB%A5%B4%EC%B9%B4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-varka.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/21/553feb81c3bbc5e3bc69a765e157c33f_8250978205515428490.png"
+  },
+  "game-genshin-venti": {
+    "facts": {
+      "원소": "바람",
+      "무기": "활",
+      "소속": "몬드성"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B2%A4%ED%8B%B0&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-vesna": {
+    "facts": {
+      "원소": "바람",
+      "무기": "한손검",
+      "소속": "겨울군"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B2%A0%EC%8A%A4%EB%82%98&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-vesna.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/17/623ff6a96cc1c9ebe8c5fcc57eabaf9c_8414553061614722407.png"
+  },
+  "game-genshin-vodyanitsa": {
+    "facts": {
+      "원소": "물",
+      "무기": "법구",
+      "소속": "코롤료프스키 극단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B3%B4%EB%8C%9C%EB%8B%88%EC%B0%A8&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-vodyanitsa.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/18/e106be431d7c8ebbb9607b032fc66e3d_2965794852318237555.png"
+  },
+  "game-genshin-wanderer": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B0%A9%EB%9E%91%EC%9E%90&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-wriothesley": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "법구",
+      "소속": "메로피드 요새"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%9D%BC%EC%9D%B4%EC%98%A4%EC%8A%AC%EB%A6%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-xianyun": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구",
+      "소속": "오장산"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%95%9C%EC%9A%B4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-xiao": {
+    "facts": {
+      "원소": "바람",
+      "무기": "장병기",
+      "소속": "리월 선인"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%86%8C&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-xilonen": {
+    "facts": {
+      "원소": "바위",
+      "무기": "한손검",
+      "소속": "나나치카얀"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8B%A4%EB%A1%9C%EB%8B%8C&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-xilonen.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/25/b07074c2b9040516fd240b6b8d65c011_2487211347344319683.png"
+  },
+  "game-genshin-yaemiko": {
+    "facts": {
+      "원소": "번개",
+      "무기": "법구",
+      "소속": "나루카미 다이샤"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%BC%EC%97%90%20%EB%AF%B8%EC%BD%94&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-yelan": {
+    "facts": {
+      "원소": "물",
+      "무기": "활",
+      "소속": "암상 찻집"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%BC%EB%9E%80&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-yoimiya": {
+    "facts": {
+      "원소": "불",
+      "무기": "활",
+      "소속": "나가노하라 폭죽가게"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9A%94%EC%9D%B4%EB%AF%B8%EC%95%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-yumemizukimizuki": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구",
+      "소속": "이나즈마"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9C%A0%EB%A9%94%EB%AF%B8%EC%A6%88%ED%82%A4%20%EB%AF%B8%EC%A6%88%ED%82%A4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-yumemizukimizuki.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/02/08/11662c12fb353d88bd2b20a2726c9f1c_8013472600677983943.png"
+  },
+  "game-genshin-zhongli": {
+    "facts": {
+      "원소": "바위",
+      "무기": "장병기",
+      "소속": "리월항"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%A2%85%EB%A0%A4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-zibai": {
+    "facts": {
+      "원소": "바위",
+      "무기": "한손검",
+      "소속": "리월항"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9E%90%EB%B0%B1&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-zibai.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/72161f01ff431c9f099710f92c811454_1654176825175164246.png"
+  },
+  "game-genshin-aino": {
+    "facts": {
+      "원소": "물",
+      "무기": "양손검",
+      "소속": "뚝딱뚝딱 크룸카케 공방"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%84%EC%9D%B4%EB%85%B8&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-aino.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png"
+  },
+  "game-genshin-alyosha": {
+    "facts": {
+      "원소": "번개",
+      "무기": "장병기",
+      "소속": "스네즈나야"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%8C%EB%A3%8C%EC%83%A4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-alyosha.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/b866d5fd9adbd2f66874e54208db1107_7133689933484329253.png"
+  },
+  "game-genshin-amber": {
+    "facts": {
+      "원소": "불",
+      "무기": "활",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%97%A0%EB%B2%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-barbara": {
+    "facts": {
+      "원소": "물",
+      "무기": "법구",
+      "소속": "페보니우스 성당"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B0%94%EB%B0%94%EB%9D%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-beidou": {
+    "facts": {
+      "원소": "번개",
+      "무기": "양손검",
+      "소속": "남십자함대"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B6%81%EB%91%90&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-bennett": {
+    "facts": {
+      "원소": "불",
+      "무기": "한손검",
+      "소속": "모험가 길드"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%B2%A0%EB%84%B7&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-candace": {
+    "facts": {
+      "원소": "물",
+      "무기": "장병기",
+      "소속": "아루 마을"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%BA%94%EB%94%94%EC%8A%A4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-charlotte": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "법구",
+      "소속": "스팀버드사"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%83%A4%EB%A5%BC%EB%A1%9C%ED%8A%B8&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-chevreuse": {
+    "facts": {
+      "원소": "불",
+      "무기": "장병기",
+      "소속": "특별 순찰대"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8A%88%EB%B8%8C%EB%A5%B4%EC%A6%88&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-chongyun": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "양손검",
+      "소속": "천형 도사"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%A4%91%EC%9A%B4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-collei": {
+    "facts": {
+      "원소": "풀",
+      "무기": "활",
+      "소속": "간다르바 성곽"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%BD%9C%EB%A0%88%EC%9D%B4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-dahlia": {
+    "facts": {
+      "원소": "물",
+      "무기": "한손검",
+      "소속": "페보니우스 성당"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8B%AC%EB%A6%AC%EC%95%84&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-dahlia.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/255dedc5048565aec2c5af510c6f74a5_7726536808309970424.png"
+  },
+  "game-genshin-diona": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "활",
+      "소속": "캣테일 술집"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%94%94%EC%98%A4%EB%82%98&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-dori": {
+    "facts": {
+      "원소": "번개",
+      "무기": "양손검",
+      "소속": "알 카자르자레궁"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%8F%84%EB%A6%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-faruzan": {
+    "facts": {
+      "원소": "바람",
+      "무기": "활",
+      "소속": "하라바타트 학부"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%8C%8C%EB%A3%A8%EC%9E%94&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-fischl": {
+    "facts": {
+      "원소": "번개",
+      "무기": "활",
+      "소속": "모험가 길드"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%94%BC%EC%8A%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-freminet": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "양손검",
+      "소속": "부프 데테 저택"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%94%84%EB%A0%88%EB%AF%B8%EB%84%A4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-gaming": {
+    "facts": {
+      "원소": "불",
+      "무기": "양손검",
+      "소속": "검갑 호송국"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EA%B0%80%EB%AA%85&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-gorou": {
+    "facts": {
+      "원소": "바위",
+      "무기": "활",
+      "소속": "와타츠미섬"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EA%B3%A0%EB%A1%9C&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-iansan": {
+    "facts": {
+      "원소": "번개",
+      "무기": "장병기",
+      "소속": "테테오칸"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%96%80%EC%82%AC&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-iansan.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/dd9a200a86b792fb1b73ef1ee7de0911_2097378734184941134.png"
+  },
+  "game-genshin-ifa": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구",
+      "소속": "틀라로칸"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9D%B4%ED%8C%8C&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-ifa.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png"
+  },
+  "game-genshin-illuga": {
+    "facts": {
+      "원소": "바위",
+      "무기": "장병기",
+      "소속": "등지기"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9D%BC%EB%A3%A8%EA%B0%80&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-illuga.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png"
+  },
+  "game-genshin-jahoda": {
+    "facts": {
+      "원소": "바람",
+      "무기": "활",
+      "소속": "비밀의 집"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%95%BC%ED%98%B8%EB%8B%A4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-jahoda.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/19708bac6eba4779a70908bf0bee70b1_1653339605275422455.png"
+  },
+  "game-genshin-kachina": {
+    "facts": {
+      "원소": "바위",
+      "무기": "장병기",
+      "소속": "나나치카얀"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%B9%B4%EC%B9%98%EB%82%98&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-kachina.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/23/26925adb1092d29c8afdf46d92fad8bd_343637410022641529.png"
+  },
+  "game-genshin-kaeya": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "한손검",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%BC%80%EC%9D%B4%EC%95%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-kaveh": {
+    "facts": {
+      "원소": "풀",
+      "무기": "양손검",
+      "소속": "독립 디자인 공방"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%B9%B4%EB%B2%A0&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-kirara": {
+    "facts": {
+      "원소": "풀",
+      "무기": "한손검",
+      "소속": "코마니야"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%82%A4%EB%9D%BC%EB%9D%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-kukishinobu": {
+    "facts": {
+      "원소": "번개",
+      "무기": "한손검",
+      "소속": "아라타키파"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%BF%A0%ED%82%A4%20%EC%8B%9C%EB%85%B8%EB%B6%80&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-lanyan": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구",
+      "소속": "침옥 협곡"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%82%A8%EC%97%B0&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-lanyan.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/01/17/02a299cec38b4ef4f21952c37a624258_5744396397316809821.png"
+  },
+  "game-genshin-layla": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "한손검",
+      "소속": "르타와히스트 학부"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A0%88%EC%9D%BC%EB%9D%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-lisa": {
+    "facts": {
+      "원소": "번개",
+      "무기": "법구",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A6%AC%EC%82%AC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-lynette": {
+    "facts": {
+      "원소": "바람",
+      "무기": "한손검",
+      "소속": "부프 데테 저택"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A6%AC%EB%84%B7&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-mika": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "장병기",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%AF%B8%EC%B9%B4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-ningguang": {
+    "facts": {
+      "원소": "바위",
+      "무기": "법구",
+      "소속": "리월 칠성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9D%91%EA%B4%91&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-noelle": {
+    "facts": {
+      "원소": "바위",
+      "무기": "양손검",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%85%B8%EC%97%98&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-ororon": {
+    "facts": {
+      "원소": "번개",
+      "무기": "활",
+      "소속": "믹틀란"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%98%AC%EB%A1%9C%EB%A3%AC&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-ororon.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/e4830690f8b6a1ebb02cfbc8ce955671_8091252479018770784.png"
+  },
+  "game-genshin-prune": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구",
+      "소속": "몬드성"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%94%84%EB%A3%A8%EB%84%A4&queryLanguages=Korean&resultLanguage=Korean",
+    "portraitAsset": "game-art/genshin/game-genshin-prune.png",
+    "portraitSource": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/19/51e83d3537b37acc3f422910fe5bef82_3083259311239382441.png"
+  },
+  "game-genshin-razor": {
+    "facts": {
+      "원소": "번개",
+      "무기": "양손검",
+      "소속": "울프 영지"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A0%88%EC%9D%B4%EC%A0%80&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-rosaria": {
+    "facts": {
+      "원소": "얼음",
+      "무기": "장병기",
+      "소속": "페보니우스 성당"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EB%A1%9C%EC%9E%90%EB%A6%AC%EC%95%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-sayu": {
+    "facts": {
+      "원소": "바람",
+      "무기": "양손검",
+      "소속": "종말번대"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%82%AC%EC%9C%A0&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-sethos": {
+    "facts": {
+      "원소": "번개",
+      "무기": "활",
+      "소속": "침묵의 신전"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%84%B8%ED%86%A0%EC%8A%A4&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-sucrose": {
+    "facts": {
+      "원소": "바람",
+      "무기": "법구",
+      "소속": "페보니우스 기사단"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%84%A4%ED%83%95&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-thoma": {
+    "facts": {
+      "원소": "불",
+      "무기": "장병기",
+      "소속": "야시로 봉행"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%86%A0%EB%A7%88&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-xiangling": {
+    "facts": {
+      "원소": "불",
+      "무기": "장병기",
+      "소속": "만민당"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%96%A5%EB%A6%89&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-xingqiu": {
+    "facts": {
+      "원소": "물",
+      "무기": "한손검",
+      "소속": "비운 상회"
+    },
+    "gender": "남성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%ED%96%89%EC%B6%94&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-xinyan": {
+    "facts": {
+      "원소": "불",
+      "무기": "양손검",
+      "소속": "「홍현」"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%8B%A0%EC%97%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-yanfei": {
+    "facts": {
+      "원소": "불",
+      "무기": "법구",
+      "소속": "연비 법률 자문 사무소"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%97%B0%EB%B9%84&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-yaoyao": {
+    "facts": {
+      "원소": "풀",
+      "무기": "장병기",
+      "소속": "가진낭시진군의 선계"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9A%94%EC%9A%94&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-genshin-yunjin": {
+    "facts": {
+      "원소": "바위",
+      "무기": "장병기",
+      "소속": "운한사"
+    },
+    "gender": "여성",
+    "source": "https://genshin-db-api.vercel.app/api/v5/characters?query=%EC%9A%B4%EA%B7%BC&queryLanguages=Korean&resultLanguage=Korean"
+  },
+  "game-nikke-2b": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/810.webp"
+  },
+  "game-nikke-a2": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/811.webp"
+  },
+  "game-nikke-ade": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/310.webp"
+  },
+  "game-nikke-adeagentbunny": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/315.webp",
+    "variant": true
+  },
+  "game-nikke-admi": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/172.webp"
+  },
+  "game-nikke-aigis": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/872.webp"
+  },
+  "game-nikke-alice": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/191.webp"
+  },
+  "game-nikke-alicewonderlandbunny": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/195.webp",
+    "variant": true
+  },
+  "game-nikke-anchor": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/351.webp"
+  },
+  "game-nikke-anchorinnocentmaid": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/355.webp",
+    "variant": true
+  },
+  "game-nikke-anis": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/12.webp"
+  },
+  "game-nikke-anissparklingsummer": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/15.webp",
+    "variant": true
+  },
+  "game-nikke-anisstar": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/17.webp",
+    "variant": true
+  },
+  "game-nikke-annemiraclefairy": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/121.webp",
+    "variant": true
+  },
+  "game-nikke-arcana": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/581.webp"
+  },
+  "game-nikke-arcanafortunemate": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/583.webp",
+    "variant": true
+  },
+  "game-nikke-aria": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/432.webp"
+  },
+  "game-nikke-arkrangerblack": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/570.webp"
+  },
+  "game-nikke-avistar": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "머신건 (MG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/441.webp"
+  },
+  "game-nikke-bay": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/550.webp"
+  },
+  "game-nikke-belorta": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/60.webp"
+  },
+  "game-nikke-belortapumpkinwitch": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/63.webp",
+    "variant": true
+  },
+  "game-nikke-biscuit": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/381.webp"
+  },
+  "game-nikke-blanc": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/270.webp"
+  },
+  "game-nikke-bready": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/520.webp"
+  },
+  "game-nikke-brid": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/70.webp"
+  },
+  "game-nikke-bridsilenttrack": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/73.webp",
+    "variant": true
+  },
+  "game-nikke-centi": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/80.webp"
+  },
+  "game-nikke-chime": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/331.webp"
+  },
+  "game-nikke-cinderella": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/511.webp"
+  },
+  "game-nikke-cinderellacrystalwave": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/515.webp",
+    "variant": true
+  },
+  "game-nikke-clay": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/551.webp"
+  },
+  "game-nikke-cocoa": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/311.webp"
+  },
+  "game-nikke-crow": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/110.webp"
+  },
+  "game-nikke-crown": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/330.webp"
+  },
+  "game-nikke-crust": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/521.webp"
+  },
+  "game-nikke-d": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/40.webp"
+  },
+  "game-nikke-dkillerwife": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/43.webp",
+    "variant": true
+  },
+  "game-nikke-delta": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/20.webp"
+  },
+  "game-nikke-deltaninjathief": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/23.webp",
+    "variant": true
+  },
+  "game-nikke-diesel": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/72.webp"
+  },
+  "game-nikke-dieselwintersweets": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/75.webp",
+    "variant": true
+  },
+  "game-nikke-dolla": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/202.webp"
+  },
+  "game-nikke-dorothy": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/233.webp"
+  },
+  "game-nikke-dorothyserendipity": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/234.webp",
+    "variant": true
+  },
+  "game-nikke-drake": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/101.webp"
+  },
+  "game-nikke-drakegreatvillain": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/104.webp",
+    "variant": true
+  },
+  "game-nikke-eh": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/113.webp"
+  },
+  "game-nikke-ein": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/391.webp"
+  },
+  "game-nikke-elegg": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/500.webp"
+  },
+  "game-nikke-eleggboomandshock": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/502.webp",
+    "variant": true
+  },
+  "game-nikke-emilia": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/821.webp"
+  },
+  "game-nikke-emma": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/90.webp"
+  },
+  "game-nikke-emmatacticalupgrade": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/93.webp",
+    "variant": true
+  },
+  "game-nikke-epinel": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/241.webp"
+  },
+  "game-nikke-ether": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/291.webp"
+  },
+  "game-nikke-eunhwa": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/92.webp"
+  },
+  "game-nikke-eunhwatacticalupgrade": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/95.webp",
+    "variant": true
+  },
+  "game-nikke-eve": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/850.webp"
+  },
+  "game-nikke-exia": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/210.webp"
+  },
+  "game-nikke-flora": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/411.webp"
+  },
+  "game-nikke-folkwang": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/242.webp"
+  },
+  "game-nikke-grave": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/514.webp"
+  },
+  "game-nikke-guillotine": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/180.webp"
+  },
+  "game-nikke-guillotinewinterslayer": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/182.webp",
+    "variant": true
+  },
+  "game-nikke-guilty": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/400.webp"
+  },
+  "game-nikke-guiltymightybunny": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/404.webp",
+    "variant": true
+  },
+  "game-nikke-harran": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/230.webp"
+  },
+  "game-nikke-helm": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/352.webp"
+  },
+  "game-nikke-helmaquamarine": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/353.webp",
+    "variant": true
+  },
+  "game-nikke-himeno": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/802.webp"
+  },
+  "game-nikke-isabel": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/231.webp"
+  },
+  "game-nikke-jackal": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/111.webp"
+  },
+  "game-nikke-julia": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/150.webp"
+  },
+  "game-nikke-k": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/41.webp"
+  },
+  "game-nikke-kilo": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/361.webp"
+  },
+  "game-nikke-kurumi": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/862.webp"
+  },
+  "game-nikke-label": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/582.webp"
+  },
+  "game-nikke-laplace": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/100.webp"
+  },
+  "game-nikke-laplaceultimatehero": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/103.webp",
+    "variant": true
+  },
+  "game-nikke-leona": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/382.webp"
+  },
+  "game-nikke-liberalio": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/262.webp"
+  },
+  "game-nikke-lily": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/852.webp"
+  },
+  "game-nikke-liter": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/82.webp"
+  },
+  "game-nikke-ludmilla": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/190.webp"
+  },
+  "game-nikke-ludmillawinterowner": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/194.webp",
+    "variant": true
+  },
+  "game-nikke-maiden": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/181.webp"
+  },
+  "game-nikke-maidenicerose": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/183.webp",
+    "variant": true
+  },
+  "game-nikke-makima": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/800.webp"
+  },
+  "game-nikke-mana": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/290.webp"
+  },
+  "game-nikke-marciana": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/321.webp"
+  },
+  "game-nikke-marcianamarinestudy": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/322.webp",
+    "variant": true
+  },
+  "game-nikke-mary": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/130.webp"
+  },
+  "game-nikke-marybaygoddess": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/132.webp",
+    "variant": true
+  },
+  "game-nikke-mast": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/350.webp"
+  },
+  "game-nikke-mastromanticmaid": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/354.webp",
+    "variant": true
+  },
+  "game-nikke-maxwell": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/102.webp"
+  },
+  "game-nikke-maxwellordinarymechanic": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/105.webp",
+    "variant": true
+  },
+  "game-nikke-mica": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/61.webp"
+  },
+  "game-nikke-micasnowbuddy": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/62.webp",
+    "variant": true
+  },
+  "game-nikke-mihara": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/161.webp"
+  },
+  "game-nikke-miharabondingchain": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/162.webp",
+    "variant": true
+  },
+  "game-nikke-milk": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/141.webp"
+  },
+  "game-nikke-milkbloomingbunny": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/143.webp",
+    "variant": true
+  },
+  "game-nikke-mint": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/600.webp"
+  },
+  "game-nikke-miranda": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/32.webp"
+  },
+  "game-nikke-modernia": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/260.webp"
+  },
+  "game-nikke-moran": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "소총 (AR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/281.webp"
+  },
+  "game-nikke-mori": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/590.webp"
+  },
+  "game-nikke-n102": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/120.webp"
+  },
+  "game-nikke-naga": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/450.webp"
+  },
+  "game-nikke-nayuta": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/223.webp"
+  },
+  "game-nikke-neon": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "샷건 (SG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/11.webp"
+  },
+  "game-nikke-neonblueocean": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/14.webp",
+    "variant": true
+  },
+  "game-nikke-neonvisioneye": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/18.webp",
+    "variant": true
+  },
+  "game-nikke-nero": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/380.webp"
+  },
+  "game-nikke-neve": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/193.webp"
+  },
+  "game-nikke-nihilister": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/261.webp"
+  },
+  "game-nikke-noah": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/232.webp"
+  },
+  "game-nikke-noir": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/271.webp"
+  },
+  "game-nikke-noise": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/430.webp"
+  },
+  "game-nikke-novel": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/212.webp"
+  },
+  "game-nikke-pascal": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/812.webp"
+  },
+  "game-nikke-pepper": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "샷건 (SG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/131.webp"
+  },
+  "game-nikke-phantom": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/580.webp"
+  },
+  "game-nikke-poli": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/30.webp"
+  },
+  "game-nikke-power": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/801.webp"
+  },
+  "game-nikke-prika": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/601.webp"
+  },
+  "game-nikke-privaty": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/170.webp"
+  },
+  "game-nikke-privatyunkindmaid": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/313.webp",
+    "variant": true
+  },
+  "game-nikke-product08": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/302.webp"
+  },
+  "game-nikke-product12": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/303.webp"
+  },
+  "game-nikke-product23": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/307.webp"
+  },
+  "game-nikke-quency": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/402.webp"
+  },
+  "game-nikke-quencyescapequeen": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/403.webp",
+    "variant": true
+  },
+  "game-nikke-quiry": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/33.webp"
+  },
+  "game-nikke-ram": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/822.webp"
+  },
+  "game-nikke-rapi": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/10.webp"
+  },
+  "game-nikke-rapiredhood": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/16.webp",
+    "variant": true
+  },
+  "game-nikke-rapunzel": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/221.webp"
+  },
+  "game-nikke-rapunzelpuregrace": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/226.webp",
+    "variant": true
+  },
+  "game-nikke-raven": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/851.webp"
+  },
+  "game-nikke-redhoodb3": {
+    "facts": {
+      "버스트": "Ⅰ · Ⅱ · Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/470.webp"
+  },
+  "game-nikke-rei": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/392.webp"
+  },
+  "game-nikke-rem": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "머신건 (MG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/820.webp"
+  },
+  "game-nikke-rosanna": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "머신건 (MG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/280.webp"
+  },
+  "game-nikke-rosannachicocean": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/283.webp",
+    "variant": true
+  },
+  "game-nikke-rouge": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/272.webp"
+  },
+  "game-nikke-rumani": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/240.webp"
+  },
+  "game-nikke-rupee": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/200.webp"
+  },
+  "game-nikke-rupeewintershopper": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "소총 (AR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/203.webp",
+    "variant": true
+  },
+  "game-nikke-sakura": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/282.webp"
+  },
+  "game-nikke-sakurabloominsummer": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/284.webp",
+    "variant": true
+  },
+  "game-nikke-scarlet": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/222.webp"
+  },
+  "game-nikke-scarletblackshadow": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/225.webp",
+    "variant": true
+  },
+  "game-nikke-signal": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "기관단총 (SMG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/22.webp"
+  },
+  "game-nikke-sin": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "소총 (AR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/401.webp"
+  },
+  "game-nikke-sinswiftbunny": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/405.webp",
+    "variant": true
+  },
+  "game-nikke-siren": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/513.webp"
+  },
+  "game-nikke-snowcrane": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/620.webp"
+  },
+  "game-nikke-snowwhite": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/220.webp"
+  },
+  "game-nikke-snowwhiteheavyarms": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/471.webp",
+    "variant": true
+  },
+  "game-nikke-snowwhiteinnocentdays": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/224.webp",
+    "variant": true
+  },
+  "game-nikke-soda": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "머신건 (MG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/312.webp"
+  },
+  "game-nikke-sodatwinklingbunny": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/314.webp",
+    "variant": true
+  },
+  "game-nikke-soldiereg": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/300.webp"
+  },
+  "game-nikke-soldierfa": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/301.webp"
+  },
+  "game-nikke-soldierow": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/306.webp"
+  },
+  "game-nikke-soline": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "기관단총 (SMG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/71.webp"
+  },
+  "game-nikke-solinefrostticket": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/74.webp",
+    "variant": true
+  },
+  "game-nikke-sora": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/532.webp"
+  },
+  "game-nikke-sugar": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "샷건 (SG)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/140.webp"
+  },
+  "game-nikke-tia": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/451.webp"
+  },
+  "game-nikke-tove": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "소총 (AR)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/192.webp"
+  },
+  "game-nikke-trina": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/412.webp"
+  },
+  "game-nikke-trony": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/501.webp"
+  },
+  "game-nikke-velvet": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "저격소총 (SR)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/316.webp"
+  },
+  "game-nikke-vesti": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/91.webp"
+  },
+  "game-nikke-vestitacticalupgrade": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/94.webp",
+    "variant": true
+  },
+  "game-nikke-viper": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "샷건 (SG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/112.webp"
+  },
+  "game-nikke-volume": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/431.webp"
+  },
+  "game-nikke-yan": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/201.webp"
+  },
+  "game-nikke-yulha": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "저격소총 (SR)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/171.webp"
+  },
+  "game-nikke-yuni": {
+    "facts": {
+      "버스트": "Ⅱ",
+      "무기": "런처 (RL)",
+      "코드": "작열"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/160.webp"
+  },
+  "game-nikke-zwei": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "샷건 (SG)",
+      "코드": "전격"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/390.webp"
+  },
+  "game-nikke-frima": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "저격소총 (SR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/142.webp"
+  },
+  "game-nikke-idollflower": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "런처 (RL)",
+      "코드": "풍압"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/304.webp"
+  },
+  "game-nikke-idollocean": {
+    "facts": {
+      "버스트": "Ⅰ",
+      "무기": "기관단총 (SMG)",
+      "코드": "수냉"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/305.webp"
+  },
+  "game-nikke-idollsun": {
+    "facts": {
+      "버스트": "Ⅲ",
+      "무기": "소총 (AR)",
+      "코드": "철갑"
+    },
+    "source": "https://jnhide-dot.github.io/portfolio/tools/nikke/catalog.json",
+    "fallback": "../nikke/portraits/308.webp"
+  }
+}

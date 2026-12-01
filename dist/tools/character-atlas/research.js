@@ -42,9 +42,12 @@ window.ATLAS_READY.then(() => {
     reviewIndex.get(id).push({report, record});
   }));
   const sourceSearch = new Map(all.map(c => [c.id, [c.id, name(c), c.name, c.nameOriginal, ...array(c.aliases), ...array(c.searchTerms), ...array(c.works), ...array(c.works).map(workName), ...array(c.sources).map(s => [s.title, s.url].join(' '))].join(' ').toLocaleLowerCase()]));
-  const state = {section:'sources', query:'', page:1, character:null};
+  const state = {section:'sources', query:'', page:1, character:null, returnHash:''};
   let filteredRows = [], lazyItems = new Map(), lazyId = 0, searchTimer;
-  content.setAttribute('aria-live', 'polite');
+  content.tabIndex = -1;
+  const resultStatus = document.createElement('p'); resultStatus.className = 'sr-only'; resultStatus.setAttribute('role', 'status'); content.before(resultStatus);
+  function mainReturnHref(c) { return mainHref + (c ? '#' + (state.returnHash || new URLSearchParams({tab:c.media === 'game' ? 'game' : 'anime', character:c.id}).toString()) : ''); }
+  function focusContent() { const target = content.querySelector('h2') || content; target.tabIndex = -1; target.focus({preventScroll:true}); }
 
   function list(values) {
     const rows = array(values).filter(value => value != null && value !== '');
@@ -66,7 +69,9 @@ window.ATLAS_READY.then(() => {
     return '<div class="data-actions">' + (detail ? '<button data-export="character">이 캐릭터 공개 기록 JSON</button>' : '<button data-export="filtered">현재 검색 결과 JSON</button>') + '<button data-export="all">전체 데이터 JSON · 이미지 포함</button></div>';
   }
   function characterLink(id, label) {
-    const params = new URLSearchParams({character:id});
+    const params = new URLSearchParams({section:state.section, character:id});
+    if (state.query) params.set('q', state.query);
+    if (state.page > 1) params.set('page', String(state.page));
     return '<a href="#' + esc(params.toString()) + '">' + esc(label || name(byId.get(id) || {id})) + '</a>';
   }
   function characterRows(rows) {
@@ -78,7 +83,7 @@ window.ATLAS_READY.then(() => {
     const imageUrl = safeUrl(c.imageUrl);
     const tags = array(c.tags);
     const duplicates = array(c.potentialDuplicateIds);
-    return '<article class="source-card"><button data-back>← 출처 목록</button><h2>' + esc(name(c)) + '</h2><p>' + esc(array(c.works).map(workName).join(' · ')) + '</p><p><a href="' + esc(mainHref) + '#' + (c.media === 'game' ? 'game' : 'anime') + '">캐릭터 도감으로 →</a></p>' + actions(true) + '<div class="detail-info"><dl>' + field('레코드 ID', c.id) + field('원문 이름', original.join(' / ')) + field('별칭', array(c.aliases).join(' · ')) + field('한국어 표기', c.localizationStatus) + field('성별', c.gender) + field('기록 단위', c.recordKind || c.recordType) + field('이름·정체성 처리', c.identityResolution) + field('관측 분기', array(c.periods).join(' · ')) + field('분기 기준', c.periodBasis) + '</dl></div><h3>이미지 출처</h3>' + (imageUrl ? '<p>' + link(imageUrl, '현재 이미지 주소') + '</p>' : '<p>이미지 주소가 등록되지 않았습니다.</p>') + sources(c.imageSourceUrl ? [{url:c.imageSourceUrl, title:'이미지를 가져온 출처 페이지'}] : []) + (c.originalImageUrl ? '<p>' + link(c.originalImageUrl, '이전 썸네일 · 로드 실패 시 대체 이미지') + '</p>' : '') + (c.sourceImageUrl ? '<p>' + link(c.sourceImageUrl, '처음 수집한 이미지 주소') + '</p>' : '') + (c.imageDerivation ? '<p>' + esc(text(c.imageDerivation)) + '</p>' : '') + '<h3>모에속성 근거</h3>' + (tags.length ? tags.map(tag => typeof tag === 'string' ? '<div class="detail-tag"><b>' + esc(tag) + '</b><p>개별 근거 미등록</p></div>' : '<div class="detail-tag"><b>' + esc(tag.name) + '</b><small>' + esc(tag.status || '검토 필요') + '</small><p>' + esc(tag.category || '') + '</p><p>' + esc(text(tag.evidence) || '개별 근거 미등록') + '</p>' + (tag.sourceUrl ? link(tag.sourceUrl, '속성 근거 출처') : '') + (tag.reviewer ? '<p>기록자: ' + esc(tag.reviewer) + '</p>' : '') + '</div>').join('') : '<p>등록된 속성이 없습니다. 속성이 없다는 판정은 아닙니다.</p>') + '<h3>수집 출처</h3>' + sources(c.sources) + '<h3>기록 상태와 한계</h3><p>' + esc(c.verification?.status || '별도 상태 미등록') + '</p>' + list(c.verification?.notes) + (c.notes ? '<p>' + esc(text(c.notes)) + '</p>' : '') + (duplicates.length ? '<div class="notice">동일 인물일 수 있는 다른 레코드 ' + fmt(duplicates.length) + '개가 남아 있습니다. 확정 병합하지 않았습니다.</div>' + lazy('중복 후보 ID 보기', duplicates, c.id + '-duplicate-candidates.json') : '') + '<h3>기존 검토 기록</h3><p>아래 기록에서 확인한 항목과 범위를 읽어 주세요. 모든 사실·이미지·속성에 대한 검증 완료를 뜻하지 않습니다.</p>' + (reviews.length ? reviews.map(({report, record}) => '<div class="report-card"><b>' + esc(report.title || '검토 기록') + '</b><p>' + esc(record.status || '') + ' · ' + esc(record.reviewer || report.reviewer || '기록자 미등록') + '</p>' + list(record.checks) + list(record.notes) + sources(record.sources) + lazy('해당 검토의 원본 기록', {title:report.title, methodology:report.methodology || report.method, scope:report.scope, limitations:report.limitations, record}, c.id + '-review.json') + '</div>').join('') : '<p>이 레코드에 연결된 별도 검토 기록이 없습니다.</p>') + lazy('출연 작품·분기 근거', {works:c.works, workPeriods:c.workPeriods, workPeriodBasis:c.workPeriodBasis, workDetails:c.workDetails, appearances:c.appearances}, c.id + '-works.json') + lazy('캐릭터 공개 기록 전체 필드', c, c.id + '.json') + '</article>';
+    return '<article class="source-card"><button data-back>← 출처 목록</button><h2>' + esc(name(c)) + '</h2><p>' + esc(array(c.works).map(workName).join(' · ')) + '</p><p><a href="' + esc(mainReturnHref(c)) + '">이 캐릭터 도감으로 →</a></p>' + actions(true) + '<div class="detail-info"><dl>' + field('레코드 ID', c.id) + field('원문 이름', original.join(' / ')) + field('별칭', array(c.aliases).join(' · ')) + field('한국어 표기', c.localizationStatus) + field('성별', c.gender) + field('기록 단위', c.recordKind || c.recordType) + field('이름·정체성 처리', c.identityResolution) + field('관측 분기', array(c.periods).join(' · ')) + field('분기 기준', c.periodBasis) + '</dl></div><h3>이미지 출처</h3>' + (imageUrl ? '<p>' + link(imageUrl, '현재 이미지 주소') + '</p>' : '<p>이미지 주소가 등록되지 않았습니다.</p>') + sources(c.imageSourceUrl ? [{url:c.imageSourceUrl, title:'이미지를 가져온 출처 페이지'}] : []) + (c.originalImageUrl ? '<p>' + link(c.originalImageUrl, '이전 썸네일 · 로드 실패 시 대체 이미지') + '</p>' : '') + (c.sourceImageUrl ? '<p>' + link(c.sourceImageUrl, '처음 수집한 이미지 주소') + '</p>' : '') + (c.imageDerivation ? '<p>' + esc(text(c.imageDerivation)) + '</p>' : '') + '<h3>모에속성 근거</h3>' + (tags.length ? tags.map(tag => typeof tag === 'string' ? '<div class="detail-tag"><b>' + esc(tag) + '</b><p>개별 근거 미등록</p></div>' : '<div class="detail-tag"><b>' + esc(tag.name) + '</b><small>' + esc(tag.status || '검토 필요') + '</small><p>' + esc(tag.category || '') + '</p><p>' + esc(text(tag.evidence) || '개별 근거 미등록') + '</p>' + (tag.sourceUrl ? link(tag.sourceUrl, '속성 근거 출처') : '') + (tag.reviewer ? '<p>기록자: ' + esc(tag.reviewer) + '</p>' : '') + '</div>').join('') : '<p>등록된 속성이 없습니다. 속성이 없다는 판정은 아닙니다.</p>') + '<h3>수집 출처</h3>' + sources(c.sources) + '<h3>기록 상태와 한계</h3><p>' + esc(c.verification?.status || '별도 상태 미등록') + '</p>' + list(c.verification?.notes) + (c.notes ? '<p>' + esc(text(c.notes)) + '</p>' : '') + (duplicates.length ? '<div class="notice">동일 인물일 수 있는 다른 레코드 ' + fmt(duplicates.length) + '개가 남아 있습니다. 확정 병합하지 않았습니다.</div>' + lazy('중복 후보 ID 보기', duplicates, c.id + '-duplicate-candidates.json') : '') + '<h3>기존 검토 기록</h3><p>아래 기록에서 확인한 항목과 범위를 읽어 주세요. 모든 사실·이미지·속성에 대한 검증 완료를 뜻하지 않습니다.</p>' + (reviews.length ? reviews.map(({report, record}) => '<div class="report-card"><b>' + esc(report.title || '검토 기록') + '</b><p>' + esc(record.status || '') + ' · ' + esc(record.reviewer || report.reviewer || '기록자 미등록') + '</p>' + list(record.checks) + list(record.notes) + sources(record.sources) + lazy('해당 검토의 원본 기록', {title:report.title, methodology:report.methodology || report.method, scope:report.scope, limitations:report.limitations, record}, c.id + '-review.json') + '</div>').join('') : '<p>이 레코드에 연결된 별도 검토 기록이 없습니다.</p>') + lazy('출연 작품·분기 근거', {works:c.works, workPeriods:c.workPeriods, workPeriodBasis:c.workPeriodBasis, workDetails:c.workDetails, appearances:c.appearances}, c.id + '-works.json') + lazy('캐릭터 공개 기록 전체 필드', c, c.id + '.json') + '</article>';
   }
   function workRows(rows, section) {
     return rows.map(w => {
@@ -114,9 +119,14 @@ window.ATLAS_READY.then(() => {
     if (state.query) params.set('q', state.query);
     if (state.page > 1) params.set('page', String(state.page));
     if (state.character) params.set('character', state.character);
+    if (state.character && state.returnHash) params.set('return', state.returnHash);
     history.replaceState(null, '', '#' + params.toString());
   }
   function render() {
+    if (window.ATLAS_DETAIL_ID && state.character !== window.ATLAS_DETAIL_ID) {
+      location.reload();
+      return;
+    }
     lazyItems = new Map();
     lazyId = 0;
     document.querySelectorAll('#research-tabs button').forEach(button => {
@@ -124,6 +134,8 @@ window.ATLAS_READY.then(() => {
       button.classList.toggle('active', active);
       button.setAttribute('aria-current', active ? 'page' : 'false');
     });
+    const backLink = document.querySelector('.topline a:not(.portfolio-back)');
+    if (backLink) backLink.setAttribute('href', mainReturnHref(byId.get(state.character)));
     query.value = state.query;
     query.placeholder = {sources:'캐릭터·작품·출처 검색', anime:'애니 제목·분기·작품 ID 검색', game:'게임 제목·출처 검색', taxonomy:'속성·분류·출처 검색', reports:'보고서 제목·범위·기록자 검색'}[state.section];
     if (state.character) {
@@ -131,6 +143,7 @@ window.ATLAS_READY.then(() => {
       content.innerHTML = c ? characterDetail(c) : '<div class="empty">해당 캐릭터 레코드를 찾을 수 없습니다.<br><button data-back>출처 목록으로</button></div>';
       pagination.innerHTML = '';
       document.title = (c ? name(c) + ' 출처' : '레코드 없음') + ' · 캐릭터 아틀라스';
+      resultStatus.textContent = c ? name(c) + ' 출처 기록' : '레코드 없음';
       return;
     }
     filteredRows = searchRows();
@@ -141,6 +154,7 @@ window.ATLAS_READY.then(() => {
     content.innerHTML = '<section class="section-banner"><b>' + esc(sectionNames[state.section]) + ' · ' + fmt(filteredRows.length) + '개</b><p>' + esc(notes[state.section]) + '</p></section>' + actions(false) + (rows.length ? state.section === 'sources' ? characterRows(rows) : state.section === 'anime' || state.section === 'game' ? workRows(rows, state.section) : state.section === 'taxonomy' ? taxonomyRows(rows) : reportRows(rows) : '<div class="empty">검색 결과가 없습니다. 검색어를 바꿔 보세요.</div>');
     pagination.innerHTML = '<button data-page="' + (state.page - 1) + '" ' + (state.page === 1 ? 'disabled' : '') + '>← 이전</button><span>' + fmt(state.page) + ' / ' + fmt(pages) + '</span><button data-page="' + (state.page + 1) + '" ' + (state.page === pages ? 'disabled' : '') + '>다음 →</button>';
     document.title = sectionNames[state.section] + ' · 캐릭터 아틀라스';
+    resultStatus.textContent = sectionNames[state.section] + ', ' + fmt(filteredRows.length) + '개, ' + state.page + ' / ' + pages + '페이지';
   }
   function readHash() {
     clearTimeout(searchTimer);
@@ -149,6 +163,7 @@ window.ATLAS_READY.then(() => {
     const section = params.get('section');
     state.section = Object.hasOwn(sectionNames, section) ? section : 'sources';
     state.character = params.get('character') || null;
+    state.returnHash = (params.get('return') || '').replace(/^#/, '');
     if (state.character) state.section = 'sources';
     state.query = params.get('q') || '';
     const page = Number(params.get('page'));
@@ -164,10 +179,10 @@ window.ATLAS_READY.then(() => {
       Object.assign(state, {section:button.dataset.section, query:'', page:1, character:null});
       updateHash(); render();
     } else if (button.hasAttribute('data-back')) {
-      state.character = null; updateHash(); render();
+      state.character = null; state.returnHash = ''; updateHash(); render(); focusContent();
     } else if (button.dataset.page) {
       const page = Number(button.dataset.page);
-      if (Number.isSafeInteger(page) && page > 0) { state.page = page; render(); updateHash(); content.scrollIntoView({behavior:'smooth', block:'start'}); }
+      if (Number.isSafeInteger(page) && page > 0) { state.page = page; render(); updateHash(); focusContent(); content.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block:'start'}); }
     } else if (button.dataset.export === 'all') {
       download(DB, 'character-atlas.json');
     } else if (button.dataset.export === 'character' && byId.has(state.character)) {
@@ -202,7 +217,7 @@ window.ATLAS_READY.then(() => {
     clearTimeout(searchTimer);
     searchTimer = setTimeout(() => { updateHash(); render(); }, 160);
   });
-  window.addEventListener('hashchange', readHash);
+  window.addEventListener('hashchange', () => { readHash(); focusContent(); });
   readHash();
 }).catch(error => {
   const content = document.querySelector('#research-content');

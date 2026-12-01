@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "policy": "원본 이름과 작품 배열을 보존한다. 한국어 이름은 ID·기존 이름·작품 범위가 모두 일치할 때만 보완한다. 작품명은 정확한 작품 키에만 적용하며 후속작으로 추정 전파하지 않는다. 모에속성을 새로 추정하지 않는다.",
+  "characters": [
+    {
+      "id": "anime-anilist-63351",
+      "originalName": "Akame",
+      "nameKorean": "아카메",
+      "works": [
+        "Akame ga Kill!"
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=AUoKPqg0jQg",
+          "title": "[Aniplus]아카메가 벤다! 3화 예고_7월 22일 밤 12시 방영!",
+          "provider": "AniplusTV",
+          "basis": "공식 배급사 영상의 공개 검색 색인 설명 CAST에서 아카메 (CV. 아마미야 소라) 표기 확인. 영상 본문 재열람으로 확대하지 않음.",
+          "access": "search-index-description"
+        }
+      ]
+    },
+    {
+      "id": "anime-anilist-136844",
+      "originalName": "Mafuyu Satou",
+      "nameKorean": "사토 마후유",
+      "aliases": [
+        "마후유"
+      ],
+      "works": [
+        "given"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/P000941049",
+          "title": "기븐 1화 | TVING",
+          "provider": "TVING",
+          "basis": "공개 작품 소개 본문에서 사토 마후유 및 마후유 표기 확인.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "id": "anime-anilist-136843",
+      "originalName": "Ritsuka Uenoyama",
+      "nameKorean": "우에노야마 리츠카",
+      "aliases": [
+        "리츠카"
+      ],
+      "works": [
+        "given"
+      ],
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/P000941049",
+          "title": "기븐 1화 | TVING",
+          "provider": "TVING",
+          "basis": "공개 작품 소개 본문에서 우에노야마 리츠카 및 리츠카 표기 확인.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "id": "anime-anilist-195120",
+      "originalName": "Reki Kyan",
+      "nameKorean": "레키",
+      "works": [
+        "SK8 the Infinity"
+      ],
+      "nameScope": "published-short-name",
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/P001426243",
+          "title": "에스케이 에이트 1화 | TVING",
+          "provider": "TVING",
+          "basis": "공개 작품 소개 본문에서 레키 표기 확인. 성의 한국어 표기는 추가하지 않음.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "id": "anime-anilist-195116",
+      "originalName": "Langa Hasegawa",
+      "nameKorean": "란가",
+      "works": [
+        "SK8 the Infinity"
+      ],
+      "nameScope": "published-short-name",
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/P001426243",
+          "title": "에스케이 에이트 1화 | TVING",
+          "provider": "TVING",
+          "basis": "공개 작품 소개 본문에서 란가 표기 확인. 성 또는 다른 음역은 추가하지 않음.",
+          "access": "page-body"
+        }
+      ]
+    }
+  ],
+  "works": [
+    {
+      "work": "Akame ga Kill!",
+      "label": "아카메가 벤다!",
+      "sources": [
+        {
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%B9%B4%EB%A9%94%EA%B0%80_%EB%B2%A4%EB%8B%A4!",
+          "title": "아카메가 벤다!",
+          "provider": "한국어 위키백과",
+          "basis": "기존 수집 자료의 일본어 원제 アカメが斬る！ 대응과 현재 작품 키를 재사용.",
+          "access": "previously-collected-cache"
+        }
+      ]
+    },
+    {
+      "work": "given",
+      "label": "기븐",
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/P000941049",
+          "title": "기븐 1화 | TVING",
+          "provider": "TVING",
+          "basis": "국내 공개 작품 소개의 제목.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "work": "SK8 the Infinity",
+      "label": "에스케이 에이트",
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/P001426243",
+          "title": "에스케이 에이트 1화 | TVING",
+          "provider": "TVING",
+          "basis": "국내 공개 작품 소개의 제목.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "work": "Attack on Titan Season 3",
+      "label": "진격의 거인 3기",
+      "aliases": [],
+      "sources": [
+        {
+          "url": "https://www.tving.com/contents/E001759740",
+          "title": "진격의 거인 3기 44화 | TVING",
+          "provider": "TVING",
+          "basis": "현재 리바이 첫 작품은 2018년 3기 전반부. 공개 국내 소개의 2018년·3기 표기를 확인해 정확한 본 작품 키에만 연결. Part 2나 Final Season으로 확대하지 않음.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "work": "Hunter x Hunter (2011)",
+      "label": "헌터 × 헌터 (2011)",
+      "aliases": [
+        "헌터 x 헌터 (2011)",
+        "헌터 헌터 (2011)"
+      ],
+      "sources": [
+        {
+          "url": "https://ko.wikipedia.org/wiki/%ED%97%8C%ED%84%B0_%C3%97_%ED%97%8C%ED%84%B0_(2011%EB%85%84_%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)",
+          "title": "헌터 × 헌터 (2011년 애니메이션)",
+          "provider": "한국어 위키백과",
+          "basis": "2011년 애니메이션 전용 문서의 제목과 방영 개시 2011-10-02를 확인. 1999년 작품과 구분하도록 연도 표기 유지. 국내 분할 편성 part1을 전체 148화 작품명으로 잘못 적용하지 않음.",
+          "access": "previously-collected-cache"
+        },
+        {
+          "url": "https://www.tving.com/contents/P001723498",
+          "title": "헌터 x 헌터 part1 (자막) 1화 | TVING",
+          "provider": "TVING",
+          "basis": "국내 공개 소개에서 헌터 x 헌터 표기와 2011년 제작 표기 확인. part1은 국내 분할 편성명으로 원본 전체 작품의 범위로 확대하지 않음.",
+          "access": "page-body"
+        }
+      ]
+    },
+    {
+      "work": "Code Geass: Lelouch of the Rebellion",
+      "label": "코드 기어스 반역의 를르슈",
+      "aliases": [
+        "코드 기아스: 반역의 를르슈"
+      ],
+      "sources": [
+        {
+          "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%93%9C_%EA%B8%B0%EC%96%B4%EC%8A%A4_%EB%B0%98%EC%97%AD%EC%9D%98_%EB%A5%BC%EB%A5%B4%EC%8A%88",
+          "title": "코드 기어스 반역의 를르슈",
+          "provider": "한국어 위키백과",
+          "basis": "문서 제목·일본어 원제 コードギアス 反逆のルルーシュ 및 2006년 1기 방영 개시 확인. R2·부활의 를르슈는 별도 작품이므로 적용하지 않음.",
+          "access": "previously-collected-cache"
+        }
+      ]
+    },
+    {
+      "work": "Re:ZERO -Starting Life in Another World-",
+      "label": "Re:제로부터 시작하는 이세계 생활",
+      "aliases": [],
+      "sources": [
+        {
+          "url": "https://ko.wikipedia.org/wiki/Re:%EC%A0%9C%EB%A1%9C%EB%B6%80%ED%84%B0_%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94_%EC%9D%B4%EC%84%B8%EA%B3%84_%EC%83%9D%ED%99%9C",
+          "title": "Re:제로부터 시작하는 이세계 생활",
+          "provider": "한국어 위키백과",
+          "basis": "기존 수집 자료의 일본어 원제 Re:ゼロから始める異世界生活와 현재 1기 작품 키 정확 대응을 재사용. 2기나 극장판 제목으로 전파하지 않음.",
+          "access": "previously-collected-cache"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    {
+      "scope": "SK8 레키·란가의 성을 포함한 한국어 전체 이름",
+      "reason": "이번에 읽은 국내 공개 소개에는 짧은 이름만 있어 성을 추정하지 않음."
+    },
+    {
+      "scope": "추가 모에속성",
+      "reason": "이번 변경은 이름·작품 탐색을 위한 것으로, 성격이나 외형 속성을 새로 추정하지 않음."
+    },
+    {
+      "scope": "후속작·극장판별 한국어 제목",
+      "reason": "본편 번역을 후속 작품 키에 자동으로 확대 적용하지 않음."
+    }
+  ]
+}

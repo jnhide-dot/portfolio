@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "5d1c2a48ee5ffa6a",
+  "version": "7f81cb925045f111",
   "sourceHash": "d4e4b2a7f1007ab91b824cd5455652e9377c4daf755fe3bb4bef2a5a17b4b797",
-  "generatedAt": "2026-11-05T07:32:52.583Z",
+  "generatedAt": "2026-12-01T13:57:00.801Z",
   "title": "캐릭터 아틀라스",
   "asOf": "2026-10-25",
   "updatedAt": "2026-11-04",
@@ -10,127 +10,127 @@
     "characters": 95059,
     "anime": 78034,
     "games": 17025,
-    "koreanNames": 21383,
+    "koreanNames": 21443,
     "embeddedImages": 151
   },
   "reader": {
     "shared": {
-      "path": "data/reader-meta.1443bae4e23ae0fb.json.gz",
-      "bytes": 19177,
-      "decodedBytes": 62086,
-      "sha256": "1443bae4e23ae0fb6e0a97017f53a98166af670b3dac65e81d7b4bb589223481"
+      "path": "data/reader-meta.4447c186eb961474.json.gz",
+      "bytes": 21477,
+      "decodedBytes": 68923,
+      "sha256": "4447c186eb9614747360d95ffbff8793bd054264eeb7f3867c886576821fd330"
     },
     "parts": [
       {
-        "path": "data/reader-000.630740592f70109d.json.gz",
-        "bytes": 791158,
-        "decodedBytes": 4164698,
-        "sha256": "630740592f70109d26bd27f8c8ab30896e58cd7462b6254600fd7d93e1f0f73f",
+        "path": "data/reader-000.91c5aed210f3568c.json.gz",
+        "bytes": 896278,
+        "decodedBytes": 4840325,
+        "sha256": "91c5aed210f3568c360559680d78dcc25b3e1e5b3b19f9ca09682d1166ca9fe5",
         "records": 5000
       },
       {
-        "path": "data/reader-001.0b84ca2ce6e2dfd4.json.gz",
-        "bytes": 591139,
-        "decodedBytes": 3187058,
-        "sha256": "0b84ca2ce6e2dfd4868d825af073d344c0ea706f03309ffa475d2fee2a725583",
+        "path": "data/reader-001.29ae121fb9937d03.json.gz",
+        "bytes": 649013,
+        "decodedBytes": 3631428,
+        "sha256": "29ae121fb9937d03059a75d91ab8aea633494e4311f2654620e618897f812e71",
         "records": 5000
       },
       {
-        "path": "data/reader-002.277d2bc051ad3025.json.gz",
-        "bytes": 522880,
-        "decodedBytes": 2914207,
-        "sha256": "277d2bc051ad3025b16aa0daa8d8d93f7280bdbd60573fb5e4b340440f59aff0",
+        "path": "data/reader-002.5d9645332ad96dca.json.gz",
+        "bytes": 566683,
+        "decodedBytes": 3301179,
+        "sha256": "5d9645332ad96dca7cb8dc43e636f9cc59597e0074b30989cf937a59cdd29310",
         "records": 5000
       },
       {
-        "path": "data/reader-003.7f07db73a92e4084.json.gz",
-        "bytes": 473621,
-        "decodedBytes": 2761092,
-        "sha256": "7f07db73a92e408472aa3de50fba01329ead4665f3623b0bd61373048a4049bb",
+        "path": "data/reader-003.71d94e2a1e7fdc5d.json.gz",
+        "bytes": 508590,
+        "decodedBytes": 3116316,
+        "sha256": "71d94e2a1e7fdc5df74a1c73df481b6a6252becb4ebdca5840e00e9d9c53a9e2",
         "records": 5000
       },
       {
-        "path": "data/reader-004.806fb2f9cdcd47c1.json.gz",
-        "bytes": 434706,
-        "decodedBytes": 2651879,
-        "sha256": "806fb2f9cdcd47c1b6f4941b23b52991518ea9e20bc9c9951925b0a6814c8028",
+        "path": "data/reader-004.23058e89597ef130.json.gz",
+        "bytes": 463545,
+        "decodedBytes": 2983764,
+        "sha256": "23058e89597ef1306d1306037e8775dae75cc9a0a3b9cae338199bbdd71b5184",
         "records": 5000
       },
       {
-        "path": "data/reader-005.83c5f4a70de0bd33.json.gz",
-        "bytes": 402426,
-        "decodedBytes": 2552040,
-        "sha256": "83c5f4a70de0bd339dd83b3fdb080176fef82429e0e3ef968ff471266dca8aca",
+        "path": "data/reader-005.d7445ffae3d7582e.json.gz",
+        "bytes": 425828,
+        "decodedBytes": 2859685,
+        "sha256": "d7445ffae3d7582ece9bd1316199abb10de9f7948f1bc43475ab128f0233eb50",
         "records": 5000
       },
       {
-        "path": "data/reader-006.0f72e29be3f05602.json.gz",
-        "bytes": 377831,
-        "decodedBytes": 2504870,
-        "sha256": "0f72e29be3f056024e9ba8a339016e6dcbdb7cd4243d4455851880163bf29012",
+        "path": "data/reader-006.63571ccb48705fa0.json.gz",
+        "bytes": 398672,
+        "decodedBytes": 2803395,
+        "sha256": "63571ccb48705fa0903b27a5cac8282514e83226a1bfc0058bc86cf3462ce8be",
         "records": 5000
       },
       {
-        "path": "data/reader-007.601fe566f5a4a35c.json.gz",
-        "bytes": 352162,
-        "decodedBytes": 2451682,
-        "sha256": "601fe566f5a4a35c130833f45a320756a74d37da7544dbf8ac0ea7f2e7daebec",
+        "path": "data/reader-007.0698d5c2aa658eaa.json.gz",
+        "bytes": 369428,
+        "decodedBytes": 2738073,
+        "sha256": "0698d5c2aa658eaae23159ae8a25b62a0a406e1dff55712c70e84fe4ca2b0ba1",
         "records": 5000
       },
       {
-        "path": "data/reader-008.0f098296e2f70e20.json.gz",
-        "bytes": 310742,
-        "decodedBytes": 2387485,
-        "sha256": "0f098296e2f70e208ef831846c2db21ab4e4f1db9b628e305bdccaae531fa611",
+        "path": "data/reader-008.6fc31c105a0d861c.json.gz",
+        "bytes": 325121,
+        "decodedBytes": 2665022,
+        "sha256": "6fc31c105a0d861cfa7ddf974f278e37a31f23a701742a91e02e386466dbad24",
         "records": 5000
       },
       {
-        "path": "data/reader-009.b334d63ea60a908c.json.gz",
-        "bytes": 308129,
-        "decodedBytes": 2359504,
-        "sha256": "b334d63ea60a908c14da26697bcc4443cce0e6f95d92f628060ff3cb27ca3909",
+        "path": "data/reader-009.4a02493158ba87f9.json.gz",
+        "bytes": 320813,
+        "decodedBytes": 2627483,
+        "sha256": "4a02493158ba87f98bf8d60af51aa956863c820587009c5ec1b5db9d3f7e20ab",
         "records": 5000
       },
       {
-        "path": "data/reader-010.df10d86026536d8b.json.gz",
-        "bytes": 240807,
-        "decodedBytes": 2301753,
-        "sha256": "df10d86026536d8b3783fc10ae41a8e70918bea6e7a9ea4583935b2f7f1bc583",
+        "path": "data/reader-010.f528ba5c8104d9e7.json.gz",
+        "bytes": 248771,
+        "decodedBytes": 2565643,
+        "sha256": "f528ba5c8104d9e7949d72fb2f9b63a230001fcdae0cbe942f30aeee08f46df4",
         "records": 5000
       },
       {
-        "path": "data/reader-011.f3e1db4c41165dce.json.gz",
-        "bytes": 249179,
-        "decodedBytes": 2235256,
-        "sha256": "f3e1db4c41165dce8527aefc9130e3d9dcd2d34ad18322e8e019a4896367725b",
+        "path": "data/reader-011.5ec2c20bd3046de7.json.gz",
+        "bytes": 258239,
+        "decodedBytes": 2499357,
+        "sha256": "5ec2c20bd3046de7b67c81c414d3b934ff4c678a59c4414da536f56fca86b762",
         "records": 5000
       },
       {
-        "path": "data/reader-012.958d3aadb23d7ac4.json.gz",
-        "bytes": 247176,
-        "decodedBytes": 2251909,
-        "sha256": "958d3aadb23d7ac4ff390599e9c459cfbf4c6fb915950cf5b3690256b3bed675",
+        "path": "data/reader-012.2fbbac9d578af365.json.gz",
+        "bytes": 254650,
+        "decodedBytes": 2510276,
+        "sha256": "2fbbac9d578af365831b4241ae7aa1ccf1ec19bdf11babdfd032c5e9261f00b2",
         "records": 5000
       },
       {
-        "path": "data/reader-013.10302697100718e3.json.gz",
-        "bytes": 247971,
-        "decodedBytes": 2319217,
-        "sha256": "10302697100718e362e4b463c535d58a748616b2a51225166a53ce8fc7d8c83b",
+        "path": "data/reader-013.5edd3961d23f3d60.json.gz",
+        "bytes": 255213,
+        "decodedBytes": 2581823,
+        "sha256": "5edd3961d23f3d6046dd146189de5a48c5116f3d8d31bfa4f6b0217a3c9bf158",
         "records": 5000
       },
       {
-        "path": "data/reader-014.f56e338dfa83b314.json.gz",
-        "bytes": 242464,
-        "decodedBytes": 2254706,
-        "sha256": "f56e338dfa83b31471a8c4f835dabfe888f6b597147edf9e649deb8451561155",
+        "path": "data/reader-014.d0204bc11f250ade.json.gz",
+        "bytes": 250366,
+        "decodedBytes": 2511199,
+        "sha256": "d0204bc11f250ade7f72003f109b30f2bdf9907c063cea5636982e5f8ede2715",
         "records": 5000
       },
       {
-        "path": "data/reader-015.778c671d3792bae2.json.gz",
-        "bytes": 277903,
-        "decodedBytes": 3053166,
-        "sha256": "778c671d3792bae281eb984fa67654fd3e132e49b52fa3a3bc3df59513e8332b",
+        "path": "data/reader-015.b916428f502e8cd2.json.gz",
+        "bytes": 301222,
+        "decodedBytes": 3325924,
+        "sha256": "b916428f502e8cd265785a3ccdd2aae6a4280b22a15eee5422777ab93988f37b",
         "records": 5000
       },
       {
@@ -162,7 +162,7 @@
         "records": 59
       }
     ],
-    "transferBytes": 6899271
+    "transferBytes": 7323709
   },
   "research": {
     "fields": {
@@ -170,10 +170,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-meta.3bcdb85878e39b37.json.gz",
-            "bytes": 274,
-            "decodedBytes": 297,
-            "sha256": "3bcdb85878e39b37b97fab72617c0cef32b4a7ea42be34cc77c140fd0156b3a1"
+            "path": "data/research-meta.a0d4dca41310ebcd.json.gz",
+            "bytes": 293,
+            "decodedBytes": 327,
+            "sha256": "a0d4dca41310ebcdb79495f6e7d92084e01a56de8ae95e133b40db2ecbd33d71"
           }
         ]
       },
@@ -181,10 +181,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-labels.928ace6a8dbdd1b9.json.gz",
-            "bytes": 12579,
-            "decodedBytes": 25953,
-            "sha256": "928ace6a8dbdd1b9b4b0f2e1181cc1abaceb406f9ad71d19aefaac7243fee3ff"
+            "path": "data/research-labels.ec48f0fa8996bae5.json.gz",
+            "bytes": 12751,
+            "decodedBytes": 26325,
+            "sha256": "ec48f0fa8996bae59e2e0a8d64302500cbf1a334432f10eb3ddc30e5f8878a63"
           }
         ]
       },
@@ -192,242 +192,242 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-characters-000.9f9b00f44397d75b.json.gz",
-            "bytes": 1091596,
-            "decodedBytes": 8388167,
-            "sha256": "9f9b00f44397d75be090e65086ab642f9ad33beeef157308ab5371b0f059ee94",
-            "records": 1237
+            "path": "data/research-characters-000.36b5c99b60fdfaf3.json.gz",
+            "bytes": 1094971,
+            "decodedBytes": 8383918,
+            "sha256": "36b5c99b60fdfaf3c182521325da90af4dbf58c5ac59804a6f2300badeba7d19",
+            "records": 1233
           },
           {
-            "path": "data/research-characters-001.7b55440d97f2eec6.json.gz",
-            "bytes": 990416,
-            "decodedBytes": 8387136,
-            "sha256": "7b55440d97f2eec6ea9b79110a64a5829d4ce43992f751d318b730e3877a968b",
-            "records": 1652
+            "path": "data/research-characters-001.e8abfe9b5c677843.json.gz",
+            "bytes": 992041,
+            "decodedBytes": 8386037,
+            "sha256": "e8abfe9b5c6778434f7af7670b019483f3816064f9389df81fea3dc084072557",
+            "records": 1647
           },
           {
-            "path": "data/research-characters-002.c4bc408f55ab0757.json.gz",
-            "bytes": 947970,
-            "decodedBytes": 8386256,
-            "sha256": "c4bc408f55ab075713be487ad2ce76fe5e96f89801e99c9a5fe9719c2ca5c260",
-            "records": 1898
+            "path": "data/research-characters-002.e0db3ca0ceffaf2d.json.gz",
+            "bytes": 949577,
+            "decodedBytes": 8387520,
+            "sha256": "e0db3ca0ceffaf2d324e0fa7920e56491bbda10ca1f546a90d5875b973b5a32a",
+            "records": 1899
           },
           {
-            "path": "data/research-characters-003.23f0ef18e897c030.json.gz",
-            "bytes": 923172,
-            "decodedBytes": 8387996,
-            "sha256": "23f0ef18e897c03008bb0d745d2b4267f38324ff9434d0b473cbf25d54ddff94",
-            "records": 2082
+            "path": "data/research-characters-003.2cf13d809256ab98.json.gz",
+            "bytes": 924217,
+            "decodedBytes": 8386441,
+            "sha256": "2cf13d809256ab9836049396f802a4d675d392da377844f407ee86925cf05942",
+            "records": 2078
           },
           {
-            "path": "data/research-characters-004.90d81647b366ceb1.json.gz",
-            "bytes": 919017,
-            "decodedBytes": 8384845,
-            "sha256": "90d81647b366ceb168db8a8bb5d8ef1a123622e6d14f9f587ea0281cc837620f",
-            "records": 2259
+            "path": "data/research-characters-004.44f91557e80350fa.json.gz",
+            "bytes": 920529,
+            "decodedBytes": 8386640,
+            "sha256": "44f91557e80350fa0e19281022793f957a28782278714171486bce0e115e4f0d",
+            "records": 2258
           },
           {
-            "path": "data/research-characters-005.9adf9aadf147c1bc.json.gz",
-            "bytes": 891534,
-            "decodedBytes": 8388122,
-            "sha256": "9adf9aadf147c1bc52d7f61037ac014df4e6f200d6dd316ee5ca40d1b74e84f8",
-            "records": 2409
+            "path": "data/research-characters-005.b38ca9a4d718652a.json.gz",
+            "bytes": 893093,
+            "decodedBytes": 8387914,
+            "sha256": "b38ca9a4d718652a1b57a5950d5cdb24398d2f8072a47aafc82788189c578c09",
+            "records": 2406
           },
           {
-            "path": "data/research-characters-006.ab253ab8a9a72331.json.gz",
-            "bytes": 874777,
-            "decodedBytes": 8387167,
-            "sha256": "ab253ab8a9a723314489f7fde007ce80a7fd82699c269467c001db94ff67dccf",
-            "records": 2516
+            "path": "data/research-characters-006.5d4eede8bbc2e097.json.gz",
+            "bytes": 873664,
+            "decodedBytes": 8388375,
+            "sha256": "5d4eede8bbc2e0978f31c3b8f8eac72bba2e0bf7da1bfb64a83071adae2ca761",
+            "records": 2521
           },
           {
-            "path": "data/research-characters-007.ba0a46ecfe0c7744.json.gz",
-            "bytes": 841423,
-            "decodedBytes": 8388248,
-            "sha256": "ba0a46ecfe0c77444ad593810b46c6ec96e4a16a20ad4b4483696196a3dc78b4",
-            "records": 2638
+            "path": "data/research-characters-007.f343d08d8d6949b2.json.gz",
+            "bytes": 844316,
+            "decodedBytes": 8385251,
+            "sha256": "f343d08d8d6949b2db8c543b13297db7841ef2b2c24760c9b630d5185b8a452f",
+            "records": 2629
           },
           {
-            "path": "data/research-characters-008.6e1221d22497aaeb.json.gz",
-            "bytes": 815533,
-            "decodedBytes": 8387459,
-            "sha256": "6e1221d22497aaeb3090c232a3a441163f7782292a8678e245a9fcd35024bbd8",
-            "records": 2669
+            "path": "data/research-characters-008.3e2c27b227183331.json.gz",
+            "bytes": 816252,
+            "decodedBytes": 8388389,
+            "sha256": "3e2c27b227183331e4852667d6a56a35624b5b17375958156624c7de1800f0f2",
+            "records": 2671
           },
           {
-            "path": "data/research-characters-009.7962bcc31b0d1601.json.gz",
-            "bytes": 781280,
-            "decodedBytes": 8387474,
-            "sha256": "7962bcc31b0d1601b779b706bde95e432a9efa7a18f01bc83b712cded63799ca",
-            "records": 2758
+            "path": "data/research-characters-009.fd90a37a9a2cddf6.json.gz",
+            "bytes": 783397,
+            "decodedBytes": 8386621,
+            "sha256": "fd90a37a9a2cddf632324c6b526cc4d14978d1b8b8c89075e0f68387bc1bc0c2",
+            "records": 2752
           },
           {
-            "path": "data/research-characters-010.4a783d2d89b5293f.json.gz",
-            "bytes": 755587,
-            "decodedBytes": 8387553,
-            "sha256": "4a783d2d89b5293f940703b29ed62f27ad1d49e161959d1ab6508660b14eb629",
+            "path": "data/research-characters-010.44bbb7636335547a.json.gz",
+            "bytes": 755946,
+            "decodedBytes": 8386602,
+            "sha256": "44bbb7636335547ad9c1513dd945e710e43171993f629f6d2b3f1a228c229363",
             "records": 2822
           },
           {
-            "path": "data/research-characters-011.404342401f668a95.json.gz",
-            "bytes": 727388,
-            "decodedBytes": 8386995,
-            "sha256": "404342401f668a953b94dd32ef154bfb403c2d35df2420271f6bd53861a531ae",
-            "records": 2885
+            "path": "data/research-characters-011.c56a4350c9b958d4.json.gz",
+            "bytes": 730329,
+            "decodedBytes": 8385478,
+            "sha256": "c56a4350c9b958d49d81b2ea1b0b6f841d808ebe759771ea6651c42a2152c101",
+            "records": 2879
           },
           {
-            "path": "data/research-characters-012.b2230257a0aef26a.json.gz",
-            "bytes": 701842,
-            "decodedBytes": 8386379,
-            "sha256": "b2230257a0aef26a416bfc4eb1805aaf70d80827cf44a8bfeeeac36b4219a1af",
-            "records": 2920
+            "path": "data/research-characters-012.60f3eeb328234742.json.gz",
+            "bytes": 703068,
+            "decodedBytes": 8386485,
+            "sha256": "60f3eeb32823474268e8b218e1e07bdce1300ced505fc754e51c85509e8de31b",
+            "records": 2918
           },
           {
-            "path": "data/research-characters-013.a574568cfe9d562f.json.gz",
-            "bytes": 671570,
-            "decodedBytes": 8388219,
-            "sha256": "a574568cfe9d562fd07057cc863223e4064d251ff24bcac19f647626b2f0a324",
-            "records": 2970
+            "path": "data/research-characters-013.7f549bfde0d76492.json.gz",
+            "bytes": 671226,
+            "decodedBytes": 8388380,
+            "sha256": "7f549bfde0d764929bf9a81f61eb4cb53461e858a9bf69cf17dce08d41324af0",
+            "records": 2969
           },
           {
-            "path": "data/research-characters-014.0f99e7089048b9c4.json.gz",
-            "bytes": 659245,
-            "decodedBytes": 8388291,
-            "sha256": "0f99e7089048b9c48f2a021c2231814c587be002d822bce3da80190d02232787",
+            "path": "data/research-characters-014.26fc383314f5ede8.json.gz",
+            "bytes": 660628,
+            "decodedBytes": 8386726,
+            "sha256": "26fc383314f5ede83f19549f1da817c92b1b0d26342b9de66f3d76142ae329d5",
             "records": 2975
           },
           {
-            "path": "data/research-characters-015.00ea1deea20ab74c.json.gz",
-            "bytes": 604012,
-            "decodedBytes": 8388012,
-            "sha256": "00ea1deea20ab74c6223e9e873afbdd4c016e7fc8fef860d0f8be55dc7b5c62e",
-            "records": 3066
+            "path": "data/research-characters-015.b75330e8cbb3626b.json.gz",
+            "bytes": 605674,
+            "decodedBytes": 8386619,
+            "sha256": "b75330e8cbb3626b9bbe8a3ba7112b831341b528d594f01843948c7fb607f57b",
+            "records": 3059
           },
           {
-            "path": "data/research-characters-016.1580a8b13dae6c88.json.gz",
-            "bytes": 579581,
-            "decodedBytes": 8387211,
-            "sha256": "1580a8b13dae6c88ae357ec1bb87185ac5bb3010c398b580a0f721990b6941bd",
-            "records": 3054
+            "path": "data/research-characters-016.6ac05d0909e6c668.json.gz",
+            "bytes": 580731,
+            "decodedBytes": 8387515,
+            "sha256": "6ac05d0909e6c668c000b1bd031a50e3c7bad400fbb59a36c7cb59147f2ebdf1",
+            "records": 3053
           },
           {
-            "path": "data/research-characters-017.45513d8a71807c33.json.gz",
-            "bytes": 505929,
-            "decodedBytes": 8387784,
-            "sha256": "45513d8a71807c33c4e31d484fe451c082baf2b518df3d4afd58c46fc935e0b8",
-            "records": 3153
+            "path": "data/research-characters-017.f77e41b1e88b8c55.json.gz",
+            "bytes": 506556,
+            "decodedBytes": 8386916,
+            "sha256": "f77e41b1e88b8c550a3f2c2436686aeb16a91092c11a8bb9b25c789e9de3f982",
+            "records": 3151
           },
           {
-            "path": "data/research-characters-018.8c4e9e60ec9d34bb.json.gz",
-            "bytes": 548698,
-            "decodedBytes": 8386719,
-            "sha256": "8c4e9e60ec9d34bbe2a5ce72529fade4c0d957b741356b060c762aa8713d474e",
+            "path": "data/research-characters-018.a79a475dfe521785.json.gz",
+            "bytes": 550720,
+            "decodedBytes": 8388413,
+            "sha256": "a79a475dfe521785980f197a2bc79c20c1ade26fc9e13021696e2ca0de2b1852",
             "records": 3138
           },
           {
-            "path": "data/research-characters-019.c5efd16474134c6c.json.gz",
-            "bytes": 451647,
-            "decodedBytes": 8384993,
-            "sha256": "c5efd16474134c6c07d190c94ac9ead2d5d2246cc119a3366314ecb7c4124976",
-            "records": 3136
+            "path": "data/research-characters-019.4f6c1186bc06d540.json.gz",
+            "bytes": 453045,
+            "decodedBytes": 8387254,
+            "sha256": "4f6c1186bc06d540130628fffbcdc637423b4087ab5a30d225b69f73c0a487b7",
+            "records": 3138
           },
           {
-            "path": "data/research-characters-020.4e6953e25b442a87.json.gz",
-            "bytes": 332650,
-            "decodedBytes": 8386290,
-            "sha256": "4e6953e25b442a878354713deb1f8a8c2f4b0b6bff4e9bb2afbc0a23fd398a6d",
-            "records": 3241
-          },
-          {
-            "path": "data/research-characters-021.3605da7d3afade46.json.gz",
-            "bytes": 384240,
-            "decodedBytes": 8388605,
-            "sha256": "3605da7d3afade4617953f9458bb7fc2a11d4f61ccb71ba2ff8c557880810851",
-            "records": 3224
-          },
-          {
-            "path": "data/research-characters-022.cc4cfbf218a10698.json.gz",
-            "bytes": 376780,
-            "decodedBytes": 8387551,
-            "sha256": "cc4cfbf218a10698d44c739f60c05706a04176d20c5eaaa8e5223986f382b471",
-            "records": 3271
-          },
-          {
-            "path": "data/research-characters-023.1ca279457a5eb6af.json.gz",
-            "bytes": 395892,
-            "decodedBytes": 8388336,
-            "sha256": "1ca279457a5eb6afcecc6974fb3b458fd27c03d55ac6f296a7265ea00a3b4f7c",
-            "records": 3201
-          },
-          {
-            "path": "data/research-characters-024.ea4e84153c7fe906.json.gz",
-            "bytes": 364976,
-            "decodedBytes": 8387522,
-            "sha256": "ea4e84153c7fe9063ec5a66020a5b1de283a13ca8fc1cb03b515170b875389b1",
-            "records": 3171
-          },
-          {
-            "path": "data/research-characters-025.bdf160825369a784.json.gz",
-            "bytes": 372849,
-            "decodedBytes": 8388032,
-            "sha256": "bdf160825369a7841c757523da81dda7571b3d2c3633ca9ee6468b9db432853f",
+            "path": "data/research-characters-020.f7e3c180b928927c.json.gz",
+            "bytes": 331041,
+            "decodedBytes": 8386704,
+            "sha256": "f7e3c180b928927cf8d25fd2fea96b2cd8daf458ecc3e794f0b7899c6926bf7a",
             "records": 3240
           },
           {
-            "path": "data/research-characters-026.6d9396f80466f06c.json.gz",
-            "bytes": 408526,
-            "decodedBytes": 8386866,
-            "sha256": "6d9396f80466f06ce3a6f96070d333aab6ccb4d31478d79b1aac0e302f2c4427",
-            "records": 3204
+            "path": "data/research-characters-021.5aaf3c2fb75aeae0.json.gz",
+            "bytes": 385370,
+            "decodedBytes": 8387096,
+            "sha256": "5aaf3c2fb75aeae0b8afe217a978efe439904032272fc806a32774aa34082880",
+            "records": 3222
           },
           {
-            "path": "data/research-characters-027.b1c475f7312a8f52.json.gz",
-            "bytes": 439413,
-            "decodedBytes": 8386597,
-            "sha256": "b1c475f7312a8f526c6f45d279225f24dc5c26d8e79a0d71c5b2ed50513e5453",
-            "records": 2252
+            "path": "data/research-characters-022.a5b4b292b6bc260e.json.gz",
+            "bytes": 377039,
+            "decodedBytes": 8386537,
+            "sha256": "a5b4b292b6bc260e4a131405f6d3c64f7d11555a656fb0a9917ddc1ff8513da6",
+            "records": 3271
           },
           {
-            "path": "data/research-characters-028.6a00989bd0352ca2.json.gz",
-            "bytes": 400856,
-            "decodedBytes": 8388513,
-            "sha256": "6a00989bd0352ca2b2f549b78b17e4a3790a32fbeebb52188c2c481433cec023",
-            "records": 2718
+            "path": "data/research-characters-023.b9fe5de48d84735b.json.gz",
+            "bytes": 396565,
+            "decodedBytes": 8386234,
+            "sha256": "b9fe5de48d84735b491b27bcbc12c9fdc418499a10a8965788aa851a5cbdb10c",
+            "records": 3201
           },
           {
-            "path": "data/research-characters-029.e9f17bbbb7586df4.json.gz",
-            "bytes": 311684,
-            "decodedBytes": 8386947,
-            "sha256": "e9f17bbbb7586df46a2e56b3d07e5ae2b1b8d3c62dc97357c2b43ebbec15a24f",
-            "records": 2880
+            "path": "data/research-characters-024.e52c21caa923d151.json.gz",
+            "bytes": 364187,
+            "decodedBytes": 8387938,
+            "sha256": "e52c21caa923d151223d30acb54e70e1a352630f08386a018b5a42c70ca5d701",
+            "records": 3171
           },
           {
-            "path": "data/research-characters-030.9f7552ad83c3807a.json.gz",
-            "bytes": 339043,
-            "decodedBytes": 8386830,
-            "sha256": "9f7552ad83c3807aaff0809eb5532cf952753f9bc84633cc382d59a634a39935",
-            "records": 2942
+            "path": "data/research-characters-025.5e3b63ffa0149627.json.gz",
+            "bytes": 373949,
+            "decodedBytes": 8387835,
+            "sha256": "5e3b63ffa0149627f0a1ade49547747b7b2d907497b36d6c9ba78221be73cd39",
+            "records": 3236
           },
           {
-            "path": "data/research-characters-031.4eff038d8053dfd7.json.gz",
-            "bytes": 350787,
-            "decodedBytes": 8386371,
-            "sha256": "4eff038d8053dfd726e63ed2bbf42b69eb174ab14ea93cee76311a024bb7781c",
-            "records": 3473
+            "path": "data/research-characters-026.fe2510c24fc0eeee.json.gz",
+            "bytes": 406984,
+            "decodedBytes": 8386727,
+            "sha256": "fe2510c24fc0eeeed1a14a602780b8472c9458335a812e616b2011ffe05457a8",
+            "records": 3209
           },
           {
-            "path": "data/research-characters-032.7a8a7699beab5917.json.gz",
-            "bytes": 300166,
-            "decodedBytes": 8387902,
-            "sha256": "7a8a7699beab5917426d519cb800b5d0405dd90dcd9ef362fa1378385e799710",
-            "records": 2878
+            "path": "data/research-characters-027.8713fe151179587c.json.gz",
+            "bytes": 440768,
+            "decodedBytes": 8384013,
+            "sha256": "8713fe151179587cd5c74f0a74e8dd8647d4c33f6e0634ec02033ec51fe343a0",
+            "records": 2265
           },
           {
-            "path": "data/research-characters-033.a9429bcaac206aa1.json.gz",
-            "bytes": 274193,
-            "decodedBytes": 7424862,
-            "sha256": "a9429bcaac206aa1791429e6ebdfc210f59ba142cd0f887874d304bc4936cfc1",
-            "records": 3127
+            "path": "data/research-characters-028.61f9a635c64e67b8.json.gz",
+            "bytes": 420700,
+            "decodedBytes": 8388466,
+            "sha256": "61f9a635c64e67b8c6865885bade69555e81355041dde83c07b5c310a15977f4",
+            "records": 2589
+          },
+          {
+            "path": "data/research-characters-029.a49bd8fb616ddf94.json.gz",
+            "bytes": 311801,
+            "decodedBytes": 8388111,
+            "sha256": "a49bd8fb616ddf945fe909e1e16878484220155e6ea07aad06499d1607c7317a",
+            "records": 2927
+          },
+          {
+            "path": "data/research-characters-030.7b3f9db6fe145f41.json.gz",
+            "bytes": 336605,
+            "decodedBytes": 8387896,
+            "sha256": "7b3f9db6fe145f41b53f034dbead183d6316fddf67af73ebbdd71ead2037f389",
+            "records": 2888
+          },
+          {
+            "path": "data/research-characters-031.8b8ada4f0ff6a854.json.gz",
+            "bytes": 355167,
+            "decodedBytes": 8387410,
+            "sha256": "8b8ada4f0ff6a854e208821ef816d186ca4e49110d4c12eac979531f6f9a768c",
+            "records": 3480
+          },
+          {
+            "path": "data/research-characters-032.7c25aca422ed45e6.json.gz",
+            "bytes": 301479,
+            "decodedBytes": 8387078,
+            "sha256": "7c25aca422ed45e6efe9b8236a4fb018583b229508e367db172e7bc03c7fbc2f",
+            "records": 2891
+          },
+          {
+            "path": "data/research-characters-033.787439c7dfad1641.json.gz",
+            "bytes": 287377,
+            "decodedBytes": 7837661,
+            "sha256": "787439c7dfad16414c2a3a4b4aea387d392e60c0614a9ee043462b1021210a36",
+            "records": 3273
           }
         ]
       },
@@ -550,7 +550,13 @@
         ]
       }
     },
-    "transferBytes": 24446649
+    "transferBytes": 24511580,
+    "characterIndex": {
+      "path": "data/source-index.fb0afbb0ca3b2d9f.json.gz",
+      "bytes": 385138,
+      "decodedBytes": 2646681,
+      "sha256": "fb0afbb0ca3b2d9faab7af66f35f5cfbff15602f4c8d2a7679d4738ce3785ea2"
+    }
   },
   "images": {
     "entries": [
@@ -1635,6 +1641,2382 @@
   },
   "files": [
     {
+      "path": "game-art/genshin/game-genshin-chasca.png",
+      "bytes": 126521
+    },
+    {
+      "path": "game-art/genshin/game-genshin-citlali.png",
+      "bytes": 100722
+    },
+    {
+      "path": "game-art/genshin/game-genshin-columbina.png",
+      "bytes": 98670
+    },
+    {
+      "path": "game-art/genshin/game-genshin-durin.png",
+      "bytes": 95723
+    },
+    {
+      "path": "game-art/genshin/game-genshin-emilie.png",
+      "bytes": 110429
+    },
+    {
+      "path": "game-art/genshin/game-genshin-escoffier.png",
+      "bytes": 95532
+    },
+    {
+      "path": "game-art/genshin/game-genshin-flins.png",
+      "bytes": 65901
+    },
+    {
+      "path": "game-art/genshin/game-genshin-ineffa.png",
+      "bytes": 86409
+    },
+    {
+      "path": "game-art/genshin/game-genshin-kinich.png",
+      "bytes": 86424
+    },
+    {
+      "path": "game-art/genshin/game-genshin-lauma.png",
+      "bytes": 90284
+    },
+    {
+      "path": "game-art/genshin/game-genshin-linnea.png",
+      "bytes": 105426
+    },
+    {
+      "path": "game-art/genshin/game-genshin-lohen.png",
+      "bytes": 91322
+    },
+    {
+      "path": "game-art/genshin/game-genshin-mavuika.png",
+      "bytes": 113188
+    },
+    {
+      "path": "game-art/genshin/game-genshin-mualani.png",
+      "bytes": 86995
+    },
+    {
+      "path": "game-art/genshin/game-genshin-nefer.png",
+      "bytes": 92825
+    },
+    {
+      "path": "game-art/genshin/game-genshin-nicole.png",
+      "bytes": 94024
+    },
+    {
+      "path": "game-art/genshin/game-genshin-odette.png",
+      "bytes": 89512
+    },
+    {
+      "path": "game-art/genshin/game-genshin-sandrone.png",
+      "bytes": 89731
+    },
+    {
+      "path": "game-art/genshin/game-genshin-skirk.png",
+      "bytes": 96254
+    },
+    {
+      "path": "game-art/genshin/game-genshin-varesa.png",
+      "bytes": 115278
+    },
+    {
+      "path": "game-art/genshin/game-genshin-varka.png",
+      "bytes": 97667
+    },
+    {
+      "path": "game-art/genshin/game-genshin-vesna.png",
+      "bytes": 222247
+    },
+    {
+      "path": "game-art/genshin/game-genshin-vodyanitsa.png",
+      "bytes": 102033
+    },
+    {
+      "path": "game-art/genshin/game-genshin-xilonen.png",
+      "bytes": 117269
+    },
+    {
+      "path": "game-art/genshin/game-genshin-yumemizukimizuki.png",
+      "bytes": 110439
+    },
+    {
+      "path": "game-art/genshin/game-genshin-zibai.png",
+      "bytes": 93581
+    },
+    {
+      "path": "game-art/genshin/game-genshin-aino.png",
+      "bytes": 92961
+    },
+    {
+      "path": "game-art/genshin/game-genshin-alyosha.png",
+      "bytes": 92907
+    },
+    {
+      "path": "game-art/genshin/game-genshin-dahlia.png",
+      "bytes": 76296
+    },
+    {
+      "path": "game-art/genshin/game-genshin-iansan.png",
+      "bytes": 87930
+    },
+    {
+      "path": "game-art/genshin/game-genshin-ifa.png",
+      "bytes": 96437
+    },
+    {
+      "path": "game-art/genshin/game-genshin-illuga.png",
+      "bytes": 79170
+    },
+    {
+      "path": "game-art/genshin/game-genshin-jahoda.png",
+      "bytes": 90901
+    },
+    {
+      "path": "game-art/genshin/game-genshin-kachina.png",
+      "bytes": 101778
+    },
+    {
+      "path": "game-art/genshin/game-genshin-lanyan.png",
+      "bytes": 92230
+    },
+    {
+      "path": "game-art/genshin/game-genshin-ororon.png",
+      "bytes": 115283
+    },
+    {
+      "path": "game-art/genshin/game-genshin-prune.png",
+      "bytes": 96251
+    },
+    {
+      "path": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+      "bytes": 229303
+    },
+    {
+      "path": "game-art/ba-10152-collection.cc1de8c9945a.webp",
+      "bytes": 14206
+    },
+    {
+      "path": "game-art/ba-10152-portrait.0fd89f5bd3fd.webp",
+      "bytes": 294832
+    },
+    {
+      "path": "game-art/ba-10151-collection.e160c0810e92.webp",
+      "bytes": 15976
+    },
+    {
+      "path": "game-art/ba-10151-portrait.d5eb1da74f94.webp",
+      "bytes": 176618
+    },
+    {
+      "path": "game-art/ba-20062-collection.0970fd8b0098.webp",
+      "bytes": 15426
+    },
+    {
+      "path": "game-art/ba-20062-portrait.9a7a1aec7990.webp",
+      "bytes": 218024
+    },
+    {
+      "path": "game-art/ba-20061-collection.dfc10db6fe6b.webp",
+      "bytes": 16848
+    },
+    {
+      "path": "game-art/ba-20061-portrait.ba363c3b8387.webp",
+      "bytes": 184752
+    },
+    {
+      "path": "game-art/ba-10149-collection.0fa056cdbff0.webp",
+      "bytes": 16718
+    },
+    {
+      "path": "game-art/ba-10149-portrait.ffee15cd2d0e.webp",
+      "bytes": 110324
+    },
+    {
+      "path": "game-art/ba-10150-collection.30f17c279aba.webp",
+      "bytes": 15504
+    },
+    {
+      "path": "game-art/ba-10150-portrait.cf639c99c217.webp",
+      "bytes": 93588
+    },
+    {
+      "path": "game-art/ba-20060-collection.3345dfb77be1.webp",
+      "bytes": 13818
+    },
+    {
+      "path": "game-art/ba-20060-portrait.d160fe37eb30.webp",
+      "bytes": 108864
+    },
+    {
+      "path": "game-art/ba-10148-collection.587525aac39a.webp",
+      "bytes": 17046
+    },
+    {
+      "path": "game-art/ba-10148-portrait.bc2fb36d2f78.webp",
+      "bytes": 134666
+    },
+    {
+      "path": "game-art/ba-10146-collection.f80144033be4.webp",
+      "bytes": 14844
+    },
+    {
+      "path": "game-art/ba-10146-portrait.659c9ed572c9.webp",
+      "bytes": 139684
+    },
+    {
+      "path": "game-art/ba-10147-collection.4b5687a0b9dd.webp",
+      "bytes": 15996
+    },
+    {
+      "path": "game-art/ba-10147-portrait.35a7c726b13e.webp",
+      "bytes": 103252
+    },
+    {
+      "path": "game-art/ba-26016-collection.27a05b0c3a4f.webp",
+      "bytes": 16398
+    },
+    {
+      "path": "game-art/ba-26016-portrait.abf1d7d711b6.webp",
+      "bytes": 123712
+    },
+    {
+      "path": "game-art/ba-10145-collection.c28a8fa090fc.webp",
+      "bytes": 14698
+    },
+    {
+      "path": "game-art/ba-10145-portrait.3b32393986d6.webp",
+      "bytes": 108746
+    },
+    {
+      "path": "game-art/ba-10143-collection.a4717f244854.webp",
+      "bytes": 13918
+    },
+    {
+      "path": "game-art/ba-10143-portrait.5e9716094051.webp",
+      "bytes": 105578
+    },
+    {
+      "path": "game-art/ba-10144-collection.6546ccab9d1b.webp",
+      "bytes": 14260
+    },
+    {
+      "path": "game-art/ba-10144-portrait.dc32a9b0d915.webp",
+      "bytes": 88716
+    },
+    {
+      "path": "game-art/ba-10142-collection.ea20c95710c3.webp",
+      "bytes": 11554
+    },
+    {
+      "path": "game-art/ba-10142-portrait.3ee9ba96d887.webp",
+      "bytes": 126462
+    },
+    {
+      "path": "game-art/ba-10141-collection.f4962a262649.webp",
+      "bytes": 13228
+    },
+    {
+      "path": "game-art/ba-10141-portrait.a672cadc873f.webp",
+      "bytes": 73736
+    },
+    {
+      "path": "game-art/ba-20059-collection.891d7246f81b.webp",
+      "bytes": 15300
+    },
+    {
+      "path": "game-art/ba-20059-portrait.2c11a7d48a3e.webp",
+      "bytes": 119612
+    },
+    {
+      "path": "game-art/ba-20058-collection.3679c091bf7a.webp",
+      "bytes": 14498
+    },
+    {
+      "path": "game-art/ba-20058-portrait.ab8eee3a369d.webp",
+      "bytes": 94282
+    },
+    {
+      "path": "game-art/ba-10140-collection.d7aca665072b.webp",
+      "bytes": 17234
+    },
+    {
+      "path": "game-art/ba-10140-portrait.171443e3e655.webp",
+      "bytes": 106078
+    },
+    {
+      "path": "game-art/ba-10139-collection.43322b6e3de3.webp",
+      "bytes": 17058
+    },
+    {
+      "path": "game-art/ba-10139-portrait.b11f56603df3.webp",
+      "bytes": 118552
+    },
+    {
+      "path": "game-art/ba-16020-collection.0b73947495f8.webp",
+      "bytes": 17160
+    },
+    {
+      "path": "game-art/ba-16020-portrait.9f54cff1ac63.webp",
+      "bytes": 185056
+    },
+    {
+      "path": "game-art/ba-20057-collection.ed968ba59c23.webp",
+      "bytes": 14856
+    },
+    {
+      "path": "game-art/ba-20057-portrait.04d0cb3944e1.webp",
+      "bytes": 72080
+    },
+    {
+      "path": "game-art/ba-10137-collection.5f7cec0eee87.webp",
+      "bytes": 16066
+    },
+    {
+      "path": "game-art/ba-10137-portrait.dd2b2004db7d.webp",
+      "bytes": 102970
+    },
+    {
+      "path": "game-art/ba-10138-collection.c2585fa1324d.webp",
+      "bytes": 19886
+    },
+    {
+      "path": "game-art/ba-10138-portrait.3d0ea84ee10b.webp",
+      "bytes": 114344
+    },
+    {
+      "path": "game-art/ba-20056-collection.15907b934525.webp",
+      "bytes": 13890
+    },
+    {
+      "path": "game-art/ba-20056-portrait.5a34c5e6cddd.webp",
+      "bytes": 158610
+    },
+    {
+      "path": "game-art/ba-10136-collection.655106e1ad93.webp",
+      "bytes": 17576
+    },
+    {
+      "path": "game-art/ba-10136-portrait.0ebfe6f4dbac.webp",
+      "bytes": 161082
+    },
+    {
+      "path": "game-art/ba-20055-collection.57684995e9d5.webp",
+      "bytes": 16346
+    },
+    {
+      "path": "game-art/ba-20055-portrait.09e7874e0172.webp",
+      "bytes": 136488
+    },
+    {
+      "path": "game-art/ba-10134-collection.1a4f78c66410.webp",
+      "bytes": 16716
+    },
+    {
+      "path": "game-art/ba-10134-portrait.094a9e5bcc1f.webp",
+      "bytes": 217956
+    },
+    {
+      "path": "game-art/ba-10135-collection.e5bacbf12d86.webp",
+      "bytes": 15794
+    },
+    {
+      "path": "game-art/ba-10135-portrait.ade13014d9a3.webp",
+      "bytes": 144072
+    },
+    {
+      "path": "game-art/ba-20054-collection.534c0c59fd7e.webp",
+      "bytes": 18408
+    },
+    {
+      "path": "game-art/ba-20054-portrait.68cab3ae6be2.webp",
+      "bytes": 271956
+    },
+    {
+      "path": "game-art/ba-10133-collection.3bbe3e305113.webp",
+      "bytes": 14426
+    },
+    {
+      "path": "game-art/ba-10133-portrait.6e2a8c0d24a1.webp",
+      "bytes": 87842
+    },
+    {
+      "path": "game-art/ba-16019-collection.5903010e7790.webp",
+      "bytes": 16302
+    },
+    {
+      "path": "game-art/ba-16019-portrait.f72c1fcf07ef.webp",
+      "bytes": 123876
+    },
+    {
+      "path": "game-art/ba-20053-collection.eb24335c0d8f.webp",
+      "bytes": 15104
+    },
+    {
+      "path": "game-art/ba-20053-portrait.a976a1353f97.webp",
+      "bytes": 105886
+    },
+    {
+      "path": "game-art/ba-10132-collection.674011f02cb1.webp",
+      "bytes": 14184
+    },
+    {
+      "path": "game-art/ba-10132-portrait.d85bed6163bb.webp",
+      "bytes": 137946
+    },
+    {
+      "path": "game-art/ba-10131-collection.3fae1d072158.webp",
+      "bytes": 16738
+    },
+    {
+      "path": "game-art/ba-10131-portrait.5062ef3658b3.webp",
+      "bytes": 102490
+    },
+    {
+      "path": "game-art/ba-20052-collection.e060dd5f452e.webp",
+      "bytes": 16250
+    },
+    {
+      "path": "game-art/ba-20052-portrait.c2a4c375fb92.webp",
+      "bytes": 85466
+    },
+    {
+      "path": "game-art/ba-10130-collection.1725637c8a54.webp",
+      "bytes": 14316
+    },
+    {
+      "path": "game-art/ba-10130-portrait.87032b2960f5.webp",
+      "bytes": 98804
+    },
+    {
+      "path": "game-art/ba-20051-collection.1a89da8f2ca1.webp",
+      "bytes": 17698
+    },
+    {
+      "path": "game-art/ba-20051-portrait.9248ed9912eb.webp",
+      "bytes": 168142
+    },
+    {
+      "path": "game-art/ba-10129-collection.8bd1189bf854.webp",
+      "bytes": 16332
+    },
+    {
+      "path": "game-art/ba-10129-portrait.1ccd67e691ff.webp",
+      "bytes": 153022
+    },
+    {
+      "path": "game-art/ba-16018-collection.dc6c7fae67c4.webp",
+      "bytes": 16648
+    },
+    {
+      "path": "game-art/ba-16018-portrait.c99c23e811d3.webp",
+      "bytes": 130436
+    },
+    {
+      "path": "game-art/ba-20050-collection.33e15164b506.webp",
+      "bytes": 14224
+    },
+    {
+      "path": "game-art/ba-20050-portrait.6687c6b60a2d.webp",
+      "bytes": 109968
+    },
+    {
+      "path": "game-art/ba-10128-collection.a3fc02595cac.webp",
+      "bytes": 13616
+    },
+    {
+      "path": "game-art/ba-10128-portrait.3135962c250e.webp",
+      "bytes": 79590
+    },
+    {
+      "path": "game-art/ba-10127-collection.6c01c5b00b3c.webp",
+      "bytes": 17020
+    },
+    {
+      "path": "game-art/ba-10127-portrait.471043a2fc98.webp",
+      "bytes": 111380
+    },
+    {
+      "path": "game-art/ba-20049-collection.01736df5d286.webp",
+      "bytes": 15482
+    },
+    {
+      "path": "game-art/ba-20049-portrait.c407d66ccda1.webp",
+      "bytes": 103814
+    },
+    {
+      "path": "game-art/ba-10125-collection.b0f645ca51ea.webp",
+      "bytes": 16436
+    },
+    {
+      "path": "game-art/ba-10125-portrait.ee5268b79ef2.webp",
+      "bytes": 125728
+    },
+    {
+      "path": "game-art/ba-10126-collection.537ac12616a0.webp",
+      "bytes": 16522
+    },
+    {
+      "path": "game-art/ba-10126-portrait.92d73289a737.webp",
+      "bytes": 101818
+    },
+    {
+      "path": "game-art/ba-10122-collection.39b3c3e6b40f.webp",
+      "bytes": 13472
+    },
+    {
+      "path": "game-art/ba-10122-portrait.3e64527da57b.webp",
+      "bytes": 127378
+    },
+    {
+      "path": "game-art/ba-20048-collection.19d2d6609814.webp",
+      "bytes": 16794
+    },
+    {
+      "path": "game-art/ba-20048-portrait.e7f4a70a691c.webp",
+      "bytes": 176606
+    },
+    {
+      "path": "game-art/ba-10124-collection.cc1304e760e0.webp",
+      "bytes": 15602
+    },
+    {
+      "path": "game-art/ba-10124-portrait.44e6e1ce36a3.webp",
+      "bytes": 109214
+    },
+    {
+      "path": "game-art/ba-10123-collection.6f86abcbd0c9.webp",
+      "bytes": 15310
+    },
+    {
+      "path": "game-art/ba-10123-portrait.6bf6f6f767ed.webp",
+      "bytes": 127564
+    },
+    {
+      "path": "game-art/ba-26015-collection.b6b536e934c3.webp",
+      "bytes": 15134
+    },
+    {
+      "path": "game-art/ba-26015-portrait.f2030a152087.webp",
+      "bytes": 113662
+    },
+    {
+      "path": "game-art/ba-20047-collection.c3972111c16d.webp",
+      "bytes": 13494
+    },
+    {
+      "path": "game-art/ba-20047-portrait.c9977b62dbd9.webp",
+      "bytes": 105608
+    },
+    {
+      "path": "game-art/ba-10121-collection.490af3867d7e.webp",
+      "bytes": 16238
+    },
+    {
+      "path": "game-art/ba-10121-portrait.61440cf50665.webp",
+      "bytes": 154728
+    },
+    {
+      "path": "game-art/ba-13014-collection.75b5d6dac064.webp",
+      "bytes": 16648
+    },
+    {
+      "path": "game-art/ba-13014-portrait.256c56df48b7.webp",
+      "bytes": 137400
+    },
+    {
+      "path": "game-art/ba-10120-collection.9eb4f42773db.webp",
+      "bytes": 15688
+    },
+    {
+      "path": "game-art/ba-10120-portrait.3a050ef1e2ec.webp",
+      "bytes": 108186
+    },
+    {
+      "path": "game-art/ba-10119-collection.4f1df6920794.webp",
+      "bytes": 12792
+    },
+    {
+      "path": "game-art/ba-10119-portrait.30a7624ad8a0.webp",
+      "bytes": 139290
+    },
+    {
+      "path": "game-art/ba-20046-collection.5a339eaff2d5.webp",
+      "bytes": 15488
+    },
+    {
+      "path": "game-art/ba-20046-portrait.0ee78cd1bac1.webp",
+      "bytes": 139292
+    },
+    {
+      "path": "game-art/ba-20045-collection.5b35c51c51e3.webp",
+      "bytes": 16288
+    },
+    {
+      "path": "game-art/ba-20045-portrait.1adfbae9fb21.webp",
+      "bytes": 89476
+    },
+    {
+      "path": "game-art/ba-10117-collection.9d9d0840cb71.webp",
+      "bytes": 18878
+    },
+    {
+      "path": "game-art/ba-10117-portrait.a4ff4feb3f1b.webp",
+      "bytes": 133090
+    },
+    {
+      "path": "game-art/ba-10118-collection.61737205084a.webp",
+      "bytes": 16540
+    },
+    {
+      "path": "game-art/ba-10118-portrait.3398cc91cbd0.webp",
+      "bytes": 140764
+    },
+    {
+      "path": "game-art/ba-16017-collection.bbaa14d06d58.webp",
+      "bytes": 16450
+    },
+    {
+      "path": "game-art/ba-16017-portrait.d253c358caee.webp",
+      "bytes": 112230
+    },
+    {
+      "path": "game-art/ba-10116-collection.a9ba6034f3bf.webp",
+      "bytes": 14446
+    },
+    {
+      "path": "game-art/ba-10116-portrait.0917c967a93a.webp",
+      "bytes": 132292
+    },
+    {
+      "path": "game-art/ba-10115-collection.d080b3558d6a.webp",
+      "bytes": 18366
+    },
+    {
+      "path": "game-art/ba-10115-portrait.3ecd10cc418b.webp",
+      "bytes": 128896
+    },
+    {
+      "path": "game-art/ba-20044-collection.f96e6ec38e27.webp",
+      "bytes": 18298
+    },
+    {
+      "path": "game-art/ba-20044-portrait.83461e1181e3.webp",
+      "bytes": 157340
+    },
+    {
+      "path": "game-art/ba-20043-collection.982185d52199.webp",
+      "bytes": 15124
+    },
+    {
+      "path": "game-art/ba-20043-portrait.2d3cf7869231.webp",
+      "bytes": 148524
+    },
+    {
+      "path": "game-art/ba-10114-collection.444a9ca7b189.webp",
+      "bytes": 15408
+    },
+    {
+      "path": "game-art/ba-10114-portrait.066369fef393.webp",
+      "bytes": 114914
+    },
+    {
+      "path": "game-art/ba-10113-collection.7bd6782b1e2f.webp",
+      "bytes": 15914
+    },
+    {
+      "path": "game-art/ba-10113-portrait.8d7442932f33.webp",
+      "bytes": 177506
+    },
+    {
+      "path": "game-art/ba-20042-collection.3da2ef61abc2.webp",
+      "bytes": 16614
+    },
+    {
+      "path": "game-art/ba-20042-portrait.3ec0dad6769f.webp",
+      "bytes": 91434
+    },
+    {
+      "path": "game-art/ba-10111-collection.209757a16a8a.webp",
+      "bytes": 17346
+    },
+    {
+      "path": "game-art/ba-10111-portrait.03756e693944.webp",
+      "bytes": 111176
+    },
+    {
+      "path": "game-art/ba-20041-collection.d21a1e1c63de.webp",
+      "bytes": 12824
+    },
+    {
+      "path": "game-art/ba-20041-portrait.e6fdc1ba9d43.webp",
+      "bytes": 115368
+    },
+    {
+      "path": "game-art/ba-10112-collection.f18ae3288a62.webp",
+      "bytes": 17826
+    },
+    {
+      "path": "game-art/ba-10112-portrait.52a165eddb31.webp",
+      "bytes": 115486
+    },
+    {
+      "path": "game-art/ba-10110-collection.19925b7dd9a6.webp",
+      "bytes": 15396
+    },
+    {
+      "path": "game-art/ba-10110-portrait.0317e30d6e13.webp",
+      "bytes": 130156
+    },
+    {
+      "path": "game-art/ba-26014-collection.91a6efa650bb.webp",
+      "bytes": 15746
+    },
+    {
+      "path": "game-art/ba-26014-portrait.063c5eee0af7.webp",
+      "bytes": 132264
+    },
+    {
+      "path": "game-art/ba-10109-collection.3b34a99d198d.webp",
+      "bytes": 15096
+    },
+    {
+      "path": "game-art/ba-10109-portrait.99cc0308aa1c.webp",
+      "bytes": 96370
+    },
+    {
+      "path": "game-art/ba-10108-collection.b462c56ecea1.webp",
+      "bytes": 15666
+    },
+    {
+      "path": "game-art/ba-10108-portrait.3b234fb388cc.webp",
+      "bytes": 94776
+    },
+    {
+      "path": "game-art/ba-10107-collection.103744508622.webp",
+      "bytes": 15814
+    },
+    {
+      "path": "game-art/ba-10107-portrait.cdf438b90305.webp",
+      "bytes": 116534
+    },
+    {
+      "path": "game-art/ba-20040-collection.56af15f38988.webp",
+      "bytes": 16592
+    },
+    {
+      "path": "game-art/ba-20040-portrait.1cb1f7ec3395.webp",
+      "bytes": 122284
+    },
+    {
+      "path": "game-art/ba-10105-collection.8229cfdba575.webp",
+      "bytes": 17864
+    },
+    {
+      "path": "game-art/ba-10105-portrait.9b3248315104.webp",
+      "bytes": 110174
+    },
+    {
+      "path": "game-art/ba-10106-collection.a83957aa1976.webp",
+      "bytes": 19104
+    },
+    {
+      "path": "game-art/ba-10106-portrait.2d8a2fab3d13.webp",
+      "bytes": 121442
+    },
+    {
+      "path": "game-art/ba-16016-collection.06f76e89d488.webp",
+      "bytes": 18852
+    },
+    {
+      "path": "game-art/ba-16016-portrait.9139eac436ce.webp",
+      "bytes": 133594
+    },
+    {
+      "path": "game-art/ba-20039-collection.7c023747ab1d.webp",
+      "bytes": 14184
+    },
+    {
+      "path": "game-art/ba-20039-portrait.e1bcc0541ca2.webp",
+      "bytes": 97296
+    },
+    {
+      "path": "game-art/ba-10104-collection.f11cb10c160d.webp",
+      "bytes": 17258
+    },
+    {
+      "path": "game-art/ba-10104-portrait.5da88abe5ef4.webp",
+      "bytes": 108130
+    },
+    {
+      "path": "game-art/ba-10103-collection.8c3e5bd554c9.webp",
+      "bytes": 12998
+    },
+    {
+      "path": "game-art/ba-10103-portrait.03ab06ac1ca2.webp",
+      "bytes": 115088
+    },
+    {
+      "path": "game-art/ba-20038-collection.07e8cc056805.webp",
+      "bytes": 14752
+    },
+    {
+      "path": "game-art/ba-20038-portrait.ae9a5d44bc41.webp",
+      "bytes": 125936
+    },
+    {
+      "path": "game-art/ba-10102-collection.ac24d258c23c.webp",
+      "bytes": 17368
+    },
+    {
+      "path": "game-art/ba-10102-portrait.4e6255e2c8d9.webp",
+      "bytes": 152054
+    },
+    {
+      "path": "game-art/ba-10101-collection.9e580442ee83.webp",
+      "bytes": 16838
+    },
+    {
+      "path": "game-art/ba-10101-portrait.a1b774bfedd7.webp",
+      "bytes": 89842
+    },
+    {
+      "path": "game-art/ba-10098-collection.af7f010a9be5.webp",
+      "bytes": 15588
+    },
+    {
+      "path": "game-art/ba-10098-portrait.90e91a30fe72.webp",
+      "bytes": 136200
+    },
+    {
+      "path": "game-art/ba-10099-collection.46b5850c835a.webp",
+      "bytes": 14914
+    },
+    {
+      "path": "game-art/ba-10099-portrait.0cf197ef2353.webp",
+      "bytes": 104488
+    },
+    {
+      "path": "game-art/ba-10100-collection.ce607411cd6c.webp",
+      "bytes": 15740
+    },
+    {
+      "path": "game-art/ba-10100-portrait.63567580a338.webp",
+      "bytes": 176716
+    },
+    {
+      "path": "game-art/ba-26013-collection.eb1e1a1c79c4.webp",
+      "bytes": 13486
+    },
+    {
+      "path": "game-art/ba-26013-portrait.1074dc104b52.webp",
+      "bytes": 104158
+    },
+    {
+      "path": "game-art/ba-10097-collection.25721bc81864.webp",
+      "bytes": 16614
+    },
+    {
+      "path": "game-art/ba-10097-portrait.4385feadf3f7.webp",
+      "bytes": 102998
+    },
+    {
+      "path": "game-art/ba-20037-collection.98e7347dc47a.webp",
+      "bytes": 18340
+    },
+    {
+      "path": "game-art/ba-20037-portrait.db87033bcf7c.webp",
+      "bytes": 124798
+    },
+    {
+      "path": "game-art/ba-10096-collection.3a0c436aa31b.webp",
+      "bytes": 16766
+    },
+    {
+      "path": "game-art/ba-10096-portrait.f68c8fc86cb2.webp",
+      "bytes": 129772
+    },
+    {
+      "path": "game-art/ba-26012-collection.333bb646bab9.webp",
+      "bytes": 16682
+    },
+    {
+      "path": "game-art/ba-26012-portrait.688844344d2a.webp",
+      "bytes": 126022
+    },
+    {
+      "path": "game-art/ba-20036-collection.0d5d754b2480.webp",
+      "bytes": 15028
+    },
+    {
+      "path": "game-art/ba-20036-portrait.8bb1433b3f83.webp",
+      "bytes": 102562
+    },
+    {
+      "path": "game-art/ba-10095-collection.8697c9ccc201.webp",
+      "bytes": 16136
+    },
+    {
+      "path": "game-art/ba-10095-portrait.fe629c9c0b30.webp",
+      "bytes": 108764
+    },
+    {
+      "path": "game-art/ba-10094-collection.d2217af28230.webp",
+      "bytes": 16174
+    },
+    {
+      "path": "game-art/ba-10094-portrait.80004c01a246.webp",
+      "bytes": 129748
+    },
+    {
+      "path": "game-art/ba-10093-collection.f4eea46c3baf.webp",
+      "bytes": 19994
+    },
+    {
+      "path": "game-art/ba-10093-portrait.aed43ff5b361.webp",
+      "bytes": 135288
+    },
+    {
+      "path": "game-art/ba-10091-collection.f146c56db9aa.webp",
+      "bytes": 15394
+    },
+    {
+      "path": "game-art/ba-10091-portrait.03cd9484e1a4.webp",
+      "bytes": 126594
+    },
+    {
+      "path": "game-art/ba-10092-collection.c801651b3390.webp",
+      "bytes": 16574
+    },
+    {
+      "path": "game-art/ba-10092-portrait.b25751f5fe0b.webp",
+      "bytes": 138030
+    },
+    {
+      "path": "game-art/ba-16015-collection.e66d59cb9222.webp",
+      "bytes": 15636
+    },
+    {
+      "path": "game-art/ba-16015-portrait.66b096d41da9.webp",
+      "bytes": 110278
+    },
+    {
+      "path": "game-art/ba-20035-collection.6b36f9aeea59.webp",
+      "bytes": 15326
+    },
+    {
+      "path": "game-art/ba-20035-portrait.90ec2547dd34.webp",
+      "bytes": 99564
+    },
+    {
+      "path": "game-art/ba-10090-collection.c705d9d530d1.webp",
+      "bytes": 16808
+    },
+    {
+      "path": "game-art/ba-10090-portrait.686897a767e8.webp",
+      "bytes": 134102
+    },
+    {
+      "path": "game-art/ba-20034-collection.cf4f68c3557b.webp",
+      "bytes": 18332
+    },
+    {
+      "path": "game-art/ba-20034-portrait.e161b966b31b.webp",
+      "bytes": 316138
+    },
+    {
+      "path": "game-art/ba-10089-collection.d5b041574fd7.webp",
+      "bytes": 15682
+    },
+    {
+      "path": "game-art/ba-10089-portrait.deb35db97e4b.webp",
+      "bytes": 90410
+    },
+    {
+      "path": "game-art/ba-10088-collection.2bf08092912f.webp",
+      "bytes": 13716
+    },
+    {
+      "path": "game-art/ba-10088-portrait.33f423c932bd.webp",
+      "bytes": 77882
+    },
+    {
+      "path": "game-art/ba-10086-collection.b23177ff5bbe.webp",
+      "bytes": 16174
+    },
+    {
+      "path": "game-art/ba-10086-portrait.2efd42594ddb.webp",
+      "bytes": 145532
+    },
+    {
+      "path": "game-art/ba-10087-collection.9c964dc116a7.webp",
+      "bytes": 15526
+    },
+    {
+      "path": "game-art/ba-10087-portrait.c87ee35db60f.webp",
+      "bytes": 70762
+    },
+    {
+      "path": "game-art/ba-20033-collection.6c275863ff32.webp",
+      "bytes": 15736
+    },
+    {
+      "path": "game-art/ba-20033-portrait.8bf53a7afc8c.webp",
+      "bytes": 183776
+    },
+    {
+      "path": "game-art/ba-16014-collection.69e74c61c969.webp",
+      "bytes": 23060
+    },
+    {
+      "path": "game-art/ba-16014-portrait.12565b0e3ade.webp",
+      "bytes": 145302
+    },
+    {
+      "path": "game-art/ba-10085-collection.fb3ad176e92a.webp",
+      "bytes": 12796
+    },
+    {
+      "path": "game-art/ba-10085-portrait.b3a882aeac7f.webp",
+      "bytes": 87172
+    },
+    {
+      "path": "game-art/ba-10084-collection.f94f18a885f0.webp",
+      "bytes": 17824
+    },
+    {
+      "path": "game-art/ba-10084-portrait.848b9288b0ec.webp",
+      "bytes": 106348
+    },
+    {
+      "path": "game-art/ba-20032-collection.dd9735c409ea.webp",
+      "bytes": 17210
+    },
+    {
+      "path": "game-art/ba-20032-portrait.219c33324d90.webp",
+      "bytes": 201796
+    },
+    {
+      "path": "game-art/ba-10083-collection.797ba01890dd.webp",
+      "bytes": 12008
+    },
+    {
+      "path": "game-art/ba-10083-portrait.6e9288e293c1.webp",
+      "bytes": 124642
+    },
+    {
+      "path": "game-art/ba-10082-collection.d96ece10cf90.webp",
+      "bytes": 15496
+    },
+    {
+      "path": "game-art/ba-10082-portrait.96b3844b828f.webp",
+      "bytes": 167436
+    },
+    {
+      "path": "game-art/ba-10081-collection.382f181bd8da.webp",
+      "bytes": 14356
+    },
+    {
+      "path": "game-art/ba-10081-portrait.5e28b9494f2e.webp",
+      "bytes": 154530
+    },
+    {
+      "path": "game-art/ba-10079-collection.0001fe30e25c.webp",
+      "bytes": 14756
+    },
+    {
+      "path": "game-art/ba-10079-portrait.c7ee3a6916f0.webp",
+      "bytes": 79614
+    },
+    {
+      "path": "game-art/ba-10080-collection.d207a0327ec5.webp",
+      "bytes": 16022
+    },
+    {
+      "path": "game-art/ba-10080-portrait.ee588afcd2a2.webp",
+      "bytes": 91900
+    },
+    {
+      "path": "game-art/ba-26011-collection.6a47472cc34f.webp",
+      "bytes": 15392
+    },
+    {
+      "path": "game-art/ba-26011-portrait.f23a525c5264.webp",
+      "bytes": 83744
+    },
+    {
+      "path": "game-art/ba-20031-collection.532a4936304b.webp",
+      "bytes": 18706
+    },
+    {
+      "path": "game-art/ba-20031-portrait.8f9a040bf21f.webp",
+      "bytes": 226374
+    },
+    {
+      "path": "game-art/ba-10077-collection.f5e220cd7e3e.webp",
+      "bytes": 14046
+    },
+    {
+      "path": "game-art/ba-10077-portrait.23f23ef6d53b.webp",
+      "bytes": 141144
+    },
+    {
+      "path": "game-art/ba-10078-collection.742e63602c8a.webp",
+      "bytes": 15072
+    },
+    {
+      "path": "game-art/ba-10078-portrait.622ff522c3e7.webp",
+      "bytes": 160014
+    },
+    {
+      "path": "game-art/ba-20030-collection.1829501382e8.webp",
+      "bytes": 17926
+    },
+    {
+      "path": "game-art/ba-20030-portrait.99c6ab1fa68e.webp",
+      "bytes": 221164
+    },
+    {
+      "path": "game-art/ba-10076-collection.b965a1e630ab.webp",
+      "bytes": 17010
+    },
+    {
+      "path": "game-art/ba-10076-portrait.32c407286b8a.webp",
+      "bytes": 171818
+    },
+    {
+      "path": "game-art/ba-10075-collection.71024e6da7c1.webp",
+      "bytes": 20762
+    },
+    {
+      "path": "game-art/ba-10075-portrait.4d50a0ec7ceb.webp",
+      "bytes": 135322
+    },
+    {
+      "path": "game-art/ba-13013-collection.72a1e16473b3.webp",
+      "bytes": 15330
+    },
+    {
+      "path": "game-art/ba-13013-portrait.52c8685bb2c0.webp",
+      "bytes": 115966
+    },
+    {
+      "path": "game-art/ba-20029-collection.72e50729e99f.webp",
+      "bytes": 15456
+    },
+    {
+      "path": "game-art/ba-20029-portrait.c32f3c49840b.webp",
+      "bytes": 217086
+    },
+    {
+      "path": "game-art/ba-10074-collection.657a0e48c902.webp",
+      "bytes": 16698
+    },
+    {
+      "path": "game-art/ba-10074-portrait.89d6afd83fc0.webp",
+      "bytes": 194262
+    },
+    {
+      "path": "game-art/ba-20028-collection.8bcdbf41f99c.webp",
+      "bytes": 16618
+    },
+    {
+      "path": "game-art/ba-20028-portrait.af8f399b24a4.webp",
+      "bytes": 121560
+    },
+    {
+      "path": "game-art/ba-10073-collection.1a5d6eab1bdb.webp",
+      "bytes": 14356
+    },
+    {
+      "path": "game-art/ba-10073-portrait.c125852abf6d.webp",
+      "bytes": 137804
+    },
+    {
+      "path": "game-art/ba-16013-collection.fc1f2d73f6de.webp",
+      "bytes": 16602
+    },
+    {
+      "path": "game-art/ba-16013-portrait.b9be5890edb6.webp",
+      "bytes": 99810
+    },
+    {
+      "path": "game-art/ba-20027-collection.5e3775591d31.webp",
+      "bytes": 15392
+    },
+    {
+      "path": "game-art/ba-20027-portrait.ea5917a487a3.webp",
+      "bytes": 90142
+    },
+    {
+      "path": "game-art/ba-10071-collection.23e7a73f3438.webp",
+      "bytes": 14886
+    },
+    {
+      "path": "game-art/ba-10071-portrait.dd762eeb875c.webp",
+      "bytes": 125052
+    },
+    {
+      "path": "game-art/ba-10072-collection.20f6b60cf23b.webp",
+      "bytes": 15332
+    },
+    {
+      "path": "game-art/ba-10072-portrait.66cc129d968a.webp",
+      "bytes": 108852
+    },
+    {
+      "path": "game-art/ba-26010-collection.2a1e0f34af61.webp",
+      "bytes": 15552
+    },
+    {
+      "path": "game-art/ba-26010-portrait.c2e9ac2eea54.webp",
+      "bytes": 108860
+    },
+    {
+      "path": "game-art/ba-20026-collection.78b30f958376.webp",
+      "bytes": 17020
+    },
+    {
+      "path": "game-art/ba-20026-portrait.72a0dc884026.webp",
+      "bytes": 136520
+    },
+    {
+      "path": "game-art/ba-10070-collection.019829c4ffd2.webp",
+      "bytes": 16218
+    },
+    {
+      "path": "game-art/ba-10070-portrait.1d78c6fd9394.webp",
+      "bytes": 120992
+    },
+    {
+      "path": "game-art/ba-10069-collection.bc8c85f0f43d.webp",
+      "bytes": 19152
+    },
+    {
+      "path": "game-art/ba-10069-portrait.17a4c0d81fd2.webp",
+      "bytes": 122364
+    },
+    {
+      "path": "game-art/ba-10068-collection.dd17ef89f642.webp",
+      "bytes": 16492
+    },
+    {
+      "path": "game-art/ba-10068-portrait.6a02142a48a7.webp",
+      "bytes": 89950
+    },
+    {
+      "path": "game-art/ba-10066-collection.04542a5311bb.webp",
+      "bytes": 18942
+    },
+    {
+      "path": "game-art/ba-10066-portrait.03799eb27f5f.webp",
+      "bytes": 164232
+    },
+    {
+      "path": "game-art/ba-10067-collection.2b7e8de5782f.webp",
+      "bytes": 16676
+    },
+    {
+      "path": "game-art/ba-10067-portrait.5dcc2718eff9.webp",
+      "bytes": 122402
+    },
+    {
+      "path": "game-art/ba-26009-collection.86a73ed4d44f.webp",
+      "bytes": 16966
+    },
+    {
+      "path": "game-art/ba-26009-portrait.22b9586d759a.webp",
+      "bytes": 113428
+    },
+    {
+      "path": "game-art/ba-10065-collection.10a309bc98fb.webp",
+      "bytes": 17690
+    },
+    {
+      "path": "game-art/ba-10065-portrait.37c400f56683.webp",
+      "bytes": 148362
+    },
+    {
+      "path": "game-art/ba-20025-collection.56e43b0feab7.webp",
+      "bytes": 17346
+    },
+    {
+      "path": "game-art/ba-20025-portrait.fc6378045bd8.webp",
+      "bytes": 105942
+    },
+    {
+      "path": "game-art/ba-10064-collection.22b3d329944e.webp",
+      "bytes": 15484
+    },
+    {
+      "path": "game-art/ba-10064-portrait.e3d6dd02d240.webp",
+      "bytes": 88496
+    },
+    {
+      "path": "game-art/ba-10063-collection.029b503435a7.webp",
+      "bytes": 19594
+    },
+    {
+      "path": "game-art/ba-10063-portrait.dd770b05df30.webp",
+      "bytes": 173146
+    },
+    {
+      "path": "game-art/ba-20024-collection.424f5ad3a616.webp",
+      "bytes": 14950
+    },
+    {
+      "path": "game-art/ba-20024-portrait.8f83fb176f5f.webp",
+      "bytes": 229816
+    },
+    {
+      "path": "game-art/ba-10062-collection.4d5e995344cf.webp",
+      "bytes": 18170
+    },
+    {
+      "path": "game-art/ba-10062-portrait.7e8304efdea2.webp",
+      "bytes": 107906
+    },
+    {
+      "path": "game-art/ba-10061-collection.12b2979d9ffa.webp",
+      "bytes": 18844
+    },
+    {
+      "path": "game-art/ba-10061-portrait.50908ee365fd.webp",
+      "bytes": 142394
+    },
+    {
+      "path": "game-art/ba-20023-collection.642b9bdd40f0.webp",
+      "bytes": 15688
+    },
+    {
+      "path": "game-art/ba-20023-portrait.47c77a7e646c.webp",
+      "bytes": 84902
+    },
+    {
+      "path": "game-art/ba-10060-collection.848f1b20fb92.webp",
+      "bytes": 21772
+    },
+    {
+      "path": "game-art/ba-10060-portrait.6e384e6277f5.webp",
+      "bytes": 211814
+    },
+    {
+      "path": "game-art/ba-10059-collection.1f22cf8e882f.webp",
+      "bytes": 19008
+    },
+    {
+      "path": "game-art/ba-10059-portrait.7939f5b48f32.webp",
+      "bytes": 174950
+    },
+    {
+      "path": "game-art/ba-10058-collection.dba78fcc1c05.webp",
+      "bytes": 20134
+    },
+    {
+      "path": "game-art/ba-10058-portrait.455386ecc1d8.webp",
+      "bytes": 204926
+    },
+    {
+      "path": "game-art/ba-20022-collection.0b69f25b50ed.webp",
+      "bytes": 17894
+    },
+    {
+      "path": "game-art/ba-20022-portrait.8b93ab3133b6.webp",
+      "bytes": 183958
+    },
+    {
+      "path": "game-art/ba-10057-collection.6b68a950d251.webp",
+      "bytes": 18378
+    },
+    {
+      "path": "game-art/ba-10057-portrait.966afe09780f.webp",
+      "bytes": 300312
+    },
+    {
+      "path": "game-art/ba-16012-collection.0e99849cdf3f.webp",
+      "bytes": 16740
+    },
+    {
+      "path": "game-art/ba-16012-portrait.8db894ec3da8.webp",
+      "bytes": 111742
+    },
+    {
+      "path": "game-art/ba-20021-collection.235c444599a6.webp",
+      "bytes": 18158
+    },
+    {
+      "path": "game-art/ba-20021-portrait.04a1cceebbf2.webp",
+      "bytes": 219156
+    },
+    {
+      "path": "game-art/ba-10056-collection.62f79959dfec.webp",
+      "bytes": 16984
+    },
+    {
+      "path": "game-art/ba-10056-portrait.c529b7a3b52b.webp",
+      "bytes": 170436
+    },
+    {
+      "path": "game-art/ba-10055-collection.209657d96976.webp",
+      "bytes": 17160
+    },
+    {
+      "path": "game-art/ba-10055-portrait.543bc1d6d980.webp",
+      "bytes": 113652
+    },
+    {
+      "path": "game-art/ba-20020-collection.45a5b1983ee3.webp",
+      "bytes": 17390
+    },
+    {
+      "path": "game-art/ba-20020-portrait.2f2b00cf64c5.webp",
+      "bytes": 167436
+    },
+    {
+      "path": "game-art/ba-10054-collection.afef3e9ec42b.webp",
+      "bytes": 17216
+    },
+    {
+      "path": "game-art/ba-10054-portrait.6cc969080003.webp",
+      "bytes": 161128
+    },
+    {
+      "path": "game-art/ba-10053-collection.3d057c1b7961.webp",
+      "bytes": 13480
+    },
+    {
+      "path": "game-art/ba-10053-portrait.0d2df2c41245.webp",
+      "bytes": 150108
+    },
+    {
+      "path": "game-art/ba-16011-collection.b5fb2cf2c536.webp",
+      "bytes": 16518
+    },
+    {
+      "path": "game-art/ba-16011-portrait.efe094a65f30.webp",
+      "bytes": 202216
+    },
+    {
+      "path": "game-art/ba-20019-collection.9a6389f0eb3b.webp",
+      "bytes": 16542
+    },
+    {
+      "path": "game-art/ba-20019-portrait.121996df725f.webp",
+      "bytes": 130292
+    },
+    {
+      "path": "game-art/ba-10051-collection.817050d37d90.webp",
+      "bytes": 16810
+    },
+    {
+      "path": "game-art/ba-10051-portrait.3b2cbd345779.webp",
+      "bytes": 252090
+    },
+    {
+      "path": "game-art/ba-16010-collection.c1f576df80d0.webp",
+      "bytes": 15788
+    },
+    {
+      "path": "game-art/ba-16010-portrait.c12bb41b3032.webp",
+      "bytes": 209138
+    },
+    {
+      "path": "game-art/ba-10050-collection.5e01338e7934.webp",
+      "bytes": 14832
+    },
+    {
+      "path": "game-art/ba-10050-portrait.8de0fc3a64d1.webp",
+      "bytes": 126908
+    },
+    {
+      "path": "game-art/ba-10049-collection.1c51af0f0d8f.webp",
+      "bytes": 13108
+    },
+    {
+      "path": "game-art/ba-10049-portrait.ced6b1e62750.webp",
+      "bytes": 111040
+    },
+    {
+      "path": "game-art/ba-20018-collection.24bf59c9b4a9.webp",
+      "bytes": 18288
+    },
+    {
+      "path": "game-art/ba-20018-portrait.f14ce005dd93.webp",
+      "bytes": 102422
+    },
+    {
+      "path": "game-art/ba-10048-collection.75b389295fa5.webp",
+      "bytes": 14234
+    },
+    {
+      "path": "game-art/ba-10048-portrait.0e98a3c8771b.webp",
+      "bytes": 165042
+    },
+    {
+      "path": "game-art/ba-10047-collection.f1a66e670fb7.webp",
+      "bytes": 17540
+    },
+    {
+      "path": "game-art/ba-10047-portrait.8d787abeb5cb.webp",
+      "bytes": 232444
+    },
+    {
+      "path": "game-art/ba-10046-collection.e86f4341d4ec.webp",
+      "bytes": 18370
+    },
+    {
+      "path": "game-art/ba-10046-portrait.ab9f60d01cb6.webp",
+      "bytes": 246128
+    },
+    {
+      "path": "game-art/ba-10045-collection.dd6198f2b00e.webp",
+      "bytes": 16194
+    },
+    {
+      "path": "game-art/ba-10045-portrait.65aa30f7af7e.webp",
+      "bytes": 187196
+    },
+    {
+      "path": "game-art/ba-26008-collection.0f0e7792d071.webp",
+      "bytes": 21910
+    },
+    {
+      "path": "game-art/ba-26008-portrait.a4b35637a011.webp",
+      "bytes": 279316
+    },
+    {
+      "path": "game-art/ba-10044-collection.e0bf90fc2b20.webp",
+      "bytes": 17718
+    },
+    {
+      "path": "game-art/ba-10044-portrait.c63f0512736f.webp",
+      "bytes": 225102
+    },
+    {
+      "path": "game-art/ba-10043-collection.44e386193035.webp",
+      "bytes": 21232
+    },
+    {
+      "path": "game-art/ba-10043-portrait.eebc89c2fdf6.webp",
+      "bytes": 420430
+    },
+    {
+      "path": "game-art/ba-26007-collection.a1e05043a6e4.webp",
+      "bytes": 15104
+    },
+    {
+      "path": "game-art/ba-26007-portrait.43d1afc67bc1.webp",
+      "bytes": 220654
+    },
+    {
+      "path": "game-art/ba-10042-collection.0ef85e76a7b7.webp",
+      "bytes": 17516
+    },
+    {
+      "path": "game-art/ba-10042-portrait.6539c6cc6e98.webp",
+      "bytes": 171206
+    },
+    {
+      "path": "game-art/ba-20017-collection.177748db287f.webp",
+      "bytes": 18128
+    },
+    {
+      "path": "game-art/ba-20017-portrait.7cd7f7201f3d.webp",
+      "bytes": 170634
+    },
+    {
+      "path": "game-art/ba-10041-collection.cf40bf7268d0.webp",
+      "bytes": 15954
+    },
+    {
+      "path": "game-art/ba-10041-portrait.4b8be63e4695.webp",
+      "bytes": 160642
+    },
+    {
+      "path": "game-art/ba-10040-collection.3f232d201204.webp",
+      "bytes": 16042
+    },
+    {
+      "path": "game-art/ba-10040-portrait.f26aa56f9836.webp",
+      "bytes": 130960
+    },
+    {
+      "path": "game-art/ba-20016-collection.28153f47db5d.webp",
+      "bytes": 15256
+    },
+    {
+      "path": "game-art/ba-20016-portrait.96c798e60f97.webp",
+      "bytes": 101566
+    },
+    {
+      "path": "game-art/ba-20015-collection.f8dfc65999cb.webp",
+      "bytes": 17024
+    },
+    {
+      "path": "game-art/ba-20015-portrait.ffbee4e687d1.webp",
+      "bytes": 126188
+    },
+    {
+      "path": "game-art/ba-16009-collection.658f46568285.webp",
+      "bytes": 16454
+    },
+    {
+      "path": "game-art/ba-16009-portrait.3b4bbb2034b8.webp",
+      "bytes": 151934
+    },
+    {
+      "path": "game-art/ba-10039-collection.f9eb9b53ad7d.webp",
+      "bytes": 15366
+    },
+    {
+      "path": "game-art/ba-10039-portrait.446d0aab4104.webp",
+      "bytes": 110472
+    },
+    {
+      "path": "game-art/ba-10038-collection.33c31a59b119.webp",
+      "bytes": 18412
+    },
+    {
+      "path": "game-art/ba-10038-portrait.cf166a0bb2b7.webp",
+      "bytes": 112538
+    },
+    {
+      "path": "game-art/ba-20014-collection.ee56b957048d.webp",
+      "bytes": 15754
+    },
+    {
+      "path": "game-art/ba-20014-portrait.f78be5839599.webp",
+      "bytes": 113794
+    },
+    {
+      "path": "game-art/ba-10037-collection.99d89d97acc4.webp",
+      "bytes": 13900
+    },
+    {
+      "path": "game-art/ba-10037-portrait.ca2ff0bdced0.webp",
+      "bytes": 102426
+    },
+    {
+      "path": "game-art/ba-10036-collection.79fc83ae4a67.webp",
+      "bytes": 18534
+    },
+    {
+      "path": "game-art/ba-10036-portrait.428a1262a847.webp",
+      "bytes": 137672
+    },
+    {
+      "path": "game-art/ba-10035-collection.158da891eadb.webp",
+      "bytes": 16032
+    },
+    {
+      "path": "game-art/ba-10035-portrait.6c16aee8df84.webp",
+      "bytes": 174904
+    },
+    {
+      "path": "game-art/ba-10034-collection.6ef95249112a.webp",
+      "bytes": 18142
+    },
+    {
+      "path": "game-art/ba-10034-portrait.9af131ef0ca3.webp",
+      "bytes": 156150
+    },
+    {
+      "path": "game-art/ba-20013-collection.639b3b25e0b9.webp",
+      "bytes": 20262
+    },
+    {
+      "path": "game-art/ba-20013-portrait.f7b3521456b3.webp",
+      "bytes": 133240
+    },
+    {
+      "path": "game-art/ba-20012-collection.9d3a7248532f.webp",
+      "bytes": 16734
+    },
+    {
+      "path": "game-art/ba-20012-portrait.f9c23ff4bb2e.webp",
+      "bytes": 134850
+    },
+    {
+      "path": "game-art/ba-10033-collection.0396db23b663.webp",
+      "bytes": 18768
+    },
+    {
+      "path": "game-art/ba-10033-portrait.cd1412e676bb.webp",
+      "bytes": 225856
+    },
+    {
+      "path": "game-art/ba-16008-collection.9627833c16ad.webp",
+      "bytes": 22176
+    },
+    {
+      "path": "game-art/ba-16008-portrait.6a69e6772610.webp",
+      "bytes": 141098
+    },
+    {
+      "path": "game-art/ba-20011-collection.af3a6cc40b61.webp",
+      "bytes": 16352
+    },
+    {
+      "path": "game-art/ba-20011-portrait.ef55eed01ee3.webp",
+      "bytes": 104772
+    },
+    {
+      "path": "game-art/ba-10031-collection.da10d49fa314.webp",
+      "bytes": 14434
+    },
+    {
+      "path": "game-art/ba-10031-portrait.7fe4bd1a1650.webp",
+      "bytes": 161220
+    },
+    {
+      "path": "game-art/ba-10032-collection.406b716872c4.webp",
+      "bytes": 15760
+    },
+    {
+      "path": "game-art/ba-10032-portrait.a9e192c146e1.webp",
+      "bytes": 147192
+    },
+    {
+      "path": "game-art/ba-20010-collection.8564e965e363.webp",
+      "bytes": 13958
+    },
+    {
+      "path": "game-art/ba-20010-portrait.eca296ed8bca.webp",
+      "bytes": 176176
+    },
+    {
+      "path": "game-art/ba-20009-collection.98377ea3682d.webp",
+      "bytes": 16954
+    },
+    {
+      "path": "game-art/ba-20009-portrait.6c06a13b40b2.webp",
+      "bytes": 157314
+    },
+    {
+      "path": "game-art/ba-10030-collection.f14e867b770f.webp",
+      "bytes": 17076
+    },
+    {
+      "path": "game-art/ba-10030-portrait.44f0c89941fd.webp",
+      "bytes": 224982
+    },
+    {
+      "path": "game-art/ba-16007-collection.1123fe020393.webp",
+      "bytes": 17928
+    },
+    {
+      "path": "game-art/ba-16007-portrait.f9491d49d883.webp",
+      "bytes": 192398
+    },
+    {
+      "path": "game-art/ba-20008-collection.e7aa355561fd.webp",
+      "bytes": 16380
+    },
+    {
+      "path": "game-art/ba-20008-portrait.32eba6a8c158.webp",
+      "bytes": 85036
+    },
+    {
+      "path": "game-art/ba-20007-collection.f29146980203.webp",
+      "bytes": 16236
+    },
+    {
+      "path": "game-art/ba-20007-portrait.26b61fe3d217.webp",
+      "bytes": 200560
+    },
+    {
+      "path": "game-art/ba-10029-collection.154be0632134.webp",
+      "bytes": 17080
+    },
+    {
+      "path": "game-art/ba-10029-portrait.f89f7230a8dd.webp",
+      "bytes": 86292
+    },
+    {
+      "path": "game-art/ba-23008-collection.4933bb696b5e.webp",
+      "bytes": 16360
+    },
+    {
+      "path": "game-art/ba-23008-portrait.df64f0f68624.webp",
+      "bytes": 97084
+    },
+    {
+      "path": "game-art/ba-10028-collection.035dc7f1ce75.webp",
+      "bytes": 16514
+    },
+    {
+      "path": "game-art/ba-10028-portrait.c6a904212c52.webp",
+      "bytes": 152496
+    },
+    {
+      "path": "game-art/ba-10027-collection.a6df0ffe7a1a.webp",
+      "bytes": 16862
+    },
+    {
+      "path": "game-art/ba-10027-portrait.0bc983c2e0f5.webp",
+      "bytes": 190634
+    },
+    {
+      "path": "game-art/ba-10026-collection.ae569c92dac4.webp",
+      "bytes": 17166
+    },
+    {
+      "path": "game-art/ba-10026-portrait.4e4afa90cfbb.webp",
+      "bytes": 144552
+    },
+    {
+      "path": "game-art/ba-20006-collection.257c3111034c.webp",
+      "bytes": 21514
+    },
+    {
+      "path": "game-art/ba-20006-portrait.feebeb032cdc.webp",
+      "bytes": 177746
+    },
+    {
+      "path": "game-art/ba-10025-collection.fb060500c43b.webp",
+      "bytes": 13776
+    },
+    {
+      "path": "game-art/ba-10025-portrait.7260c0e84423.webp",
+      "bytes": 101910
+    },
+    {
+      "path": "game-art/ba-13012-collection.aa83788cf342.webp",
+      "bytes": 16784
+    },
+    {
+      "path": "game-art/ba-13012-portrait.47df003d41c0.webp",
+      "bytes": 126508
+    },
+    {
+      "path": "game-art/ba-10024-collection.b625c7668e71.webp",
+      "bytes": 19616
+    },
+    {
+      "path": "game-art/ba-10024-portrait.03519120a8e5.webp",
+      "bytes": 254618
+    },
+    {
+      "path": "game-art/ba-10022-collection.9f1cb18a3929.webp",
+      "bytes": 17988
+    },
+    {
+      "path": "game-art/ba-10022-portrait.2f454a4e876a.webp",
+      "bytes": 170176
+    },
+    {
+      "path": "game-art/ba-10023-collection.2ba1329e8bc6.webp",
+      "bytes": 19660
+    },
+    {
+      "path": "game-art/ba-10023-portrait.5446c7cf19ff.webp",
+      "bytes": 221850
+    },
+    {
+      "path": "game-art/ba-16006-collection.d89026b37d91.webp",
+      "bytes": 23442
+    },
+    {
+      "path": "game-art/ba-16006-portrait.f67ad4cc1f67.webp",
+      "bytes": 187740
+    },
+    {
+      "path": "game-art/ba-20005-collection.1eb0968c9931.webp",
+      "bytes": 17910
+    },
+    {
+      "path": "game-art/ba-20005-portrait.d282b8926ebe.webp",
+      "bytes": 211848
+    },
+    {
+      "path": "game-art/ba-10021-collection.76a525a76cad.webp",
+      "bytes": 22448
+    },
+    {
+      "path": "game-art/ba-10021-portrait.78faa63b6db1.webp",
+      "bytes": 307478
+    },
+    {
+      "path": "game-art/ba-20004-collection.cb19f464214b.webp",
+      "bytes": 17076
+    },
+    {
+      "path": "game-art/ba-20004-portrait.6fe5bab26578.webp",
+      "bytes": 142130
+    },
+    {
+      "path": "game-art/ba-16005-collection.c8c410ae66f3.webp",
+      "bytes": 18668
+    },
+    {
+      "path": "game-art/ba-16005-portrait.fdc9ff01d47d.webp",
+      "bytes": 191470
+    },
+    {
+      "path": "game-art/ba-10020-collection.0b071de5feb8.webp",
+      "bytes": 16090
+    },
+    {
+      "path": "game-art/ba-10020-portrait.f013456812a6.webp",
+      "bytes": 102914
+    },
+    {
+      "path": "game-art/ba-10019-collection.de996e248888.webp",
+      "bytes": 20438
+    },
+    {
+      "path": "game-art/ba-10019-portrait.213a3a292a9a.webp",
+      "bytes": 187696
+    },
+    {
+      "path": "game-art/ba-23007-collection.78804e265bfd.webp",
+      "bytes": 17174
+    },
+    {
+      "path": "game-art/ba-23007-portrait.fecc067a60fc.webp",
+      "bytes": 156894
+    },
+    {
+      "path": "game-art/ba-10018-collection.a88fc1838986.webp",
+      "bytes": 20070
+    },
+    {
+      "path": "game-art/ba-10018-portrait.a77a61e40634.webp",
+      "bytes": 150634
+    },
+    {
+      "path": "game-art/ba-10017-collection.46d3a147444d.webp",
+      "bytes": 20016
+    },
+    {
+      "path": "game-art/ba-10017-portrait.a54b6942daad.webp",
+      "bytes": 146638
+    },
+    {
+      "path": "game-art/ba-26006-collection.3b04fde3e98e.webp",
+      "bytes": 17056
+    },
+    {
+      "path": "game-art/ba-26006-portrait.7629105e4854.webp",
+      "bytes": 143712
+    },
+    {
+      "path": "game-art/ba-10016-collection.9b8052f4ce1b.webp",
+      "bytes": 18466
+    },
+    {
+      "path": "game-art/ba-10016-portrait.7831e48c05fd.webp",
+      "bytes": 147666
+    },
+    {
+      "path": "game-art/ba-13011-collection.15fef8fefb50.webp",
+      "bytes": 18158
+    },
+    {
+      "path": "game-art/ba-13011-portrait.90ecdecf94bd.webp",
+      "bytes": 151980
+    },
+    {
+      "path": "game-art/ba-10015-collection.fa0840b7115e.webp",
+      "bytes": 17906
+    },
+    {
+      "path": "game-art/ba-10015-portrait.f557778d89c5.webp",
+      "bytes": 198862
+    },
+    {
+      "path": "game-art/ba-10014-collection.aef7ca4c0804.webp",
+      "bytes": 21296
+    },
+    {
+      "path": "game-art/ba-10014-portrait.ab7c52f2a7ef.webp",
+      "bytes": 197326
+    },
+    {
+      "path": "game-art/ba-23006-collection.3a3dccc9004d.webp",
+      "bytes": 23732
+    },
+    {
+      "path": "game-art/ba-23006-portrait.45607335db4b.webp",
+      "bytes": 193226
+    },
+    {
+      "path": "game-art/ba-20003-collection.75caea82a793.webp",
+      "bytes": 15276
+    },
+    {
+      "path": "game-art/ba-20003-portrait.cad71d2cbc32.webp",
+      "bytes": 157894
+    },
+    {
+      "path": "game-art/ba-10000-collection.0f9f17ae98ab.webp",
+      "bytes": 18040
+    },
+    {
+      "path": "game-art/ba-10000-portrait.e7ca91bc2b07.webp",
+      "bytes": 118898
+    },
+    {
+      "path": "game-art/ba-10001-collection.bb2b2935a35a.webp",
+      "bytes": 16012
+    },
+    {
+      "path": "game-art/ba-10001-portrait.1d841d477fab.webp",
+      "bytes": 131224
+    },
+    {
+      "path": "game-art/ba-10002-collection.6ee2e6d2b472.webp",
+      "bytes": 21764
+    },
+    {
+      "path": "game-art/ba-10002-portrait.ef6a9e3e30c8.webp",
+      "bytes": 137826
+    },
+    {
+      "path": "game-art/ba-20000-collection.f3ddf172f951.webp",
+      "bytes": 21712
+    },
+    {
+      "path": "game-art/ba-20000-portrait.d72b00f532db.webp",
+      "bytes": 154520
+    },
+    {
+      "path": "game-art/ba-10003-collection.1a7f8869533c.webp",
+      "bytes": 16960
+    },
+    {
+      "path": "game-art/ba-10003-portrait.995dae5195af.webp",
+      "bytes": 107524
+    },
+    {
+      "path": "game-art/ba-10004-collection.1a00afbaf7bc.webp",
+      "bytes": 20624
+    },
+    {
+      "path": "game-art/ba-10004-portrait.b3c3e5feabf9.webp",
+      "bytes": 206916
+    },
+    {
+      "path": "game-art/ba-10005-collection.9c733de50f39.webp",
+      "bytes": 15928
+    },
+    {
+      "path": "game-art/ba-10005-portrait.a0cb5ca214c1.webp",
+      "bytes": 133540
+    },
+    {
+      "path": "game-art/ba-10006-collection.f09f74f51793.webp",
+      "bytes": 22314
+    },
+    {
+      "path": "game-art/ba-10006-portrait.e9ca38cf379a.webp",
+      "bytes": 173746
+    },
+    {
+      "path": "game-art/ba-10009-collection.f699dfc4fd98.webp",
+      "bytes": 24028
+    },
+    {
+      "path": "game-art/ba-10009-portrait.757977850b9e.webp",
+      "bytes": 160616
+    },
+    {
+      "path": "game-art/ba-20001-collection.f31193998c35.webp",
+      "bytes": 19346
+    },
+    {
+      "path": "game-art/ba-20001-portrait.24dd5e853040.webp",
+      "bytes": 168860
+    },
+    {
+      "path": "game-art/ba-10007-collection.b73e94b7ae27.webp",
+      "bytes": 16804
+    },
+    {
+      "path": "game-art/ba-10007-portrait.3077cbe6a219.webp",
+      "bytes": 129398
+    },
+    {
+      "path": "game-art/ba-10008-collection.6e0b45d5bdee.webp",
+      "bytes": 22260
+    },
+    {
+      "path": "game-art/ba-10008-portrait.822f3a603159.webp",
+      "bytes": 157844
+    },
+    {
+      "path": "game-art/ba-20002-collection.be7520ff4781.webp",
+      "bytes": 23688
+    },
+    {
+      "path": "game-art/ba-20002-portrait.5adcd2d5074d.webp",
+      "bytes": 178562
+    },
+    {
+      "path": "game-art/ba-10010-collection.d225df6cdd59.webp",
+      "bytes": 17546
+    },
+    {
+      "path": "game-art/ba-10010-portrait.b783577291e0.webp",
+      "bytes": 112120
+    },
+    {
+      "path": "game-art/ba-10011-collection.70eec934f3ae.webp",
+      "bytes": 16326
+    },
+    {
+      "path": "game-art/ba-10011-portrait.fb7a43785f8d.webp",
+      "bytes": 126586
+    },
+    {
+      "path": "game-art/ba-10012-collection.4e723622024b.webp",
+      "bytes": 16212
+    },
+    {
+      "path": "game-art/ba-10012-portrait.94fd1fa7164b.webp",
+      "bytes": 132056
+    },
+    {
+      "path": "game-art/ba-10013-collection.aab43b9b0b8d.webp",
+      "bytes": 18586
+    },
+    {
+      "path": "game-art/ba-10013-portrait.f8a6fec97056.webp",
+      "bytes": 137250
+    },
+    {
+      "path": "game-art/ba-23000-collection.e9e35ce7b6f9.webp",
+      "bytes": 17328
+    },
+    {
+      "path": "game-art/ba-23000-portrait.010df46d3516.webp",
+      "bytes": 114240
+    },
+    {
+      "path": "game-art/ba-13000-collection.acc84f1b3e7d.webp",
+      "bytes": 22942
+    },
+    {
+      "path": "game-art/ba-13000-portrait.626204f1f486.webp",
+      "bytes": 158272
+    },
+    {
+      "path": "game-art/ba-13002-collection.f5809b4e1873.webp",
+      "bytes": 17376
+    },
+    {
+      "path": "game-art/ba-13002-portrait.3319df4b6533.webp",
+      "bytes": 177710
+    },
+    {
+      "path": "game-art/ba-23005-collection.0338dad9a434.webp",
+      "bytes": 15202
+    },
+    {
+      "path": "game-art/ba-23005-portrait.69f27bf3483e.webp",
+      "bytes": 71652
+    },
+    {
+      "path": "game-art/ba-13001-collection.266cb9421374.webp",
+      "bytes": 18300
+    },
+    {
+      "path": "game-art/ba-13001-portrait.ce37186fa2f7.webp",
+      "bytes": 169854
+    },
+    {
+      "path": "game-art/ba-23001-collection.3ac9f6006961.webp",
+      "bytes": 19830
+    },
+    {
+      "path": "game-art/ba-23001-portrait.3972729d7cbe.webp",
+      "bytes": 134156
+    },
+    {
+      "path": "game-art/ba-23002-collection.8d9bf4faf63c.webp",
+      "bytes": 20770
+    },
+    {
+      "path": "game-art/ba-23002-portrait.ba60ca025966.webp",
+      "bytes": 132190
+    },
+    {
+      "path": "game-art/ba-23003-collection.17eadb3a2b5f.webp",
+      "bytes": 17250
+    },
+    {
+      "path": "game-art/ba-23003-portrait.7871915ce7d1.webp",
+      "bytes": 122862
+    },
+    {
+      "path": "game-art/ba-13003-collection.30396a3f9291.webp",
+      "bytes": 17454
+    },
+    {
+      "path": "game-art/ba-13003-portrait.9d5212ce2c60.webp",
+      "bytes": 146022
+    },
+    {
+      "path": "game-art/ba-13007-collection.b0c20a0ac8e3.webp",
+      "bytes": 15600
+    },
+    {
+      "path": "game-art/ba-13007-portrait.e4655ebd4da1.webp",
+      "bytes": 130440
+    },
+    {
+      "path": "game-art/ba-13005-collection.d8ee24cda33a.webp",
+      "bytes": 14980
+    },
+    {
+      "path": "game-art/ba-13005-portrait.de8afe6f6862.webp",
+      "bytes": 85386
+    },
+    {
+      "path": "game-art/ba-13006-collection.0ed985843469.webp",
+      "bytes": 16314
+    },
+    {
+      "path": "game-art/ba-13006-portrait.d7af3b00f062.webp",
+      "bytes": 159266
+    },
+    {
+      "path": "game-art/ba-13004-collection.e89ed48b7960.webp",
+      "bytes": 16524
+    },
+    {
+      "path": "game-art/ba-13004-portrait.61ffd358fe67.webp",
+      "bytes": 133260
+    },
+    {
+      "path": "game-art/ba-13008-collection.d3a1f64fa56e.webp",
+      "bytes": 17108
+    },
+    {
+      "path": "game-art/ba-13008-portrait.3e6f561c12ef.webp",
+      "bytes": 101456
+    },
+    {
+      "path": "game-art/ba-13009-collection.e8e0b50fae44.webp",
+      "bytes": 19564
+    },
+    {
+      "path": "game-art/ba-13009-portrait.f2b5361bf61b.webp",
+      "bytes": 182106
+    },
+    {
+      "path": "game-art/ba-23004-collection.f53620398205.webp",
+      "bytes": 17384
+    },
+    {
+      "path": "game-art/ba-23004-portrait.1528b3d34f32.webp",
+      "bytes": 154432
+    },
+    {
+      "path": "game-art/ba-13010-collection.f5e2906aff72.webp",
+      "bytes": 18898
+    },
+    {
+      "path": "game-art/ba-13010-portrait.bc5e4a65be97.webp",
+      "bytes": 104654
+    },
+    {
+      "path": "game-art/ba-16001-collection.e5c56b5630dc.webp",
+      "bytes": 21382
+    },
+    {
+      "path": "game-art/ba-16001-portrait.048897f85a94.webp",
+      "bytes": 179040
+    },
+    {
+      "path": "game-art/ba-26000-collection.150480fec248.webp",
+      "bytes": 21620
+    },
+    {
+      "path": "game-art/ba-26000-portrait.600d2f880089.webp",
+      "bytes": 118908
+    },
+    {
+      "path": "game-art/ba-16000-collection.d944a4e69b7f.webp",
+      "bytes": 16414
+    },
+    {
+      "path": "game-art/ba-16000-portrait.8b12f76574ea.webp",
+      "bytes": 93492
+    },
+    {
+      "path": "game-art/ba-26002-collection.3ec194cdc774.webp",
+      "bytes": 18414
+    },
+    {
+      "path": "game-art/ba-26002-portrait.c8d46770d5b5.webp",
+      "bytes": 125230
+    },
+    {
+      "path": "game-art/ba-26001-collection.44f0555b70bd.webp",
+      "bytes": 19566
+    },
+    {
+      "path": "game-art/ba-26001-portrait.06dce7f179e2.webp",
+      "bytes": 121278
+    },
+    {
+      "path": "game-art/ba-16002-collection.05fe9735bd63.webp",
+      "bytes": 19948
+    },
+    {
+      "path": "game-art/ba-16002-portrait.4f78348ac954.webp",
+      "bytes": 135416
+    },
+    {
+      "path": "game-art/ba-16004-collection.be309ff452c9.webp",
+      "bytes": 17228
+    },
+    {
+      "path": "game-art/ba-16004-portrait.d86cd523e9e3.webp",
+      "bytes": 152858
+    },
+    {
+      "path": "game-art/ba-26003-collection.c172c0d2f1da.webp",
+      "bytes": 19454
+    },
+    {
+      "path": "game-art/ba-26003-portrait.8350e3941241.webp",
+      "bytes": 98390
+    },
+    {
+      "path": "game-art/ba-26004-collection.accacf30d01f.webp",
+      "bytes": 22728
+    },
+    {
+      "path": "game-art/ba-26004-portrait.7cbbde192b0f.webp",
+      "bytes": 167350
+    },
+    {
+      "path": "game-art/ba-16003-collection.8961f0ee10b9.webp",
+      "bytes": 21928
+    },
+    {
+      "path": "game-art/ba-16003-portrait.7b39e3fcc357.webp",
+      "bytes": 149728
+    },
+    {
+      "path": "game-art/ba-26005-collection.f5e8d6aab254.webp",
+      "bytes": 23704
+    },
+    {
+      "path": "game-art/ba-26005-portrait.cb5c86d2ea27.webp",
+      "bytes": 133984
+    },
+    {
+      "path": "game-art/ba-10052-collection.0c8e40f12e55.webp",
+      "bytes": 14964
+    },
+    {
+      "path": "game-art/ba-10052-portrait.152aec8ab34d.webp",
+      "bytes": 134650
+    },
+    {
       "path": "images/cfd5d2e23c67d0396b742df3.webp",
       "bytes": 49738
     },
@@ -2239,72 +4621,72 @@
       "bytes": 221476
     },
     {
-      "path": "data/reader-meta.1443bae4e23ae0fb.json.gz",
-      "bytes": 19177
+      "path": "data/reader-meta.4447c186eb961474.json.gz",
+      "bytes": 21477
     },
     {
-      "path": "data/reader-000.630740592f70109d.json.gz",
-      "bytes": 791158
+      "path": "data/reader-000.91c5aed210f3568c.json.gz",
+      "bytes": 896278
     },
     {
-      "path": "data/reader-001.0b84ca2ce6e2dfd4.json.gz",
-      "bytes": 591139
+      "path": "data/reader-001.29ae121fb9937d03.json.gz",
+      "bytes": 649013
     },
     {
-      "path": "data/reader-002.277d2bc051ad3025.json.gz",
-      "bytes": 522880
+      "path": "data/reader-002.5d9645332ad96dca.json.gz",
+      "bytes": 566683
     },
     {
-      "path": "data/reader-003.7f07db73a92e4084.json.gz",
-      "bytes": 473621
+      "path": "data/reader-003.71d94e2a1e7fdc5d.json.gz",
+      "bytes": 508590
     },
     {
-      "path": "data/reader-004.806fb2f9cdcd47c1.json.gz",
-      "bytes": 434706
+      "path": "data/reader-004.23058e89597ef130.json.gz",
+      "bytes": 463545
     },
     {
-      "path": "data/reader-005.83c5f4a70de0bd33.json.gz",
-      "bytes": 402426
+      "path": "data/reader-005.d7445ffae3d7582e.json.gz",
+      "bytes": 425828
     },
     {
-      "path": "data/reader-006.0f72e29be3f05602.json.gz",
-      "bytes": 377831
+      "path": "data/reader-006.63571ccb48705fa0.json.gz",
+      "bytes": 398672
     },
     {
-      "path": "data/reader-007.601fe566f5a4a35c.json.gz",
-      "bytes": 352162
+      "path": "data/reader-007.0698d5c2aa658eaa.json.gz",
+      "bytes": 369428
     },
     {
-      "path": "data/reader-008.0f098296e2f70e20.json.gz",
-      "bytes": 310742
+      "path": "data/reader-008.6fc31c105a0d861c.json.gz",
+      "bytes": 325121
     },
     {
-      "path": "data/reader-009.b334d63ea60a908c.json.gz",
-      "bytes": 308129
+      "path": "data/reader-009.4a02493158ba87f9.json.gz",
+      "bytes": 320813
     },
     {
-      "path": "data/reader-010.df10d86026536d8b.json.gz",
-      "bytes": 240807
+      "path": "data/reader-010.f528ba5c8104d9e7.json.gz",
+      "bytes": 248771
     },
     {
-      "path": "data/reader-011.f3e1db4c41165dce.json.gz",
-      "bytes": 249179
+      "path": "data/reader-011.5ec2c20bd3046de7.json.gz",
+      "bytes": 258239
     },
     {
-      "path": "data/reader-012.958d3aadb23d7ac4.json.gz",
-      "bytes": 247176
+      "path": "data/reader-012.2fbbac9d578af365.json.gz",
+      "bytes": 254650
     },
     {
-      "path": "data/reader-013.10302697100718e3.json.gz",
-      "bytes": 247971
+      "path": "data/reader-013.5edd3961d23f3d60.json.gz",
+      "bytes": 255213
     },
     {
-      "path": "data/reader-014.f56e338dfa83b314.json.gz",
-      "bytes": 242464
+      "path": "data/reader-014.d0204bc11f250ade.json.gz",
+      "bytes": 250366
     },
     {
-      "path": "data/reader-015.778c671d3792bae2.json.gz",
-      "bytes": 277903
+      "path": "data/reader-015.b916428f502e8cd2.json.gz",
+      "bytes": 301222
     },
     {
       "path": "data/reader-016.f730cd54c8ac3fc1.json.gz",
@@ -2323,148 +4705,148 @@
       "bytes": 3705
     },
     {
-      "path": "data/research-meta.3bcdb85878e39b37.json.gz",
-      "bytes": 274
+      "path": "data/research-meta.a0d4dca41310ebcd.json.gz",
+      "bytes": 293
     },
     {
-      "path": "data/research-labels.928ace6a8dbdd1b9.json.gz",
-      "bytes": 12579
+      "path": "data/research-labels.ec48f0fa8996bae5.json.gz",
+      "bytes": 12751
     },
     {
-      "path": "data/research-characters-000.9f9b00f44397d75b.json.gz",
-      "bytes": 1091596
+      "path": "data/research-characters-000.36b5c99b60fdfaf3.json.gz",
+      "bytes": 1094971
     },
     {
-      "path": "data/research-characters-001.7b55440d97f2eec6.json.gz",
-      "bytes": 990416
+      "path": "data/research-characters-001.e8abfe9b5c677843.json.gz",
+      "bytes": 992041
     },
     {
-      "path": "data/research-characters-002.c4bc408f55ab0757.json.gz",
-      "bytes": 947970
+      "path": "data/research-characters-002.e0db3ca0ceffaf2d.json.gz",
+      "bytes": 949577
     },
     {
-      "path": "data/research-characters-003.23f0ef18e897c030.json.gz",
-      "bytes": 923172
+      "path": "data/research-characters-003.2cf13d809256ab98.json.gz",
+      "bytes": 924217
     },
     {
-      "path": "data/research-characters-004.90d81647b366ceb1.json.gz",
-      "bytes": 919017
+      "path": "data/research-characters-004.44f91557e80350fa.json.gz",
+      "bytes": 920529
     },
     {
-      "path": "data/research-characters-005.9adf9aadf147c1bc.json.gz",
-      "bytes": 891534
+      "path": "data/research-characters-005.b38ca9a4d718652a.json.gz",
+      "bytes": 893093
     },
     {
-      "path": "data/research-characters-006.ab253ab8a9a72331.json.gz",
-      "bytes": 874777
+      "path": "data/research-characters-006.5d4eede8bbc2e097.json.gz",
+      "bytes": 873664
     },
     {
-      "path": "data/research-characters-007.ba0a46ecfe0c7744.json.gz",
-      "bytes": 841423
+      "path": "data/research-characters-007.f343d08d8d6949b2.json.gz",
+      "bytes": 844316
     },
     {
-      "path": "data/research-characters-008.6e1221d22497aaeb.json.gz",
-      "bytes": 815533
+      "path": "data/research-characters-008.3e2c27b227183331.json.gz",
+      "bytes": 816252
     },
     {
-      "path": "data/research-characters-009.7962bcc31b0d1601.json.gz",
-      "bytes": 781280
+      "path": "data/research-characters-009.fd90a37a9a2cddf6.json.gz",
+      "bytes": 783397
     },
     {
-      "path": "data/research-characters-010.4a783d2d89b5293f.json.gz",
-      "bytes": 755587
+      "path": "data/research-characters-010.44bbb7636335547a.json.gz",
+      "bytes": 755946
     },
     {
-      "path": "data/research-characters-011.404342401f668a95.json.gz",
-      "bytes": 727388
+      "path": "data/research-characters-011.c56a4350c9b958d4.json.gz",
+      "bytes": 730329
     },
     {
-      "path": "data/research-characters-012.b2230257a0aef26a.json.gz",
-      "bytes": 701842
+      "path": "data/research-characters-012.60f3eeb328234742.json.gz",
+      "bytes": 703068
     },
     {
-      "path": "data/research-characters-013.a574568cfe9d562f.json.gz",
-      "bytes": 671570
+      "path": "data/research-characters-013.7f549bfde0d76492.json.gz",
+      "bytes": 671226
     },
     {
-      "path": "data/research-characters-014.0f99e7089048b9c4.json.gz",
-      "bytes": 659245
+      "path": "data/research-characters-014.26fc383314f5ede8.json.gz",
+      "bytes": 660628
     },
     {
-      "path": "data/research-characters-015.00ea1deea20ab74c.json.gz",
-      "bytes": 604012
+      "path": "data/research-characters-015.b75330e8cbb3626b.json.gz",
+      "bytes": 605674
     },
     {
-      "path": "data/research-characters-016.1580a8b13dae6c88.json.gz",
-      "bytes": 579581
+      "path": "data/research-characters-016.6ac05d0909e6c668.json.gz",
+      "bytes": 580731
     },
     {
-      "path": "data/research-characters-017.45513d8a71807c33.json.gz",
-      "bytes": 505929
+      "path": "data/research-characters-017.f77e41b1e88b8c55.json.gz",
+      "bytes": 506556
     },
     {
-      "path": "data/research-characters-018.8c4e9e60ec9d34bb.json.gz",
-      "bytes": 548698
+      "path": "data/research-characters-018.a79a475dfe521785.json.gz",
+      "bytes": 550720
     },
     {
-      "path": "data/research-characters-019.c5efd16474134c6c.json.gz",
-      "bytes": 451647
+      "path": "data/research-characters-019.4f6c1186bc06d540.json.gz",
+      "bytes": 453045
     },
     {
-      "path": "data/research-characters-020.4e6953e25b442a87.json.gz",
-      "bytes": 332650
+      "path": "data/research-characters-020.f7e3c180b928927c.json.gz",
+      "bytes": 331041
     },
     {
-      "path": "data/research-characters-021.3605da7d3afade46.json.gz",
-      "bytes": 384240
+      "path": "data/research-characters-021.5aaf3c2fb75aeae0.json.gz",
+      "bytes": 385370
     },
     {
-      "path": "data/research-characters-022.cc4cfbf218a10698.json.gz",
-      "bytes": 376780
+      "path": "data/research-characters-022.a5b4b292b6bc260e.json.gz",
+      "bytes": 377039
     },
     {
-      "path": "data/research-characters-023.1ca279457a5eb6af.json.gz",
-      "bytes": 395892
+      "path": "data/research-characters-023.b9fe5de48d84735b.json.gz",
+      "bytes": 396565
     },
     {
-      "path": "data/research-characters-024.ea4e84153c7fe906.json.gz",
-      "bytes": 364976
+      "path": "data/research-characters-024.e52c21caa923d151.json.gz",
+      "bytes": 364187
     },
     {
-      "path": "data/research-characters-025.bdf160825369a784.json.gz",
-      "bytes": 372849
+      "path": "data/research-characters-025.5e3b63ffa0149627.json.gz",
+      "bytes": 373949
     },
     {
-      "path": "data/research-characters-026.6d9396f80466f06c.json.gz",
-      "bytes": 408526
+      "path": "data/research-characters-026.fe2510c24fc0eeee.json.gz",
+      "bytes": 406984
     },
     {
-      "path": "data/research-characters-027.b1c475f7312a8f52.json.gz",
-      "bytes": 439413
+      "path": "data/research-characters-027.8713fe151179587c.json.gz",
+      "bytes": 440768
     },
     {
-      "path": "data/research-characters-028.6a00989bd0352ca2.json.gz",
-      "bytes": 400856
+      "path": "data/research-characters-028.61f9a635c64e67b8.json.gz",
+      "bytes": 420700
     },
     {
-      "path": "data/research-characters-029.e9f17bbbb7586df4.json.gz",
-      "bytes": 311684
+      "path": "data/research-characters-029.a49bd8fb616ddf94.json.gz",
+      "bytes": 311801
     },
     {
-      "path": "data/research-characters-030.9f7552ad83c3807a.json.gz",
-      "bytes": 339043
+      "path": "data/research-characters-030.7b3f9db6fe145f41.json.gz",
+      "bytes": 336605
     },
     {
-      "path": "data/research-characters-031.4eff038d8053dfd7.json.gz",
-      "bytes": 350787
+      "path": "data/research-characters-031.8b8ada4f0ff6a854.json.gz",
+      "bytes": 355167
     },
     {
-      "path": "data/research-characters-032.7a8a7699beab5917.json.gz",
-      "bytes": 300166
+      "path": "data/research-characters-032.7c25aca422ed45e6.json.gz",
+      "bytes": 301479
     },
     {
-      "path": "data/research-characters-033.a9429bcaac206aa1.json.gz",
-      "bytes": 274193
+      "path": "data/research-characters-033.787439c7dfad1641.json.gz",
+      "bytes": 287377
     },
     {
       "path": "data/research-taxonomy-000.72579dd7607e8463.json.gz",
@@ -2515,24 +4897,28 @@
       "bytes": 127909
     },
     {
+      "path": "data/source-index.fb0afbb0ca3b2d9f.json.gz",
+      "bytes": 385138
+    },
+    {
       "path": "data.js",
-      "bytes": 7015
+      "bytes": 8069
     },
     {
       "path": "app.js",
-      "bytes": 19858
+      "bytes": 33290
     },
     {
       "path": "research.js",
-      "bytes": 21434
+      "bytes": 22851
     },
     {
       "path": "style.css",
-      "bytes": 21219
+      "bytes": 25536
     },
     {
       "path": "index.html",
-      "bytes": 5014
+      "bytes": 5370
     },
     {
       "path": "research.html",

@@ -1,0 +1,101 @@
+(() => {
+'use strict';
+const mode=document.body.dataset.atlasMode||'reader',panel=document.getElementById('atlas-load'),label=document.getElementById('atlas-load-label'),progress=document.getElementById('atlas-load-progress'),retry=document.getElementById('atlas-load-retry');
+let manifest;const imageCache=new Map();let exportBusy=false;
+function show(text,value){if(panel)panel.hidden=false;if(label)label.textContent=text;if(progress)progress.value=Math.max(0,Math.min(100,value));}
+function fail(error){document.body.classList.remove('atlas-is-loading');show('자료를 불러오지 못했습니다. 연결을 확인하고 다시 시도해 주세요.',0);if(retry)retry.hidden=false;console.error(error);}
+if(retry)retry.onclick=()=>location.reload();
+async function parallel(items,run){const results=new Array(items.length);let next=0;await Promise.all(Array.from({length:Math.min(4,items.length)},async()=>{while(next<items.length){const i=next++;results[i]=await run(items[i],i);}}));return results;}
+async function fetchJSON(part,onBytes,signal){const response=await fetch(part.path,{cache:'force-cache',signal});if(!response.ok)throw Error('자료 응답 오류 '+response.status);let bytes;
+ if(response.body&&onBytes){const reader=response.body.getReader(),chunks=[];let total=0;while(true){const {value,done}=await reader.read();if(done)break;chunks.push(value);total+=value.length;onBytes(total);}bytes=new Uint8Array(total);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}}
+ else{bytes=new Uint8Array(await response.arrayBuffer());if(onBytes)onBytes(bytes.length);}
+ if(bytes[0]===31&&bytes[1]===139){if(typeof DecompressionStream==='undefined')throw Error('최신 브라우저가 필요합니다.');const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));return new Response(stream).json();}
+ return JSON.parse(new TextDecoder().decode(bytes));
+}
+
+async function readTasks(tasks, caption) {
+  const controller = new AbortController();
+  const received = tasks.map(() => 0);
+  const total = tasks.reduce((sum, task) => sum + task.part.bytes, 0);
+  try {
+    return await parallel(tasks, async (task, index) => {
+      const value = await fetchJSON(task.part, bytes => {
+        received[index] = Math.min(bytes, task.part.bytes);
+        const percent = Math.round(100 * received.reduce((sum, n) => sum + n, 0) / total);
+        show(caption + ' · ' + percent + '%', percent);
+      }, controller.signal);
+      return {field: task.field, value};
+    });
+  } catch (error) {
+    controller.abort();
+    throw error;
+  }
+}
+
+async function readResearch(characterId) {
+  const {fields, characterIndex} = manifest.research;
+  let selectedPart;
+  if (characterId && characterIndex) {
+    const index = await fetchJSON(characterIndex);
+    if (Object.hasOwn(index, characterId)) selectedPart = fields.characters.parts[index[characterId]];
+  }
+  const keys = selectedPart ? ['meta', 'labels', 'characters', 'reviews'] : Object.keys(fields);
+  const tasks = keys.flatMap(field => {
+    const parts = field === 'characters' && selectedPart ? [selectedPart] : fields[field].parts;
+    return parts.map(part => ({field, part}));
+  });
+  const results = await readTasks(tasks, selectedPart ? '캐릭터 출처 읽는 중' : '자료실 여는 중');
+  const data = {};
+  for (const field of keys) {
+    const values = results.filter(row => row.field === field).map(row => row.value);
+    data[field] = fields[field].type === 'array' ? values.flat() : values[0];
+  }
+  if (selectedPart) {
+    const record = data.characters.find(character => character.id === characterId);
+    if (!record) throw Error('캐릭터 출처를 찾을 수 없습니다.');
+    data.characters = [record];
+  }
+  return data;
+}
+
+window.ATLAS_READY = (async () => {
+  document.body.classList.add('atlas-is-loading');
+  const response = await fetch('manifest.json', {cache:'no-cache'});
+  if (!response.ok) throw Error('자료 목록을 읽지 못했습니다.');
+  manifest = await response.json();
+  if (manifest.schemaVersion !== 1) throw Error('지원하지 않는 자료 버전입니다.');
+  let data;
+  if (mode === 'research') {
+    const id = new URLSearchParams(location.hash.slice(1)).get('character');
+    data = await readResearch(id);
+    if (id && data.characters.length === 1) window.ATLAS_DETAIL_ID = id;
+  } else {
+    const tasks = [manifest.reader.shared, ...manifest.reader.parts].map(part => ({part}));
+    const [shared, ...lists] = await readTasks(tasks, '캐릭터 목록 읽는 중');
+    data = {...shared.value, characters: lists.flatMap(list => list.value)};
+  }
+  if (!window.ATLAS_DETAIL_ID && new Set(data.characters.map(c => c.id)).size !== manifest.counts.characters)
+    throw Error('캐릭터 자료가 완전하지 않습니다.');
+  window.ATLAS = data;
+  window.ATLAS_MANIFEST = manifest;
+  document.body.classList.remove('atlas-is-loading');
+  if (panel) panel.hidden = true;
+  return data;
+})().catch(error => {fail(error); throw error;});
+function findImages(value,found){if(!value||typeof value!=='object')return;if(value.imageAsset?.path)found.set(value.imageAsset.path,value.imageAsset);if(Array.isArray(value)){for(const item of value)findImages(item,found);}else for(const [key,item]of Object.entries(value))if(key!=='imageAsset')findImages(item,found);}
+async function imageData(asset){if(imageCache.has(asset.path))return imageCache.get(asset.path);const response=await fetch(asset.path,{cache:'force-cache'});if(!response.ok)throw Error('이미지 파일을 읽지 못했습니다.');const bytes=await response.arrayBuffer();if(bytes.byteLength!==asset.bytes)throw Error('이미지 파일이 완전하지 않습니다.');const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(new Blob([bytes],{type:asset.mime}));});imageCache.set(asset.path,data);return data;}
+window.ATLAS_EXPORT=async(value,filename)=>{
+ if(exportBusy)return;exportBusy=true;const buttons=[...document.querySelectorAll('[data-export],[data-download-lazy]')];buttons.forEach(b=>b.disabled=true);if(retry)retry.hidden=true;
+ try{
+  if (window.ATLAS_DETAIL_ID && value === window.ATLAS) value = await readResearch(null);
+  const assets=new Map();findImages(value,assets);const needed=[...assets.values()];let done=0;show('내보낼 자료를 준비하고 있습니다…',0);
+  await parallel(needed,async asset=>{await imageData(asset);done++;show('원래 이미지 포함 중 · '+done+'/'+needed.length,needed.length?done/needed.length*80:80);});
+  show('JSON 파일을 만들고 있습니다…',90);await new Promise(resolve=>setTimeout(resolve,0));
+  const replacer=(key,item)=>{if(key==='imageAsset')return undefined;if(item&&typeof item==='object'&&!Array.isArray(item)&&item.imageAsset){const copy={...item,imageDataUrl:imageCache.get(item.imageAsset.path)};delete copy.imageAsset;return copy;}return item;};
+  const parts=[],encoder=new TextEncoder(),put=text=>parts.push(encoder.encode(text));
+  function emit(item,level=0){if(Array.isArray(item)){put('[');item.forEach((row,i)=>{if(i)put(',');put(JSON.stringify(row,replacer));});put(']');}else if(item&&typeof item==='object'&&level===0){put('{');const entries=Object.entries(item).filter(([,v])=>v!==undefined);entries.forEach(([key,v],i)=>{if(i)put(',');put(JSON.stringify(key)+':');emit(v,1);});put('}');}else put(JSON.stringify(item,replacer));}
+  emit(replacer('',value));const url=URL.createObjectURL(new Blob(parts,{type:'application/json;charset=utf-8'})),anchor=document.createElement('a');anchor.href=url;anchor.download=filename.replace(/[<>:"/\|?*\u0000-\u001f]/g,'-');document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);if(panel)panel.hidden=true;
+ }catch(error){show('내보내지 못했습니다. 연결을 확인한 뒤 내려받기 버튼을 다시 눌러 주세요.',0);console.error(error);}
+ finally{exportBusy=false;buttons.forEach(b=>b.disabled=false);}
+};
+})();

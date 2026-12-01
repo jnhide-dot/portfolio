@@ -1,0 +1,226 @@
+{
+  "game-genshin-traveleranemo": {
+    "originalName": "Traveler (Anemo)",
+    "nameKorean": "여행자 (바람)",
+    "aliases": [
+      "Traveler (Anemo)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "바람",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  },
+  "game-genshin-travelercryo": {
+    "originalName": "Traveler (Cryo)",
+    "nameKorean": "여행자 (얼음)",
+    "aliases": [
+      "Traveler (Cryo)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "얼음",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  },
+  "game-genshin-travelerdendro": {
+    "originalName": "Traveler (Dendro)",
+    "nameKorean": "여행자 (풀)",
+    "aliases": [
+      "Traveler (Dendro)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "풀",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  },
+  "game-genshin-travelerelectro": {
+    "originalName": "Traveler (Electro)",
+    "nameKorean": "여행자 (번개)",
+    "aliases": [
+      "Traveler (Electro)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "번개",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  },
+  "game-genshin-travelergeo": {
+    "originalName": "Traveler (Geo)",
+    "nameKorean": "여행자 (바위)",
+    "aliases": [
+      "Traveler (Geo)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "바위",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  },
+  "game-genshin-travelerhydro": {
+    "originalName": "Traveler (Hydro)",
+    "nameKorean": "여행자 (물)",
+    "aliases": [
+      "Traveler (Hydro)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "물",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  },
+  "game-genshin-travelerpyro": {
+    "originalName": "Traveler (Pyro)",
+    "nameKorean": "여행자 (불)",
+    "aliases": [
+      "Traveler (Pyro)",
+      "여행자",
+      "아이테르",
+      "루미네"
+    ],
+    "facts": {
+      "원소": "불",
+      "이미지": "여행자 공통 일러스트"
+    },
+    "portraitAsset": "game-art/traveler/traveler-common-portrait.cc873d67d19c.png",
+    "portraitSource": "https://raw.githubusercontent.com/genshindev/api/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "source": "https://github.com/genshindev/api/blob/f0014c3389bcf7969bde19a9d7c53837a2b3ce18/assets/images/characters/traveler-anemo/portrait",
+    "nameSource": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=Korean",
+    "recordKind": "unit_variant",
+    "sourceProvider": "genshindev/api community dataset",
+    "imagePolicy": "남녀 여행자가 함께 있는 공통 일러스트. 원소별 고유 그림으로 표시하지 않음.",
+    "scopeNote": "원소는 기존 레코드의 영문 괄호 표기를 한국어로 옮긴 값. 출전·실장·미출시 여부를 새로 판단하지 않음.",
+    "verification": {
+      "httpStatus": 200,
+      "dimensions": {
+        "width": 700,
+        "height": 820
+      },
+      "bytes": 229303,
+      "sha256": "cc873d67d19cd535d3cc221211f7078b5efb6dfde66f499e0de6063f08418591",
+      "visualCheck": "남녀 여행자가 함께 있는 기본 일러스트를 직접 열어 확인. 보존된 5개 원소 디렉토리도 동일 이미지 blob을 사용."
+    }
+  }
+}

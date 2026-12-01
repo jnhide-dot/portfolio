@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {gzipSync,gunzipSync} from 'node:zlib';
+import {enrichAtlas} from './enrich-atlas.mjs';
 
 // Publish a separate derived package. The source atlas and its offline HTML are never changed.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -12,7 +13,12 @@ const LIMIT=25*1024*1024,SHARD_BYTES=8*1024*1024;
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const raw=fs.readFileSync(path.join(source,'atlas.json'));
 const sourceHash=hash(raw),db=JSON.parse(raw.toString('utf8'));
-const version=hash(sourceHash+fs.readFileSync(fileURLToPath(import.meta.url),'utf8')).slice(0,16);
+const versionInputs = [
+  fileURLToPath(import.meta.url),
+  ...['index.html','research.html','app.js','research.js','style.css'].map(file => path.join(source,file)),
+  ...['atlas-hosted-loader.js','atlas-fan-discovery.js','atlas-fan-discovery-labels.json','atlas-game-details.json','atlas-travelers.json','enrich-atlas.mjs','atlas-game-art/bluearchive-overlay.json'].map(name => path.join(root,'scripts',name))
+];
+const version = hash(sourceHash + versionInputs.map(file => hash(fs.readFileSync(file))).join('')).slice(0,16);
 if(db.characters.length!==95059||new Set(db.characters.map(c=>c.id)).size!==95059)throw Error('Unexpected source character population');
 fs.mkdirSync(output,{recursive:true});
 const generated=new Set();
@@ -35,6 +41,7 @@ function sanitize(value,key=''){
  return value;
 }
 const publicDB=sanitize(db),images=[];
+const discovery = enrichAtlas(publicDB, path.join(root,'scripts'), output, generated);
 for(const c of publicDB.characters){
  if(!c.imageDataUrl)continue;
  const match=c.imageDataUrl.match(/^data:(image\/(?:webp|png|jpeg|gif));base64,([A-Za-z0-9+/=]+)$/);
@@ -55,72 +62,49 @@ function lean(c){
  const row={};for(const k of ['id','name','nameKorean','nameOriginal','aliases','media','works','displayWorks','workAliases','searchTerms','gender','recordKind','recordType','imageKind','imageUrl','originalImageUrl'])if(c[k]!==undefined)row[k]=c[k];
  row.tags=(c.tags||[]).map(t=>typeof t==='string'?t:{name:t.name,status:t.status});
  row.workPeriods=(c.workPeriods||[]).map(p=>typeof p==='string'?p:p.period).filter(Boolean);
+ if (c.media === 'anime') {
+   row.appearanceFilters = (c.workDetails || []).map(d => [c.works.indexOf(d.name), d.period, d.characterRole]);
+ }
  row.inclusion={strongestRole:c.inclusion?.strongestRole};row.popularity={value:c.popularity?.value};
  if(c.imageAsset)row.imageAssetUrl=c.imageAsset.path;
+ if(c.cardAsset)row.imageAssetUrl=c.cardAsset;
+ if(c.detailAsset)row.detailAsset=c.detailAsset;
+ if(c.fallbackAsset)row.fallbackAsset=c.fallbackAsset;
+ if(c.gameFacts)row.gameFacts=c.gameFacts;
  if(c.imageUpgrade?.rule)row.imageUpgrade={rule:c.imageUpgrade.rule};
  for(const k of ['variants','battlesuits'])if(c[k])row[k]=c[k].map(v=>typeof v==='string'?v:{name:v.name,nameKorean:v.nameKorean,title:v.title});
  return row;
 }
 const readerRows=publicDB.characters.map(lean);
-const readerShared=gzipAsset('reader-meta',{meta:publicDB.meta,labels:publicDB.labels,taxonomy:publicDB.taxonomy});
+const readerShared=gzipAsset('reader-meta',{meta:publicDB.meta,labels:publicDB.labels,taxonomy:publicDB.taxonomy,discovery});
 const readerParts=splitArray('reader',readerRows,{countLimit:5000,byteLimit:Infinity});
 const researchFields={};
 for(const [key,value]of Object.entries(publicDB))researchFields[key]=Array.isArray(value)?{type:'array',parts:splitArray('research-'+key,value)}:{type:'value',parts:[gzipAsset('research-'+key,value)]};
+let recordOffset = 0;
+const sourcesById = Object.create(null);
+researchFields.characters.parts.forEach((part, index) => {
+ for (let i = 0; i < part.records; i++) sourcesById[publicDB.characters[recordOffset++].id] = index;
+});
+const sourceIndex = gzipAsset('source-index', sourcesById);
 const manifest={schemaVersion:1,version,sourceHash,generatedAt:new Date().toISOString(),title:publicDB.meta.title,asOf:publicDB.meta.asOf,updatedAt:publicDB.meta.updatedAt,counts:{characters:publicDB.characters.length,anime:publicDB.characters.filter(c=>c.media==='anime').length,games:publicDB.characters.filter(c=>c.media==='game').length,koreanNames:publicDB.characters.filter(c=>c.nameKorean).length,embeddedImages:images.length},reader:{shared:readerShared,parts:readerParts,transferBytes:readerShared.bytes+readerParts.reduce((n,p)=>n+p.bytes,0)},research:{fields:researchFields,transferBytes:Object.values(researchFields).flatMap(f=>f.parts).reduce((n,p)=>n+p.bytes,0)},images:{entries:images,totalBytes:images.reduce((n,p)=>n+p.bytes,0)},privacy:{...privacy,policy:'공개 출처와 캐릭터 기록을 보존하며 작업 파일 경로·인증정보·전송 진단은 제외합니다.'},exports:{format:'public-original-records',images:'JSON 내보내기 시 별도 보관한 원래 이미지 바이트를 imageDataUrl로 복원합니다.',omitted:'비공개 작업 경로·전송 진단만 공개본에서 제외합니다.'}};
 
-const loader=String.raw`(() => {
-'use strict';
-const mode=document.body.dataset.atlasMode||'reader',panel=document.getElementById('atlas-load'),label=document.getElementById('atlas-load-label'),progress=document.getElementById('atlas-load-progress'),retry=document.getElementById('atlas-load-retry');
-let manifest;const imageCache=new Map();let exportBusy=false;
-function show(text,value){if(panel)panel.hidden=false;if(label)label.textContent=text;if(progress)progress.value=Math.max(0,Math.min(100,value));}
-function fail(error){document.body.classList.remove('atlas-is-loading');show('자료를 불러오지 못했습니다. 연결을 확인하고 다시 시도해 주세요.',0);if(retry)retry.hidden=false;console.error(error);}
-if(retry)retry.onclick=()=>location.reload();
-async function parallel(items,run){const results=new Array(items.length);let next=0;await Promise.all(Array.from({length:Math.min(4,items.length)},async()=>{while(next<items.length){const i=next++;results[i]=await run(items[i],i);}}));return results;}
-async function fetchJSON(part,onBytes,signal){const response=await fetch(part.path,{cache:'force-cache',signal});if(!response.ok)throw Error('자료 응답 오류 '+response.status);let bytes;
- if(response.body&&onBytes){const reader=response.body.getReader(),chunks=[];let total=0;while(true){const {value,done}=await reader.read();if(done)break;chunks.push(value);total+=value.length;onBytes(total);}bytes=new Uint8Array(total);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}}
- else{bytes=new Uint8Array(await response.arrayBuffer());if(onBytes)onBytes(bytes.length);}
- if(bytes[0]===31&&bytes[1]===139){if(typeof DecompressionStream==='undefined')throw Error('최신 브라우저가 필요합니다.');const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));return new Response(stream).json();}
- return JSON.parse(new TextDecoder().decode(bytes));
-}
-window.ATLAS_READY=(async()=>{
- document.body.classList.add('atlas-is-loading');show(mode==='research'?'출처와 기록을 준비하고 있습니다…':'캐릭터 도감을 준비하고 있습니다…',0);
- const response=await fetch('manifest.json',{cache:'no-cache'});if(!response.ok)throw Error('자료 목록을 읽지 못했습니다.');manifest=await response.json();if(manifest.schemaVersion!==1)throw Error('지원하지 않는 자료 버전입니다.');
- const controller=new AbortController(),tasks=mode==='research'?Object.entries(manifest.research.fields).flatMap(([field,spec])=>spec.parts.map((part,index)=>({field,index,part}))):[{field:'shared',part:manifest.reader.shared},...manifest.reader.parts.map((part,index)=>({field:'characters',index,part}))];
- const received=new Array(tasks.length).fill(0),total=tasks.reduce((n,t)=>n+t.part.bytes,0);let completed=0;
- const update=()=>{const fraction=Math.min(.99,received.reduce((n,x)=>n+x,0)/total);show((mode==='research'?'출처와 기록':'캐릭터 목록')+' 불러오는 중 · '+Math.round(fraction*100)+'% ('+completed+'/'+tasks.length+')',fraction*100);};
- let results;try{results=await parallel(tasks,async(task,i)=>{const value=await fetchJSON(task.part,n=>{received[i]=Math.min(n,task.part.bytes);update();},controller.signal);received[i]=task.part.bytes;completed++;update();return {...task,value};});}catch(error){controller.abort();throw error;}
- const DB={};if(mode==='reader'){Object.assign(DB,results[0].value);DB.characters=results.slice(1).flatMap(r=>r.value);}
- else for(const [field,spec]of Object.entries(manifest.research.fields)){const values=results.filter(r=>r.field===field).map(r=>r.value);DB[field]=spec.type==='array'?values.flat():values[0];}
- if(DB.characters.length!==manifest.counts.characters||new Set(DB.characters.map(c=>c.id)).size!==manifest.counts.characters)throw Error('캐릭터 자료가 완전하지 않습니다.');
- window.ATLAS=DB;window.ATLAS_MANIFEST=manifest;document.body.classList.remove('atlas-is-loading');show('준비 완료',100);if(panel)panel.hidden=true;return DB;
-})().catch(error=>{fail(error);throw error;});
-function findImages(value,found){if(!value||typeof value!=='object')return;if(value.imageAsset?.path)found.set(value.imageAsset.path,value.imageAsset);if(Array.isArray(value)){for(const item of value)findImages(item,found);}else for(const [key,item]of Object.entries(value))if(key!=='imageAsset')findImages(item,found);}
-async function imageData(asset){if(imageCache.has(asset.path))return imageCache.get(asset.path);const response=await fetch(asset.path,{cache:'force-cache'});if(!response.ok)throw Error('이미지 파일을 읽지 못했습니다.');const bytes=await response.arrayBuffer();if(bytes.byteLength!==asset.bytes)throw Error('이미지 파일이 완전하지 않습니다.');const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(new Blob([bytes],{type:asset.mime}));});imageCache.set(asset.path,data);return data;}
-window.ATLAS_EXPORT=async(value,filename)=>{
- if(exportBusy)return;exportBusy=true;const buttons=[...document.querySelectorAll('[data-export],[data-download-lazy]')];buttons.forEach(b=>b.disabled=true);if(retry)retry.hidden=true;
- try{
-  const assets=new Map();findImages(value,assets);const needed=[...assets.values()];let done=0;show('내보낼 자료를 준비하고 있습니다…',0);
-  await parallel(needed,async asset=>{await imageData(asset);done++;show('원래 이미지 포함 중 · '+done+'/'+needed.length,needed.length?done/needed.length*80:80);});
-  show('JSON 파일을 만들고 있습니다…',90);await new Promise(resolve=>setTimeout(resolve,0));
-  const replacer=(key,item)=>{if(key==='imageAsset')return undefined;if(item&&typeof item==='object'&&!Array.isArray(item)&&item.imageAsset){const copy={...item,imageDataUrl:imageCache.get(item.imageAsset.path)};delete copy.imageAsset;return copy;}return item;};
-  const parts=[],encoder=new TextEncoder(),put=text=>parts.push(encoder.encode(text));
-  function emit(item,level=0){if(Array.isArray(item)){put('[');item.forEach((row,i)=>{if(i)put(',');put(JSON.stringify(row,replacer));});put(']');}else if(item&&typeof item==='object'&&level===0){put('{');const entries=Object.entries(item).filter(([,v])=>v!==undefined);entries.forEach(([key,v],i)=>{if(i)put(',');put(JSON.stringify(key)+':');emit(v,1);});put('}');}else put(JSON.stringify(item,replacer));}
-  emit(replacer('',value));const url=URL.createObjectURL(new Blob(parts,{type:'application/json;charset=utf-8'})),anchor=document.createElement('a');anchor.href=url;anchor.download=filename.replace(/[<>:"/\|?* -]/g,'-');document.body.append(anchor);anchor.click();anchor.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);if(panel)panel.hidden=true;
- }catch(error){show('내보내지 못했습니다. 연결을 확인한 뒤 내려받기 버튼을 다시 눌러 주세요.',0);console.error(error);}
- finally{exportBusy=false;buttons.forEach(b=>b.disabled=false);}
-};
-})();
-`;
+const loader = fs.readFileSync(path.join(root, 'scripts/atlas-hosted-loader.js'), 'utf8');
+manifest.research.characterIndex = sourceIndex;
 write('data.js',loader);
 let app=fs.readFileSync(path.join(source,'app.js'),'utf8');
 app=app.replace('new URL(v)','new URL(v,location.href)');
 app=app.replace("const safeUrl=v=>{try", "const safeUrl=v=>{if(typeof v!=='string'||!v.trim())return '';try");
-app=app.replace("const original=safeUrl(c.originalImageUrl),url=(", "const original=safeUrl(c.originalImageUrl),url=safeUrl(c.imageAssetUrl)||(");
+app=app.replace("const original=safeUrl(c.originalImageUrl),url=(", "const original=safeUrl(c.fallbackAsset)||safeUrl(c.originalImageUrl),url=safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)||(");
 app=app.replace("c.tags.map(tagName).join(' | '),c.imageUrl,notes[c.id]", "c.tags.map(tagName).join(' | '),safeUrl(c.imageAssetUrl||c.imageUrl),notes[c.id]");
-if(!app.includes('url=safeUrl(c.imageAssetUrl)||(')||!app.includes('safeUrl(c.imageAssetUrl||c.imageUrl)'))throw Error('Reader adapter no longer matches source');
-write('app.js',app);
+if(!app.includes('safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)')||!app.includes('safeUrl(c.imageAssetUrl||c.imageUrl)'))throw Error('Reader adapter no longer matches source');
+write('app.js',fs.readFileSync(path.join(root,'scripts/atlas-fan-discovery.js'),'utf8')+'\n'+app);
 let research=fs.readFileSync(path.join(source,'research.js'),'utf8');
 research=research.replace('new URL(value)','new URL(value,location.href)');
+research=research.replace('function render() {', `function render() {
+    if (window.ATLAS_DETAIL_ID && state.character !== window.ATLAS_DETAIL_ID) {
+      location.reload();
+      return;
+    }`);
 research=research.replace("const mainHref = $('.topline a')?.getAttribute('href') || 'index.html';", "const mainHref = 'index.html';");
 const start=research.indexOf('  function download(value, filename) {'),end=research.indexOf("  document.addEventListener('click'",start);
 if(start<0||end<start)throw Error('Research export adapter no longer matches source');
