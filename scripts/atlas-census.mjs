@@ -28,6 +28,15 @@ export function applyCensus(db,bundles){
   const baseline=new Map(oldRows.filter(c=>c.tags.length).map(c=>[c.id,new Set(c.tags.map(tagName))]));
   for(const c of db.characters)c.traitSurvey={level:'unavailable',sources:[],added:[]};
   for(const [key,b] of Object.entries(bundles)){
+    for(const entry of b.localizations||[]){
+      const c=byId.get(entry.id);
+      if(!c||!/[가-힣]/.test(entry.name)||!safeUrl(entry.source))throw Error('Invalid sourced name '+entry.id);
+      if(c.nameKorean)continue;
+      c.nameKorean=entry.name;
+      c.aliases=[...new Set([...(c.aliases||[]),entry.name])];
+      c.localizationStatus='한국어 인물 문서 확인';
+      c.sources.push({title:entry.name+' · 나무위키',url:entry.source,supports:'캐릭터 한국어 이름 표기'});
+    }
     const scope=key==='anime'?'anime':key==='games'?'game':null;
     const primary=new Set();
     const add=(row,required)=>{
@@ -77,6 +86,7 @@ export function applyCensus(db,bundles){
   Object.assign(changes,{before:coverage(oldRows),after:coverage(db.characters),affectedCharacters:affected.size,terms:db.taxonomy.length,refined:0});
   const report={revision:censusRevision,total,media,games:[...games.values()].sort((a,b)=>b.total-a.total||a.name.localeCompare(b.name,'ko')),changes};
   db.coverage.traitCensus=report;
+  if(db.labels)db.labels.koreanCharacterNames=db.characters.filter(c=>c.nameKorean).length;
   db.meta.readerRevision=censusRevision;
   return report;
 }

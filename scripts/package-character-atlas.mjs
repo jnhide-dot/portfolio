@@ -7,6 +7,7 @@ import {enrichAtlas} from './enrich-atlas.mjs';
 import {mergeAtlasTraits} from './merge-atlas-traits.mjs';
 import {applyCensus,levelNames,writeCensusFiles} from './atlas-census.mjs';
 import {censusPage,characterSurveySection} from './atlas-census-page.mjs';
+import {writeWorkReport} from './atlas-work-report.mjs';
 
 // Publish a separate derived package. The source atlas and its offline HTML are never changed.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -24,7 +25,7 @@ for(const required of ['anime.json','games.json','bangumi.json','supplement.json
 const versionInputs = [
   path.join(root,'scripts','atlas-moe.mjs'),
   fileURLToPath(import.meta.url),
-  ...['atlas-census.mjs','atlas-census-page.mjs'].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
+  ...['atlas-census.mjs','atlas-census-page.mjs','atlas-work-report.mjs','atlas-work-scope.json'].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
   path.join(root,'scripts','merge-atlas-traits.mjs'),path.join(root,'scripts','atlas-trait-glosses.json'),...traitInputs,
   ...['index.html','research.html','app.js','research.js','style.css'].map(file => path.join(source,file)),
   ...['atlas-hosted-loader.js','atlas-fan-discovery.js','atlas-fan-discovery-labels.json','atlas-game-details.json','atlas-travelers.json','enrich-atlas.mjs','atlas-game-art/bluearchive-overlay.json'].map(name => path.join(root,'scripts',name))
@@ -71,6 +72,7 @@ for(const c of publicDB.characters){
 if(images.length!==151)throw Error('Expected 151 Guardian Tales images');
 function gzipAsset(label,value){const plain=Buffer.from(JSON.stringify(value)),zipped=gzipSync(plain,{level:9});const digest=hash(zipped),rel='data/'+label+'.'+digest.slice(0,16)+'.json.gz';write(rel,zipped);return {path:rel,bytes:zipped.length,decodedBytes:plain.length,sha256:digest};}
 const censusFiles=writeCensusFiles(publicDB,censusBundles,write,gzipAsset);
+const workReport=writeWorkReport(publicDB,JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-work-scope.json'),'utf8')),censusBundles,write,gzipAsset);
 write('census.html',censusPage(census,censusFiles,publicDB));
 function splitArray(label,rows,{countLimit=Infinity,byteLimit=SHARD_BYTES}={}){
  const parts=[];let batch=[],bytes=2;
@@ -113,6 +115,7 @@ manifest.research.characterIndex = sourceIndex;
 manifest.traitCoverage = traitReport;
 manifest.traitCensus = census;
 manifest.censusFiles = censusFiles;
+manifest.traitWorkFollowup = workReport;
 write('data.js',loader);
 let app=fs.readFileSync(path.join(source,'app.js'),'utf8');
 app=app.replace("+'</div>'+(names.length>1?", "+'</div>'+(c.settings?.length?'<h3>캐릭터 설정</h3><p>'+c.settings.map(esc).join(' · ')+'</p>':'')+(names.length>1?");
@@ -152,7 +155,7 @@ for(const [filename,mode]of [['index.html','reader'],['research.html','research'
  html=html.replace('class="research-page" data-atlas-mode="research" class="research-page atlas-is-loading"','data-atlas-mode="research" class="research-page atlas-is-loading"');
  if(mode==='reader')html=html.replace('<div class="rail-bottom">','<div class="rail-bottom"><a class="portfolio-back" href="../../#/tools">← 포트폴리오 도구</a>');
  else html=html.replace('<header class="topline">','<header class="topline"><a class="portfolio-back" href="../../#/tools">← 포트폴리오 도구</a>');
- if(mode==='research')html=html.replace('<nav id="research-tabs"','<p><a href="census.html">모에속성 전수조사 결과 · 전체 조사표 내려받기 →</a></p><nav id="research-tabs"');
+ if(mode==='research')html=html.replace('<nav id="research-tabs"','<p><a href="works.html">작품별 프로필 조사</a> · <a href="census.html">모에속성 전수조사 결과와 전체 조사표</a></p><nav id="research-tabs"');
  html=html.replace('추가 교차검증은 사용자 요청에 따라 생략했습니다.','출처와 수집 범위는 각 기록에서 확인할 수 있습니다.');
  html=html.replaceAll('href="style.css"','href="style.css?v='+version+'"').replace(/src="(data|app|research)\.js"/g,'src="$1.js?v='+version+'"');
  write(filename,html);

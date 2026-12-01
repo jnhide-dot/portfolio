@@ -182,6 +182,31 @@ async function main(){
   assert.equal(id,readerOrder[csvCount++],'CSV ID/order');assert.deepEqual(row,expectedCsv.get(id),'CSV cells '+id);
  }
  assert.equal(csvCount,briefs.size,'CSV row denominator');assert.equal(csvMeta.records,csvCount,'CSV descriptor rows');
+ const follow=manifest.traitWorkFollowup,scope=readJson(path.join(scripts,'atlas-work-scope.json'));
+ const assigned=new Set(),summary={anime:counters(),game:counters()},workTable=new Map();
+ const workCsv=fs.readFileSync(path.join(dir,follow.csv.path));
+ assert.equal(hash(workCsv),follow.csv.sha256,'Work CSV digest');
+ for(const row of csvRows(workCsv.toString('utf8').replace(/^\uFEFF/,''))){
+  if(row[0]==='대표 작품')continue;
+  const key=JSON.stringify([row[0],row[1],...row.slice(2).map(Number)]);
+  workTable.set(key,(workTable.get(key)||0)+1);
+ }
+ for(const work of scope.groups){
+  const info=counters(),media=summary[work.media];
+  for(const id of work.ids){
+   must(!assigned.has(id),'Repeated work assignment '+id);assigned.add(id);
+   const row=expectedCsv.get(id),level=levels.find(l=>levelLabels[l]===row[4]);
+   const prior=new Set(scope.prior[id]||[]),newTags=row[5].split(' | ').filter(t=>t&&!prior.has(t));
+   for(const v of [info,media]){v.total++;v[level]++;if(newTags.length)v.tagged++;v.added+=newTags.length;}
+  }
+  const key=JSON.stringify([safeCsvValue(work.title),work.media==='anime'?'애니':'모바일 게임',info.total,info.profile,info.excerpt,info.roster,info.tagged,info.added]);
+  must(workTable.get(key)>0,'Incorrect work CSV row '+work.id);workTable.set(key,workTable.get(key)-1);
+ }
+ assert.equal(assigned.size,46782,'Followup baseline');
+ assert.equal(follow.csv.records,scope.groups.length);assert.ok([...workTable.values()].every(n=>n===0));
+ for(const [key,v] of Object.entries(summary))for(const metric of Object.keys(follow.media[key]))assert.equal(follow.media[key][metric],v[metric],'Followup '+key+' '+metric);
+ assert.deepEqual(follow.workCounts,{anime:4531,game:56});
+ for(const obj of follow.assets)assert.deepEqual(readPart(obj),bundles[obj.key],'Work download '+obj.key);
  for(const [key,meta] of Object.entries(manifest.censusFiles)){if(key==='csv')continue;asset(meta);}
  if(bundles.bangumi||bundles['bangumi-text']||bundles['bangumi-alias']){
   must(manifest.censusFiles.bangumi,'Missing combined Bangumi export');

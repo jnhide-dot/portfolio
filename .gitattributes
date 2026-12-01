@@ -1,0 +1,2 @@
+# Retain the downloadable CSV bytes used for the published SHA-256 checksum.
+dist/tools/character-atlas/data/work-survey.*.csv -text

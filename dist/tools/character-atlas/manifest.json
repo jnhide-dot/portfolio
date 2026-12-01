@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "d75c99bbdf20a0f5",
+  "version": "643d208921db97db",
   "sourceHash": "d4e4b2a7f1007ab91b824cd5455652e9377c4daf755fe3bb4bef2a5a17b4b797",
-  "generatedAt": "2026-12-01T16:18:36.560Z",
+  "generatedAt": "2026-12-01T16:50:11.420Z",
   "title": "캐릭터 아틀라스",
   "asOf": "2026-10-25",
   "updatedAt": "2026-11-04",
@@ -10,134 +10,134 @@
     "characters": 95059,
     "anime": 78034,
     "games": 17025,
-    "koreanNames": 21443,
+    "koreanNames": 21626,
     "embeddedImages": 151
   },
   "reader": {
     "shared": {
-      "path": "data/reader-meta.be43a598dd0ac8cf.json.gz",
-      "bytes": 22101,
-      "decodedBytes": 75065,
-      "sha256": "be43a598dd0ac8cf3aa184270a32cd28b815cc40aedb236a40379eef2a34c293"
+      "path": "data/reader-meta.b411b0f841fad936.json.gz",
+      "bytes": 23568,
+      "decodedBytes": 81788,
+      "sha256": "b411b0f841fad936022490c5fb90355cafa7d7fdc34133bf8675945c7a5569fe"
     },
     "parts": [
       {
-        "path": "data/reader-000.4df42fa0a6ca80bf.json.gz",
-        "bytes": 913444,
-        "decodedBytes": 4895847,
-        "sha256": "4df42fa0a6ca80bf6a90fe473cbd6da7aac2f65110e3559f72acf7b7cc554af5",
+        "path": "data/reader-000.86b32ee526f6747e.json.gz",
+        "bytes": 914322,
+        "decodedBytes": 4901322,
+        "sha256": "86b32ee526f6747e625db07fd6e3fbbbd9ad615ff84dbdf6e16b4e865fe771cc",
         "records": 5000
       },
       {
-        "path": "data/reader-001.ca7d36cfb1902e09.json.gz",
-        "bytes": 660575,
-        "decodedBytes": 3669524,
-        "sha256": "ca7d36cfb1902e09c16c12a09fd92fa169c01c19855c5e491051e101642576e5",
+        "path": "data/reader-001.b08524a2d6a51e58.json.gz",
+        "bytes": 662250,
+        "decodedBytes": 3679664,
+        "sha256": "b08524a2d6a51e587f7649e621b3c6bd0eff43f93b3126ede54c80bfcc2baf2a",
         "records": 5000
       },
       {
-        "path": "data/reader-002.9c125a4e5bc00c1f.json.gz",
-        "bytes": 575020,
-        "decodedBytes": 3327457,
-        "sha256": "9c125a4e5bc00c1feafb7bd73958177137f2c881dbf4f46771fe98d1fedccfd4",
+        "path": "data/reader-002.06f87ab4f24451b9.json.gz",
+        "bytes": 576777,
+        "decodedBytes": 3337901,
+        "sha256": "06f87ab4f24451b9d8f3ea9baa81c83c3fe84cca45bdc794f30209459d7fd828",
         "records": 5000
       },
       {
-        "path": "data/reader-003.0a7c485f68ee1439.json.gz",
-        "bytes": 515793,
-        "decodedBytes": 3138193,
-        "sha256": "0a7c485f68ee143944e3ef4bf9a258aa39716986d89f62095ae3a5133b3fbf33",
+        "path": "data/reader-003.4be8ee7984a8103f.json.gz",
+        "bytes": 517806,
+        "decodedBytes": 3149540,
+        "sha256": "4be8ee7984a8103f61b6f101708ea566a4f17176d9d27db808bd611c36118aa3",
         "records": 5000
       },
       {
-        "path": "data/reader-004.a2b1cac68119217b.json.gz",
-        "bytes": 469302,
-        "decodedBytes": 2999975,
-        "sha256": "a2b1cac68119217bdc669799c83b44f650a180d596127835dd70639516499a82",
+        "path": "data/reader-004.1bff46646098ac9a.json.gz",
+        "bytes": 471930,
+        "decodedBytes": 3013444,
+        "sha256": "1bff46646098ac9a258b459275b4663b41178dc9ddeec9e405bb5962812d0569",
         "records": 5000
       },
       {
-        "path": "data/reader-005.d227d0fb43bbac63.json.gz",
-        "bytes": 430021,
-        "decodedBytes": 2871423,
-        "sha256": "d227d0fb43bbac63b6e2679a9b6801f1d9d71de57958beb9738d5d635ca9716e",
+        "path": "data/reader-005.e64e21626517334e.json.gz",
+        "bytes": 432977,
+        "decodedBytes": 2886092,
+        "sha256": "e64e21626517334e060de2324264f1116a4e136c613fe7e0c17ebfcb8be17333",
         "records": 5000
       },
       {
-        "path": "data/reader-006.142223c77ee2b158.json.gz",
-        "bytes": 402286,
-        "decodedBytes": 2812787,
-        "sha256": "142223c77ee2b1587ed9faaa523881b5f0c1345c0e02a1a2136a3d5ae29e537f",
+        "path": "data/reader-006.89acff2df37c199c.json.gz",
+        "bytes": 405381,
+        "decodedBytes": 2828578,
+        "sha256": "89acff2df37c199c02edd96108d3c8c71a0ebf10c419e1d43f3fbabe7a97cd00",
         "records": 5000
       },
       {
-        "path": "data/reader-007.af64602a230d632d.json.gz",
-        "bytes": 372362,
-        "decodedBytes": 2745351,
-        "sha256": "af64602a230d632d126dc27b440b2c9f9e3d27cb4d8797289ac4b451cbdc46e7",
+        "path": "data/reader-007.682824b6a0f6d1a4.json.gz",
+        "bytes": 375314,
+        "decodedBytes": 2758972,
+        "sha256": "682824b6a0f6d1a4ffe5227a0c7a054cf78de1d283cf369e2ec87a1465ba727a",
         "records": 5000
       },
       {
-        "path": "data/reader-008.98b31c59741f1cb3.json.gz",
-        "bytes": 327745,
-        "decodedBytes": 2673032,
-        "sha256": "98b31c59741f1cb33710a9fd045f95b05d371ec7fd93d61f31853fb332fa5d89",
+        "path": "data/reader-008.3523f8b6a016f7cc.json.gz",
+        "bytes": 330986,
+        "decodedBytes": 2687413,
+        "sha256": "3523f8b6a016f7cc5059616a20751f7f6886b9d1bb20bbd8653fd71d997459bf",
         "records": 5000
       },
       {
-        "path": "data/reader-009.9bfcb4b57436132c.json.gz",
-        "bytes": 322494,
-        "decodedBytes": 2632517,
-        "sha256": "9bfcb4b57436132c722e68d539cba37e03a64365c98ef1d483f3d8626272535e",
+        "path": "data/reader-009.b851e617446ba597.json.gz",
+        "bytes": 325418,
+        "decodedBytes": 2645715,
+        "sha256": "b851e617446ba597180dd3cadf44e2677801d8d19715f9be1f40444b0bd4fc7e",
         "records": 5000
       },
       {
-        "path": "data/reader-010.72ab212a6c0409bc.json.gz",
-        "bytes": 250145,
-        "decodedBytes": 2570931,
-        "sha256": "72ab212a6c0409bc8c15ef8b99e0b7b27746601fd32573e914406d59823c2c40",
+        "path": "data/reader-010.00284dee9d7fe52d.json.gz",
+        "bytes": 253035,
+        "decodedBytes": 2583385,
+        "sha256": "00284dee9d7fe52d79d816313f2036bd05a76c5729130dbc2c99b54602d1667d",
         "records": 5000
       },
       {
-        "path": "data/reader-011.971aa8db96058826.json.gz",
-        "bytes": 259263,
-        "decodedBytes": 2502072,
-        "sha256": "971aa8db96058826671ca688301f224329f386374ee0f0515054af5a2f9040ce",
+        "path": "data/reader-011.f62f597c70a01452.json.gz",
+        "bytes": 261818,
+        "decodedBytes": 2511412,
+        "sha256": "f62f597c70a0145255cfa3a3fae95d24c956178cc4485732de5f7d36baa3b7bb",
         "records": 5000
       },
       {
-        "path": "data/reader-012.556bb452e0b1575c.json.gz",
-        "bytes": 255079,
-        "decodedBytes": 2511515,
-        "sha256": "556bb452e0b1575c529b32476dc475ae16deea684049149dcd0a9327b70feda9",
+        "path": "data/reader-012.d0fe6ff4841daeff.json.gz",
+        "bytes": 256798,
+        "decodedBytes": 2515970,
+        "sha256": "d0fe6ff4841daeffd735ff4c10e98fedfb93d6d35dff6de196bfc6d1962ab7d0",
         "records": 5000
       },
       {
-        "path": "data/reader-013.cda8151c84328508.json.gz",
-        "bytes": 255580,
-        "decodedBytes": 2583959,
-        "sha256": "cda8151c843285085061f538243d11771e52e6d5f5e4d8efdad53d89725ffe60",
+        "path": "data/reader-013.b57ae9b9a2b9dec8.json.gz",
+        "bytes": 257167,
+        "decodedBytes": 2589060,
+        "sha256": "b57ae9b9a2b9dec8c2298678cb4a0b986fffbe94f47dd6e78f018d0e5c2f6fb7",
         "records": 5000
       },
       {
-        "path": "data/reader-014.465d409954747ae9.json.gz",
-        "bytes": 251340,
-        "decodedBytes": 2512795,
-        "sha256": "465d409954747ae953d186936012157393c182ee2296a078e10257d942513475",
+        "path": "data/reader-014.879244be455db0ad.json.gz",
+        "bytes": 253815,
+        "decodedBytes": 2529233,
+        "sha256": "879244be455db0ad77d8d09e5e35e2b032907fcd3fc0c752d32b545ec36b9657",
         "records": 5000
       },
       {
-        "path": "data/reader-015.7e220875c0f0967b.json.gz",
-        "bytes": 306618,
-        "decodedBytes": 3362085,
-        "sha256": "7e220875c0f0967b7861027cd1f582cb4b03d4952e0f2aa330bf7455ee0f7e91",
+        "path": "data/reader-015.e8b38d8b33b1ae43.json.gz",
+        "bytes": 309813,
+        "decodedBytes": 3386156,
+        "sha256": "e8b38d8b33b1ae4346032e75096d07143962f5c9a00929be36fa07b9f2a422d7",
         "records": 5000
       },
       {
-        "path": "data/reader-016.61d7bb162b236319.json.gz",
-        "bytes": 293983,
-        "decodedBytes": 3194458,
-        "sha256": "61d7bb162b236319e399b98c89394f2c4bcbadda2791bda5f91eb85d7d325d72",
+        "path": "data/reader-016.33c0835575a9364e.json.gz",
+        "bytes": 294967,
+        "decodedBytes": 3197611,
+        "sha256": "33c0835575a9364ec20371c3ecb76ff9b7419e363422ba4316d1ff3f9bac5b6f",
         "records": 5000
       },
       {
@@ -148,10 +148,10 @@
         "records": 5000
       },
       {
-        "path": "data/reader-018.6925026d9da9c2bf.json.gz",
-        "bytes": 283017,
-        "decodedBytes": 2925466,
-        "sha256": "6925026d9da9c2bf2ba29629fd066d0630084d46d5a9af47e9e77f2c070a1e45",
+        "path": "data/reader-018.6ab07b2f74b24fdb.json.gz",
+        "bytes": 283831,
+        "decodedBytes": 2930646,
+        "sha256": "6ab07b2f74b24fdb50c61f1b13655d142937bd300a42388bd6ff042775953079",
         "records": 5000
       },
       {
@@ -162,7 +162,7 @@
         "records": 59
       }
     ],
-    "transferBytes": 7409687
+    "transferBytes": 7451492
   },
   "research": {
     "fields": {
@@ -181,10 +181,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-labels.ec48f0fa8996bae5.json.gz",
+            "path": "data/research-labels.1464a76f04a86cbf.json.gz",
             "bytes": 12751,
             "decodedBytes": 26325,
-            "sha256": "ec48f0fa8996bae59e2e0a8d64302500cbf1a334432f10eb3ddc30e5f8878a63"
+            "sha256": "1464a76f04a86cbfef201b92d4c02bafc84ed43548f365d86610efaf47506c7e"
           }
         ]
       },
@@ -192,263 +192,263 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-characters-000.4a6b6c9475c3ac61.json.gz",
-            "bytes": 1116934,
-            "decodedBytes": 8384346,
-            "sha256": "4a6b6c9475c3ac61883d6fb6d8b031358e915347287086cbb6dc328bf68614eb",
-            "records": 1125
+            "path": "data/research-characters-000.8f5fba2b35349c02.json.gz",
+            "bytes": 1118820,
+            "decodedBytes": 8384335,
+            "sha256": "8f5fba2b35349c022157e758c33bea558cbb79022ac7d741950af81c32b8a6de",
+            "records": 1123
           },
           {
-            "path": "data/research-characters-001.525c989af997627a.json.gz",
-            "bytes": 1006606,
-            "decodedBytes": 8387823,
-            "sha256": "525c989af997627a87fcdffdeba2ad8a164323187847bfa686b0e7875ab3f26c",
-            "records": 1533
+            "path": "data/research-characters-001.d1c7b71f34076fbe.json.gz",
+            "bytes": 1010520,
+            "decodedBytes": 8385887,
+            "sha256": "d1c7b71f34076fbe631f274915f2c1f82f3ee50f5fe2f6b2bd38eb9b31c70eb0",
+            "records": 1526
           },
           {
-            "path": "data/research-characters-002.5702cf79cc782f84.json.gz",
-            "bytes": 970410,
-            "decodedBytes": 8387473,
-            "sha256": "5702cf79cc782f84013e8ae3952f470a6a272349972527e7f2b2648533f9e5d4",
-            "records": 1736
+            "path": "data/research-characters-002.a16b301afdd067c3.json.gz",
+            "bytes": 976419,
+            "decodedBytes": 8387245,
+            "sha256": "a16b301afdd067c3d94d766394f9d4540e215fd116a8e52e8ddf18bafb586a39",
+            "records": 1727
           },
           {
-            "path": "data/research-characters-003.a4b793b63d3a9733.json.gz",
-            "bytes": 944715,
-            "decodedBytes": 8385865,
-            "sha256": "a4b793b63d3a973342867a7aca81e4fa8799ce8f3b1cddb4b84d9c39f4a9e59f",
-            "records": 1909
+            "path": "data/research-characters-003.a5701a1b0ceffd1e.json.gz",
+            "bytes": 951243,
+            "decodedBytes": 8386849,
+            "sha256": "a5701a1b0ceffd1e5b13aee6d2fbadeeb10968ab71f12a806c1d4d51a8848102",
+            "records": 1898
           },
           {
-            "path": "data/research-characters-004.686c755609dd47d3.json.gz",
-            "bytes": 939000,
-            "decodedBytes": 8385533,
-            "sha256": "686c755609dd47d30b32ee5967a66f1ad1d57ab48934f502dfb9b040f9aeac62",
-            "records": 2049
+            "path": "data/research-characters-004.dbe43901a6003f22.json.gz",
+            "bytes": 949443,
+            "decodedBytes": 8384864,
+            "sha256": "dbe43901a6003f22a598cc4bd431990957cb4e8b733bbc526608c181ade4627d",
+            "records": 2027
           },
           {
-            "path": "data/research-characters-005.d2333a9b365d81e4.json.gz",
-            "bytes": 917625,
-            "decodedBytes": 8385932,
-            "sha256": "d2333a9b365d81e423ae1c9786fb6e642dddf323a857ba2b4d472f6c703143bf",
-            "records": 2193
+            "path": "data/research-characters-005.854013a7be17071b.json.gz",
+            "bytes": 928881,
+            "decodedBytes": 8385626,
+            "sha256": "854013a7be17071baa6cc518db5d5b70b390405ab82d84ef45037ea305ac97f4",
+            "records": 2176
           },
           {
-            "path": "data/research-characters-006.7da9b8089e0241ef.json.gz",
-            "bytes": 895942,
-            "decodedBytes": 8387561,
-            "sha256": "7da9b8089e0241ef7dc727297c516c43b41e03e5d5d3e3877f27d02f6fa75ca7",
-            "records": 2319
+            "path": "data/research-characters-006.97abe32306d11d2d.json.gz",
+            "bytes": 912191,
+            "decodedBytes": 8386657,
+            "sha256": "97abe32306d11d2d1ed6cbd328f3d1e1ea017170d228192bb23d7dcc465162f4",
+            "records": 2291
           },
           {
-            "path": "data/research-characters-007.9b61c4b948413f36.json.gz",
-            "bytes": 878904,
-            "decodedBytes": 8387806,
-            "sha256": "9b61c4b948413f3698a27d8a01f7af7a067ef25ffeaf9b11a1909bd3f2a41309",
-            "records": 2399
+            "path": "data/research-characters-007.82d50c356c9987df.json.gz",
+            "bytes": 892112,
+            "decodedBytes": 8386237,
+            "sha256": "82d50c356c9987dff986bee1d391354071bd6eb321cbea962a36db72e92d3948",
+            "records": 2379
           },
           {
-            "path": "data/research-characters-008.ec0d64432155c385.json.gz",
-            "bytes": 838666,
-            "decodedBytes": 8387853,
-            "sha256": "ec0d64432155c3850ffaa84a0547709c0d68809f4e8e57b636003fe4e4fd9b6b",
-            "records": 2487
+            "path": "data/research-characters-008.71be40731e468bae.json.gz",
+            "bytes": 859333,
+            "decodedBytes": 8385608,
+            "sha256": "71be40731e468bae1df71f811a1e9601bff0124279ce71af1aaa9167c66723cb",
+            "records": 2455
           },
           {
-            "path": "data/research-characters-009.edb00e7dc5374912.json.gz",
-            "bytes": 814456,
-            "decodedBytes": 8385987,
-            "sha256": "edb00e7dc5374912615abf659883424b73dd39e465d508797fe1672a069c1d3d",
-            "records": 2545
+            "path": "data/research-characters-009.e8cdb30346990a1f.json.gz",
+            "bytes": 838401,
+            "decodedBytes": 8388057,
+            "sha256": "e8cdb30346990a1f18222321a318be16a4cfe2012f0b676b0cb6ca11dd9d6e62",
+            "records": 2501
           },
           {
-            "path": "data/research-characters-010.b2fb8dfe1c935874.json.gz",
-            "bytes": 786401,
-            "decodedBytes": 8388149,
-            "sha256": "b2fb8dfe1c935874a397b6834b3942e7a84d67377a49d34ab2918c6e14867380",
-            "records": 2591
+            "path": "data/research-characters-010.7bc5bb569b434e4b.json.gz",
+            "bytes": 811517,
+            "decodedBytes": 8388007,
+            "sha256": "7bc5bb569b434e4bb720fad95ee73d8a579addf6120929431b3d6b2a6708902f",
+            "records": 2566
           },
           {
-            "path": "data/research-characters-011.040a3950391ca05c.json.gz",
-            "bytes": 766833,
-            "decodedBytes": 8386059,
-            "sha256": "040a3950391ca05c61407bc34a2aa4e4f507b9f2faf575469974bffb5e922c61",
-            "records": 2657
+            "path": "data/research-characters-011.a49c1f09f85864b8.json.gz",
+            "bytes": 792371,
+            "decodedBytes": 8387228,
+            "sha256": "a49c1f09f85864b89545ab6e123ca8dd9b69e697570cb9ba5915d7ac7a9de656",
+            "records": 2610
           },
           {
-            "path": "data/research-characters-012.fa62860ce4f43d0a.json.gz",
-            "bytes": 735094,
-            "decodedBytes": 8387637,
-            "sha256": "fa62860ce4f43d0afebdd377e602907c30ffe299b6062de1069d8eddbbc0136b",
-            "records": 2719
+            "path": "data/research-characters-012.9507918f623467af.json.gz",
+            "bytes": 765299,
+            "decodedBytes": 8386240,
+            "sha256": "9507918f623467af3b04010f0b7d24cef6b17216f8c704afc77d07cb81ea6edb",
+            "records": 2661
           },
           {
-            "path": "data/research-characters-013.01d387fab420b7b0.json.gz",
-            "bytes": 706330,
-            "decodedBytes": 8387776,
-            "sha256": "01d387fab420b7b05c08278777cbfa57bbb963219c1087bc6c02fc20221e0e68",
-            "records": 2737
+            "path": "data/research-characters-013.74dac1adc8043797.json.gz",
+            "bytes": 740631,
+            "decodedBytes": 8386062,
+            "sha256": "74dac1adc8043797189c812ff4ba76e11f642d3d56da1fa270706b6d33e7a270",
+            "records": 2693
           },
           {
-            "path": "data/research-characters-014.1337f5e8bf4b5f0c.json.gz",
-            "bytes": 680754,
-            "decodedBytes": 8387913,
-            "sha256": "1337f5e8bf4b5f0c3e9595596eb9d66c9810a12ab1e94fb1fe8bbd5d91c7fa43",
-            "records": 2796
+            "path": "data/research-characters-014.3ed6949280ad930f.json.gz",
+            "bytes": 715438,
+            "decodedBytes": 8387938,
+            "sha256": "3ed6949280ad930f6a90e18a226b433252cf6909212bac8189de2428e325e8fe",
+            "records": 2732
           },
           {
-            "path": "data/research-characters-015.70eaf9c49f6406ec.json.gz",
-            "bytes": 670174,
-            "decodedBytes": 8385524,
-            "sha256": "70eaf9c49f6406ec1cf6f8bc595c1a417fe9fe3fbe10fc83e747d3304368bfb5",
-            "records": 2800
+            "path": "data/research-characters-015.ecaf88750db3879c.json.gz",
+            "bytes": 704613,
+            "decodedBytes": 8388073,
+            "sha256": "ecaf88750db3879cf77da62ea194a125ed9dd7fe619f3185543fd1a19d24d37e",
+            "records": 2754
           },
           {
-            "path": "data/research-characters-016.99c6fb874a81c97f.json.gz",
-            "bytes": 614269,
-            "decodedBytes": 8386535,
-            "sha256": "99c6fb874a81c97f9b0ae58af5b696533550599daf5f007e084334924d6123f3",
-            "records": 2881
+            "path": "data/research-characters-016.df8a390c8768742e.json.gz",
+            "bytes": 645250,
+            "decodedBytes": 8386119,
+            "sha256": "df8a390c8768742e29135553325b02dff7123fef2233367895057bb777255285",
+            "records": 2812
           },
           {
-            "path": "data/research-characters-017.13cd466c2ecb2f20.json.gz",
-            "bytes": 601534,
-            "decodedBytes": 8386257,
-            "sha256": "13cd466c2ecb2f2058c84715cf71f49ce912238a222d6b3074897d34adbcdeed",
-            "records": 2878
+            "path": "data/research-characters-017.41fa3e95615d05e9.json.gz",
+            "bytes": 642110,
+            "decodedBytes": 8388361,
+            "sha256": "41fa3e95615d05e94c890a243e6306c267f68ba6e57b3c97865509982591e7a1",
+            "records": 2834
           },
           {
-            "path": "data/research-characters-018.9e3317c8684e1567.json.gz",
-            "bytes": 500930,
+            "path": "data/research-characters-018.986ed70c53424ea9.json.gz",
+            "bytes": 537260,
+            "decodedBytes": 8386821,
+            "sha256": "986ed70c53424ea9118d37426be7eb212d0aecf28d91929471ddb71338d33867",
+            "records": 2893
+          },
+          {
+            "path": "data/research-characters-019.b400602df68e54bc.json.gz",
+            "bytes": 576024,
+            "decodedBytes": 8386371,
+            "sha256": "b400602df68e54bcc59ece3a31b5396da491fae2982c9b2477e2d1ccc5bc83ac",
+            "records": 2915
+          },
+          {
+            "path": "data/research-characters-020.7362d050550bd203.json.gz",
+            "bytes": 576886,
+            "decodedBytes": 8387947,
+            "sha256": "7362d050550bd2037dfae642bdf506b6df102f6dd5396ebea341bf3c4551323a",
+            "records": 2882
+          },
+          {
+            "path": "data/research-characters-021.4cdeb12c9f5443db.json.gz",
+            "bytes": 419580,
+            "decodedBytes": 8386767,
+            "sha256": "4cdeb12c9f5443dbb66f9f453953e83cb60955103ce5ed5bc97afd19b93cfc23",
+            "records": 2938
+          },
+          {
+            "path": "data/research-characters-022.2541834f66a32d84.json.gz",
+            "bytes": 385386,
+            "decodedBytes": 8387754,
+            "sha256": "2541834f66a32d845c5258cce93871acc4bddcd7a5d4d655bf772ac2ffea0f72",
+            "records": 2986
+          },
+          {
+            "path": "data/research-characters-023.2e54a698342bc933.json.gz",
+            "bytes": 400376,
+            "decodedBytes": 8388472,
+            "sha256": "2e54a698342bc9338f86a02d11f759d3f9967f1c845e7f8c756b8c1e866901ba",
+            "records": 3061
+          },
+          {
+            "path": "data/research-characters-024.ae1a0fd80924be66.json.gz",
+            "bytes": 410564,
             "decodedBytes": 8388435,
-            "sha256": "9e3317c8684e1567d8f3d1cf04197d81cb48ce650b98fa0ac6e83742bf86b84a",
-            "records": 2980
+            "sha256": "ae1a0fd80924be667f91eb3a71580b70574160ca785d851fa0c87e796d536623",
+            "records": 3048
           },
           {
-            "path": "data/research-characters-019.823ab43421dd03fa.json.gz",
-            "bytes": 551995,
-            "decodedBytes": 8385966,
-            "sha256": "823ab43421dd03faf6db0e7720454610ef879350fccdd65bf83995abe0860a8e",
-            "records": 2959
+            "path": "data/research-characters-025.9c4480e2e0cd868c.json.gz",
+            "bytes": 396168,
+            "decodedBytes": 8387907,
+            "sha256": "9c4480e2e0cd868cda23236394117e5c9000e014fbd3bc7f715a7be73d45d3fd",
+            "records": 3014
           },
           {
-            "path": "data/research-characters-020.bd862aa97fade8c2.json.gz",
-            "bytes": 506852,
-            "decodedBytes": 8386484,
-            "sha256": "bd862aa97fade8c2252a07e13d351c9b2893263f33d6492394a4d8bbd7dd1e01",
-            "records": 2949
+            "path": "data/research-characters-026.3f9479fc709f1002.json.gz",
+            "bytes": 392284,
+            "decodedBytes": 8386683,
+            "sha256": "3f9479fc709f1002c0aa7e61eb5e160b59bdff6552ad17f06e7c333402af3404",
+            "records": 2971
           },
           {
-            "path": "data/research-characters-021.c9d1910047c0cbe6.json.gz",
-            "bytes": 341087,
-            "decodedBytes": 8388011,
-            "sha256": "c9d1910047c0cbe67540e1f4c1ac8104385845254cc83977ee03f32512431b6e",
-            "records": 3075
-          },
-          {
-            "path": "data/research-characters-022.268d94808e76ed6b.json.gz",
-            "bytes": 383536,
-            "decodedBytes": 8386758,
-            "sha256": "268d94808e76ed6ba6c1e124a26782e7f7c2f6594bb38faa1ed81e3fc951ebd6",
+            "path": "data/research-characters-027.e9828bfa5e23426d.json.gz",
+            "bytes": 387140,
+            "decodedBytes": 8386988,
+            "sha256": "e9828bfa5e23426d4e39c6290c7ba9b1a539bc811d4ed34a66d902361accac79",
             "records": 3049
           },
           {
-            "path": "data/research-characters-023.7d4bb477ed81708a.json.gz",
-            "bytes": 391596,
-            "decodedBytes": 8387279,
-            "sha256": "7d4bb477ed81708a3db52e341b020b29ef1b5446b4972c27ccd04950501de260",
-            "records": 3083
+            "path": "data/research-characters-028.8b3f4ed645b3b217.json.gz",
+            "bytes": 433487,
+            "decodedBytes": 8388576,
+            "sha256": "8b3f4ed645b3b217af9ba6fc126a2fca1af6f7b96c7fc91f07f4d22eb70ec924",
+            "records": 2984
           },
           {
-            "path": "data/research-characters-024.a1018c76129defa0.json.gz",
-            "bytes": 382766,
-            "decodedBytes": 8385948,
-            "sha256": "a1018c76129defa0c9f71db5e780dff97898f84d357e0d894a850500ad42e37f",
-            "records": 3079
+            "path": "data/research-characters-029.70a3ab5ce23a6931.json.gz",
+            "bytes": 449060,
+            "decodedBytes": 8385796,
+            "sha256": "70a3ab5ce23a6931ca54da8bc2abee5ba14550a55cdaafdac4b936efa082ce50",
+            "records": 2219
           },
           {
-            "path": "data/research-characters-025.f2c4e9179d0034c1.json.gz",
-            "bytes": 384588,
-            "decodedBytes": 8387539,
-            "sha256": "f2c4e9179d0034c102f736d9881c327aa9d2a28a8f5fcb04673be49799de9a4b",
-            "records": 3009
+            "path": "data/research-characters-030.12952333c1678b56.json.gz",
+            "bytes": 464186,
+            "decodedBytes": 8387221,
+            "sha256": "12952333c1678b56b8d551b4f88d7abfdbe3b5667d1968bd2118d22e19fcb018",
+            "records": 2154
           },
           {
-            "path": "data/research-characters-026.0d0ecf0d8338d092.json.gz",
-            "bytes": 368772,
-            "decodedBytes": 8385953,
-            "sha256": "0d0ecf0d8338d092e6e1b1311f12c9d44acc8843d5bed366b93d52dae31f2eec",
-            "records": 3047
+            "path": "data/research-characters-031.306d7ab609481d13.json.gz",
+            "bytes": 324337,
+            "decodedBytes": 8387467,
+            "sha256": "306d7ab609481d133a2fef889296bfc89e6a77a4168a6414a9e980482ddadd13",
+            "records": 2927
           },
           {
-            "path": "data/research-characters-027.af12d83b82595b3d.json.gz",
-            "bytes": 382138,
-            "decodedBytes": 8387968,
-            "sha256": "af12d83b82595b3d05ea2afc1467dd4e567406f67d541739a72662015b579281",
-            "records": 3072
+            "path": "data/research-characters-032.3ade062c4eee0444.json.gz",
+            "bytes": 315747,
+            "decodedBytes": 8387157,
+            "sha256": "3ade062c4eee04442650c442b48af3b7dbe94516124c9eeac31cff281a2a97f5",
+            "records": 2249
           },
           {
-            "path": "data/research-characters-028.603f8591532f2e93.json.gz",
-            "bytes": 435088,
-            "decodedBytes": 8384925,
-            "sha256": "603f8591532f2e93c8a3657bc9a6a3bdb5c1962f586b9ac3a8ef7cc91660958b",
-            "records": 2887
+            "path": "data/research-characters-033.ee562c54865805f6.json.gz",
+            "bytes": 374451,
+            "decodedBytes": 8386911,
+            "sha256": "ee562c54865805f6107a49c6808e9448ddb78a7ce7d7b82fac96ee1ad7d1347e",
+            "records": 3201
           },
           {
-            "path": "data/research-characters-029.7b20060a79672566.json.gz",
-            "bytes": 429727,
-            "decodedBytes": 8384988,
-            "sha256": "7b20060a796725666a2e8dde67944010e3bd31703f0176aafe67cd144e03b241",
-            "records": 1990
+            "path": "data/research-characters-034.c147c8202e6983c4.json.gz",
+            "bytes": 280486,
+            "decodedBytes": 8388577,
+            "sha256": "c147c8202e6983c4506c0d762c78279f72002952d1e2baf5c6774455ddd8f5d6",
+            "records": 2927
           },
           {
-            "path": "data/research-characters-030.2e7897d5e9352d31.json.gz",
-            "bytes": 413513,
-            "decodedBytes": 8387981,
-            "sha256": "2e7897d5e9352d316bdd299fac9238c813f5f1337a8017ce1fa06d054310156b",
-            "records": 2553
+            "path": "data/research-characters-035.237931c4fc477d51.json.gz",
+            "bytes": 347394,
+            "decodedBytes": 8387252,
+            "sha256": "237931c4fc477d516e7325fe528a071ded2bbe33e4c59d1f13531d369750e7a6",
+            "records": 2835
           },
           {
-            "path": "data/research-characters-031.a708ca86707d55a1.json.gz",
-            "bytes": 320253,
-            "decodedBytes": 8387134,
-            "sha256": "a708ca86707d55a1275d33f8186375d660f989be813cbe8fd638a33180651beb",
-            "records": 2587
-          },
-          {
-            "path": "data/research-characters-032.005c94156e517ccb.json.gz",
-            "bytes": 327009,
-            "decodedBytes": 8387329,
-            "sha256": "005c94156e517ccb74e68704e6074bea110463d2becdf47854ce19f9516b7027",
-            "records": 2763
-          },
-          {
-            "path": "data/research-characters-033.9bb000da0adc7608.json.gz",
-            "bytes": 340070,
-            "decodedBytes": 8387063,
-            "sha256": "9bb000da0adc760843a668255194f0ec9f07ae25db85a5149b3ffbc38b5262b3",
-            "records": 3266
-          },
-          {
-            "path": "data/research-characters-034.eb40bd9a8ca037da.json.gz",
-            "bytes": 291991,
-            "decodedBytes": 8387199,
-            "sha256": "eb40bd9a8ca037da211937e98c03c833a4488115c8b76a0b2b61489fd8399220",
-            "records": 2714
-          },
-          {
-            "path": "data/research-characters-035.671327e4bec4d555.json.gz",
-            "bytes": 353791,
-            "decodedBytes": 8386958,
-            "sha256": "671327e4bec4d55584bb1bfb045617fb7ab2ea02593050e3c5e612ab96fd99dc",
-            "records": 3106
-          },
-          {
-            "path": "data/research-characters-036.b82bc73032bcb42c.json.gz",
-            "bytes": 49324,
-            "decodedBytes": 1451242,
-            "sha256": "b82bc73032bcb42c90fbe721b405781562944d5375bc21585b541042085b4099",
-            "records": 537
+            "path": "data/research-characters-036.9da4e590f17e092a.json.gz",
+            "bytes": 206712,
+            "decodedBytes": 5193440,
+            "sha256": "9da4e590f17e092a19d8fb70d4991ab65c432ecef3b44547c19b88cf545ca973",
+            "records": 2041
           }
         ]
       },
@@ -456,11 +456,11 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-taxonomy-000.54f36a8ac9b6afaa.json.gz",
-            "bytes": 7198,
-            "decodedBytes": 41947,
-            "sha256": "54f36a8ac9b6afaa25651400cbf639a1f2660f76ff539ff99bf6bf30d30b961d",
-            "records": 84
+            "path": "data/research-taxonomy-000.c3a7397e3f14f539.json.gz",
+            "bytes": 8590,
+            "decodedBytes": 48670,
+            "sha256": "c3a7397e3f14f5390c33ad73b0a2898ad418e407826c98f9fd9e8a0a4e3bb38c",
+            "records": 95
           }
         ]
       },
@@ -468,10 +468,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-coverage.bf5809e2fc5a2f1b.json.gz",
-            "bytes": 534641,
-            "decodedBytes": 5694415,
-            "sha256": "bf5809e2fc5a2f1bc882f167d233097af23f938fec579f903eb94a3c9f388f27"
+            "path": "data/research-coverage.da4ccdcd09345cf5.json.gz",
+            "bytes": 534892,
+            "decodedBytes": 5695624,
+            "sha256": "da4ccdcd09345cf556f7a57597c8f5afbbb9a6effc8251eea2f6f61b88e49031"
           }
         ]
       },
@@ -574,21 +574,21 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-settingTaxonomy-000.a08dcf663a92f703.json.gz",
-            "bytes": 18334,
-            "decodedBytes": 160060,
-            "sha256": "a08dcf663a92f70332ab9c49ee05c9ae1947fd99fe0f1c5f792120410f5e5c24",
-            "records": 239
+            "path": "data/research-settingTaxonomy-000.31c4d98863f44635.json.gz",
+            "bytes": 18784,
+            "decodedBytes": 161528,
+            "sha256": "31c4d98863f446357b4023b17011dbcfd166bacadb3a6be5346fb8b8c3641202",
+            "records": 241
           }
         ]
       }
     },
-    "transferBytes": 26173914,
+    "transferBytes": 27068454,
     "characterIndex": {
-      "path": "data/source-index.ed1132c6a028f521.json.gz",
-      "bytes": 385029,
-      "decodedBytes": 2648480,
-      "sha256": "ed1132c6a028f521aafe9469b34aac729df057afc50d4b3d519db89a47df5caf"
+      "path": "data/source-index.7e03e8d5de655659.json.gz",
+      "bytes": 384727,
+      "decodedBytes": 2648672,
+      "sha256": "7e03e8d5de6556593b973ed94c011f075baecced30f82886e96a19836358ad85"
     }
   },
   "images": {
@@ -1705,54 +1705,54 @@
     "revision": "2026-12-02",
     "total": {
       "total": 95059,
-      "profile": 46478,
-      "excerpt": 1799,
-      "roster": 46782,
+      "profile": 54486,
+      "excerpt": 7889,
+      "roster": 32684,
       "unavailable": 0,
-      "tagged": 2189,
-      "newlyTagged": 1254,
-      "added": 3120
+      "tagged": 4992,
+      "newlyTagged": 4057,
+      "added": 7360
     },
     "media": {
       "anime": {
         "total": 78034,
-        "profile": 40640,
-        "excerpt": 770,
-        "roster": 36624,
+        "profile": 46789,
+        "excerpt": 6860,
+        "roster": 24385,
         "unavailable": 0,
-        "tagged": 1622,
-        "newlyTagged": 1192,
-        "added": 3031
+        "tagged": 4271,
+        "newlyTagged": 3841,
+        "added": 7041
       },
       "game": {
         "total": 17025,
-        "profile": 5838,
+        "profile": 7697,
         "excerpt": 1029,
-        "roster": 10158,
+        "roster": 8299,
         "unavailable": 0,
-        "tagged": 567,
-        "newlyTagged": 62,
-        "added": 89
+        "tagged": 721,
+        "newlyTagged": 216,
+        "added": 319
       }
     },
     "games": [
       {
         "name": "괴리성 밀리언아서",
         "total": 4352,
-        "profile": 0,
+        "profile": 201,
         "excerpt": 0,
-        "roster": 4352,
+        "roster": 4151,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 31,
+        "newlyTagged": 31,
+        "added": 32
       },
       {
         "name": "파이어 엠블렘 히어로즈",
         "total": 1427,
-        "profile": 1003,
+        "profile": 1079,
         "excerpt": 0,
-        "roster": 424,
+        "roster": 348,
         "unavailable": 0,
         "tagged": 4,
         "newlyTagged": 4,
@@ -1772,9 +1772,9 @@
       {
         "name": "벽람항로",
         "total": 902,
-        "profile": 143,
+        "profile": 146,
         "excerpt": 0,
-        "roster": 759,
+        "roster": 756,
         "unavailable": 0,
         "tagged": 12,
         "newlyTagged": 0,
@@ -1783,9 +1783,9 @@
       {
         "name": "Fate/Grand Order",
         "total": 482,
-        "profile": 426,
+        "profile": 482,
         "excerpt": 0,
-        "roster": 56,
+        "roster": 0,
         "unavailable": 0,
         "tagged": 10,
         "newlyTagged": 0,
@@ -1794,13 +1794,13 @@
       {
         "name": "소녀전선",
         "total": 460,
-        "profile": 1,
+        "profile": 321,
         "excerpt": 0,
-        "roster": 459,
+        "roster": 139,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 20,
+        "newlyTagged": 20,
+        "added": 31
       },
       {
         "name": "데스티니 차일드",
@@ -1827,9 +1827,9 @@
       {
         "name": "명일방주",
         "total": 434,
-        "profile": 372,
+        "profile": 373,
         "excerpt": 0,
-        "roster": 62,
+        "roster": 61,
         "unavailable": 0,
         "tagged": 8,
         "newlyTagged": 0,
@@ -1849,9 +1849,9 @@
       {
         "name": "에픽세븐",
         "total": 342,
-        "profile": 0,
+        "profile": 193,
         "excerpt": 0,
-        "roster": 342,
+        "roster": 149,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -1860,9 +1860,9 @@
       {
         "name": "카운터사이드",
         "total": 311,
-        "profile": 214,
+        "profile": 228,
         "excerpt": 0,
-        "roster": 97,
+        "roster": 83,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -1915,9 +1915,9 @@
       {
         "name": "브라운더스트 / 브레이브 나인",
         "total": 213,
-        "profile": 1,
+        "profile": 179,
         "excerpt": 0,
-        "roster": 212,
+        "roster": 34,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -1948,9 +1948,9 @@
       {
         "name": "아이돌마스터 신데렐라 걸즈 / 스타라이트 스테이지",
         "total": 190,
-        "profile": 0,
+        "profile": 186,
         "excerpt": 2,
-        "roster": 188,
+        "roster": 2,
         "unavailable": 0,
         "tagged": 4,
         "newlyTagged": 1,
@@ -1959,9 +1959,9 @@
       {
         "name": "우마무스메 프리티 더비",
         "total": 178,
-        "profile": 167,
+        "profile": 169,
         "excerpt": 0,
-        "roster": 11,
+        "roster": 9,
         "unavailable": 0,
         "tagged": 118,
         "newlyTagged": 0,
@@ -1981,9 +1981,9 @@
       {
         "name": "소드 오브 콘발라리아",
         "total": 151,
-        "profile": 1,
+        "profile": 82,
         "excerpt": 0,
-        "roster": 150,
+        "roster": 69,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -1992,9 +1992,9 @@
       {
         "name": "그랜드체이스 모바일",
         "total": 144,
-        "profile": 1,
+        "profile": 90,
         "excerpt": 0,
-        "roster": 143,
+        "roster": 54,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2014,13 +2014,13 @@
       {
         "name": "에코칼립스: 진홍의 서약",
         "total": 141,
-        "profile": 0,
+        "profile": 136,
         "excerpt": 0,
-        "roster": 141,
+        "roster": 5,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 1,
+        "newlyTagged": 1,
+        "added": 3
       },
       {
         "name": "메멘토모리",
@@ -2080,9 +2080,9 @@
       {
         "name": "원신",
         "total": 127,
-        "profile": 115,
+        "profile": 118,
         "excerpt": 0,
-        "roster": 12,
+        "roster": 9,
         "unavailable": 0,
         "tagged": 18,
         "newlyTagged": 0,
@@ -2135,13 +2135,13 @@
       {
         "name": "붕괴: 스타레일",
         "total": 93,
-        "profile": 0,
+        "profile": 79,
         "excerpt": 0,
-        "roster": 93,
+        "roster": 14,
         "unavailable": 0,
-        "tagged": 10,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 38,
+        "newlyTagged": 28,
+        "added": 58
       },
       {
         "name": "스타시드: 아스니아 트리거",
@@ -2267,9 +2267,9 @@
       {
         "name": "젠레스 존 제로",
         "total": 65,
-        "profile": 0,
+        "profile": 1,
         "excerpt": 0,
-        "roster": 65,
+        "roster": 64,
         "unavailable": 0,
         "tagged": 8,
         "newlyTagged": 0,
@@ -2278,9 +2278,9 @@
       {
         "name": "헤븐 번즈 레드",
         "total": 61,
-        "profile": 50,
+        "profile": 58,
         "excerpt": 0,
-        "roster": 11,
+        "roster": 3,
         "unavailable": 0,
         "tagged": 3,
         "newlyTagged": 3,
@@ -2300,9 +2300,9 @@
       {
         "name": "명조: 워더링 웨이브",
         "total": 60,
-        "profile": 0,
+        "profile": 28,
         "excerpt": 0,
-        "roster": 60,
+        "roster": 32,
         "unavailable": 0,
         "tagged": 8,
         "newlyTagged": 0,
@@ -2311,9 +2311,9 @@
       {
         "name": "세븐나이츠",
         "total": 57,
-        "profile": 0,
+        "profile": 19,
         "excerpt": 0,
-        "roster": 57,
+        "roster": 38,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2344,13 +2344,13 @@
       {
         "name": "A3!",
         "total": 44,
-        "profile": 0,
+        "profile": 42,
         "excerpt": 0,
-        "roster": 44,
+        "roster": 2,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 37,
+        "newlyTagged": 37,
+        "added": 58
       },
       {
         "name": "붕괴3rd",
@@ -2377,9 +2377,9 @@
       {
         "name": "스텔라 소라",
         "total": 41,
-        "profile": 0,
+        "profile": 41,
         "excerpt": 0,
-        "roster": 41,
+        "roster": 0,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2399,13 +2399,13 @@
       {
         "name": "BanG Dream! 걸즈 밴드 파티!",
         "total": 40,
-        "profile": 35,
+        "profile": 40,
         "excerpt": 0,
-        "roster": 5,
+        "roster": 0,
         "unavailable": 0,
-        "tagged": 38,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 39,
+        "newlyTagged": 1,
+        "added": 1
       },
       {
         "name": "D4DJ Groovy Mix",
@@ -2465,20 +2465,20 @@
       {
         "name": "IDOLY PRIDE",
         "total": 28,
-        "profile": 1,
+        "profile": 28,
         "excerpt": 0,
-        "roster": 27,
+        "roster": 0,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 14,
+        "newlyTagged": 14,
+        "added": 19
       },
       {
         "name": "듀엣 나이트 어비스",
         "total": 27,
-        "profile": 0,
+        "profile": 1,
         "excerpt": 0,
-        "roster": 27,
+        "roster": 26,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2487,13 +2487,13 @@
       {
         "name": "에리오스 라이징 히어로즈",
         "total": 27,
-        "profile": 0,
+        "profile": 25,
         "excerpt": 0,
-        "roster": 27,
+        "roster": 2,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 13,
+        "newlyTagged": 13,
+        "added": 18
       },
       {
         "name": "히프노시스 마이크 -Alternative Rap Battle-",
@@ -2531,20 +2531,20 @@
       {
         "name": "디즈니 트위스티드 원더랜드",
         "total": 22,
-        "profile": 0,
+        "profile": 22,
         "excerpt": 0,
-        "roster": 22,
+        "roster": 0,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 7,
+        "newlyTagged": 7,
+        "added": 8
       },
       {
         "name": "마법사의 약속 / Promise of Wizard",
         "total": 21,
-        "profile": 0,
+        "profile": 3,
         "excerpt": 0,
-        "roster": 21,
+        "roster": 18,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2553,13 +2553,13 @@
       {
         "name": "스노우 브레이크: 포비든 존",
         "total": 21,
-        "profile": 1,
+        "profile": 20,
         "excerpt": 0,
-        "roster": 20,
+        "roster": 1,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 2,
+        "newlyTagged": 2,
+        "added": 2
       },
       {
         "name": "학원 아이돌마스터",
@@ -2605,13 +2605,13 @@
         "distinct": 71
       },
       "after": {
-        "anime": 1622,
-        "game": 567,
-        "tags": 4578,
-        "confirmed": 4101,
-        "distinct": 82
+        "anime": 4271,
+        "game": 721,
+        "tags": 8818,
+        "confirmed": 8290,
+        "distinct": 93
       },
-      "affectedCharacters": 1375,
+      "affectedCharacters": 4193,
       "refined": 0,
       "departments": {
         "anime": {
@@ -2668,17 +2668,72 @@
           "submitted": 150,
           "added": 18,
           "existing": 132
+        },
+        "work-a": {
+          "submitted": 205,
+          "added": 205,
+          "existing": 0
+        },
+        "work-b": {
+          "submitted": 1765,
+          "added": 1765,
+          "existing": 0
+        },
+        "work-bgm": {
+          "submitted": 66,
+          "added": 64,
+          "existing": 2
+        },
+        "work-c": {
+          "submitted": 464,
+          "added": 464,
+          "existing": 0
+        },
+        "work-conan": {
+          "submitted": 0,
+          "added": 0,
+          "existing": 0
+        },
+        "work-ja": {
+          "submitted": 228,
+          "added": 224,
+          "existing": 4
+        },
+        "work-ma": {
+          "submitted": 32,
+          "added": 32,
+          "existing": 0
+        },
+        "work-mal": {
+          "submitted": 10,
+          "added": 8,
+          "existing": 2
+        },
+        "work-mobile": {
+          "submitted": 198,
+          "added": 198,
+          "existing": 0
+        },
+        "work-namu": {
+          "submitted": 181,
+          "added": 167,
+          "existing": 14
+        },
+        "work-persona": {
+          "submitted": 1319,
+          "added": 1113,
+          "existing": 206
         }
       },
-      "terms": 84
+      "terms": 95
     }
   },
   "censusFiles": {
     "csv": {
-      "path": "data/census.d21d712223cc84f2.csv.gz",
-      "sha256": "d21d712223cc84f2819b44a27615ea05fb6d54d7dbef16a54f02af0403c4de18",
-      "bytes": 2872083,
-      "decodedBytes": 17060261,
+      "path": "data/census.e9313d4749ead810.csv.gz",
+      "sha256": "e9313d4749ead8100e95162fb831a5f7916ea68d16ec7500e0064c1672d1f26f",
+      "bytes": 3315026,
+      "decodedBytes": 18986274,
       "records": 95059
     },
     "vndb": {
@@ -2692,6 +2747,128 @@
       "bytes": 352147,
       "decodedBytes": 3623127,
       "sha256": "0a159463c85123b7d544662bede78a1671fb514bb782499071049f3e8a0479c2"
+    }
+  },
+  "traitWorkFollowup": {
+    "baseline": "d75c99bbdf20a0f5",
+    "page": "works.html",
+    "workCount": 4587,
+    "workCounts": {
+      "anime": 4531,
+      "game": 56
+    },
+    "media": {
+      "anime": {
+        "total": 36624,
+        "profile": 6149,
+        "excerpt": 6090,
+        "roster": 24385,
+        "tagged": 2659,
+        "added": 4010
+      },
+      "game": {
+        "total": 10158,
+        "profile": 1859,
+        "excerpt": 0,
+        "roster": 8299,
+        "tagged": 158,
+        "added": 230
+      }
+    },
+    "assets": [
+      {
+        "key": "work-a",
+        "label": "코난 전문 위키·한국어 및 일본어 인물 문서",
+        "path": "data/followup-work-a.c8824f1efe923e48.json.gz",
+        "bytes": 39260,
+        "decodedBytes": 368969,
+        "sha256": "c8824f1efe923e486de366b8a8cd15ca7d2b70c5f72fd72b0fc54ce7bf6792e3"
+      },
+      {
+        "key": "work-b",
+        "label": "작품별 전문 위키 인물 소개",
+        "path": "data/followup-work-b.c77ce9b2b2dcd463.json.gz",
+        "bytes": 69884,
+        "decodedBytes": 642192,
+        "sha256": "c77ce9b2b2dcd4637d2d4c2cf05e78790724be006dadbfef7e78ff1672d0d17f"
+      },
+      {
+        "key": "work-bgm",
+        "label": "Bangumi 인물 소개",
+        "path": "data/followup-work-bgm.f4bcac55e7568a28.json.gz",
+        "bytes": 21771,
+        "decodedBytes": 197514,
+        "sha256": "f4bcac55e7568a2825f3907e295a568fe80dedd83442c5655837110d8a84bfbb"
+      },
+      {
+        "key": "work-c",
+        "label": "영어 위키백과·작품별 전문 위키 인물 문서",
+        "path": "data/followup-work-c.9a5a27ed880ad2e5.json.gz",
+        "bytes": 33110,
+        "decodedBytes": 266124,
+        "sha256": "9a5a27ed880ad2e5fd63cda4aa40af00bc34d631128ec916f6c824465a9f2189"
+      },
+      {
+        "key": "work-conan",
+        "label": "명탐정 코난 회차별 인물 정보표",
+        "path": "data/followup-work-conan.4111fa63efc0a933.json.gz",
+        "bytes": 13674,
+        "decodedBytes": 152848,
+        "sha256": "4111fa63efc0a933fae413eeb577bc7884f52585c10ddb632546827e09cd3ebd"
+      },
+      {
+        "key": "work-ja",
+        "label": "일본어 위키백과 인물·작품 문서",
+        "path": "data/followup-work-ja.5862162cf95668b2.json.gz",
+        "bytes": 101460,
+        "decodedBytes": 1306787,
+        "sha256": "5862162cf95668b2fcb09485a636c9f09cb3005b859a3427fe6be8a434ba362a"
+      },
+      {
+        "key": "work-ma",
+        "label": "괴리성 밀리언아서 카드 자료",
+        "path": "data/followup-work-ma.bb4a55007a81edee.json.gz",
+        "bytes": 13303,
+        "decodedBytes": 79371,
+        "sha256": "bb4a55007a81edee777d8cc6fdfba26116d33bbfb8854775ef83373ab0c6b5b6"
+      },
+      {
+        "key": "work-mal",
+        "label": "MyAnimeList 인물 소개 보관본",
+        "path": "data/followup-work-mal.440e29394ab69cd1.json.gz",
+        "bytes": 4248,
+        "decodedBytes": 20890,
+        "sha256": "440e29394ab69cd1286237cb92548eb26e8ed5fc6db76f36edfba56c01342c6c"
+      },
+      {
+        "key": "work-mobile",
+        "label": "모바일 게임별 캐릭터 자료",
+        "path": "data/followup-work-mobile.16f6a45bdf67856d.json.gz",
+        "bytes": 33896,
+        "decodedBytes": 211033,
+        "sha256": "16f6a45bdf67856d0e88c6e4524578b7b405e0c230508d5d203e31cdac4c74d0"
+      },
+      {
+        "key": "work-namu",
+        "label": "나무위키 캐릭터 문서",
+        "path": "data/followup-work-namu.0f600336b56b8b04.json.gz",
+        "bytes": 19777,
+        "decodedBytes": 129579,
+        "sha256": "0f600336b56b8b0417a10efef19bc7c5d62e23c1ca5baba916b097f4bfe77717"
+      },
+      {
+        "key": "work-persona",
+        "label": "AniPersonaCaps의 팬 위키 인물 소개",
+        "path": "data/followup-work-persona.a1966c13de94655f.json.gz",
+        "bytes": 71414,
+        "decodedBytes": 672498,
+        "sha256": "a1966c13de94655fd7f20c6b203f104b2680e7b9d5e97be9008e6751f5f33966"
+      }
+    ],
+    "csv": {
+      "path": "data/work-survey.f881a2cd6fe03b78.csv",
+      "sha256": "f881a2cd6fe03b78fcafcb34ece4abdd093a9e5d2324cafafa901914a432e402",
+      "records": 4587
     }
   },
   "validation": {
@@ -5684,8 +5861,8 @@
       "bytes": 221476
     },
     {
-      "path": "data/census.d21d712223cc84f2.csv.gz",
-      "bytes": 2872083
+      "path": "data/census.e9313d4749ead810.csv.gz",
+      "bytes": 3315026
     },
     {
       "path": "data/census-vndb.624f44fa34db4fb9.json.gz",
@@ -5696,88 +5873,140 @@
       "bytes": 352147
     },
     {
+      "path": "data/followup-work-a.c8824f1efe923e48.json.gz",
+      "bytes": 39260
+    },
+    {
+      "path": "data/followup-work-b.c77ce9b2b2dcd463.json.gz",
+      "bytes": 69884
+    },
+    {
+      "path": "data/followup-work-bgm.f4bcac55e7568a28.json.gz",
+      "bytes": 21771
+    },
+    {
+      "path": "data/followup-work-c.9a5a27ed880ad2e5.json.gz",
+      "bytes": 33110
+    },
+    {
+      "path": "data/followup-work-conan.4111fa63efc0a933.json.gz",
+      "bytes": 13674
+    },
+    {
+      "path": "data/followup-work-ja.5862162cf95668b2.json.gz",
+      "bytes": 101460
+    },
+    {
+      "path": "data/followup-work-ma.bb4a55007a81edee.json.gz",
+      "bytes": 13303
+    },
+    {
+      "path": "data/followup-work-mal.440e29394ab69cd1.json.gz",
+      "bytes": 4248
+    },
+    {
+      "path": "data/followup-work-mobile.16f6a45bdf67856d.json.gz",
+      "bytes": 33896
+    },
+    {
+      "path": "data/followup-work-namu.0f600336b56b8b04.json.gz",
+      "bytes": 19777
+    },
+    {
+      "path": "data/followup-work-persona.a1966c13de94655f.json.gz",
+      "bytes": 71414
+    },
+    {
+      "path": "data/work-survey.f881a2cd6fe03b78.csv",
+      "bytes": 296563
+    },
+    {
+      "path": "works.html",
+      "bytes": 542046
+    },
+    {
       "path": "census.html",
-      "bytes": 20112
+      "bytes": 21057
     },
     {
-      "path": "data/reader-meta.be43a598dd0ac8cf.json.gz",
-      "bytes": 22101
+      "path": "data/reader-meta.b411b0f841fad936.json.gz",
+      "bytes": 23568
     },
     {
-      "path": "data/reader-000.4df42fa0a6ca80bf.json.gz",
-      "bytes": 913444
+      "path": "data/reader-000.86b32ee526f6747e.json.gz",
+      "bytes": 914322
     },
     {
-      "path": "data/reader-001.ca7d36cfb1902e09.json.gz",
-      "bytes": 660575
+      "path": "data/reader-001.b08524a2d6a51e58.json.gz",
+      "bytes": 662250
     },
     {
-      "path": "data/reader-002.9c125a4e5bc00c1f.json.gz",
-      "bytes": 575020
+      "path": "data/reader-002.06f87ab4f24451b9.json.gz",
+      "bytes": 576777
     },
     {
-      "path": "data/reader-003.0a7c485f68ee1439.json.gz",
-      "bytes": 515793
+      "path": "data/reader-003.4be8ee7984a8103f.json.gz",
+      "bytes": 517806
     },
     {
-      "path": "data/reader-004.a2b1cac68119217b.json.gz",
-      "bytes": 469302
+      "path": "data/reader-004.1bff46646098ac9a.json.gz",
+      "bytes": 471930
     },
     {
-      "path": "data/reader-005.d227d0fb43bbac63.json.gz",
-      "bytes": 430021
+      "path": "data/reader-005.e64e21626517334e.json.gz",
+      "bytes": 432977
     },
     {
-      "path": "data/reader-006.142223c77ee2b158.json.gz",
-      "bytes": 402286
+      "path": "data/reader-006.89acff2df37c199c.json.gz",
+      "bytes": 405381
     },
     {
-      "path": "data/reader-007.af64602a230d632d.json.gz",
-      "bytes": 372362
+      "path": "data/reader-007.682824b6a0f6d1a4.json.gz",
+      "bytes": 375314
     },
     {
-      "path": "data/reader-008.98b31c59741f1cb3.json.gz",
-      "bytes": 327745
+      "path": "data/reader-008.3523f8b6a016f7cc.json.gz",
+      "bytes": 330986
     },
     {
-      "path": "data/reader-009.9bfcb4b57436132c.json.gz",
-      "bytes": 322494
+      "path": "data/reader-009.b851e617446ba597.json.gz",
+      "bytes": 325418
     },
     {
-      "path": "data/reader-010.72ab212a6c0409bc.json.gz",
-      "bytes": 250145
+      "path": "data/reader-010.00284dee9d7fe52d.json.gz",
+      "bytes": 253035
     },
     {
-      "path": "data/reader-011.971aa8db96058826.json.gz",
-      "bytes": 259263
+      "path": "data/reader-011.f62f597c70a01452.json.gz",
+      "bytes": 261818
     },
     {
-      "path": "data/reader-012.556bb452e0b1575c.json.gz",
-      "bytes": 255079
+      "path": "data/reader-012.d0fe6ff4841daeff.json.gz",
+      "bytes": 256798
     },
     {
-      "path": "data/reader-013.cda8151c84328508.json.gz",
-      "bytes": 255580
+      "path": "data/reader-013.b57ae9b9a2b9dec8.json.gz",
+      "bytes": 257167
     },
     {
-      "path": "data/reader-014.465d409954747ae9.json.gz",
-      "bytes": 251340
+      "path": "data/reader-014.879244be455db0ad.json.gz",
+      "bytes": 253815
     },
     {
-      "path": "data/reader-015.7e220875c0f0967b.json.gz",
-      "bytes": 306618
+      "path": "data/reader-015.e8b38d8b33b1ae43.json.gz",
+      "bytes": 309813
     },
     {
-      "path": "data/reader-016.61d7bb162b236319.json.gz",
-      "bytes": 293983
+      "path": "data/reader-016.33c0835575a9364e.json.gz",
+      "bytes": 294967
     },
     {
       "path": "data/reader-017.b67e808e4247998d.json.gz",
       "bytes": 239687
     },
     {
-      "path": "data/reader-018.6925026d9da9c2bf.json.gz",
-      "bytes": 283017
+      "path": "data/reader-018.6ab07b2f74b24fdb.json.gz",
+      "bytes": 283831
     },
     {
       "path": "data/reader-019.8fba6f793151d398.json.gz",
@@ -5788,164 +6017,164 @@
       "bytes": 293
     },
     {
-      "path": "data/research-labels.ec48f0fa8996bae5.json.gz",
+      "path": "data/research-labels.1464a76f04a86cbf.json.gz",
       "bytes": 12751
     },
     {
-      "path": "data/research-characters-000.4a6b6c9475c3ac61.json.gz",
-      "bytes": 1116934
+      "path": "data/research-characters-000.8f5fba2b35349c02.json.gz",
+      "bytes": 1118820
     },
     {
-      "path": "data/research-characters-001.525c989af997627a.json.gz",
-      "bytes": 1006606
+      "path": "data/research-characters-001.d1c7b71f34076fbe.json.gz",
+      "bytes": 1010520
     },
     {
-      "path": "data/research-characters-002.5702cf79cc782f84.json.gz",
-      "bytes": 970410
+      "path": "data/research-characters-002.a16b301afdd067c3.json.gz",
+      "bytes": 976419
     },
     {
-      "path": "data/research-characters-003.a4b793b63d3a9733.json.gz",
-      "bytes": 944715
+      "path": "data/research-characters-003.a5701a1b0ceffd1e.json.gz",
+      "bytes": 951243
     },
     {
-      "path": "data/research-characters-004.686c755609dd47d3.json.gz",
-      "bytes": 939000
+      "path": "data/research-characters-004.dbe43901a6003f22.json.gz",
+      "bytes": 949443
     },
     {
-      "path": "data/research-characters-005.d2333a9b365d81e4.json.gz",
-      "bytes": 917625
+      "path": "data/research-characters-005.854013a7be17071b.json.gz",
+      "bytes": 928881
     },
     {
-      "path": "data/research-characters-006.7da9b8089e0241ef.json.gz",
-      "bytes": 895942
+      "path": "data/research-characters-006.97abe32306d11d2d.json.gz",
+      "bytes": 912191
     },
     {
-      "path": "data/research-characters-007.9b61c4b948413f36.json.gz",
-      "bytes": 878904
+      "path": "data/research-characters-007.82d50c356c9987df.json.gz",
+      "bytes": 892112
     },
     {
-      "path": "data/research-characters-008.ec0d64432155c385.json.gz",
-      "bytes": 838666
+      "path": "data/research-characters-008.71be40731e468bae.json.gz",
+      "bytes": 859333
     },
     {
-      "path": "data/research-characters-009.edb00e7dc5374912.json.gz",
-      "bytes": 814456
+      "path": "data/research-characters-009.e8cdb30346990a1f.json.gz",
+      "bytes": 838401
     },
     {
-      "path": "data/research-characters-010.b2fb8dfe1c935874.json.gz",
-      "bytes": 786401
+      "path": "data/research-characters-010.7bc5bb569b434e4b.json.gz",
+      "bytes": 811517
     },
     {
-      "path": "data/research-characters-011.040a3950391ca05c.json.gz",
-      "bytes": 766833
+      "path": "data/research-characters-011.a49c1f09f85864b8.json.gz",
+      "bytes": 792371
     },
     {
-      "path": "data/research-characters-012.fa62860ce4f43d0a.json.gz",
-      "bytes": 735094
+      "path": "data/research-characters-012.9507918f623467af.json.gz",
+      "bytes": 765299
     },
     {
-      "path": "data/research-characters-013.01d387fab420b7b0.json.gz",
-      "bytes": 706330
+      "path": "data/research-characters-013.74dac1adc8043797.json.gz",
+      "bytes": 740631
     },
     {
-      "path": "data/research-characters-014.1337f5e8bf4b5f0c.json.gz",
-      "bytes": 680754
+      "path": "data/research-characters-014.3ed6949280ad930f.json.gz",
+      "bytes": 715438
     },
     {
-      "path": "data/research-characters-015.70eaf9c49f6406ec.json.gz",
-      "bytes": 670174
+      "path": "data/research-characters-015.ecaf88750db3879c.json.gz",
+      "bytes": 704613
     },
     {
-      "path": "data/research-characters-016.99c6fb874a81c97f.json.gz",
-      "bytes": 614269
+      "path": "data/research-characters-016.df8a390c8768742e.json.gz",
+      "bytes": 645250
     },
     {
-      "path": "data/research-characters-017.13cd466c2ecb2f20.json.gz",
-      "bytes": 601534
+      "path": "data/research-characters-017.41fa3e95615d05e9.json.gz",
+      "bytes": 642110
     },
     {
-      "path": "data/research-characters-018.9e3317c8684e1567.json.gz",
-      "bytes": 500930
+      "path": "data/research-characters-018.986ed70c53424ea9.json.gz",
+      "bytes": 537260
     },
     {
-      "path": "data/research-characters-019.823ab43421dd03fa.json.gz",
-      "bytes": 551995
+      "path": "data/research-characters-019.b400602df68e54bc.json.gz",
+      "bytes": 576024
     },
     {
-      "path": "data/research-characters-020.bd862aa97fade8c2.json.gz",
-      "bytes": 506852
+      "path": "data/research-characters-020.7362d050550bd203.json.gz",
+      "bytes": 576886
     },
     {
-      "path": "data/research-characters-021.c9d1910047c0cbe6.json.gz",
-      "bytes": 341087
+      "path": "data/research-characters-021.4cdeb12c9f5443db.json.gz",
+      "bytes": 419580
     },
     {
-      "path": "data/research-characters-022.268d94808e76ed6b.json.gz",
-      "bytes": 383536
+      "path": "data/research-characters-022.2541834f66a32d84.json.gz",
+      "bytes": 385386
     },
     {
-      "path": "data/research-characters-023.7d4bb477ed81708a.json.gz",
-      "bytes": 391596
+      "path": "data/research-characters-023.2e54a698342bc933.json.gz",
+      "bytes": 400376
     },
     {
-      "path": "data/research-characters-024.a1018c76129defa0.json.gz",
-      "bytes": 382766
+      "path": "data/research-characters-024.ae1a0fd80924be66.json.gz",
+      "bytes": 410564
     },
     {
-      "path": "data/research-characters-025.f2c4e9179d0034c1.json.gz",
-      "bytes": 384588
+      "path": "data/research-characters-025.9c4480e2e0cd868c.json.gz",
+      "bytes": 396168
     },
     {
-      "path": "data/research-characters-026.0d0ecf0d8338d092.json.gz",
-      "bytes": 368772
+      "path": "data/research-characters-026.3f9479fc709f1002.json.gz",
+      "bytes": 392284
     },
     {
-      "path": "data/research-characters-027.af12d83b82595b3d.json.gz",
-      "bytes": 382138
+      "path": "data/research-characters-027.e9828bfa5e23426d.json.gz",
+      "bytes": 387140
     },
     {
-      "path": "data/research-characters-028.603f8591532f2e93.json.gz",
-      "bytes": 435088
+      "path": "data/research-characters-028.8b3f4ed645b3b217.json.gz",
+      "bytes": 433487
     },
     {
-      "path": "data/research-characters-029.7b20060a79672566.json.gz",
-      "bytes": 429727
+      "path": "data/research-characters-029.70a3ab5ce23a6931.json.gz",
+      "bytes": 449060
     },
     {
-      "path": "data/research-characters-030.2e7897d5e9352d31.json.gz",
-      "bytes": 413513
+      "path": "data/research-characters-030.12952333c1678b56.json.gz",
+      "bytes": 464186
     },
     {
-      "path": "data/research-characters-031.a708ca86707d55a1.json.gz",
-      "bytes": 320253
+      "path": "data/research-characters-031.306d7ab609481d13.json.gz",
+      "bytes": 324337
     },
     {
-      "path": "data/research-characters-032.005c94156e517ccb.json.gz",
-      "bytes": 327009
+      "path": "data/research-characters-032.3ade062c4eee0444.json.gz",
+      "bytes": 315747
     },
     {
-      "path": "data/research-characters-033.9bb000da0adc7608.json.gz",
-      "bytes": 340070
+      "path": "data/research-characters-033.ee562c54865805f6.json.gz",
+      "bytes": 374451
     },
     {
-      "path": "data/research-characters-034.eb40bd9a8ca037da.json.gz",
-      "bytes": 291991
+      "path": "data/research-characters-034.c147c8202e6983c4.json.gz",
+      "bytes": 280486
     },
     {
-      "path": "data/research-characters-035.671327e4bec4d555.json.gz",
-      "bytes": 353791
+      "path": "data/research-characters-035.237931c4fc477d51.json.gz",
+      "bytes": 347394
     },
     {
-      "path": "data/research-characters-036.b82bc73032bcb42c.json.gz",
-      "bytes": 49324
+      "path": "data/research-characters-036.9da4e590f17e092a.json.gz",
+      "bytes": 206712
     },
     {
-      "path": "data/research-taxonomy-000.54f36a8ac9b6afaa.json.gz",
-      "bytes": 7198
+      "path": "data/research-taxonomy-000.c3a7397e3f14f539.json.gz",
+      "bytes": 8590
     },
     {
-      "path": "data/research-coverage.bf5809e2fc5a2f1b.json.gz",
-      "bytes": 534641
+      "path": "data/research-coverage.da4ccdcd09345cf5.json.gz",
+      "bytes": 534892
     },
     {
       "path": "data/research-reviews-000.06897b75bc47c29c.json.gz",
@@ -5988,12 +6217,12 @@
       "bytes": 127909
     },
     {
-      "path": "data/research-settingTaxonomy-000.a08dcf663a92f703.json.gz",
-      "bytes": 18334
+      "path": "data/research-settingTaxonomy-000.31c4d98863f44635.json.gz",
+      "bytes": 18784
     },
     {
-      "path": "data/source-index.ed1132c6a028f521.json.gz",
-      "bytes": 385029
+      "path": "data/source-index.7e03e8d5de655659.json.gz",
+      "bytes": 384727
     },
     {
       "path": "data.js",
@@ -6017,7 +6246,7 @@
     },
     {
       "path": "research.html",
-      "bytes": 2239
+      "bytes": 2277
     }
   ]
 }
