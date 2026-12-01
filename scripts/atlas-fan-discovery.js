@@ -15,6 +15,7 @@
     .replace(/[^\p{L}\p{N}]/gu, '');
   const normalizedFields = values => unique(values.map(normalize));
   const contains = (fields, token) => fields.some(field => field.includes(token));
+  const confirmedTag = tag => ['확인','공식 설정 확인','출처 확인','출처 명시'].includes(tag.status);
 
   function create(DB, supplement) {
     DB = DB || {};
@@ -22,7 +23,9 @@
     const baseWorks = DB.labels && DB.labels.works || {};
     const supplementalWorks = new Map();
     const supplementalCharacters = new Map();
+    const traitAliases = new Map(list(DB.taxonomy).map(term => [term.name, list(term.aliases)]));
     const cache = new WeakMap();
+    const confirmedCache = new WeakMap();
     let previousQuery = null;
     let previousParsed = null;
 
@@ -75,8 +78,9 @@
       return entry && getWorkLabel(raw) === entry.label ?
         list(entry.sources).map(source => ({ ...source })) : [];
     }
-    function index(c) {
-      if (cache.has(c)) return cache.get(c);
+    function index(c, confirmedOnly = false) {
+      const target = confirmedOnly ? confirmedCache : cache;
+      if (target.has(c)) return target.get(c);
       const extra = getCharacterSupplement(c);
       const names = normalizedFields([getDisplayName(c), c.name, c.nameOriginal,
         ...list(c.aliases), extra?.nameKorean, ...list(extra?.aliases)]);
@@ -84,11 +88,15 @@
         list(supplementalWorks.get(identity(raw))?.aliases));
       const works = normalizedFields([...list(c.works), ...getDisplayWorks(c),
         ...list(c.workAliases), ...workAliases]);
-      const other = normalizedFields([...list(c.searchTerms), ...Object.values(c.gameFacts || {}), ...list(c.tags).map(tag =>
-        typeof tag === 'string' ? tag : tag?.name)]);
+      const traits = list(c.tags).flatMap(tag => {
+        if (confirmedOnly && !confirmedTag(tag)) return [];
+        const key = typeof tag === 'string' ? tag : tag?.name;
+        return [key, ...traitAliases.get(key) || []];
+      });
+      const other = normalizedFields([...list(c.searchTerms), ...Object.values(c.gameFacts || {}), ...traits]);
       const fields = unique([...names, ...works, ...other]);
       const result = { names, works, other, fields, searchText: fields.join('\u0000') };
-      cache.set(c, result);
+      target.set(c, result);
       return result;
     }
     function parseQuery(query) {
@@ -106,10 +114,10 @@
       const fields = index(c).fields;
       return parsed.tokens.every(token => contains(fields, token));
     }
-    function score(c, query) {
+    function score(c, query, confirmedOnly = false) {
       const parsed = parseQuery(query);
       if (!parsed.tokens.length) return 0;
-      const data = index(c);
+      const data = index(c, confirmedOnly);
       if (!parsed.tokens.every(token => contains(data.fields, token))) return -1;
       if (data.names.includes(parsed.whole)) return 1000;
       if (parsed.tokens.every(token => data.names.some(name => name === token))) return 950;
@@ -126,5 +134,5 @@
       getWorkSources, getCharacterSupplement });
   }
 
-  root.AtlasDiscovery = Object.freeze({ create, normalize });
+  root.AtlasDiscovery = Object.freeze({ create, normalize, confirmedTag });
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {gzipSync,gunzipSync} from 'node:zlib';
 import {enrichAtlas} from './enrich-atlas.mjs';
+import {mergeAtlasTraits} from './merge-atlas-traits.mjs';
 
 // Publish a separate derived package. The source atlas and its offline HTML are never changed.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -13,8 +14,11 @@ const LIMIT=25*1024*1024,SHARD_BYTES=8*1024*1024;
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const raw=fs.readFileSync(path.join(source,'atlas.json'));
 const sourceHash=hash(raw),db=JSON.parse(raw.toString('utf8'));
+const traitFiles={외형과복장:'appearance',성격과행동:'personality',역할과관계:'roles'};
+const traitInputs=Object.values(traitFiles).map(name=>path.join(root,'scripts','atlas-traits',name+'.json'));
 const versionInputs = [
   fileURLToPath(import.meta.url),
+  path.join(root,'scripts','merge-atlas-traits.mjs'),...traitInputs,
   ...['index.html','research.html','app.js','research.js','style.css'].map(file => path.join(source,file)),
   ...['atlas-hosted-loader.js','atlas-fan-discovery.js','atlas-fan-discovery-labels.json','atlas-game-details.json','atlas-travelers.json','enrich-atlas.mjs','atlas-game-art/bluearchive-overlay.json'].map(name => path.join(root,'scripts',name))
 ];
@@ -42,6 +46,9 @@ function sanitize(value,key=''){
 }
 const publicDB=sanitize(db),images=[];
 const discovery = enrichAtlas(publicDB, path.join(root,'scripts'), output, generated);
+const traitBundles=Object.fromEntries(Object.entries(traitFiles).map(([label,name])=>[
+  label,JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-traits',name+'.json'),'utf8').replace(/^\uFEFF/,''))]));
+const traitReport=mergeAtlasTraits(publicDB,traitBundles);
 for(const c of publicDB.characters){
  if(!c.imageDataUrl)continue;
  const match=c.imageDataUrl.match(/^data:(image\/(?:webp|png|jpeg|gif));base64,([A-Za-z0-9+/=]+)$/);
@@ -90,12 +97,13 @@ const manifest={schemaVersion:1,version,sourceHash,generatedAt:new Date().toISOS
 
 const loader = fs.readFileSync(path.join(root, 'scripts/atlas-hosted-loader.js'), 'utf8');
 manifest.research.characterIndex = sourceIndex;
+manifest.traitCoverage = traitReport;
 write('data.js',loader);
 let app=fs.readFileSync(path.join(source,'app.js'),'utf8');
 app=app.replace('new URL(v)','new URL(v,location.href)');
 app=app.replace("const safeUrl=v=>{try", "const safeUrl=v=>{if(typeof v!=='string'||!v.trim())return '';try");
 app=app.replace("const original=safeUrl(c.originalImageUrl),url=(", "const original=safeUrl(c.fallbackAsset)||safeUrl(c.originalImageUrl),url=safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)||(");
-app=app.replace("c.tags.map(tagName).join(' | '),c.imageUrl,notes[c.id]", "c.tags.map(tagName).join(' | '),safeUrl(c.imageAssetUrl||c.imageUrl),notes[c.id]");
+app=app.replace("listTags(c).map(tagName).join(' | '),c.imageUrl,notes[c.id]", "listTags(c).map(tagName).join(' | '),safeUrl(c.imageAssetUrl||c.imageUrl),notes[c.id]");
 if(!app.includes('safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)')||!app.includes('safeUrl(c.imageAssetUrl||c.imageUrl)'))throw Error('Reader adapter no longer matches source');
 write('app.js',fs.readFileSync(path.join(root,'scripts/atlas-fan-discovery.js'),'utf8')+'\n'+app);
 let research=fs.readFileSync(path.join(source,'research.js'),'utf8');

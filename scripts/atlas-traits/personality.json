@@ -1,0 +1,2099 @@
+{
+  "terms": [
+    {
+      "name": "중2병",
+      "category": "성격·행동",
+      "description": "특별한 힘이나 비밀스러운 정체성을 자처하며 과장된 설정과 말투를 즐기는 캐릭터 표현. 실제 의학적 진단을 뜻하지 않는다.",
+      "aliases": [
+        "중이병",
+        "chuunibyou",
+        "chunibyo"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        },
+        {
+          "title": "중2병 — 위키백과: 인터넷 속어와 창작물에서의 사용",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A4%912%EB%B3%91"
+        }
+      ]
+    },
+    {
+      "name": "허당",
+      "category": "성격·행동",
+      "description": "능숙하거나 위엄 있어 보이는 모습과 달리 반복되는 허술함이나 실수가 드러나는 유형.",
+      "aliases": [
+        "허당미"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    },
+    {
+      "name": "귀차니즘",
+      "category": "성격·행동",
+      "description": "수고와 번거로움을 피하고 쉬는 쪽을 택하는 태도가 두드러지는 유형. 일시적인 피로나 무능함과 구분한다.",
+      "aliases": [
+        "귀찮음",
+        "게으름"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    },
+    {
+      "name": "다혈질",
+      "category": "성격·행동",
+      "description": "사소한 자극에도 쉽게 발끈하거나 감정이 격해지는 성향이 반복해서 묘사되는 유형.",
+      "aliases": [
+        "성급한 성격",
+        "short-tempered"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    },
+    {
+      "name": "존댓말 캐릭터",
+      "category": "말투",
+      "description": "가까운 상대나 연하에게도 격식 있는 높임말을 특징적으로 사용하는 캐릭터. 단순한 예의 바름과 구분한다.",
+      "aliases": [
+        "존댓말",
+        "경어 캐릭터"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    },
+    {
+      "name": "수다쟁이",
+      "category": "말투",
+      "description": "말하기를 즐기거나 대화를 오래 이어 가는 성향이 두드러지는 캐릭터.",
+      "aliases": [
+        "다변",
+        "말 많은 캐릭터"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    },
+    {
+      "name": "상식인",
+      "category": "성격·행동",
+      "description": "주변의 엉뚱하거나 무모한 행동을 현실적인 판단으로 제지하며 균형을 잡는 역할.",
+      "aliases": [
+        "상식 담당",
+        "브레이크 역할"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    },
+    {
+      "name": "허세",
+      "category": "성격·행동",
+      "description": "실제 능력이나 상황에 비해 자신을 거창하게 내세우거나 과장해서 보여 주는 태도. 단순한 자신감과 구분한다.",
+      "aliases": [
+        "허세 캐릭터"
+      ],
+      "sources": [
+        {
+          "title": "나무위키 모에 관련 정보 — 기존 분류 열람 기록 참고",
+          "url": "https://namu.wiki/w/%EB%AA%A8%EC%97%90%20%EA%B4%80%EB%A0%A8%20%EC%A0%95%EB%B3%B4"
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "game-bluearchive-aru",
+      "tag": "허당",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Aru",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "멋진 악당처럼 보이려 하지만 잦은 실수로 허세가 드러난다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-aru",
+      "tag": "허세",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Aru",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "자칭 사장으로서 멋진 악당의 이미지를 내세우지만 실제 행동과 어긋난다."
+    },
+    {
+      "id": "game-bluearchive-eimi",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Eimi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "좀처럼 말하지 않으며 멍하니 허공을 바라보는 모습이 명시된다."
+    },
+    {
+      "id": "game-bluearchive-haruna",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Haruna",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "우아한 아가씨 같은 첫인상과 음식 앞에서 돌변하는 태도가 대비된다."
+    },
+    {
+      "id": "game-bluearchive-haruna",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Haruna",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "음식에 대한 욕구가 강하지만 정작 많은 양을 먹지는 못한다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-hifumi",
+      "tag": "치유계",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hifumi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "친구의 고민을 잘 들어 주며 원만한 성격으로 호감을 얻는다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-hina",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hina",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "대부분의 일을 귀찮고 성가시게 여기는 평소 태도가 명시된다."
+    },
+    {
+      "id": "game-bluearchive-hina",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hina",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "평소 귀찮아하는 태도와 규율·전투에서 보여 주는 단호함이 대비된다."
+    },
+    {
+      "id": "game-bluearchive-hoshino",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hoshino",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "일보다 장난을 좋아하며 낮잠과 미루기가 취미로 적혀 있다."
+    },
+    {
+      "id": "game-bluearchive-hoshino",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hoshino",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "평소 느긋하고 늙은이처럼 굴지만 임무에서는 친구를 위해 가장 앞에서 싸운다."
+    },
+    {
+      "id": "game-bluearchive-iori",
+      "tag": "허당",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Iori",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "전투에서는 유능하지만 고집 때문에 뻔한 함정에도 걸린다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-izumi",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Izumi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "왕성한 식욕으로 남들이 꺼리는 음식까지 맛있게 먹는다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-shiroko",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Shiroko",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "말수가 적고 표정 변화도 거의 없다고 직접 소개된다."
+    },
+    {
+      "id": "game-bluearchive-shiroko",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Shiroko",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "차갑고 무감정해 보이는 인상과 학교에 대한 깊은 헌신이 대비된다."
+    },
+    {
+      "id": "game-bluearchive-sumire",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Sumire",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "훈련에 열정적이며 근육과 운동으로 문제를 해결하려는 성향이 강조된다."
+    },
+    {
+      "id": "game-bluearchive-tsurugi",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Tsurugi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "평소 거칠고 호전적이지만 선생과 함께 있을 때는 부드러워진다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-chise",
+      "tag": "천연",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Chise",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "멍한 성향이 있으며 주위의 동경을 받는다는 사실에도 무심하다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-akari",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Akari",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "엄청난 식사량으로 여러 먹기 대회의 우승자라고 명시된다."
+    },
+    {
+      "id": "game-bluearchive-nonomi",
+      "tag": "치유계",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Nonomi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "극단적인 성격의 대책위원회 구성원 사이에서 정서적 지지와 균형을 제공한다."
+    },
+    {
+      "id": "game-bluearchive-kayoko",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kayoko",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "무서운 인상 때문에 불량배로 오해받지만 실제로는 악의를 품지 않는다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-junko",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Junko",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "미식연구회의 대식가이며 맛있는 음식 앞에서는 열중한다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-serika",
+      "tag": "츤데레",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Serika",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "학교를 싫어하는 말을 하지만 몰래 아르바이트까지 하며 빚 갚기에 헌신한다."
+    },
+    {
+      "id": "game-bluearchive-tsubaki",
+      "tag": "잠꾸러기",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Tsubaki",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "앉거나 서거나 먹는 중에도 잠들 수 있으며 편히 자려고 수련한다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-haruka",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Haruka",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "소심하고 자존감이 낮은 성향이라고 프로필에 직접 서술된다."
+    },
+    {
+      "id": "game-bluearchive-haruka",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Haruka",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "소심한 평소 태도와 동료도 무서워할 정도의 발상이 대비된다."
+    },
+    {
+      "id": "game-bluearchive-kotori",
+      "tag": "수다쟁이",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kotori",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "물리·기계 이야기를 좋아하는 수다쟁이이며 문제가 생기면 먼저 설명하러 온다."
+    },
+    {
+      "id": "game-bluearchive-suzumi",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Suzumi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "강한 정의감 때문에 냉정하다고 오해받지만 친근한 면도 있다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-pina",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Pina",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "밝고 활기차며 다른 사람을 돕는 것을 좋아한다고 직접 소개된다."
+    },
+    {
+      "id": "game-bluearchive-hibiki",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hibiki",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "다른 학생에 비해 사람을 대하거나 말로 표현하는 데 서툴다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-hibiki",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hibiki",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "타고난 공학 재능으로 뛰어난 발명품을 만드는 인물로 설명된다."
+    },
+    {
+      "id": "game-bluearchive-karin",
+      "tag": "상식인",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Karin",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "임무 중 아스나와 아카네가 과열되면 제지하는 신중한 역할이라고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-saya",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Saya",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "천재 발명가이며 초등학교 때 여섯 학위를 얻었다고 명시된다."
+    },
+    {
+      "id": "game-bluearchive-hanae",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hanae",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "명랑하고 활기차며 삶을 긍정적으로 바라보는 성향이라고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-hare",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hare",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "밀레니엄에서도 전례 없는 천재이며 학교의 첨단 기술 다수를 개발했다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-chinatsu",
+      "tag": "상식인",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Chinatsu",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "선도부에서 상식적인 판단을 하며 아코와 이오리의 폭주를 막는 역할이다."
+    },
+    {
+      "id": "game-bluearchive-chinatsu",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Chinatsu",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "엄한 말투의 차가운 인상과 귀여운 동물 앞에서 풀어지는 모습이 대비된다."
+    },
+    {
+      "id": "game-bluearchive-kotama",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kotama",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "실생활에서는 소심하고 부끄럼을 타는 성향이라고 명시된다."
+    },
+    {
+      "id": "game-bluearchive-kotama",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kotama",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "자신보다 어린 학생에게도 격식을 갖춘 높임말을 사용한다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-kotama",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kotama",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "현실에서의 소심함과 인터넷에서의 능숙한 말솜씨가 대비된다."
+    },
+    {
+      "id": "game-bluearchive-juri",
+      "tag": "요리치",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Juri",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "성심껏 요리하지만 결과물이 기괴할 정도로 맛없다고 프로필에서 설명한다."
+    },
+    {
+      "id": "game-bluearchive-serina",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Serina",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "다소 소심하며 다툼과 충돌을 피하는 성향이라고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-shimiko",
+      "tag": "책벌레",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Shimiko",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "도서관의 모든 책을 읽은 드문 학생이며 처음 만난 사람에게도 책을 권한다."
+    },
+    {
+      "id": "game-bluearchive-mashiro",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Mashiro",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "평소 말수가 적지만 정의에 관한 이야기를 할 때에는 말이 많아진다."
+    },
+    {
+      "id": "game-bluearchive-izuna",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Izuna",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "밝고 명랑한 성향으로 매일 닌자가 되기 위한 수련에 매진한다."
+    },
+    {
+      "id": "game-bluearchive-midori",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Midori",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "외향적인 언니와 대비되는 내향적 성격이 프로필에 명시된다."
+    },
+    {
+      "id": "game-bluearchive-momoi",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Momoi",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "내향적인 동생과 대비되는 명랑하고 쾌활한 성격이라고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-yuzu",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Yuzu",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "사람을 대하기 어려워 게임개발부의 장롱 안에서 많은 시간을 보낸다."
+    },
+    {
+      "id": "game-bluearchive-mari",
+      "tag": "치유계",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Mari",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "차분하고 편안한 분위기 때문에 많은 학생이 상담을 청한다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-fubuki",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Fubuki",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "느긋한 공무원 생활을 동경하며 사건이 와도 태만한 태도를 유지한다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-chihiro",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Chihiro",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "뛰어난 해킹 실력을 가진 천재 프로그래머로 직접 소개된다."
+    },
+    {
+      "id": "game-bluearchive-chihiro",
+      "tag": "상식인",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Chihiro",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "다른 베리타스 구성원과 달리 상식을 지니고 해킹 윤리를 강조한다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-ui",
+      "tag": "책벌레",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Ui",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "사람보다 책을 좋아하며 오래된 도서관에서 고서를 정리하는 데 시간을 쓴다."
+    },
+    {
+      "id": "game-bluearchive-hinata",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Hinata",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "덜렁거리는 성향과 자신감 부족으로 실수를 자주 한다고 명시된다."
+    },
+    {
+      "id": "game-bluearchive-miyako",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Miyako",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "감정을 드러내지 않아 무심해 보이지만 소대에서 가장 다정한 마음을 지녔다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-miyu",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Miyu",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "온순하고 부끄럼이 많은 성격 때문에 생활에 어려움을 겪었다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-iroha",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Iroha",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "귀찮게 구는 것을 매우 싫어하며 사람을 피하려고 책을 들고 다닌다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-michiru",
+      "tag": "허세",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Michiru",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "근거 없는 자신감을 바탕으로 행동하는 경향이 있다고 프로필에 서술된다."
+    },
+    {
+      "id": "game-bluearchive-tsukuyo",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Tsukuyo",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "소심하며 자기 의견을 큰 소리로 말하기 어려워한다고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-saori",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Saori",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "게릴라 전술의 전문가라는 모습과 일상적 상식에 서툰 면이 대비된다."
+    },
+    {
+      "id": "game-bluearchive-kazusa",
+      "tag": "츤데레",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kazusa",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "친구들의 소동에 투덜대지만 사실 그런 면을 좋아한다고 소개된다."
+    },
+    {
+      "id": "game-bluearchive-kazusa",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kazusa",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "조용하고 차분한 성격으로 평소에는 자신에게 집중하는 편이라고 설명한다."
+    },
+    {
+      "id": "game-bluearchive-kokona",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "SCHALE DB 수록 게임 프로필: Kokona",
+        "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/main/data/en/students.json"
+      },
+      "evidence": "어린 나이에도 뛰어난 학습 능력을 인정받아 교관 권한을 받았다고 소개된다."
+    },
+    {
+      "id": "game-mobile-bandori-a1af8641170ec2",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Toyama Kasumi",
+        "url": "https://bandori.fandom.com/wiki/Toyama_Kasumi"
+      },
+      "evidence": "기본 게임 설정에서는 밝고 활동적이며 쉽게 친구를 사귀는 성향으로 설명된다."
+    },
+    {
+      "id": "game-mobile-bandori-96ad295dfa0982",
+      "tag": "마이페이스",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Hanazono Tae",
+        "url": "https://bandori.fandom.com/wiki/Hanazono_Tae"
+      },
+      "evidence": "자기 속도로 살아가는 느긋한 인물이라고 성격 절에서 소개된다."
+    },
+    {
+      "id": "game-mobile-bandori-96ad295dfa0982",
+      "tag": "천연",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Hanazono Tae",
+        "url": "https://bandori.fandom.com/wiki/Hanazono_Tae"
+      },
+      "evidence": "다소 엉뚱하며 상황에 맞지 않는 뜻밖의 말을 하는 경향이 명시된다."
+    },
+    {
+      "id": "game-mobile-bandori-55f6811ab221b5",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Ushigome Rimi",
+        "url": "https://bandori.fandom.com/wiki/Ushigome_Rimi"
+      },
+      "evidence": "수줍고 조용하며 자신감을 갖고 더 적극적으로 말하고 싶어 한다."
+    },
+    {
+      "id": "game-mobile-bandori-55f6811ab221b5",
+      "tag": "사투리",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Ushigome Rimi",
+        "url": "https://bandori.fandom.com/wiki/Ushigome_Rimi"
+      },
+      "evidence": "긴장하거나 말이 꼬일 때 예전에 살던 간사이 지역의 방언이 나온다."
+    },
+    {
+      "id": "game-mobile-bandori-7378737674335e",
+      "tag": "치유계",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Yamabuki Saaya",
+        "url": "https://bandori.fandom.com/wiki/Yamabuki_Saaya"
+      },
+      "evidence": "주변의 이야기를 들어 주고 어려울 때 돕는 공감적인 성격으로 설명된다."
+    },
+    {
+      "id": "game-mobile-bandori-a4cb894a2b13f6",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Ichigaya Arisa",
+        "url": "https://bandori.fandom.com/wiki/Ichigaya_Arisa"
+      },
+      "evidence": "성격 절에서 내향적이며 주로 집에서 시간을 보내는 인물로 소개된다."
+    },
+    {
+      "id": "game-mobile-bandori-a4cb894a2b13f6",
+      "tag": "츤데레",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Ichigaya Arisa",
+        "url": "https://bandori.fandom.com/wiki/Ichigaya_Arisa"
+      },
+      "evidence": "솔직하지 못해 날카롭게 말하지만 칭찬에는 얼굴을 붉히며 다정한 면을 드러낸다."
+    },
+    {
+      "id": "game-mobile-bandori-a4cb894a2b13f6",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Ichigaya Arisa",
+        "url": "https://bandori.fandom.com/wiki/Ichigaya_Arisa"
+      },
+      "evidence": "날카로운 말투 때문에 특히 카스미와 자주 말다툼한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-54eb9bda5ed93e",
+      "tag": "쿨데레",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Minato Yukina",
+        "url": "https://bandori.fandom.com/wiki/Minato_Yukina"
+      },
+      "evidence": "초반의 냉정하고 감정을 드러내지 않는 태도와 가까운 사람에게 보이는 부드러움이 대비된다."
+    },
+    {
+      "id": "game-mobile-bandori-54eb9bda5ed93e",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Minato Yukina",
+        "url": "https://bandori.fandom.com/wiki/Minato_Yukina"
+      },
+      "evidence": "완벽한 결과를 위해 연습을 중시하며 음악에 강한 열정을 보인다고 서술된다."
+    },
+    {
+      "id": "game-mobile-bandori-1b68c39e52db8f",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Hikawa Sayo",
+        "url": "https://bandori.fandom.com/wiki/Hikawa_Sayo"
+      },
+      "evidence": "격식을 갖춰 말하고 대부분의 상대를 성에 호칭을 붙여 부른다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-1b68c39e52db8f",
+      "tag": "츤데레",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Hikawa Sayo",
+        "url": "https://bandori.fandom.com/wiki/Hikawa_Sayo"
+      },
+      "evidence": "좋아하는 것을 고집스럽게 부정하고 날 선 말과 실제 마음이 다르다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-c3752ec3a8f97d",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Udagawa Ako",
+        "url": "https://bandori.fandom.com/wiki/Udagawa_Ako"
+      },
+      "evidence": "성격 절에서 중2병 성향을 명시하며 마법적 힘을 지닌 역할을 즐긴다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-c3752ec3a8f97d",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Udagawa Ako",
+        "url": "https://bandori.fandom.com/wiki/Udagawa_Ako"
+      },
+      "evidence": "밝고 떠들썩한 성격과 드럼에 대한 열정이 함께 서술된다."
+    },
+    {
+      "id": "game-mobile-bandori-a8d337a6a55aeb",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Shirokane Rinko",
+        "url": "https://bandori.fandom.com/wiki/Shirokane_Rinko"
+      },
+      "evidence": "부끄럼이 많고 내향적이며 초기에는 남들 앞에서 말하기를 두려워했다."
+    },
+    {
+      "id": "game-mobile-bandori-a8d337a6a55aeb",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Shirokane Rinko",
+        "url": "https://bandori.fandom.com/wiki/Shirokane_Rinko"
+      },
+      "evidence": "편안함을 느끼기 전에는 대체로 조용히 있는 경향이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-6caadb945cd1cc",
+      "tag": "치유계",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Imai Lisa",
+        "url": "https://bandori.fandom.com/wiki/Imai_Lisa"
+      },
+      "evidence": "긴장된 상황을 중재하고 친구가 힘들어하면 먼저 도와 밴드의 균형을 잡는다."
+    },
+    {
+      "id": "game-mobile-bandori-dafd7c5298c37b",
+      "tag": "쿨데레",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Mitake Ran",
+        "url": "https://bandori.fandom.com/wiki/Mitake_Ran"
+      },
+      "evidence": "무심하고 차가워 보이는 겉태도와 친구들을 조용히 살피는 따뜻함이 대비된다."
+    },
+    {
+      "id": "game-mobile-bandori-1d20e483760c6a",
+      "tag": "능글",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Aoba Moca",
+        "url": "https://bandori.fandom.com/wiki/Aoba_Moca"
+      },
+      "evidence": "여유 있고 장난스러운 태도로 다른 사람을 자주 놀린다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-35b4c8eaddaee4",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Uehara Himari",
+        "url": "https://bandori.fandom.com/wiki/Uehara_Himari"
+      },
+      "evidence": "놀림에 약하고 때때로 덜렁거리는 성향이라고 성격 절에 명시된다."
+    },
+    {
+      "id": "game-mobile-bandori-fc24075c211c96",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Udagawa Tomoe",
+        "url": "https://bandori.fandom.com/wiki/Udagawa_Tomoe"
+      },
+      "evidence": "소중한 사람이 상처받았다고 생각하면 앞뒤를 재기보다 먼저 뛰어드는 성향이다."
+    },
+    {
+      "id": "game-mobile-bandori-eb43a833003a4f",
+      "tag": "치유계",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Hazawa Tsugumi",
+        "url": "https://bandori.fandom.com/wiki/Hazawa_Tsugumi"
+      },
+      "evidence": "쉽게 낙담하지 않는 낙관적인 태도로 다른 밴드 멤버의 기운을 북돋운다."
+    },
+    {
+      "id": "game-mobile-bandori-95c0fb74268026",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Satou Masuki",
+        "url": "https://bandori.fandom.com/wiki/Satou_Masuki"
+      },
+      "evidence": "불량배 같은 거친 인상과 귀여운 것을 좋아하고 케이크를 잘 굽는 면이 대비된다."
+    },
+    {
+      "id": "game-mobile-bandori-a51cc981a7b94f",
+      "tag": "3인칭화",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Nyubara Reona",
+        "url": "https://bandori.fandom.com/wiki/Nyubara_Reona"
+      },
+      "evidence": "PAREO로 활동할 때는 자신을 3인칭으로 부르며 평소 레오나일 때와 구분된다."
+    },
+    {
+      "id": "game-mobile-bandori-a51cc981a7b94f",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Nyubara Reona",
+        "url": "https://bandori.fandom.com/wiki/Nyubara_Reona"
+      },
+      "evidence": "PAREO일 때는 데스·마스형의 정중한 말투를 쓰는 것으로 설명된다."
+    },
+    {
+      "id": "game-mobile-bandori-311f5a99c210c4",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Kurata Mashiro",
+        "url": "https://bandori.fandom.com/wiki/Kurata_Mashiro"
+      },
+      "evidence": "조용하고 수줍어하며 낯선 사람에게 나쁜 인상을 줄까 걱정한다고 서술된다."
+    },
+    {
+      "id": "game-mobile-bandori-4d2865692f124e",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Kirigaya Touko",
+        "url": "https://bandori.fandom.com/wiki/Kirigaya_Touko"
+      },
+      "evidence": "밝고 개방적인 성격으로 학교와 SNS에서 사람들을 모으는 인물이다."
+    },
+    {
+      "id": "game-mobile-bandori-43efda1ace9d8e",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Hiromachi Nanami",
+        "url": "https://bandori.fandom.com/wiki/Hiromachi_Nanami"
+      },
+      "evidence": "뛰어난 성적과 예술적 재능을 숨기며 보통 사람처럼 보이려 한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-98c7aec5ee510e",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Futaba Tsukushi",
+        "url": "https://bandori.fandom.com/wiki/Futaba_Tsukushi"
+      },
+      "evidence": "믿음직한 사람이 되려고 노력하지만 종종 덜렁거리는 면이 드러난다."
+    },
+    {
+      "id": "game-mobile-bandori-8a549ec1e1e13e",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Yashio Rui",
+        "url": "https://bandori.fandom.com/wiki/Yashio_Rui"
+      },
+      "evidence": "논리적이고 현실적인 태도와 함께 정중한 말투를 사용한다고 명시된다."
+    },
+    {
+      "id": "game-mobile-bandori-8a549ec1e1e13e",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Yashio Rui",
+        "url": "https://bandori.fandom.com/wiki/Yashio_Rui"
+      },
+      "evidence": "재능과 음악에 관한 평가를 날카롭고 직설적으로 표현한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-c2f4d7bb3adecb",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Takamatsu Tomori",
+        "url": "https://bandori.fandom.com/wiki/Takamatsu_Tomori"
+      },
+      "evidence": "대화에서 말을 더듬거나 눈을 맞추기 어려워하는 서툰 대인 태도가 서술된다."
+    },
+    {
+      "id": "game-mobile-bandori-54a0429897831c",
+      "tag": "마이페이스",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Kaname Raana",
+        "url": "https://bandori.fandom.com/wiki/Kaname_Raana"
+      },
+      "evidence": "자기 기분에 따라 연습에 오고 가는 변덕스러운 행동이 반복해서 소개된다."
+    },
+    {
+      "id": "game-mobile-bandori-2df9d075e60a03",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Shiina Taki",
+        "url": "https://bandori.fandom.com/wiki/Shiina_Taki"
+      },
+      "evidence": "짧은 성미와 직설적인 태도 때문에 무뚝뚝하게 보인다고 설명한다."
+    },
+    {
+      "id": "game-mobile-bandori-2df9d075e60a03",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "BanG Dream 위키 성격 설명: Shiina Taki",
+        "url": "https://bandori.fandom.com/wiki/Shiina_Taki"
+      },
+      "evidence": "거친 겉모습과 달리 깊이 배려하고 주변을 세심하게 관찰하는 면이 서술된다."
+    },
+    {
+      "id": "game-genshin-albedo",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Albedo",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "크라이데프린츠라는 이름으로 알려진 천재 연금술사로 소개된다."
+    },
+    {
+      "id": "game-genshin-alhaitham",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Alhaitham",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "비범한 지성과 재능을 지녔다고 캐릭터 소개에 명시된다."
+    },
+    {
+      "id": "game-genshin-amber",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Amber",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "항상 활기가 넘치는 성향이라고 캐릭터 소개에 직접 적혀 있다."
+    },
+    {
+      "id": "game-genshin-collei",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Collei",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "열정적인 말과 행동 뒤에 다소 내향적인 성격을 숨긴다고 설명한다."
+    },
+    {
+      "id": "game-genshin-freminet",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Freminet",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "거리를 두는 차가운 태도 아래 순수한 마음을 지녔다고 소개된다."
+    },
+    {
+      "id": "game-genshin-lisa",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Lisa",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "수메르 아카데미아에서 200년간 가장 뛰어난 졸업생으로 평가받았다고 소개된다."
+    },
+    {
+      "id": "game-genshin-lynette",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Lynette",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "말수가 적으며 감정도 쉽게 읽기 어려운 마술 조수라고 설명한다."
+    },
+    {
+      "id": "game-genshin-qiqi",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Qiqi",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "말과 감정 표현이 적은 인물이라고 기본 소개에서 설명한다."
+    },
+    {
+      "id": "game-genshin-rosaria",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "genshin-db 수록 캐릭터 소개: Rosaria",
+        "url": "https://genshin-db-api.vercel.app/api/v5/characters?query=names&matchCategories=true&verboseCategories=true&resultLanguage=English"
+      },
+      "evidence": "날카롭고 차가운 말과 태도로 알려졌다고 캐릭터 소개에 적혀 있다."
+    },
+    {
+      "id": "anime-anilist-34470",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kurisu Makise",
+        "url": "https://anilist.co/character/34470"
+      },
+      "evidence": "소개문에서 캐릭터를 츤데레라고 직접 지칭한다."
+    },
+    {
+      "id": "anime-anilist-35252",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "AniList 캐릭터 소개: Rintarou Okabe",
+        "url": "https://anilist.co/character/35252"
+      },
+      "evidence": "매드 사이언티스트를 자처하며 중2병 성향을 보인다고 직접 설명한다."
+    },
+    {
+      "id": "anime-anilist-89361",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "AniList 캐릭터 소개: Megumin",
+        "url": "https://anilist.co/character/89361"
+      },
+      "evidence": "중2병식 말투와 옷차림을 지녔다고 소개문에서 명시한다."
+    },
+    {
+      "id": "anime-anilist-22037",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "AniList 캐릭터 소개: Hitagi Senjougahara",
+        "url": "https://anilist.co/character/22037"
+      },
+      "evidence": "자신을 츤데레라고 부르는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-22037",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Hitagi Senjougahara",
+        "url": "https://anilist.co/character/22037"
+      },
+      "evidence": "늘 상대를 공격하는 듯한 거친 말투를 쓴다고 소개한다."
+    },
+    {
+      "id": "anime-anilist-45887",
+      "tag": "사투리",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Sasha Blouse",
+        "url": "https://anilist.co/character/45887"
+      },
+      "evidence": "고향의 방언을 쓰지만 부끄러워 초기에는 정중한 말투로 감췄다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-45887",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Sasha Blouse",
+        "url": "https://anilist.co/character/45887"
+      },
+      "evidence": "초기에는 고향 방언을 숨기려 지나치게 격식 있는 정중한 말투를 쓴다."
+    },
+    {
+      "id": "anime-anilist-45887",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Sasha Blouse",
+        "url": "https://anilist.co/character/45887"
+      },
+      "evidence": "음식을 비축하며 식욕이 매우 강하고 먹는 일에서 큰 위안을 얻는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65865",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "AniList 캐릭터 소개: Rikka Takanashi",
+        "url": "https://anilist.co/character/65865"
+      },
+      "evidence": "오른눈의 특별한 힘을 자처하는 중2병 캐릭터라고 소개문에서 명시한다."
+    },
+    {
+      "id": "anime-anilist-65865",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Rikka Takanashi",
+        "url": "https://anilist.co/character/65865"
+      },
+      "evidence": "자주 넘어지거나 물건을 잊어버리는 덜렁거림이 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-88349",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "AniList 캐릭터 소개: Eris Boreas Greyrat",
+        "url": "https://anilist.co/character/88349"
+      },
+      "evidence": "짧은 성미를 지닌 츤데레라고 소개문에서 직접 지칭한다."
+    },
+    {
+      "id": "anime-anilist-88349",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Eris Boreas Greyrat",
+        "url": "https://anilist.co/character/88349"
+      },
+      "evidence": "쉽게 화를 내는 성미가 소개문에 명시된다."
+    },
+    {
+      "id": "anime-anilist-835",
+      "tag": "3인칭화",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Misa Amane",
+        "url": "https://anilist.co/character/835"
+      },
+      "evidence": "자신을 미사미사라고 부르는 3인칭 자칭을 사용한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-40881",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Mikasa Ackerman",
+        "url": "https://anilist.co/character/40881"
+      },
+      "evidence": "훈련병 가운데 천재로 여겨지며 전투와 기동에서 뛰어나다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-80",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Light Yagami",
+        "url": "https://anilist.co/character/80"
+      },
+      "evidence": "소개문에서 직접 천재라고 지칭하며 높은 판단 능력을 설명한다."
+    },
+    {
+      "id": "anime-anilist-89616",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shigeo Kageyama",
+        "url": "https://anilist.co/character/89616"
+      },
+      "evidence": "평소 조용하고 정중하게 행동하는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-120649",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kaguya Shinomiya",
+        "url": "https://anilist.co/character/120649"
+      },
+      "evidence": "마음먹은 일을 해낼 수 있는 다재다능한 천재로 직접 소개된다."
+    },
+    {
+      "id": "anime-anilist-500",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Sakura Matou",
+        "url": "https://anilist.co/character/500"
+      },
+      "evidence": "겉으로는 수줍고 소심하지만 내면은 강한 인물로 설명된다."
+    },
+    {
+      "id": "anime-anilist-126635",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Megumi Fushiguro",
+        "url": "https://anilist.co/character/126635"
+      },
+      "evidence": "무표정하고 계산적으로 보이지만 선하고 친절한 사람들을 지키려 한다."
+    },
+    {
+      "id": "anime-anilist-133676",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Marin Kitagawa",
+        "url": "https://anilist.co/character/133676"
+      },
+      "evidence": "성숙한 면과 별개로 덜렁거리며 손으로 만드는 일에도 서툴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-133676",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Marin Kitagawa",
+        "url": "https://anilist.co/character/133676"
+      },
+      "evidence": "친절하고 명랑하며 사람들과 잘 어울리는 성격이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-89220",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shouto Todoroki",
+        "url": "https://anilist.co/character/89220"
+      },
+      "evidence": "대체로 조용하고 속을 잘 드러내지 않는 성향이라고 서술된다."
+    },
+    {
+      "id": "anime-anilist-88892",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Katsuki Bakugou",
+        "url": "https://anilist.co/character/88892"
+      },
+      "evidence": "쉽게 화를 내며 완전히 이기지 못하면 성미를 잃는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-88892",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Katsuki Bakugou",
+        "url": "https://anilist.co/character/88892"
+      },
+      "evidence": "전투·판단·학업 등에서 뛰어난 타고난 천재로 소개된다."
+    },
+    {
+      "id": "anime-anilist-124142",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Senkuu Ishigami",
+        "url": "https://anilist.co/character/124142"
+      },
+      "evidence": "방대한 과학 지식으로 여러 도구와 기계를 발명하는 천재라고 명시된다."
+    },
+    {
+      "id": "anime-anilist-61",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Robin Nico",
+        "url": "https://anilist.co/character/61"
+      },
+      "evidence": "흥미롭거나 중요한 일이 있을 때 주로 말하는 조용한 인물로 설명한다."
+    },
+    {
+      "id": "anime-anilist-61",
+      "tag": "상식인",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Robin Nico",
+        "url": "https://anilist.co/character/61"
+      },
+      "evidence": "동료들의 과장된 반응과 달리 침착하게 상황을 분석하는 가장 분별 있는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-5",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Ichigo Kurosaki",
+        "url": "https://anilist.co/character/5"
+      },
+      "evidence": "고집이 세고 성급하며 도발을 받으면 맞서는 성향을 스스로도 인정한다."
+    },
+    {
+      "id": "anime-anilist-137081",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Aki Hayakawa",
+        "url": "https://anilist.co/character/137081"
+      },
+      "evidence": "동료 앞에서는 무뚝뚝하고 믿음직하지만 혼자일 때는 마음이 여리다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-129130",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Inosuke Hashibira",
+        "url": "https://anilist.co/character/129130"
+      },
+      "evidence": "극도로 성급하고 자존심이 강하며 상대를 자주 도발한다고 서술된다."
+    },
+    {
+      "id": "anime-anilist-46494",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Armin Arlert",
+        "url": "https://anilist.co/character/46494"
+      },
+      "evidence": "뛰어난 분석과 창의적 전략으로 팀에 기여하는 전략적 천재로 소개된다."
+    },
+    {
+      "id": "anime-anilist-4003",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Joutarou Kuujou",
+        "url": "https://anilist.co/character/4003"
+      },
+      "evidence": "빠르게 화를 내는 성미가 있다고 소개문에서 직접 설명한다."
+    },
+    {
+      "id": "anime-anilist-71121",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Hange Zoe",
+        "url": "https://anilist.co/character/71121"
+      },
+      "evidence": "거인 연구 외에도 무기·작전·발명에 뛰어난 천재라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-71121",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Hange Zoe",
+        "url": "https://anilist.co/character/71121"
+      },
+      "evidence": "활기차고 자유분방한 과학자로 직접 소개된다."
+    },
+    {
+      "id": "anime-anilist-89028",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Izuku Midoriya",
+        "url": "https://anilist.co/character/89028"
+      },
+      "evidence": "초기에는 소심하고 조심스러운 성격이며 점차 자신감을 얻는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-257562",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Hitori Gotou",
+        "url": "https://anilist.co/character/257562"
+      },
+      "evidence": "수줍고 어두운 성향 때문에 친구나 밴드를 만들지 못한 초기 모습이 소개된다."
+    },
+    {
+      "id": "anime-anilist-130050",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Giyuu Tomioka",
+        "url": "https://anilist.co/character/130050"
+      },
+      "evidence": "말과 감정을 절제하며 대체로 차분한 인상을 준다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-66171",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kyouko Hori",
+        "url": "https://anilist.co/character/66171"
+      },
+      "evidence": "에너지가 넘치며 주변에 밝은 분위기를 만드는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-126373",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Miku Nakano",
+        "url": "https://anilist.co/character/126373"
+      },
+      "evidence": "말수가 적고 조용한 세 번째 자매로 직접 소개된다."
+    },
+    {
+      "id": "anime-anilist-126373",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Miku Nakano",
+        "url": "https://anilist.co/character/126373"
+      },
+      "evidence": "자신감이 낮고 속을 드러내지 않다가 후타로의 영향으로 마음을 연다."
+    },
+    {
+      "id": "anime-anilist-129133",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kyoujurou Rengoku",
+        "url": "https://anilist.co/character/129133"
+      },
+      "evidence": "염주로서 임무에 큰 열의를 지니며 엄격한 수련을 계속했다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-67327",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Yuu Nishinoya",
+        "url": "https://anilist.co/character/67327"
+      },
+      "evidence": "에너지가 많고 떠들썩한 행동으로 눈길을 끄는 성격이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-209",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kyou Souma",
+        "url": "https://anilist.co/character/209"
+      },
+      "evidence": "고집이 세고 쉽게 도발에 넘어가 화를 내는 소년이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-123385",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Phosphophyllite",
+        "url": "https://anilist.co/character/123385"
+      },
+      "evidence": "초기에는 자신감이 넘치면서도 덜렁거리고 순진한 보석으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-71267",
+      "tag": "마이페이스",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kenma Kozume",
+        "url": "https://anilist.co/character/71267"
+      },
+      "evidence": "차분하며 보통 자기 속도대로 행동한다고 소개문에서 설명한다."
+    },
+    {
+      "id": "anime-anilist-71267",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kenma Kozume",
+        "url": "https://anilist.co/character/71267"
+      },
+      "evidence": "게임을 즐기며 내향적인 성향을 지닌다고 직접 서술된다."
+    },
+    {
+      "id": "anime-anilist-2075",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kamina",
+        "url": "https://anilist.co/character/2075"
+      },
+      "evidence": "목표를 향한 강한 열정을 활기찬 연설로 드러내고 주변을 움직인다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-284157",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Lucy",
+        "url": "https://anilist.co/character/284157"
+      },
+      "evidence": "상당히 내향적이고 자신의 과거를 이야기하기 좋아하지 않는다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-89225",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shouta Aizawa",
+        "url": "https://anilist.co/character/89225"
+      },
+      "evidence": "무감정하고 무뚝뚝해 보이지만 학생들에게 약하며 진심으로 아낀다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-2007",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shikamaru Nara",
+        "url": "https://anilist.co/character/2007"
+      },
+      "evidence": "연필을 드는 일도 귀찮아할 만큼 수고를 피하는 평소 태도가 묘사된다."
+    },
+    {
+      "id": "anime-anilist-2007",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shikamaru Nara",
+        "url": "https://anilist.co/character/2007"
+      },
+      "evidence": "평소의 게으름과 별개로 매우 높은 지능과 뛰어난 임무 판단력을 지녔다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-210",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kisuke Urahara",
+        "url": "https://anilist.co/character/210"
+      },
+      "evidence": "가벼운 태도와 달리 말투는 항상 정중하며 때로는 비꼬기도 한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-12064",
+      "tag": "덜렁이",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Taiga Aisaka",
+        "url": "https://anilist.co/character/12064"
+      },
+      "evidence": "쉽게 화를 내는 면과 함께 상당히 덜렁거린다고 소개문에 명시된다."
+    },
+    {
+      "id": "anime-anilist-12064",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Taiga Aisaka",
+        "url": "https://anilist.co/character/12064"
+      },
+      "evidence": "다른 사람에게 거칠게 발끈하며 쉽게 화를 내는 성향이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-2219",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Lain Iwakura",
+        "url": "https://anilist.co/character/2219"
+      },
+      "evidence": "초기에는 친구와 관심사가 적은 수줍은 중학생으로 묘사된다."
+    },
+    {
+      "id": "anime-anilist-55131",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Houtarou Oreki",
+        "url": "https://anilist.co/character/55131"
+      },
+      "evidence": "기운을 아끼려는 원칙 때문에 에너지를 쓸 만한 활동을 피한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-55131",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Houtarou Oreki",
+        "url": "https://anilist.co/character/55131"
+      },
+      "evidence": "조용하며 주변 일에 큰 관심을 보이지 않는 학생으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-260329",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Chisato Nishikigi",
+        "url": "https://anilist.co/character/260329"
+      },
+      "evidence": "카페 리코리코에서 즐겁고 명랑하게 일하는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-75216",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Souma Yukihira",
+        "url": "https://anilist.co/character/75216"
+      },
+      "evidence": "아버지와의 경쟁을 동력으로 요리 실력을 끊임없이 발전시키려 한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-261674",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Nijika Ijichi",
+        "url": "https://anilist.co/character/261674"
+      },
+      "evidence": "활기차고 명랑한 고등학생이자 밴드의 정리 역할로 소개된다."
+    },
+    {
+      "id": "anime-anilist-218648",
+      "tag": "능글",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Hina Chouno",
+        "url": "https://anilist.co/character/218648"
+      },
+      "evidence": "친구들과 함께 있을 때 타이키를 자주 장난스럽게 놀린다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-203384",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Akane Kurokawa",
+        "url": "https://anilist.co/character/203384"
+      },
+      "evidence": "수줍고 조용하지만 역할 준비에는 진지하게 임하는 배우라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-125168",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Legoshi",
+        "url": "https://anilist.co/character/125168"
+      },
+      "evidence": "무서운 육식동물로 오해받는 외모와 조용하고 섬세한 성격이 대비된다."
+    },
+    {
+      "id": "anime-anilist-89277",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Garou",
+        "url": "https://anilist.co/character/89277"
+      },
+      "evidence": "싸움에서 천재적 재능을 지닌 인물이라고 소개문에서 직접 설명한다."
+    },
+    {
+      "id": "anime-anilist-46498",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Jean Kirstein",
+        "url": "https://anilist.co/character/46498"
+      },
+      "evidence": "훈련병 시절에는 쉽게 흥분하고 자극받으면 폭력적으로 반응했다고 서술된다."
+    },
+    {
+      "id": "anime-anilist-67069",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Yui Yuigahama",
+        "url": "https://anilist.co/character/67069"
+      },
+      "evidence": "명랑하고 외향적인 소녀라고 직접 소개된다."
+    },
+    {
+      "id": "anime-anilist-122445",
+      "tag": "쿨데레",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Nanachi",
+        "url": "https://anilist.co/character/122445"
+      },
+      "evidence": "차갑고 거리를 두는 겉태도 뒤에 깊은 연민과 헌신을 숨긴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-19566",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Mio Akiyama",
+        "url": "https://anilist.co/character/19566"
+      },
+      "evidence": "다정하지만 매우 수줍고 예민한 성격이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-19566",
+      "tag": "상식인",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Mio Akiyama",
+        "url": "https://anilist.co/character/19566"
+      },
+      "evidence": "동료들 사이에서 이성적인 판단을 맡으며 문제가 생기면 의지받는 인물이다."
+    },
+    {
+      "id": "anime-anilist-162969",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Seishirou Nagi",
+        "url": "https://anilist.co/character/162969"
+      },
+      "evidence": "편하게 살 수 있으면 아무것도 하지 않아도 만족하는 게으른 성향으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-162969",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Seishirou Nagi",
+        "url": "https://anilist.co/character/162969"
+      },
+      "evidence": "뛰어난 반사 신경과 운동 능력 등 타고난 축구 재능이 명시된다."
+    },
+    {
+      "id": "anime-anilist-268676",
+      "tag": "천연",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Kaoruko Waguri",
+        "url": "https://anilist.co/character/268676"
+      },
+      "evidence": "똑똑하고 친절하지만 종종 엉뚱한 모습을 보인다고 직접 소개된다."
+    },
+    {
+      "id": "anime-anilist-82525",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shiro",
+        "url": "https://anilist.co/character/82525"
+      },
+      "evidence": "천재 게이머이며 남매 중 침착하게 사고를 담당하는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-89221",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Ochako Uraraka",
+        "url": "https://anilist.co/character/89221"
+      },
+      "evidence": "사교적이고 생기 넘치며 사소한 일에도 쉽게 신나는 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-89221",
+      "tag": "천연",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Ochako Uraraka",
+        "url": "https://anilist.co/character/89221"
+      },
+      "evidence": "때때로 엉뚱하며 자신도 모르게 직설적으로 말한다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-136844",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Mafuyu Satou",
+        "url": "https://anilist.co/character/136844"
+      },
+      "evidence": "조용하고 차분하며 생각과 감정을 말로 표현하는 데 서툴다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-126374",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Yotsuba Nakano",
+        "url": "https://anilist.co/character/126374"
+      },
+      "evidence": "밝고 에너지 넘치는 성격으로 다른 사람을 적극적으로 돕는다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-127445",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Gen Asagiri",
+        "url": "https://anilist.co/character/127445"
+      },
+      "evidence": "이기적이고 남을 조종하는 인상 뒤에 타인을 해치지 못하는 선한 면을 숨긴다."
+    },
+    {
+      "id": "anime-anilist-83017",
+      "tag": "능글",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Shinoa Hiiragi",
+        "url": "https://anilist.co/character/83017"
+      },
+      "evidence": "비꼬는 말과 함께 다른 사람, 특히 유이치로를 놀리는 것을 즐긴다고 소개된다."
+    },
+    {
+      "id": "anime-anilist-89199",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Ryuunosuke Akutagawa",
+        "url": "https://anilist.co/character/89199"
+      },
+      "evidence": "성미가 급하고 무능함을 참지 못하는 태도 때문에 부하들이 두려워한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-22050",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Nadeko Sengoku",
+        "url": "https://anilist.co/character/22050"
+      },
+      "evidence": "초기에는 시선을 아래로 두고 부끄럼을 타는 성격이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-2456",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Akira Fudou",
+        "url": "https://anilist.co/character/2456"
+      },
+      "evidence": "작품 초반에는 수줍고 조용히 말하는 소년으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-151486",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: William Moriarty",
+        "url": "https://anilist.co/character/151486"
+      },
+      "evidence": "계급 체계를 뒤엎으려는 천재 수학 교수로 직접 소개된다."
+    },
+    {
+      "id": "anime-anilist-6977",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Sawako Kuronuma",
+        "url": "https://anilist.co/character/6977"
+      },
+      "evidence": "조용하고 수줍은 성격 때문에 사교에 어려움을 겪지만 점차 친구를 만든다."
+    },
+    {
+      "id": "anime-anilist-75284",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Erina Nakiri",
+        "url": "https://anilist.co/character/75284"
+      },
+      "evidence": "요리사와 학생에게 가차 없는 평가를 내리는 인물로 소개된다."
+    },
+    {
+      "id": "anime-anilist-89249",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Denki Kaminari",
+        "url": "https://anilist.co/character/89249"
+      },
+      "evidence": "친근하고 사교적이며 에너지 넘치는 소년이라고 직접 설명한다."
+    },
+    {
+      "id": "anime-anilist-1080",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "AniList 캐릭터 소개: Grimmjow Jaegerjaquez",
+        "url": "https://anilist.co/character/1080"
+      },
+      "evidence": "겉으로는 느긋해 보이지만 충동적이고 성미가 매우 급하다고 소개된다."
+    },
+    {
+      "id": "game-nikke-privaty",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Prydwen 캐릭터 소개·평가: Privaty",
+        "url": "https://www.prydwen.gg/nikke/characters/privaty"
+      },
+      "evidence": "캐릭터 장점에서 츤데레라고 직접 지칭하며, 강한 척하지만 남을 돌보기 좋아한다고 설명한다."
+    },
+    {
+      "id": "game-nikke-guillotine",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "Prydwen 캐릭터 소개·평가: Guillotine",
+        "url": "https://www.prydwen.gg/nikke/characters/guillotine"
+      },
+      "evidence": "소개에서 자신만의 세계와 고독한 운명을 강조하며, 평가에서도 중2병 캐릭터로 직접 지칭한다."
+    },
+    {
+      "id": "game-hsr-qingque",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "Prydwen 캐릭터 소개·평가: Qingque",
+        "url": "https://www.prydwen.gg/star-rail/characters/qingque"
+      },
+      "evidence": "편한 공무원 생활을 기대했고 일을 피하는 솜씨를 갈고닦았다는 소개로 게으른 태도가 강조된다."
+    }
+  ]
+}
