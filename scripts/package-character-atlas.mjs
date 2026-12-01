@@ -5,6 +5,8 @@ import {createHash} from 'node:crypto';
 import {gzipSync,gunzipSync} from 'node:zlib';
 import {enrichAtlas} from './enrich-atlas.mjs';
 import {mergeAtlasTraits} from './merge-atlas-traits.mjs';
+import {applyCensus,levelNames,writeCensusFiles} from './atlas-census.mjs';
+import {censusPage,characterSurveySection} from './atlas-census-page.mjs';
 
 // Publish a separate derived package. The source atlas and its offline HTML are never changed.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -16,8 +18,12 @@ const raw=fs.readFileSync(path.join(source,'atlas.json'));
 const sourceHash=hash(raw),db=JSON.parse(raw.toString('utf8'));
 const traitFiles={외형과복장:'appearance',성격과행동:'personality',역할과관계:'roles'};
 const traitInputs=Object.values(traitFiles).map(name=>path.join(root,'scripts','atlas-traits',name+'.json'));
+const censusDir=path.join(root,'scripts','atlas-census');
+const censusNames=fs.readdirSync(censusDir).filter(file=>file.endsWith('.json')).sort();
+for(const required of ['anime.json','games.json','bangumi.json','supplement.json'])if(!censusNames.includes(required))throw Error('Missing census source: '+required);
 const versionInputs = [
   fileURLToPath(import.meta.url),
+  ...['atlas-census.mjs','atlas-census-page.mjs'].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
   path.join(root,'scripts','merge-atlas-traits.mjs'),path.join(root,'scripts','atlas-trait-glosses.json'),...traitInputs,
   ...['index.html','research.html','app.js','research.js','style.css'].map(file => path.join(source,file)),
   ...['atlas-hosted-loader.js','atlas-fan-discovery.js','atlas-fan-discovery-labels.json','atlas-game-details.json','atlas-travelers.json','enrich-atlas.mjs','atlas-game-art/bluearchive-overlay.json'].map(name => path.join(root,'scripts',name))
@@ -50,6 +56,8 @@ const traitBundles=Object.fromEntries(Object.entries(traitFiles).map(([label,nam
   label,JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-traits',name+'.json'),'utf8').replace(/^\uFEFF/,''))]));
 const traitReport=mergeAtlasTraits(publicDB,traitBundles,
   JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-trait-glosses.json'),'utf8')));
+const censusBundles=Object.fromEntries(censusNames.map(file=>[file.slice(0,-5),JSON.parse(fs.readFileSync(path.join(censusDir,file),'utf8').replace(/^\uFEFF/,''))]));
+const census=applyCensus(publicDB,censusBundles);
 for(const c of publicDB.characters){
  if(!c.imageDataUrl)continue;
  const match=c.imageDataUrl.match(/^data:(image\/(?:webp|png|jpeg|gif));base64,([A-Za-z0-9+/=]+)$/);
@@ -61,6 +69,8 @@ for(const c of publicDB.characters){
 }
 if(images.length!==151)throw Error('Expected 151 Guardian Tales images');
 function gzipAsset(label,value){const plain=Buffer.from(JSON.stringify(value)),zipped=gzipSync(plain,{level:9});const digest=hash(zipped),rel='data/'+label+'.'+digest.slice(0,16)+'.json.gz';write(rel,zipped);return {path:rel,bytes:zipped.length,decodedBytes:plain.length,sha256:digest};}
+const censusFiles=writeCensusFiles(publicDB,censusBundles,write,gzipAsset);
+write('census.html',censusPage(census,censusFiles,publicDB));
 function splitArray(label,rows,{countLimit=Infinity,byteLimit=SHARD_BYTES}={}){
  const parts=[];let batch=[],bytes=2;
  function flush(){if(!batch.length)return;parts.push({...gzipAsset(label+'-'+String(parts.length).padStart(3,'0'),batch),records:batch.length});batch=[];bytes=2;}
@@ -99,6 +109,8 @@ const manifest={schemaVersion:1,version,sourceHash,generatedAt:new Date().toISOS
 const loader = fs.readFileSync(path.join(root, 'scripts/atlas-hosted-loader.js'), 'utf8');
 manifest.research.characterIndex = sourceIndex;
 manifest.traitCoverage = traitReport;
+manifest.traitCensus = census;
+manifest.censusFiles = censusFiles;
 write('data.js',loader);
 let app=fs.readFileSync(path.join(source,'app.js'),'utf8');
 app=app.replace('new URL(v)','new URL(v,location.href)');
@@ -108,6 +120,11 @@ app=app.replace("listTags(c).map(tagName).join(' | '),c.imageUrl,notes[c.id]", "
 if(!app.includes('safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)')||!app.includes('safeUrl(c.imageAssetUrl||c.imageUrl)'))throw Error('Reader adapter no longer matches source');
 write('app.js',fs.readFileSync(path.join(root,'scripts/atlas-fan-discovery.js'),'utf8')+'\n'+app);
 let research=fs.readFileSync(path.join(source,'research.js'),'utf8');
+const surveyHeading="+ '<h3>모에속성 근거</h3>'";
+if(!research.includes(surveyHeading)) throw Error('Missing character evidence section');
+research=research.replace(surveyHeading,"+ characterSurveySection(c,esc,link) + '<h3>모에속성 근거</h3>'");
+research=research.replace('const coverageNames = {',"const coverageNames = {traitCensus:'전수조사 자료 수준과 수록 현황',censusChanges:'전수조사 모에속성 추가 기록',");
+research='const levelNames='+JSON.stringify(levelNames)+';\n'+characterSurveySection.toString()+'\n'+research;
 research=research.replace('new URL(value)','new URL(value,location.href)');
 research=research.replace('function render() {', `function render() {
     if (window.ATLAS_DETAIL_ID && state.character !== window.ATLAS_DETAIL_ID) {
@@ -131,6 +148,7 @@ for(const [filename,mode]of [['index.html','reader'],['research.html','research'
  html=html.replace('class="research-page" data-atlas-mode="research" class="research-page atlas-is-loading"','data-atlas-mode="research" class="research-page atlas-is-loading"');
  if(mode==='reader')html=html.replace('<div class="rail-bottom">','<div class="rail-bottom"><a class="portfolio-back" href="../../#/tools">← 포트폴리오 도구</a>');
  else html=html.replace('<header class="topline">','<header class="topline"><a class="portfolio-back" href="../../#/tools">← 포트폴리오 도구</a>');
+ if(mode==='research')html=html.replace('<nav id="research-tabs"','<p><a href="census.html">모에속성 전수조사 결과 · 전체 조사표 내려받기 →</a></p><nav id="research-tabs"');
  html=html.replace('추가 교차검증은 사용자 요청에 따라 생략했습니다.','출처와 수집 범위는 각 기록에서 확인할 수 있습니다.');
  html=html.replaceAll('href="style.css"','href="style.css?v='+version+'"').replace(/src="(data|app|research)\.js"/g,'src="$1.js?v='+version+'"');
  write(filename,html);

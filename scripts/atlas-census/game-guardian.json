@@ -1,0 +1,1567 @@
+{
+  "terms": [
+    {
+      "name": "사이보그",
+      "category": "종족",
+      "description": "기계적 신체 개조를 받은 사이보그로 명시된 캐릭터.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Cyborg Monk Chun Ryeo",
+          "url": "https://guardian-tales.fandom.com/wiki/Cyborg_Monk_Chun_Ryeo"
+        }
+      ]
+    },
+    {
+      "name": "신수",
+      "category": "종족",
+      "description": "Divine Beast로 명시된 신성한 짐승.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Divine Beast of Harvest Mayreel",
+          "url": "https://guardian-tales.fandom.com/wiki/Divine_Beast_of_Harvest_Mayreel"
+        }
+      ]
+    },
+    {
+      "name": "슬라임",
+      "category": "종족",
+      "description": "Slime로 명시된 판타지 종족.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Eight-Star Demon Lord Rimuru Tempest",
+          "url": "https://guardian-tales.fandom.com/wiki/Eight-Star_Demon_Lord_Rimuru_Tempest"
+        }
+      ]
+    },
+    {
+      "name": "정령",
+      "category": "종족",
+      "description": "자연·빛 등의 정령(Elemental)로 명시된 캐릭터.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Elemental of Christmas Carol",
+          "url": "https://guardian-tales.fandom.com/wiki/Elemental_of_Christmas_Carol"
+        },
+        {
+          "title": "Guardian Tales Wiki · Flame Harpy Scintilla",
+          "url": "https://guardian-tales.fandom.com/wiki/Flame_Harpy_Scintilla"
+        }
+      ]
+    },
+    {
+      "name": "퇴마사",
+      "category": "역할·직업",
+      "description": "소개문에서 악령·요괴를 퇴치하는 퇴마사라고 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Exorcist Miya",
+          "url": "https://guardian-tales.fandom.com/wiki/Exorcist_Miya"
+        },
+        {
+          "title": "Guardian Tales Wiki · Exorcist Swordswoman Saya",
+          "url": "https://guardian-tales.fandom.com/wiki/Exorcist_Swordswoman_Saya"
+        },
+        {
+          "title": "Guardian Tales Wiki · Jade Exorcist Tasha",
+          "url": "https://guardian-tales.fandom.com/wiki/Jade_Exorcist_Tasha"
+        }
+      ]
+    },
+    {
+      "name": "노움",
+      "category": "종족",
+      "description": "Gnome로 명시된 판타지 종족.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Gnome Doctor Noel",
+          "url": "https://guardian-tales.fandom.com/wiki/Gnome_Doctor_Noel"
+        }
+      ]
+    },
+    {
+      "name": "유령",
+      "category": "종족",
+      "description": "Ghost로 명시된 인물. 단순히 사신이라는 직함에서 추론하지 않는다.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Grim Reaper Hana",
+          "url": "https://guardian-tales.fandom.com/wiki/Grim_Reaper_Hana"
+        },
+        {
+          "title": "Guardian Tales Wiki · Inspector Yuna",
+          "url": "https://guardian-tales.fandom.com/wiki/Inspector_Yuna"
+        }
+      ]
+    },
+    {
+      "name": "사신",
+      "category": "역할·직업",
+      "description": "죽은 이의 영혼을 인도하는 Grim Reaper로 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Grim Reaper Hana",
+          "url": "https://guardian-tales.fandom.com/wiki/Grim_Reaper_Hana"
+        },
+        {
+          "title": "Guardian Tales Wiki · Inspector Yuna",
+          "url": "https://guardian-tales.fandom.com/wiki/Inspector_Yuna"
+        }
+      ]
+    },
+    {
+      "name": "하프 뱀파이어",
+      "category": "종족",
+      "description": "반흡혈귀로 명시된 혼혈 캐릭터.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Half Vampire Priscilla",
+          "url": "https://guardian-tales.fandom.com/wiki/Half_Vampire_Priscilla"
+        }
+      ]
+    },
+    {
+      "name": "픽시",
+      "category": "종족",
+      "description": "Pixie로 명시된 판타지 종족.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · King of the Hill Cornet",
+          "url": "https://guardian-tales.fandom.com/wiki/King_of_the_Hill_Cornet"
+        }
+      ]
+    },
+    {
+      "name": "구조요원",
+      "category": "역할·직업",
+      "description": "해변 등에서 사람의 안전과 구조를 담당한다고 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Lifeguard Yuze",
+          "url": "https://guardian-tales.fandom.com/wiki/Lifeguard_Yuze"
+        }
+      ]
+    },
+    {
+      "name": "철도 승무원",
+      "category": "역할·직업",
+      "description": "열차 차장 등 철도 운행 업무를 담당한다고 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Mad Engineer V",
+          "url": "https://guardian-tales.fandom.com/wiki/Mad_Engineer_V"
+        }
+      ]
+    },
+    {
+      "name": "음양사",
+      "category": "역할·직업",
+      "description": "음양사(Onmyoji)로 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Onmyoji Wakamo",
+          "url": "https://guardian-tales.fandom.com/wiki/Onmyoji_Wakamo"
+        }
+      ]
+    },
+    {
+      "name": "여관 주인",
+      "category": "역할·직업",
+      "description": "여관을 운영하는 주인으로 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Guardian Tales Wiki · Innkeeper Loraine",
+          "url": "https://guardian-tales.fandom.com/wiki/Innkeeper_Loraine"
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "game-mobile-b-guardian-android-twin-nifty-24041e2",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Android Twin Nifty",
+        "url": "https://guardian-tales.fandom.com/wiki/Android_Twin_Nifty"
+      },
+      "evidence": "니프티의 개별 영웅 문서 Species 필드가 Android로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-android-twin-nifty-24041e2",
+      "tag": "비서",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Android Twin Nifty",
+        "url": "https://guardian-tales.fandom.com/wiki/Android_Twin_Nifty"
+      },
+      "evidence": "소개문에서 CEO를 돕는 비서로 근무한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-android-twin-nifty-24041e2",
+      "tag": "쌍둥이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Android Twin Nifty",
+        "url": "https://guardian-tales.fandom.com/wiki/Android_Twin_Nifty"
+      },
+      "evidence": "소개문에서 쌍둥이 안드로이드 모델 중 하나라고 명시. 생물학적 출생을 추가 추정하지 않음."
+    },
+    {
+      "id": "game-mobile-b-guardian-archangel-gabriel-4a62839",
+      "tag": "천사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Archangel Gabriel",
+        "url": "https://guardian-tales.fandom.com/wiki/Archangel_Gabriel"
+      },
+      "evidence": "가브리엘의 개별 영웅 문서 Species 필드가 Angel로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-autonomous-android-mk-2-1a68212",
+      "tag": "로봇",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Autonomous Android Mk.2",
+        "url": "https://guardian-tales.fandom.com/wiki/Autonomous_Android_Mk.2"
+      },
+      "evidence": "Mk.2의 개별 영웅 문서 Species 필드가 Robot로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-autonomous-android-mk-2-1a68212",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Autonomous Android Mk.2",
+        "url": "https://guardian-tales.fandom.com/wiki/Autonomous_Android_Mk.2"
+      },
+      "evidence": "소개문에서 헤븐홀드 전투 안드로이드 출신이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-beach-dragon-knight-shapira-74beea2",
+      "tag": "기사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Beach Dragon Knight Shapira",
+        "url": "https://guardian-tales.fandom.com/wiki/Beach_Dragon_Knight_Shapira"
+      },
+      "evidence": "해변 형태의 소개문 자체에서 샤피라를 용기사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-beach-maid-amy-f2ad279",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Beach Maid Amy",
+        "url": "https://guardian-tales.fandom.com/wiki/Beach_Maid_Amy"
+      },
+      "evidence": "해변 형태의 소개문 자체에서 메이드 에이미라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-beach-racer-rachel-4beae74",
+      "tag": "하프엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Beach Racer Rachel",
+        "url": "https://guardian-tales.fandom.com/wiki/Beach_Racer_Rachel"
+      },
+      "evidence": "해변의 레이서 레이첼의 개별 영웅 문서 Species 필드가 Half-Elf, Half-Human로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-chocolate-collector-ameris-5a225d1",
+      "tag": "드래곤",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Chocolate Collector Ameris",
+        "url": "https://guardian-tales.fandom.com/wiki/Chocolate_Collector_Ameris"
+      },
+      "evidence": "초콜릿 수집가 아메리스의 개별 영웅 문서 Species 필드가 Dragon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-chosen-one-s-archpriestess-veronica-81d8087",
+      "tag": "성직자",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Chosen One's Archpriestess Veronica",
+        "url": "https://guardian-tales.fandom.com/wiki/Chosen_One's_Archpriestess_Veronica"
+      },
+      "evidence": "소개문에서 선택받은 자의 대사제라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-codename-j-2cbf48a",
+      "tag": "비밀요원",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Codename J",
+        "url": "https://guardian-tales.fandom.com/wiki/Codename_J"
+      },
+      "evidence": "소개문에서 아틀란티스 정보국 요원이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-contractee-crosselle-0feb0e1",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Contractee Crosselle",
+        "url": "https://guardian-tales.fandom.com/wiki/Contractee_Crosselle"
+      },
+      "evidence": "크로셀의 개별 영웅 문서 Species 필드가 Demon God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-contractee-crosselle-0feb0e1",
+      "tag": "신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Contractee Crosselle",
+        "url": "https://guardian-tales.fandom.com/wiki/Contractee_Crosselle"
+      },
+      "evidence": "크로셀의 개별 영웅 문서 Species 필드가 Demon God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-cyborg-monk-chun-ryeo-c9b8ffe",
+      "tag": "사이보그",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Cyborg Monk Chun Ryeo",
+        "url": "https://guardian-tales.fandom.com/wiki/Cyborg_Monk_Chun_Ryeo"
+      },
+      "evidence": "천려의 개별 영웅 문서 Species 필드가 Cyborg로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-dancing-archer-tinia-164f14d",
+      "tag": "하프엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Dancing Archer Tinia",
+        "url": "https://guardian-tales.fandom.com/wiki/Dancing_Archer_Tinia"
+      },
+      "evidence": "티니아의 개별 영웅 문서 Species 필드가 Half-Desert Elf, Half-Human로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-dancing-archer-tinia-164f14d",
+      "tag": "무희",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Dancing Archer Tinia",
+        "url": "https://guardian-tales.fandom.com/wiki/Dancing_Archer_Tinia"
+      },
+      "evidence": "소개문에서 낮에는 무희, 밤에는 암살자로 일한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-dancing-archer-tinia-164f14d",
+      "tag": "암살자",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Dancing Archer Tinia",
+        "url": "https://guardian-tales.fandom.com/wiki/Dancing_Archer_Tinia"
+      },
+      "evidence": "소개문에서 무희로 일하면서 야간에 암살자로 활동한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-dark-magician-beth-0fe1517",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Dark Magician Beth",
+        "url": "https://guardian-tales.fandom.com/wiki/Dark_Magician_Beth"
+      },
+      "evidence": "소개문에서 인베이더의 마법사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-dark-magician-beth-0fe1517",
+      "tag": "성직자",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Dark Magician Beth",
+        "url": "https://guardian-tales.fandom.com/wiki/Dark_Magician_Beth"
+      },
+      "evidence": "소개문에서 인베이더 교단의 고위 성직자라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-defender-of-the-forest-estel-9d14f02",
+      "tag": "엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Defender of the Forest Estel",
+        "url": "https://guardian-tales.fandom.com/wiki/Defender_of_the_Forest_Estel"
+      },
+      "evidence": "에스텔의 개별 영웅 문서 Species 필드가 Forest Elf로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-demon-queen-lilith-7ee41a1",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Demon Queen Lilith",
+        "url": "https://guardian-tales.fandom.com/wiki/Demon_Queen_Lilith"
+      },
+      "evidence": "리리스의 개별 영웅 문서 Species 필드가 Demon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-demonshire-s-count-claude-b3f1aee",
+      "tag": "흡혈귀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Demonshire's Count Claude",
+        "url": "https://guardian-tales.fandom.com/wiki/Demonshire's_Count_Claude"
+      },
+      "evidence": "클로드의 개별 영웅 문서 Species 필드가 Vampire로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-destroyer-pymon-31213b0",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Destroyer Pymon",
+        "url": "https://guardian-tales.fandom.com/wiki/Destroyer_Pymon"
+      },
+      "evidence": "파이몬의 개별 영웅 문서 Species 필드가 Demon God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-destroyer-pymon-31213b0",
+      "tag": "신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Destroyer Pymon",
+        "url": "https://guardian-tales.fandom.com/wiki/Destroyer_Pymon"
+      },
+      "evidence": "파이몬의 개별 영웅 문서 Species 필드가 Demon God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-divine-beast-of-harvest-mayreel-b81c2f3",
+      "tag": "신수",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Divine Beast of Harvest Mayreel",
+        "url": "https://guardian-tales.fandom.com/wiki/Divine_Beast_of_Harvest_Mayreel"
+      },
+      "evidence": "메이릴의 개별 영웅 문서 Species 필드가 Divine Beast로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-dragon-of-the-vast-sea-yun-dd8fc97",
+      "tag": "드래곤",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Dragon of the Vast Sea Yun",
+        "url": "https://guardian-tales.fandom.com/wiki/Dragon_of_the_Vast_Sea_Yun"
+      },
+      "evidence": "윤의 개별 영웅 문서 Species 필드가 Dragon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-drunken-swordmaster-lynn-943ce28",
+      "tag": "요리사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Drunken Swordmaster Lynn",
+        "url": "https://guardian-tales.fandom.com/wiki/Drunken_Swordmaster_Lynn"
+      },
+      "evidence": "소개문에서 도시락 가게를 운영하는 요리사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-eight-star-demon-lord-rimuru-tempest-fbcbf64",
+      "tag": "슬라임",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Eight-Star Demon Lord Rimuru Tempest",
+        "url": "https://guardian-tales.fandom.com/wiki/Eight-Star_Demon_Lord_Rimuru_Tempest"
+      },
+      "evidence": "리무루 템페스트의 개별 영웅 문서 Species 필드가 Ultimate Slime로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-elder-dragon-s-daughter-ameris-cafdb3d",
+      "tag": "드래곤",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Elder Dragon's Daughter Ameris",
+        "url": "https://guardian-tales.fandom.com/wiki/Elder_Dragon's_Daughter_Ameris"
+      },
+      "evidence": "아메리스의 개별 영웅 문서 Species 필드가 Dragon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-elemental-of-christmas-carol-b5e62a1",
+      "tag": "정령",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Elemental of Christmas Carol",
+        "url": "https://guardian-tales.fandom.com/wiki/Elemental_of_Christmas_Carol"
+      },
+      "evidence": "캐럴의 개별 영웅 문서 Species 필드가 Elemental로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-elite-ninja-natsume-f02ff46",
+      "tag": "닌자",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Elite Ninja Natsume",
+        "url": "https://guardian-tales.fandom.com/wiki/Elite_Ninja_Natsume"
+      },
+      "evidence": "소개문에서 스미레가 이끄는 닌자 집단 설화단의 간부라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-elite-royal-guard-captain-valencia-634590d",
+      "tag": "흡혈귀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Elite Royal Guard Captain Valencia",
+        "url": "https://guardian-tales.fandom.com/wiki/Elite_Royal_Guard_Captain_Valencia"
+      },
+      "evidence": "발렌시아의 개별 영웅 문서 Species 필드가 Vampire로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-executive-red-hood-arabelle-adee5f4",
+      "tag": "하프엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Executive Red Hood Arabelle",
+        "url": "https://guardian-tales.fandom.com/wiki/Executive_Red_Hood_Arabelle"
+      },
+      "evidence": "아라벨의 개별 영웅 문서 Species 필드가 Half-Elf로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-exorcist-miya-e407ff8",
+      "tag": "퇴마사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Exorcist Miya",
+        "url": "https://guardian-tales.fandom.com/wiki/Exorcist_Miya"
+      },
+      "evidence": "소개문에서 영혼들과 함께 악령을 퇴치하는 퇴마사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-exorcist-swordswoman-saya-8293b4e",
+      "tag": "퇴마사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Exorcist Swordswoman Saya",
+        "url": "https://guardian-tales.fandom.com/wiki/Exorcist_Swordswoman_Saya"
+      },
+      "evidence": "소개문에서 여행하며 의뢰를 수행하는 퇴마 검사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-first-class-mage-fern-7c2cb81",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · First-class Mage Fern",
+        "url": "https://guardian-tales.fandom.com/wiki/First-class_Mage_Fern"
+      },
+      "evidence": "소개문에서 1급 마법사이자 프리렌의 제자라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-flame-harpy-scintilla-18d141e",
+      "tag": "정령",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Flame Harpy Scintilla",
+        "url": "https://guardian-tales.fandom.com/wiki/Flame_Harpy_Scintilla"
+      },
+      "evidence": "신틸라의 개별 영웅 문서 Species 필드가 Elemental로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-future-knight-b8d575f",
+      "tag": "기사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Future Knight",
+        "url": "https://guardian-tales.fandom.com/wiki/Future_Knight"
+      },
+      "evidence": "미래 형태의 소개문에서 미래 세계에 남은 가디언 기사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-future-princess-f97bed8",
+      "tag": "공주",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Future Princess",
+        "url": "https://guardian-tales.fandom.com/wiki/Future_Princess"
+      },
+      "evidence": "미래 형태의 소개문에서 캔터베리의 어린 공주가 성장한 인물이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-gluttonous-wyvern-astoria-ef3c3a6",
+      "tag": "인터넷 방송인",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Gluttonous Wyvern Astoria",
+        "url": "https://guardian-tales.fandom.com/wiki/Gluttonous_Wyvern_Astoria"
+      },
+      "evidence": "소개문에서 뉴튜브의 신인 방송인이며 언니와 함께 방송한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-gluttonous-wyvern-astoria-ef3c3a6",
+      "tag": "여동생",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Gluttonous Wyvern Astoria",
+        "url": "https://guardian-tales.fandom.com/wiki/Gluttonous_Wyvern_Astoria"
+      },
+      "evidence": "소개문에서 루나를 아스트리아의 언니라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-gnome-doctor-noel-58cacdf",
+      "tag": "노움",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Gnome Doctor Noel",
+        "url": "https://guardian-tales.fandom.com/wiki/Gnome_Doctor_Noel"
+      },
+      "evidence": "노엘의 개별 영웅 문서 Species 필드가 Gnome로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-gnome-doctor-noel-58cacdf",
+      "tag": "의사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Gnome Doctor Noel",
+        "url": "https://guardian-tales.fandom.com/wiki/Gnome_Doctor_Noel"
+      },
+      "evidence": "소개문에서 세계를 여행하며 환자를 치료하는 노움 의사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-god-of-harvest-kamael-deec35f",
+      "tag": "신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · God of Harvest Kamael",
+        "url": "https://guardian-tales.fandom.com/wiki/God_of_Harvest_Kamael"
+      },
+      "evidence": "카마엘의 개별 영웅 문서 Species 필드가 God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-goddess-of-war-plitvice-dfba871",
+      "tag": "신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Goddess of War Plitvice",
+        "url": "https://guardian-tales.fandom.com/wiki/Goddess_of_War_Plitvice"
+      },
+      "evidence": "플리트비체의 개별 영웅 문서 Species 필드가 God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-goddess-of-wealth-eleanor-3067329",
+      "tag": "신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Goddess of Wealth Eleanor",
+        "url": "https://guardian-tales.fandom.com/wiki/Goddess_of_Wealth_Eleanor"
+      },
+      "evidence": "엘레노아의 개별 영웅 문서 Species 필드가 God로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-golem-rider-alef-56fcbbf",
+      "tag": "연금술사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Golem Rider Alef",
+        "url": "https://guardian-tales.fandom.com/wiki/Golem_Rider_Alef"
+      },
+      "evidence": "소개문에서 골렘을 만드는 연금술사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-grand-admiral-marina-f815a95",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Grand Admiral Marina",
+        "url": "https://guardian-tales.fandom.com/wiki/Grand_Admiral_Marina"
+      },
+      "evidence": "소개문에서 아델라 해군의 최연소 제독이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-grim-reaper-hana-2ed71e1",
+      "tag": "유령",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Grim Reaper Hana",
+        "url": "https://guardian-tales.fandom.com/wiki/Grim_Reaper_Hana"
+      },
+      "evidence": "하나의 개별 영웅 문서 Species 필드가 Ghost로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-grim-reaper-hana-2ed71e1",
+      "tag": "사신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Grim Reaper Hana",
+        "url": "https://guardian-tales.fandom.com/wiki/Grim_Reaper_Hana"
+      },
+      "evidence": "소개문에서 죽은 이의 영혼을 인도하는 사신이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-h-e-r-o-s-kai-4d03f47",
+      "tag": "로봇",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · H.E.R.O.S KAI",
+        "url": "https://guardian-tales.fandom.com/wiki/H.E.R.O.S_KAI"
+      },
+      "evidence": "KAI의 개별 영웅 문서 Species 필드가 Robot로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-h-e-r-o-s-kai-4d03f47",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · H.E.R.O.S KAI",
+        "url": "https://guardian-tales.fandom.com/wiki/H.E.R.O.S_KAI"
+      },
+      "evidence": "소개문에서 헤븐홀드 시스템 복구용 안드로이드라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-half-vampire-priscilla-1ed8964",
+      "tag": "하프 뱀파이어",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Half Vampire Priscilla",
+        "url": "https://guardian-tales.fandom.com/wiki/Half_Vampire_Priscilla"
+      },
+      "evidence": "프리실라의 개별 영웅 문서 Species 필드가 Half Vampire로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-herald-of-counterattack-seira-debb38a",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Herald of Counterattack Seira",
+        "url": "https://guardian-tales.fandom.com/wiki/Herald_of_Counterattack_Seira"
+      },
+      "evidence": "소개문에서 캔터베리의 통신병이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-huntress-rosetta-0c145b6",
+      "tag": "엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Huntress Rosetta",
+        "url": "https://guardian-tales.fandom.com/wiki/Huntress_Rosetta"
+      },
+      "evidence": "로제타의 개별 영웅 문서 Species 필드가 Desert Elf로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-ice-witch-lupina-cb7bcbb",
+      "tag": "마녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Ice Witch Lupina",
+        "url": "https://guardian-tales.fandom.com/wiki/Ice_Witch_Lupina"
+      },
+      "evidence": "소개문에서 이누이트 부족의 전설적인 얼음 마녀라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-incarcerated-scholar-vinette-b99fb79",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Incarcerated Scholar Vinette",
+        "url": "https://guardian-tales.fandom.com/wiki/Incarcerated_Scholar_Vinette"
+      },
+      "evidence": "비네트의 개별 영웅 문서 Species 필드가 Demon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-incarcerated-scholar-vinette-b99fb79",
+      "tag": "연구원",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Incarcerated Scholar Vinette",
+        "url": "https://guardian-tales.fandom.com/wiki/Incarcerated_Scholar_Vinette"
+      },
+      "evidence": "소개문에서 헤븐홀드 창조 연구의 수석 연구자였다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-incarcerated-scholar-vinette-b99fb79",
+      "tag": "고고학자",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Incarcerated Scholar Vinette",
+        "url": "https://guardian-tales.fandom.com/wiki/Incarcerated_Scholar_Vinette"
+      },
+      "evidence": "소개문에서 마계의 공학자이자 고고학자라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-incarcerated-scholar-vinette-b99fb79",
+      "tag": "기술자",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Incarcerated Scholar Vinette",
+        "url": "https://guardian-tales.fandom.com/wiki/Incarcerated_Scholar_Vinette"
+      },
+      "evidence": "소개문에서 공학과 고고학의 전문 학자라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-inspector-yuna-e2f34a4",
+      "tag": "유령",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Inspector Yuna",
+        "url": "https://guardian-tales.fandom.com/wiki/Inspector_Yuna"
+      },
+      "evidence": "유나의 개별 영웅 문서 Species 필드가 Ghost로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-inspector-yuna-e2f34a4",
+      "tag": "사신",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Inspector Yuna",
+        "url": "https://guardian-tales.fandom.com/wiki/Inspector_Yuna"
+      },
+      "evidence": "소개문에서 저승 주식회사 소속 사신·감찰관이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-jade-exorcist-tasha-242b390",
+      "tag": "퇴마사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Jade Exorcist Tasha",
+        "url": "https://guardian-tales.fandom.com/wiki/Jade_Exorcist_Tasha"
+      },
+      "evidence": "소개문에서 가문의 인형술로 요괴를 퇴치하는 퇴마사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-king-of-the-hill-cornet-5469cc9",
+      "tag": "픽시",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · King of the Hill Cornet",
+        "url": "https://guardian-tales.fandom.com/wiki/King_of_the_Hill_Cornet"
+      },
+      "evidence": "코르네의 개별 영웅 문서 Species 필드가 Pixie로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-knight-lady-lapice-3a6d6ec",
+      "tag": "기사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Knight Lady Lapice",
+        "url": "https://guardian-tales.fandom.com/wiki/Knight_Lady_Lapice"
+      },
+      "evidence": "소개문에서 귀족 가문 출신의 여기사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-legendary-hero-erina-c7facbf",
+      "tag": "기사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Legendary Hero Erina",
+        "url": "https://guardian-tales.fandom.com/wiki/Legendary_Hero_Erina"
+      },
+      "evidence": "소개문에서 리리스의 기사이자 마계 국가 안보 책임자라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-lifeguard-yuze-8509a1a",
+      "tag": "구조요원",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Lifeguard Yuze",
+        "url": "https://guardian-tales.fandom.com/wiki/Lifeguard_Yuze"
+      },
+      "evidence": "라이프 가드 형태의 소개문에서 해변의 안전을 담당한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-little-android-aa72-9496aba",
+      "tag": "로봇",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Little Android AA72",
+        "url": "https://guardian-tales.fandom.com/wiki/Little_Android_AA72"
+      },
+      "evidence": "AA72의 개별 영웅 문서 Species 필드가 Robot로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-mad-engineer-v-ef078cc",
+      "tag": "철도 승무원",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mad Engineer V",
+        "url": "https://guardian-tales.fandom.com/wiki/Mad_Engineer_V"
+      },
+      "evidence": "소개문에서 열차 차장이라고 명시. 문서 제목의 Engineer를 공학자로 추정하지 않음."
+    },
+    {
+      "id": "game-mobile-b-guardian-mage-popp-2106a8f",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mage Popp",
+        "url": "https://guardian-tales.fandom.com/wiki/Mage_Popp"
+      },
+      "evidence": "소개문에서 아방의 제자이자 뛰어난 마법사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-mage-of-over-1000-years-frieren-a5b24a3",
+      "tag": "엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mage of Over 1000 Years Frieren",
+        "url": "https://guardian-tales.fandom.com/wiki/Mage_of_Over_1000_Years_Frieren"
+      },
+      "evidence": "프리렌의 개별 영웅 문서 Species 필드가 Elf로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-mage-of-over-1000-years-frieren-a5b24a3",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mage of Over 1000 Years Frieren",
+        "url": "https://guardian-tales.fandom.com/wiki/Mage_of_Over_1000_Years_Frieren"
+      },
+      "evidence": "소개문에서 1,000년 넘게 살아온 마법사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-mecha-warrior-oghma-40dfdb4",
+      "tag": "로봇",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mecha Warrior Oghma",
+        "url": "https://guardian-tales.fandom.com/wiki/Mecha_Warrior_Oghma"
+      },
+      "evidence": "오그마의 개별 영웅 문서 Species 필드가 Robot로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-model-employee-parvati-f44f168",
+      "tag": "하프엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Model Employee Parvati",
+        "url": "https://guardian-tales.fandom.com/wiki/Model_Employee_Parvati"
+      },
+      "evidence": "파르바티의 개별 영웅 문서 Species 필드가 Half-Desert Elf, Half-Human로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-movie-star-eugene-ea3db7f",
+      "tag": "배우",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Movie Star Eugene",
+        "url": "https://guardian-tales.fandom.com/wiki/Movie_Star_Eugene"
+      },
+      "evidence": "소개문에서 베리우드의 영화 배우라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-mystic-violet-haruka-9791a20",
+      "tag": "마법소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mystic Violet Haruka",
+        "url": "https://guardian-tales.fandom.com/wiki/Mystic_Violet_Haruka"
+      },
+      "evidence": "소개문에서 중학생으로서 마법소녀의 이중생활을 한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-mystic-violet-haruka-9791a20",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Mystic Violet Haruka",
+        "url": "https://guardian-tales.fandom.com/wiki/Mystic_Violet_Haruka"
+      },
+      "evidence": "소개문에서 중학생이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-onmyoji-wakamo-5a56807",
+      "tag": "퇴마사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Onmyoji Wakamo",
+        "url": "https://guardian-tales.fandom.com/wiki/Onmyoji_Wakamo"
+      },
+      "evidence": "소개문에서 전설적인 퇴마사이자 음양사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-onmyoji-wakamo-5a56807",
+      "tag": "음양사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Onmyoji Wakamo",
+        "url": "https://guardian-tales.fandom.com/wiki/Onmyoji_Wakamo"
+      },
+      "evidence": "소개문에서 음양사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-osprey-anna-5a47098",
+      "tag": "비밀요원",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Osprey Anna",
+        "url": "https://guardian-tales.fandom.com/wiki/Osprey_Anna"
+      },
+      "evidence": "소개문에서 아델라 왕국의 정보·비밀요원이라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-overlord-of-the-east-morrian-f6e71d7",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Overlord of the East Morrian",
+        "url": "https://guardian-tales.fandom.com/wiki/Overlord_of_the_East_Morrian"
+      },
+      "evidence": "모리안의 개별 영웅 문서 Species 필드가 Demon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-overlord-of-the-east-morrian-f6e71d7",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Overlord of the East Morrian",
+        "url": "https://guardian-tales.fandom.com/wiki/Overlord_of_the_East_Morrian"
+      },
+      "evidence": "소개문에서 군인 출신이라고 명시. 현재 직무로 확대하지 않음."
+    },
+    {
+      "id": "game-mobile-b-guardian-priest-xellos-a3a2d61",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Priest Xellos",
+        "url": "https://guardian-tales.fandom.com/wiki/Priest_Xellos"
+      },
+      "evidence": "제로스의 개별 영웅 문서 Species 필드가 Demon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-private-investigator-odile-a8ab15d",
+      "tag": "악마",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Private Investigator Odile",
+        "url": "https://guardian-tales.fandom.com/wiki/Private_Investigator_Odile"
+      },
+      "evidence": "오딜의 개별 영웅 문서 Species 필드가 Demon로 명시됨."
+    },
+    {
+      "id": "game-mobile-b-guardian-private-investigator-odile-a8ab15d",
+      "tag": "탐정",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Private Investigator Odile",
+        "url": "https://guardian-tales.fandom.com/wiki/Private_Investigator_Odile"
+      },
+      "evidence": "소개문에서 마계에서 탐정 사무소를 운영한다고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-robbers-killer-lina-1608fa8",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Robbers' Killer Lina",
+        "url": "https://guardian-tales.fandom.com/wiki/Robbers'_Killer_Lina"
+      },
+      "evidence": "소개문에서 제피리아 왕국 출신의 마법사라고 명시."
+    },
+    {
+      "id": "game-mobile-b-guardian-innkeeper-loraine-e842015",
+      "tag": "여관 주인",
+      "status": "출처 확인",
+      "source": {
+        "title": "Guardian Tales Wiki · Innkeeper Loraine",
+        "url": "https://guardian-tales.fandom.com/wiki/Innkeeper_Loraine"
+      },
+      "evidence": "소개문에서 캔터베리 여관의 주인이라고 명시."
+    }
+  ],
+  "audit": [
+    [
+      "game-mobile-b-guardian-android-twin-nifty-24041e2",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Android_Twin_Nifty"
+    ],
+    [
+      "game-mobile-b-guardian-archangel-gabriel-4a62839",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Archangel_Gabriel"
+    ],
+    [
+      "game-mobile-b-guardian-autonomous-android-mk-2-1a68212",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Autonomous_Android_Mk.2"
+    ],
+    [
+      "game-mobile-b-guardian-avatar-of-balance-lacrima-104b35a",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Avatar_of_Balance_Lacrima"
+    ],
+    [
+      "game-mobile-b-guardian-beach-cleanup-hitter-rie-c15974b",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Beach_Cleanup_Hitter_Rie"
+    ],
+    [
+      "game-mobile-b-guardian-beach-dragon-knight-shapira-74beea2",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Beach_Dragon_Knight_Shapira"
+    ],
+    [
+      "game-mobile-b-guardian-beach-maid-amy-f2ad279",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Beach_Maid_Amy"
+    ],
+    [
+      "game-mobile-b-guardian-beach-racer-rachel-4beae74",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Beach_Racer_Rachel"
+    ],
+    [
+      "game-mobile-b-guardian-chocolate-collector-ameris-5a225d1",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Chocolate_Collector_Ameris"
+    ],
+    [
+      "game-mobile-b-guardian-chosen-one-s-archpriestess-veronica-81d8087",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Chosen_One's_Archpriestess_Veronica"
+    ],
+    [
+      "game-mobile-b-guardian-codename-j-2cbf48a",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Codename_J"
+    ],
+    [
+      "game-mobile-b-guardian-contractee-crosselle-0feb0e1",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Contractee_Crosselle"
+    ],
+    [
+      "game-mobile-b-guardian-cyborg-monk-chun-ryeo-c9b8ffe",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Cyborg_Monk_Chun_Ryeo"
+    ],
+    [
+      "game-mobile-b-guardian-dancing-archer-tinia-164f14d",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Dancing_Archer_Tinia"
+    ],
+    [
+      "game-mobile-b-guardian-dark-magician-beth-0fe1517",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Dark_Magician_Beth"
+    ],
+    [
+      "game-mobile-b-guardian-defender-of-the-forest-estel-9d14f02",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Defender_of_the_Forest_Estel"
+    ],
+    [
+      "game-mobile-b-guardian-demon-queen-lilith-7ee41a1",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Demon_Queen_Lilith"
+    ],
+    [
+      "game-mobile-b-guardian-demonshire-s-count-claude-b3f1aee",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Demonshire's_Count_Claude"
+    ],
+    [
+      "game-mobile-b-guardian-destroyer-pymon-31213b0",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Destroyer_Pymon"
+    ],
+    [
+      "game-mobile-b-guardian-divine-beast-of-harvest-mayreel-b81c2f3",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Divine_Beast_of_Harvest_Mayreel"
+    ],
+    [
+      "game-mobile-b-guardian-dragon-avatar-vishuvac-700cbab",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Dragon_Avatar_Vishuvac"
+    ],
+    [
+      "game-mobile-b-guardian-dragon-of-the-vast-sea-yun-dd8fc97",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Dragon_of_the_Vast_Sea_Yun"
+    ],
+    [
+      "game-mobile-b-guardian-druid-kanna-a967374",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Druid_Kanna"
+    ],
+    [
+      "game-mobile-b-guardian-drunken-swordmaster-lynn-943ce28",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Drunken_Swordmaster_Lynn"
+    ],
+    [
+      "game-mobile-b-guardian-eight-star-demon-lord-rimuru-tempest-fbcbf64",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Eight-Star_Demon_Lord_Rimuru_Tempest"
+    ],
+    [
+      "game-mobile-b-guardian-eight-tailed-fox-nari-450194f",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Eight-tailed_Fox_Nari"
+    ],
+    [
+      "game-mobile-b-guardian-elder-dragon-s-daughter-ameris-cafdb3d",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Elder_Dragon's_Daughter_Ameris"
+    ],
+    [
+      "game-mobile-b-guardian-elemental-of-christmas-carol-b5e62a1",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Elemental_of_Christmas_Carol"
+    ],
+    [
+      "game-mobile-b-guardian-elite-ninja-natsume-f02ff46",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Elite_Ninja_Natsume"
+    ],
+    [
+      "game-mobile-b-guardian-elite-royal-guard-captain-valencia-634590d",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Elite_Royal_Guard_Captain_Valencia"
+    ],
+    [
+      "game-mobile-b-guardian-executive-red-hood-arabelle-adee5f4",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Executive_Red_Hood_Arabelle"
+    ],
+    [
+      "game-mobile-b-guardian-exorcist-miya-e407ff8",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Exorcist_Miya"
+    ],
+    [
+      "game-mobile-b-guardian-exorcist-swordswoman-saya-8293b4e",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Exorcist_Swordswoman_Saya"
+    ],
+    [
+      "game-mobile-b-guardian-first-class-mage-fern-7c2cb81",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/First-class_Mage_Fern"
+    ],
+    [
+      "game-mobile-b-guardian-flame-harpy-scintilla-18d141e",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Flame_Harpy_Scintilla"
+    ],
+    [
+      "game-mobile-b-guardian-flower-girl-bari-67d24d5",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Flower_Girl_Bari"
+    ],
+    [
+      "game-mobile-b-guardian-free-spirited-squirrel-chriselle-51bf822",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Free-Spirited_Squirrel_Chriselle"
+    ],
+    [
+      "game-mobile-b-guardian-future-knight-b8d575f",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Future_Knight"
+    ],
+    [
+      "game-mobile-b-guardian-future-princess-f97bed8",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Future_Princess"
+    ],
+    [
+      "game-mobile-b-guardian-gluttonous-wyvern-astoria-ef3c3a6",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Gluttonous_Wyvern_Astoria"
+    ],
+    [
+      "game-mobile-b-guardian-gnome-doctor-noel-58cacdf",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Gnome_Doctor_Noel"
+    ],
+    [
+      "game-mobile-b-guardian-god-of-harvest-kamael-deec35f",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/God_of_Harvest_Kamael"
+    ],
+    [
+      "game-mobile-b-guardian-goddess-of-war-plitvice-dfba871",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Goddess_of_War_Plitvice"
+    ],
+    [
+      "game-mobile-b-guardian-goddess-of-wealth-eleanor-3067329",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Goddess_of_Wealth_Eleanor"
+    ],
+    [
+      "game-mobile-b-guardian-golden-carp-geumrin-ac01d0d",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Golden_Carp_Geumrin"
+    ],
+    [
+      "game-mobile-b-guardian-golem-rider-alef-56fcbbf",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Golem_Rider_Alef"
+    ],
+    [
+      "game-mobile-b-guardian-grand-admiral-marina-f815a95",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Grand_Admiral_Marina"
+    ],
+    [
+      "game-mobile-b-guardian-grim-reaper-hana-2ed71e1",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Grim_Reaper_Hana"
+    ],
+    [
+      "game-mobile-b-guardian-h-e-r-o-s-kai-4d03f47",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/H.E.R.O.S_KAI"
+    ],
+    [
+      "game-mobile-b-guardian-half-vampire-priscilla-1ed8964",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Half_Vampire_Priscilla"
+    ],
+    [
+      "game-mobile-b-guardian-herald-of-counterattack-seira-debb38a",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Herald_of_Counterattack_Seira"
+    ],
+    [
+      "game-mobile-b-guardian-hero-dai-b40cae5",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Hero_Dai"
+    ],
+    [
+      "game-mobile-b-guardian-horn-huntress-toga-c0d867e",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Horn_Huntress_Toga"
+    ],
+    [
+      "game-mobile-b-guardian-huntress-rosetta-0c145b6",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Huntress_Rosetta"
+    ],
+    [
+      "game-mobile-b-guardian-ice-witch-lupina-cb7bcbb",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Ice_Witch_Lupina"
+    ],
+    [
+      "game-mobile-b-guardian-idol-captain-eva-c7bbacd",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Idol_Captain_Eva"
+    ],
+    [
+      "game-mobile-b-guardian-incarcerated-scholar-vinette-b99fb79",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Incarcerated_Scholar_Vinette"
+    ],
+    [
+      "game-mobile-b-guardian-inspector-yuna-e2f34a4",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Inspector_Yuna"
+    ],
+    [
+      "game-mobile-b-guardian-jade-exorcist-tasha-242b390",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Jade_Exorcist_Tasha"
+    ],
+    [
+      "game-mobile-b-guardian-kind-wet-nurse-nelluru-523df2e",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Kind_Wet_Nurse_Nelluru"
+    ],
+    [
+      "game-mobile-b-guardian-king-of-the-hill-cornet-5469cc9",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/King_of_the_Hill_Cornet"
+    ],
+    [
+      "game-mobile-b-guardian-knight-lady-lapice-3a6d6ec",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Knight_Lady_Lapice"
+    ],
+    [
+      "game-mobile-b-guardian-kunoichi-sumire-411f972",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Kunoichi_Sumire"
+    ],
+    [
+      "game-mobile-b-guardian-laid-back-muncher-xiaoman-ebeeb16",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Laid-back_Muncher_Xiaoman"
+    ],
+    [
+      "game-mobile-b-guardian-legendary-hero-erina-c7facbf",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Legendary_Hero_Erina"
+    ],
+    [
+      "game-mobile-b-guardian-lifeguard-yuze-8509a1a",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Lifeguard_Yuze"
+    ],
+    [
+      "game-mobile-b-guardian-little-android-aa72-9496aba",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Little_Android_AA72"
+    ],
+    [
+      "game-mobile-b-guardian-little-baroness-daisy-3807504",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Little_Baroness_Daisy"
+    ],
+    [
+      "game-mobile-b-guardian-lord-of-dark-beasts-klen-9e422a5",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Lord_of_Dark_Beasts_Klen"
+    ],
+    [
+      "game-mobile-b-guardian-mad-engineer-v-ef078cc",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Mad_Engineer_V"
+    ],
+    [
+      "game-mobile-b-guardian-mage-popp-2106a8f",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Mage_Popp"
+    ],
+    [
+      "game-mobile-b-guardian-mage-of-over-1000-years-frieren-a5b24a3",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Mage_of_Over_1000_Years_Frieren"
+    ],
+    [
+      "game-mobile-b-guardian-main-eventer-callie-3f4dc4c",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Main_Eventer_Callie"
+    ],
+    [
+      "game-mobile-b-guardian-martial-artist-maam-0013f31",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Martial_Artist_Maam"
+    ],
+    [
+      "game-mobile-b-guardian-master-swordsman-gourry-d2ae2cd",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Master_Swordsman_Gourry"
+    ],
+    [
+      "game-mobile-b-guardian-mecha-warrior-oghma-40dfdb4",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Mecha_Warrior_Oghma"
+    ],
+    [
+      "game-mobile-b-guardian-model-employee-parvati-f44f168",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Model_Employee_Parvati"
+    ],
+    [
+      "game-mobile-b-guardian-movie-star-eugene-ea3db7f",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Movie_Star_Eugene"
+    ],
+    [
+      "game-mobile-b-guardian-mystic-violet-haruka-9791a20",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Mystic_Violet_Haruka"
+    ],
+    [
+      "game-mobile-b-guardian-necromancer-noxia-d98ca3b",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Necromancer_Noxia"
+    ],
+    [
+      "game-mobile-b-guardian-nine-tailed-fox-garam-998e206",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Nine-tailed_Fox_Garam"
+    ],
+    [
+      "game-mobile-b-guardian-no-9-miss-chrom-67856cd",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/No.9_Miss_Chrom"
+    ],
+    [
+      "game-mobile-b-guardian-noble-succubus-bianca-780c372",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Noble_Succubus_Bianca"
+    ],
+    [
+      "game-mobile-b-guardian-novice-heavenly-maiden-dabin-ac95cba",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Novice_Heavenly_Maiden_Dabin"
+    ],
+    [
+      "game-mobile-b-guardian-onmyoji-wakamo-5a56807",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Onmyoji_Wakamo"
+    ],
+    [
+      "game-mobile-b-guardian-osprey-anna-5a47098",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Osprey_Anna"
+    ],
+    [
+      "game-mobile-b-guardian-overlord-of-the-east-morrian-f6e71d7",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Overlord_of_the_East_Morrian"
+    ],
+    [
+      "game-mobile-b-guardian-party-crasher-mad-panda-trio-5e4ae90",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Party_Crasher_Mad_Panda_Trio"
+    ],
+    [
+      "game-mobile-b-guardian-pill-refiner-win-ling-f468f94",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Pill_Refiner_Win_Ling"
+    ],
+    [
+      "game-mobile-b-guardian-plague-doctor-dd620f0",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Plague_Doctor"
+    ],
+    [
+      "game-mobile-b-guardian-priest-xellos-a3a2d61",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Priest_Xellos"
+    ],
+    [
+      "game-mobile-b-guardian-private-investigator-odile-a8ab15d",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Private_Investigator_Odile"
+    ],
+    [
+      "game-mobile-b-guardian-pure-flame-illuni-6c8a646",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Pure_Flame_Illuni"
+    ],
+    [
+      "game-mobile-b-guardian-risen-hero-alicia-632d816",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Risen_Hero_Alicia"
+    ],
+    [
+      "game-mobile-b-guardian-robbers-killer-lina-1608fa8",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Robbers'_Killer_Lina"
+    ],
+    [
+      "game-mobile-b-guardian-innkeeper-loraine-e842015",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Innkeeper_Loraine"
+    ],
+    [
+      "game-mobile-b-guardian-kung-fu-master-fei-b36eea7",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Kung_Fu_Master_Fei"
+    ],
+    [
+      "game-mobile-b-guardian-kung-fu-master-mei-31d9e9d",
+      "profile",
+      "https://guardian-tales.fandom.com/wiki/Kung_Fu_Master_Mei"
+    ]
+  ],
+  "method": "기존 가디언 테일즈 151개 중 개별 프로필이 미연결된 101개에서, 다른 담당자가 보완하는 Mk.99·은하·제1군단장 3개를 제외한 98개를 조사했다. 보유한 정확한 영문 위키 URL에서 문서 제목을 추출해 공개 Fandom API에 20/20/20/20/18개 다중 제목을 단일 큐로 요청했고 5회 모두 HTTP 200이었다. 반환된 실제 Hero infobox·Species·Profile 서사를 확인한 문서만 profile로 기록한다. 기본형·계절형을 합치지 않고, 전투 클래스와 문서 제목만으로 역할·성격을 추론하지 않는다. 정보 부족 종족과 스포일러 컨테이너는 새 태그에서 제외하며, 종족/짧은 소개문으로 직접 뒷받침되는 연결만 일부 추가했다. 기존 출처 확인 연결은 재수록하지 않고, 이전 미검증 후보와 겹치는 경우는 근거 보완으로 별도 집계한다. 게임 실장일·역사적 인기의 재검증은 하지 않았다."
+}

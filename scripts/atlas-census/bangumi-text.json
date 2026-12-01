@@ -1,0 +1,5213 @@
+{
+  "terms": [],
+  "assignments": [
+    {
+      "id": "anime-anilist-7806",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 結城美柑",
+        "url": "https://bgm.tv/character/261"
+      },
+      "evidence": "유우키 미캉: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-14235",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 朱鷺戸沙耶",
+        "url": "https://bgm.tv/character/369"
+      },
+      "evidence": "토키도 사야: 천연 성향을 ‘天然呆’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-115",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · カガリ・ユラ・アスハ",
+        "url": "https://bgm.tv/character/2218"
+      },
+      "evidence": "카가리 유라 아스하: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-1896",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · フェイト・テスタロッサ",
+        "url": "https://bgm.tv/character/2792"
+      },
+      "evidence": "페이트 테스타로사: 말수가 적은 성격을 ‘沉默寡言’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-103",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · デュオ・マックスウェル",
+        "url": "https://bgm.tv/character/3781"
+      },
+      "evidence": "듀오 맥스웰: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-16301",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 真田幸村",
+        "url": "https://bgm.tv/character/5697"
+      },
+      "evidence": "Yukimura Sanada: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-4228",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 吉田歩美",
+        "url": "https://bgm.tv/character/7045"
+      },
+      "evidence": "한아름: 보브 형태의 머리을 ‘ボブカット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-5351",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 本堂瑛祐",
+        "url": "https://bgm.tv/character/7049"
+      },
+      "evidence": "혼도 에이스케: 덜렁거리는 성향을 ‘ドジっ子’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-6313",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · コルン",
+        "url": "https://bgm.tv/character/7086"
+      },
+      "evidence": "코른: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-11907",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シプリン",
+        "url": "https://bgm.tv/character/7159"
+      },
+      "evidence": "Cyprine: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-21641",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 万城目ふみ",
+        "url": "https://bgm.tv/character/7981"
+      },
+      "evidence": "Fumi Manjoume: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-49173",
+      "tag": "기모노",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 峰静香",
+        "url": "https://bgm.tv/character/8615"
+      },
+      "evidence": "Shizuka Mine: 기모노·와복 착용을 ‘着物を着’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-28522",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 鑢七花",
+        "url": "https://bgm.tv/character/10035"
+      },
+      "evidence": "야스리 시치카: 귀찮아하는 성격을 ‘面倒くさがり’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-3292",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ランファン",
+        "url": "https://bgm.tv/character/10685"
+      },
+      "evidence": "란팡: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-2578",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 守凪了子",
+        "url": "https://bgm.tv/character/10687"
+      },
+      "evidence": "Ryouko Kaminagi: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-40814",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鳳ちはや",
+        "url": "https://bgm.tv/character/12065"
+      },
+      "evidence": "Chihaya Ohtori: 천연 성향을 ‘天然呆’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-40561",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 一十木音也",
+        "url": "https://bgm.tv/character/12348"
+      },
+      "evidence": "Otoya Ittoki: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-35878",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大室櫻子",
+        "url": "https://bgm.tv/character/13012"
+      },
+      "evidence": "오오무로 사쿠라코: 츤데레 성향을 ‘傲娇’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-41646",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · すーぱーそに子",
+        "url": "https://bgm.tv/character/13371"
+      },
+      "evidence": "슈퍼 소니코: 천연 성향을 ‘天然呆’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-32162",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神木出雲",
+        "url": "https://bgm.tv/character/13461"
+      },
+      "evidence": "카미키 이즈모: 츤데레 성향을 ‘傲娇’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-40568",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 月宮林檎",
+        "url": "https://bgm.tv/character/13536"
+      },
+      "evidence": "Ringo Tsukimiya: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-40571",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 渋谷友千香",
+        "url": "https://bgm.tv/character/13538"
+      },
+      "evidence": "Tomochika Shibuya: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-3255",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シオン・エルトナム・アトラシア",
+        "url": "https://bgm.tv/character/13680"
+      },
+      "evidence": "Sion Eltnam Atlasia: 포니테일 헤어스타일을 ‘单马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-43611",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 軸川ソウジ",
+        "url": "https://bgm.tv/character/13973"
+      },
+      "evidence": "Souji Jikukawa: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-35469",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 塙かおる",
+        "url": "https://bgm.tv/character/14140"
+      },
+      "evidence": "하나와 카오루: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-35470",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 岡崎のりえ",
+        "url": "https://bgm.tv/character/14141"
+      },
+      "evidence": "오카자키 노리에: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-51739",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 小日向未来",
+        "url": "https://bgm.tv/character/14398"
+      },
+      "evidence": "Miku Kohinata: 내성적인 성격을 ‘内向的’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-24194",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 阿良々木火憐",
+        "url": "https://bgm.tv/character/14556"
+      },
+      "evidence": "아라라기 카렌: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-20475",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シマ",
+        "url": "https://bgm.tv/character/15820"
+      },
+      "evidence": "Shima: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-62459",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 内村桂",
+        "url": "https://bgm.tv/character/16058"
+      },
+      "evidence": "Katsura Uchimura: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-16833",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 狩野すみれ",
+        "url": "https://bgm.tv/character/16662"
+      },
+      "evidence": "카노 스미레: 학생회장 역할을 ‘學生會長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-54589",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · S・ナンド",
+        "url": "https://bgm.tv/character/17821"
+      },
+      "evidence": "S Nando: 안대 착용을 ‘眼帯をして’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-65531",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 朝日奈葵",
+        "url": "https://bgm.tv/character/18031"
+      },
+      "evidence": "아사히나 아오이: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-65529",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 腐川冬子",
+        "url": "https://bgm.tv/character/18033"
+      },
+      "evidence": "후카와 토우코: 땋은 헤어스타일을 ‘おさげ髪’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-73227",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 狛枝凪斗",
+        "url": "https://bgm.tv/character/18041"
+      },
+      "evidence": "코마에다 나기토: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-9667",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 九条ひかり／シャイニールミナス",
+        "url": "https://bgm.tv/character/18127"
+      },
+      "evidence": "쿠죠 히카리: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-67457",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神崎美月",
+        "url": "https://bgm.tv/character/18171"
+      },
+      "evidence": "칸자키 미즈키: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-69439",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 春日部耀",
+        "url": "https://bgm.tv/character/18258"
+      },
+      "evidence": "카스카베 요우: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-62263",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 秋篠姫香",
+        "url": "https://bgm.tv/character/18277"
+      },
+      "evidence": "아키시노 히메카: 중2병 성향을 ‘中二病’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-62439",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ユキノ・アグリア",
+        "url": "https://bgm.tv/character/18518"
+      },
+      "evidence": "유키노 아그리아: 보브 형태의 머리을 ‘ボブヘア’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-65233",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シェーレ",
+        "url": "https://bgm.tv/character/18713"
+      },
+      "evidence": "Sheele: 천연 성향을 ‘天然ボケ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-67067",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 雪ノ下雪乃",
+        "url": "https://bgm.tv/character/19040"
+      },
+      "evidence": "유키노시타 유키노: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-5766",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 林水敦信",
+        "url": "https://bgm.tv/character/20331"
+      },
+      "evidence": "Atsunobu Hayashimizu: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-50227",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アリス・カータレット",
+        "url": "https://bgm.tv/character/20481"
+      },
+      "evidence": "앨리스 카터렛: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-65819",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 犬塚信乃",
+        "url": "https://bgm.tv/character/20561"
+      },
+      "evidence": "이누즈카 시노: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-58645",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ロム",
+        "url": "https://bgm.tv/character/20595"
+      },
+      "evidence": "Rom: 내성적인 성격을 ‘性格內向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-55567",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ラム",
+        "url": "https://bgm.tv/character/20596"
+      },
+      "evidence": "Ram: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-32384",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 明堂院いつき／キュアサンシャイン",
+        "url": "https://bgm.tv/character/20682"
+      },
+      "evidence": "묘도인 이츠키: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-39609",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 毒ヶ峰リルカ",
+        "url": "https://bgm.tv/character/20722"
+      },
+      "evidence": "도쿠가미네 리루카: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-87557",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 池澤雅臣",
+        "url": "https://bgm.tv/character/20905"
+      },
+      "evidence": "Masaomi Ikezawa: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88207",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神長香子",
+        "url": "https://bgm.tv/character/20918"
+      },
+      "evidence": "카미나가 코코: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88207",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神長香子",
+        "url": "https://bgm.tv/character/20918"
+      },
+      "evidence": "카미나가 코코: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88212",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 寒河江春紀",
+        "url": "https://bgm.tv/character/20927"
+      },
+      "evidence": "사가에 하루키: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-79703",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ボインゴ",
+        "url": "https://bgm.tv/character/21159"
+      },
+      "evidence": "Boingo: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-71011",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 真田蒼",
+        "url": "https://bgm.tv/character/21424"
+      },
+      "evidence": "Aoi Sanada: 안대 착용을 ‘眼帯をして’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-45919",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 更識楯無",
+        "url": "https://bgm.tv/character/21637"
+      },
+      "evidence": "Tatenashi Sarashiki: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-87858",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 桐島清志郎",
+        "url": "https://bgm.tv/character/21703"
+      },
+      "evidence": "Seishirou\r\n Kirishima: 학생회장 역할을 ‘學生會長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88097",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ユウキ・タツヤ",
+        "url": "https://bgm.tv/character/21840"
+      },
+      "evidence": "Tatsuya Yuuki: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-79923",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 藤堂ユリカ",
+        "url": "https://bgm.tv/character/22178"
+      },
+      "evidence": "토도 유리카: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-82375",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 北大路さくら",
+        "url": "https://bgm.tv/character/22179"
+      },
+      "evidence": "키타오지 사쿠라: 보브 형태의 머리을 ‘ボブヘア’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88867",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 冴草きい",
+        "url": "https://bgm.tv/character/22182"
+      },
+      "evidence": "Kii Saegusa: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-63489",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 舞子集",
+        "url": "https://bgm.tv/character/22400"
+      },
+      "evidence": "마이코 슈: 안경 착용을 ‘眼鏡を掛け’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88022",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 青島蒼一",
+        "url": "https://bgm.tv/character/22559"
+      },
+      "evidence": "Souichi Aoshima: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-76866",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 魚見チヒロ",
+        "url": "https://bgm.tv/character/22861"
+      },
+      "evidence": "Chihiro Uomi: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-87710",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 園田美月",
+        "url": "https://bgm.tv/character/22912"
+      },
+      "evidence": "소노다 미츠키: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89034",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 川神舞",
+        "url": "https://bgm.tv/character/23066"
+      },
+      "evidence": "카와카미 마이: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-20363",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 小泉丈",
+        "url": "https://bgm.tv/character/23125"
+      },
+      "evidence": "Jou Koizumi: 교사 역할을 ‘英語教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-182",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 水原暦",
+        "url": "https://bgm.tv/character/23325"
+      },
+      "evidence": "미즈하라 코요미: 안경 착용을 ‘戴着眼镜’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-74621",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 藍原延珠",
+        "url": "https://bgm.tv/character/23450"
+      },
+      "evidence": "아이하라 엔쥬: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88034",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 天々座理世",
+        "url": "https://bgm.tv/character/23649"
+      },
+      "evidence": "테데자 리제: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88280",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ズィータ・ブルザスコ",
+        "url": "https://bgm.tv/character/23837"
+      },
+      "evidence": "Zita Brusasco: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88751",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 波島出海",
+        "url": "https://bgm.tv/character/24096"
+      },
+      "evidence": "하시마 이즈미: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88626",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 紅林遊月",
+        "url": "https://bgm.tv/character/24101"
+      },
+      "evidence": "쿠레바야시 유즈키: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-75950",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ニケ・ルメルシエ",
+        "url": "https://bgm.tv/character/24204"
+      },
+      "evidence": "니케 르메르시에: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120241",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 柏木鈴音",
+        "url": "https://bgm.tv/character/25984"
+      },
+      "evidence": "카시와기 레인: 보브 형태의 머리을 ‘ボブカット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88414",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ウタ",
+        "url": "https://bgm.tv/character/26115"
+      },
+      "evidence": "우타: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-3604",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 菊地善人",
+        "url": "https://bgm.tv/character/26859"
+      },
+      "evidence": "Yoshito Kikuchi: 안경 착용을 ‘メガネをかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-34023",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 白井知佳子",
+        "url": "https://bgm.tv/character/26865"
+      },
+      "evidence": "Chikako Shirai: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-273454",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · シルバーハート",
+        "url": "https://bgm.tv/character/27175"
+      },
+      "evidence": "Silver Heart: 귀찮아하는 성격을 ‘面倒くさがり’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88995",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ドリームキャスト",
+        "url": "https://bgm.tv/character/27335"
+      },
+      "evidence": "Dreamcast: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-52883",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 浅見リリス",
+        "url": "https://bgm.tv/character/27336"
+      },
+      "evidence": "Lilith Asami: 교사 역할을 ‘教師を務め’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-68373",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · セリナ＝シャルロック",
+        "url": "https://bgm.tv/character/27345"
+      },
+      "evidence": "Selina Sherlock: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-135666",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鬼ノ城紅",
+        "url": "https://bgm.tv/character/27364"
+      },
+      "evidence": "Beni Kinojou: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88996",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · セガサターン",
+        "url": "https://bgm.tv/character/27389"
+      },
+      "evidence": "Sega Saturn: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88997",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · メガドライブ",
+        "url": "https://bgm.tv/character/27468"
+      },
+      "evidence": "Mega Drive: 안경 착용을 ‘メガネをかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-122693",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 桃喰綺羅莉",
+        "url": "https://bgm.tv/character/27648"
+      },
+      "evidence": "Kirari Momobami: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-176039",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · オクイ・マサル",
+        "url": "https://bgm.tv/character/27676"
+      },
+      "evidence": "Masaru Okui: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-131590",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 今江恵美",
+        "url": "https://bgm.tv/character/28074"
+      },
+      "evidence": "이마에 메구미: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-71343",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神崎蘭子",
+        "url": "https://bgm.tv/character/28194"
+      },
+      "evidence": "칸자키 란코: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-14941",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鮎沢美咲",
+        "url": "https://bgm.tv/character/28514"
+      },
+      "evidence": "아유자와 미사키: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-27717",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 五十嵐虎",
+        "url": "https://bgm.tv/character/28527"
+      },
+      "evidence": "이가라시 토라: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88909",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 緒方智絵里",
+        "url": "https://bgm.tv/character/28575"
+      },
+      "evidence": "오가타 치에리: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88909",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 緒方智絵里",
+        "url": "https://bgm.tv/character/28575"
+      },
+      "evidence": "오가타 치에리: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-85801",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 磯貝悠馬",
+        "url": "https://bgm.tv/character/28941"
+      },
+      "evidence": "이소가이 유마: 아호게 형태의 머리을 ‘呆毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120662",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 物部深月",
+        "url": "https://bgm.tv/character/29018"
+      },
+      "evidence": "Mitsuki Mononobe: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-261120",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 凌美琪",
+        "url": "https://bgm.tv/character/29356"
+      },
+      "evidence": "Meiqi Ling: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-138313",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鏑木彗",
+        "url": "https://bgm.tv/character/29497"
+      },
+      "evidence": "Sui Kaburagi: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-177380",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 知丹崎優",
+        "url": "https://bgm.tv/character/29581"
+      },
+      "evidence": "Yuu Chitanzaki: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-122708",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 新戸緋沙子",
+        "url": "https://bgm.tv/character/29650"
+      },
+      "evidence": "Hisako Arato: 보브 형태의 머리을 ‘ボブカット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-144632",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 汐見潤",
+        "url": "https://bgm.tv/character/29652"
+      },
+      "evidence": "Jun Shiomi: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-144632",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 汐見潤",
+        "url": "https://bgm.tv/character/29652"
+      },
+      "evidence": "Jun Shiomi: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-162355",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 北条美代子",
+        "url": "https://bgm.tv/character/29654"
+      },
+      "evidence": "Miyoko Houjou: 아호게 형태의 머리을 ‘アホ毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-13686",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 高宮望",
+        "url": "https://bgm.tv/character/31548"
+      },
+      "evidence": "다카미야 노조미: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-176875",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 沼影彩湖",
+        "url": "https://bgm.tv/character/32293"
+      },
+      "evidence": "Saiko Numakage: 중2병 성향을 ‘中二病’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-158142",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · カナタ・エイジ",
+        "url": "https://bgm.tv/character/32349"
+      },
+      "evidence": "카나타 에이지: 아호게 형태의 머리을 ‘アホ毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89061",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · クローディア・エンフィールド",
+        "url": "https://bgm.tv/character/32366"
+      },
+      "evidence": "클로디아 엔필드: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-17555",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 宇生田広数",
+        "url": "https://bgm.tv/character/33486"
+      },
+      "evidence": "우키타 히로카즈: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89096",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 三隅倫",
+        "url": "https://bgm.tv/character/33823"
+      },
+      "evidence": "Rin Misumi: 츤데레 성향을 ‘ツンデレ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-73897",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 日高日向",
+        "url": "https://bgm.tv/character/34102"
+      },
+      "evidence": "Hinata Hidaka: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-78117",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 北条加蓮",
+        "url": "https://bgm.tv/character/34213"
+      },
+      "evidence": "Karen Hojo: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120774",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 安部菜々",
+        "url": "https://bgm.tv/character/34659"
+      },
+      "evidence": "Nana Abe: 포니테일 헤어스타일을 ‘单马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89204",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · カオン・ランチェスター",
+        "url": "https://bgm.tv/character/35206"
+      },
+      "evidence": "Kaon Lanchester: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89198",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 太宰治",
+        "url": "https://bgm.tv/character/35238"
+      },
+      "evidence": "다자이 오사무: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89402",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 倉本千夏",
+        "url": "https://bgm.tv/character/35391"
+      },
+      "evidence": "Chinatsu Kuramoto: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-72447",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 仙石翔",
+        "url": "https://bgm.tv/character/35545"
+      },
+      "evidence": "센고쿠 카케루: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89839",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 犬飼暁",
+        "url": "https://bgm.tv/character/35841"
+      },
+      "evidence": "Akira Inukai: 말수가 적은 성격을 ‘沉默寡言’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89721",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · クレア・ハーヴェイ",
+        "url": "https://bgm.tv/character/36052"
+      },
+      "evidence": "클레어 허베이: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-273806",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 豊川風花",
+        "url": "https://bgm.tv/character/36310"
+      },
+      "evidence": "토요카와 후카: 아호게 형태의 머리을 ‘呆毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89859",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 中野千雨",
+        "url": "https://bgm.tv/character/36387"
+      },
+      "evidence": "나카노 치사메: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-164975",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 西園寺ここな",
+        "url": "https://bgm.tv/character/36390"
+      },
+      "evidence": "Kokona Saionji: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89457",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 黒騎猛",
+        "url": "https://bgm.tv/character/36423"
+      },
+      "evidence": "쿠로키 타케루: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89221",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 麗日お茶子",
+        "url": "https://bgm.tv/character/36544"
+      },
+      "evidence": "우라라카 오챠코: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89695",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 范星露",
+        "url": "https://bgm.tv/character/36640"
+      },
+      "evidence": "Xinglou Fan: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-134473",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 野々柊",
+        "url": "https://bgm.tv/character/37228"
+      },
+      "evidence": "Nono Hiiragi: 열혈 성향을 ‘热血汉’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-33801",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 葉山照",
+        "url": "https://bgm.tv/character/37493"
+      },
+      "evidence": "하야마 테루: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89758",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 瀬川茜／シュヴァイン",
+        "url": "https://bgm.tv/character/37558"
+      },
+      "evidence": "세가와 아카네: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-179431",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · トリ",
+        "url": "https://bgm.tv/character/38121"
+      },
+      "evidence": "Tori: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89684",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · フェリクス",
+        "url": "https://bgm.tv/character/38800"
+      },
+      "evidence": "Felix: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-10396",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 沢田未央",
+        "url": "https://bgm.tv/character/39530"
+      },
+      "evidence": "Mio Sawada: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89630",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · パピカ",
+        "url": "https://bgm.tv/character/39748"
+      },
+      "evidence": "Papika: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89771",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 氷結のジャッジネス",
+        "url": "https://bgm.tv/character/39787"
+      },
+      "evidence": "Hyouketsu no Judgness: 중2병 성향을 ‘中二病’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89979",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 小鹿しのぶ",
+        "url": "https://bgm.tv/character/40104"
+      },
+      "evidence": "Shinobu Kojika: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-39785",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 早乙女和子",
+        "url": "https://bgm.tv/character/40696"
+      },
+      "evidence": "사오토메 카즈코: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-86883",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 小暮幸恵",
+        "url": "https://bgm.tv/character/40729"
+      },
+      "evidence": "Sachie Kogure: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-136705",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 立原道造",
+        "url": "https://bgm.tv/character/41008"
+      },
+      "evidence": "다치하라 미치조: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89627",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 坂東晴希",
+        "url": "https://bgm.tv/character/41071"
+      },
+      "evidence": "Haruki Bandou: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-158737",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 如月ツバサ",
+        "url": "https://bgm.tv/character/41102"
+      },
+      "evidence": "Tsubasa Kisaragi: 학생회장 역할을 ‘學生會長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120346",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 西条雛子",
+        "url": "https://bgm.tv/character/41784"
+      },
+      "evidence": "사이죠- 히나코: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-90195",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 青葉風音",
+        "url": "https://bgm.tv/character/41816"
+      },
+      "evidence": "아오바 카자네: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89612",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 日向美海",
+        "url": "https://bgm.tv/character/41837"
+      },
+      "evidence": "Miumi Hinata: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-155916",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 市川風太",
+        "url": "https://bgm.tv/character/41968"
+      },
+      "evidence": "Fuuta Ichikawa: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-2746",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 風間信二",
+        "url": "https://bgm.tv/character/42049"
+      },
+      "evidence": "Shinji Kazama: 안경 착용을 ‘メガネをかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-260786",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ルクリリ",
+        "url": "https://bgm.tv/character/42174"
+      },
+      "evidence": "Rukuriri: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-234881",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 狭山椿",
+        "url": "https://bgm.tv/character/42390"
+      },
+      "evidence": "사야마 츠바키: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-121453",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 因幡月夜",
+        "url": "https://bgm.tv/character/42750"
+      },
+      "evidence": "Tsukuyo Inaba: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-158544",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 花嵐エリ",
+        "url": "https://bgm.tv/character/42987"
+      },
+      "evidence": "카란 에리: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133134",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 源誠一郎",
+        "url": "https://bgm.tv/character/43114"
+      },
+      "evidence": "미나모토 세이치로: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-90176",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 星七海",
+        "url": "https://bgm.tv/character/43209"
+      },
+      "evidence": "Nanami Hoshi: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-134008",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 山本幸大",
+        "url": "https://bgm.tv/character/43446"
+      },
+      "evidence": "Koudai Yamamoto: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-173606",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ゼットン",
+        "url": "https://bgm.tv/character/43648"
+      },
+      "evidence": "Zetton: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120945",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 北条璃々",
+        "url": "https://bgm.tv/character/43961"
+      },
+      "evidence": "Riri Houjou: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-5607",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 九羅密美星",
+        "url": "https://bgm.tv/character/44350"
+      },
+      "evidence": "Mihoshi Kuramitsu: 천연 성향을 ‘天然ボケ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-168505",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 天堂寺ムスビ",
+        "url": "https://bgm.tv/character/44702"
+      },
+      "evidence": "Musubi Tendouji: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-7227",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ジェット・リンク",
+        "url": "https://bgm.tv/character/44852"
+      },
+      "evidence": "Jet Link: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-233326",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · マノン",
+        "url": "https://bgm.tv/character/45220"
+      },
+      "evidence": "Manon: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133381",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神室真司",
+        "url": "https://bgm.tv/character/45595"
+      },
+      "evidence": "Shinji Kamuro: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-302750",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アクシス・アーラ",
+        "url": "https://bgm.tv/character/45830"
+      },
+      "evidence": "Axis Arra: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-220292",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 西園和音",
+        "url": "https://bgm.tv/character/45979"
+      },
+      "evidence": "Kazune Nishizono: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-122501",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ベルゼバブ",
+        "url": "https://bgm.tv/character/46723"
+      },
+      "evidence": "Beelzebub: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133599",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 春川宙",
+        "url": "https://bgm.tv/character/48376"
+      },
+      "evidence": "Sora Harukawa: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120933",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 榛名響",
+        "url": "https://bgm.tv/character/48917"
+      },
+      "evidence": "Hibiki Haruna: 안경 착용을 ‘戴着眼镜’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-53565",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 宮地清志",
+        "url": "https://bgm.tv/character/48989"
+      },
+      "evidence": "미야지 키요시: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-221317",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 松岡重三",
+        "url": "https://bgm.tv/character/49314"
+      },
+      "evidence": "Juuzou Matsuoka: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-125305",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ゴールドシップ",
+        "url": "https://bgm.tv/character/50588"
+      },
+      "evidence": "골드 쉽: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-130893",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 安芸先生",
+        "url": "https://bgm.tv/character/52653"
+      },
+      "evidence": "Aki: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-74774",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ジョニー別府",
+        "url": "https://bgm.tv/character/53020"
+      },
+      "evidence": "조니 벱: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123216",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 一之瀬帆波",
+        "url": "https://bgm.tv/character/53770"
+      },
+      "evidence": "이치노세 호나미: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-31195",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ラキ・オリエッタ",
+        "url": "https://bgm.tv/character/53813"
+      },
+      "evidence": "라키 오리에타: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123022",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 赤木正文",
+        "url": "https://bgm.tv/character/54172"
+      },
+      "evidence": "Masafumi Akagi: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-78131",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 松田夜助",
+        "url": "https://bgm.tv/character/54520"
+      },
+      "evidence": "Yasuke Matsuda: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-156370",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ステファニア・セラーティ",
+        "url": "https://bgm.tv/character/54870"
+      },
+      "evidence": "Stefania Serrati: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-121982",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 中島帝",
+        "url": "https://bgm.tv/character/54935"
+      },
+      "evidence": "Mikado Nakajima: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-140104",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 上杉景勝",
+        "url": "https://bgm.tv/character/54993"
+      },
+      "evidence": "Kagekatsu Uesugi: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-162508",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ケール",
+        "url": "https://bgm.tv/character/55022"
+      },
+      "evidence": "Kale: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-83209",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 藍原芽衣",
+        "url": "https://bgm.tv/character/55069"
+      },
+      "evidence": "Mei Aihara: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123080",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 日向夏帆",
+        "url": "https://bgm.tv/character/55356"
+      },
+      "evidence": "히나타 카호: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-237843",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 雷門デンキ",
+        "url": "https://bgm.tv/character/55698"
+      },
+      "evidence": "Denki Kaminarimon: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-182641",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 涼海ひより",
+        "url": "https://bgm.tv/character/55793"
+      },
+      "evidence": "Hiyori Suzumi: 보브 형태의 머리을 ‘ボブヘア’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-122797",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 城ヶ根御前",
+        "url": "https://bgm.tv/character/55866"
+      },
+      "evidence": "Misaki Shirogane: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-122019",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 星ノ守心春",
+        "url": "https://bgm.tv/character/55941"
+      },
+      "evidence": "Konoha Hoshinomori: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-125397",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 山田結衣",
+        "url": "https://bgm.tv/character/55966"
+      },
+      "evidence": "Yui Yamada: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-121884",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 押枝あつこ",
+        "url": "https://bgm.tv/character/56040"
+      },
+      "evidence": "Atsuko Oshieda: 교사 역할을 ‘数学教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-136233",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 王美雨",
+        "url": "https://bgm.tv/character/56180"
+      },
+      "evidence": "Mei-Yu Wang: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123171",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 桃井はつり",
+        "url": "https://bgm.tv/character/56739"
+      },
+      "evidence": "Hatsuri Momoi: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-141266",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 八重樫雫",
+        "url": "https://bgm.tv/character/56969"
+      },
+      "evidence": "Shizuku Yaegashi: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123591",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 赤羽椿",
+        "url": "https://bgm.tv/character/57015"
+      },
+      "evidence": "Tsubaki Akabane: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-160950",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 赤松健太",
+        "url": "https://bgm.tv/character/57030"
+      },
+      "evidence": "Kenta Akamatsu: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-151332",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 由比鶴乃",
+        "url": "https://bgm.tv/character/57238"
+      },
+      "evidence": "Tsuruno Yui: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123296",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 天野美雨",
+        "url": "https://bgm.tv/character/57400"
+      },
+      "evidence": "아마노 미우: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-125717",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 雨谷小雨",
+        "url": "https://bgm.tv/character/57664"
+      },
+      "evidence": "Kosame Amagai: 보브 형태의 머리을 ‘ボブカット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-191691",
+      "tag": "히메컷",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 燐賀紗雪",
+        "url": "https://bgm.tv/character/57666"
+      },
+      "evidence": "Sayuki Ringa: 히메컷을 ‘姫カット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-138897",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 三色院菫子",
+        "url": "https://bgm.tv/character/57719"
+      },
+      "evidence": "산쇼쿠인 스미레코: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-138897",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 三色院菫子",
+        "url": "https://bgm.tv/character/57719"
+      },
+      "evidence": "산쇼쿠인 스미레코: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-128436",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 永見涼花",
+        "url": "https://bgm.tv/character/58655"
+      },
+      "evidence": "Suzuka Nagami: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-129715",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 唯我水希",
+        "url": "https://bgm.tv/character/58910"
+      },
+      "evidence": "Mizuki Yuiga: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-120770",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · コンジュ",
+        "url": "https://bgm.tv/character/59608"
+      },
+      "evidence": "Conju: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-10950",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · バルド",
+        "url": "https://bgm.tv/character/59942"
+      },
+      "evidence": "Bard: 안대 착용을 ‘眼帯をして’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123834",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 高田ひばり",
+        "url": "https://bgm.tv/character/60364"
+      },
+      "evidence": "Hibari Takada: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123852",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 天野ありす",
+        "url": "https://bgm.tv/character/60377"
+      },
+      "evidence": "Arisu Amano: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-291329",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 月野しずく",
+        "url": "https://bgm.tv/character/60543"
+      },
+      "evidence": "Shizuku Tsukino: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-142657",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 佐藤麗華",
+        "url": "https://bgm.tv/character/60640"
+      },
+      "evidence": "Reika Satou: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-180743",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 佐々木夢",
+        "url": "https://bgm.tv/character/60940"
+      },
+      "evidence": "Yume Sasaki: 말수가 적은 성격을 ‘沉默寡言’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-129839",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · テティア",
+        "url": "https://bgm.tv/character/61337"
+      },
+      "evidence": "Tetia: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-131743",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 月ノ美兎",
+        "url": "https://bgm.tv/character/61370"
+      },
+      "evidence": "츠키노 미토: 츤데레 성향을 ‘ツンデレ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-131774",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 届木ウカ",
+        "url": "https://bgm.tv/character/61396"
+      },
+      "evidence": "Uka Todoki: 안대 착용을 ‘眼帯を着け’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-159676",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 指宿阿多",
+        "url": "https://bgm.tv/character/61501"
+      },
+      "evidence": "Ata Ibusuki: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133555",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 錬金アーサー",
+        "url": "https://bgm.tv/character/61899"
+      },
+      "evidence": "Renkin Arthur: 덜렁거리는 성향을 ‘ドジっ娘’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133555",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 錬金アーサー",
+        "url": "https://bgm.tv/character/61899"
+      },
+      "evidence": "Renkin Arthur: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-124513",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · カトリーエイル・レイトン",
+        "url": "https://bgm.tv/character/61923"
+      },
+      "evidence": "카트리에일 레이튼: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-126343",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 雪本柚子",
+        "url": "https://bgm.tv/character/62684"
+      },
+      "evidence": "Yuzu Yukimoto: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-127078",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 芹ヶ谷薫子",
+        "url": "https://bgm.tv/character/63535"
+      },
+      "evidence": "Kaoruko Serigaya: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-316553",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ミシェル・レモン",
+        "url": "https://bgm.tv/character/63555"
+      },
+      "evidence": "Michel Lemon: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-125930",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · アセロラ",
+        "url": "https://bgm.tv/character/63762"
+      },
+      "evidence": "Acerola: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-129614",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 真鶴椿",
+        "url": "https://bgm.tv/character/64232"
+      },
+      "evidence": "Tsubaki Manazuru: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-127597",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 樋口千紗都",
+        "url": "https://bgm.tv/character/65276"
+      },
+      "evidence": "히구치 치사토: 교사 역할을 ‘英語教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-127652",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 星川リリィ",
+        "url": "https://bgm.tv/character/65988"
+      },
+      "evidence": "호시카와 릴리: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-130275",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ケイト",
+        "url": "https://bgm.tv/character/66042"
+      },
+      "evidence": "Kate: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-131126",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ユウタ",
+        "url": "https://bgm.tv/character/66319"
+      },
+      "evidence": "Yuuta: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-221856",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 椎名唯華",
+        "url": "https://bgm.tv/character/66374"
+      },
+      "evidence": "시이나 유이카: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-169497",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 湊あくあ",
+        "url": "https://bgm.tv/character/67385"
+      },
+      "evidence": "Aqua Minato: 덜렁거리는 성향을 ‘ドジっ子’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-136599",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 和楽喰淑光",
+        "url": "https://bgm.tv/character/67424"
+      },
+      "evidence": "Sumika Warakubami: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-135173",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 翔子",
+        "url": "https://bgm.tv/character/67660"
+      },
+      "evidence": "Shouko: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-230073",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 勇気ちひろ",
+        "url": "https://bgm.tv/character/67857"
+      },
+      "evidence": "Chihiro Yuki: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-260972",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · オフモン",
+        "url": "https://bgm.tv/character/68439"
+      },
+      "evidence": "오프몬: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-166116",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 佐々木ユウカ",
+        "url": "https://bgm.tv/character/68725"
+      },
+      "evidence": "Yuuka Sasaki: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-185851",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 立花真弓",
+        "url": "https://bgm.tv/character/68900"
+      },
+      "evidence": "Mayumi Tachibana: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-143016",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 西館ハク",
+        "url": "https://bgm.tv/character/68954"
+      },
+      "evidence": "Haku Nishidate: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133095",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · アカネ",
+        "url": "https://bgm.tv/character/69040"
+      },
+      "evidence": "Akane: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-136412",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 鈴森明日香",
+        "url": "https://bgm.tv/character/69069"
+      },
+      "evidence": "스즈모리 아스카: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-151118",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · キューコ",
+        "url": "https://bgm.tv/character/69436"
+      },
+      "evidence": "Cyco: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-132857",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 奏流院朱美",
+        "url": "https://bgm.tv/character/69509"
+      },
+      "evidence": "Akemi Souryuuin: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-191608",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 首藤正臣",
+        "url": "https://bgm.tv/character/69573"
+      },
+      "evidence": "Masaomi Shuutou: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-145781",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 愛菜るみか",
+        "url": "https://bgm.tv/character/70933"
+      },
+      "evidence": "Rumika Aina: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-184502",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アミル",
+        "url": "https://bgm.tv/character/70952"
+      },
+      "evidence": "Amiru: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-184504",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ルミ",
+        "url": "https://bgm.tv/character/70953"
+      },
+      "evidence": "Rumi: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-145683",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 早乙女五夜",
+        "url": "https://bgm.tv/character/71177"
+      },
+      "evidence": "Itsuyo Saotome: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-145168",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 五十嵐雪緒",
+        "url": "https://bgm.tv/character/71573"
+      },
+      "evidence": "Yukio Igarashi: 말수가 적은 성격을 ‘沉默寡言’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-145288",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神崎アオイ",
+        "url": "https://bgm.tv/character/71720"
+      },
+      "evidence": "칸자키 아오이: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-149090",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 市井舞菜",
+        "url": "https://bgm.tv/character/72150"
+      },
+      "evidence": "이치이 마이나: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-361951",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 瀬川ひとみ",
+        "url": "https://bgm.tv/character/72190"
+      },
+      "evidence": "Hitomi Segawa: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-362111",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 古屋りこ",
+        "url": "https://bgm.tv/character/72196"
+      },
+      "evidence": "Riko Furuya: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-258077",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 如月れいこ",
+        "url": "https://bgm.tv/character/72198"
+      },
+      "evidence": "키사라기 레이코(고예원): 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-361864",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 古芝ナオト",
+        "url": "https://bgm.tv/character/72202"
+      },
+      "evidence": "Naoto Koshiba: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-167618",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 一条らんこ",
+        "url": "https://bgm.tv/character/72204"
+      },
+      "evidence": "Ranko Ichijou: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-148959",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鈴宮陽衣",
+        "url": "https://bgm.tv/character/72463"
+      },
+      "evidence": "Hii Suzumiya: 아호게 형태의 머리을 ‘アホ毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-164579",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 朝日奈大吉",
+        "url": "https://bgm.tv/character/72484"
+      },
+      "evidence": "아사히나 다이키치(미래 아빠): 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-265650",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · リコ",
+        "url": "https://bgm.tv/character/73147"
+      },
+      "evidence": "Lico: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-265650",
+      "tag": "사투리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · リコ",
+        "url": "https://bgm.tv/character/73147"
+      },
+      "evidence": "Lico: 지역 사투리를 사용하는 말투을 ‘関西弁で話’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-137224",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 源輝",
+        "url": "https://bgm.tv/character/73845"
+      },
+      "evidence": "Teru Minamoto: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-145065",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 紅葉ほむら",
+        "url": "https://bgm.tv/character/74471"
+      },
+      "evidence": "호무라: 말수가 적은 성격을 ‘沉默寡言’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-169503",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アキ・ローゼンタール",
+        "url": "https://bgm.tv/character/74549"
+      },
+      "evidence": "Aki Rosenthal: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-156321",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ソフィア・テイラー",
+        "url": "https://bgm.tv/character/74554"
+      },
+      "evidence": "Sofia Taylor: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-251527",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アルス・アルマル",
+        "url": "https://bgm.tv/character/74981"
+      },
+      "evidence": "Ars Almal: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-127942",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ジェロス",
+        "url": "https://bgm.tv/character/75448"
+      },
+      "evidence": "제로스: 보브 형태의 머리을 ‘ボブカット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-127941",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ビシン",
+        "url": "https://bgm.tv/character/75451"
+      },
+      "evidence": "비신: 보브 형태의 머리을 ‘ボブカット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-57761",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · バーボン",
+        "url": "https://bgm.tv/character/75506"
+      },
+      "evidence": "Bourbon: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-164449",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ピグリット・パンチェッタ",
+        "url": "https://bgm.tv/character/75778"
+      },
+      "evidence": "피그리트 판체타: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-155606",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大野真",
+        "url": "https://bgm.tv/character/76071"
+      },
+      "evidence": "Makoto Oono: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-205572",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 风铃儿",
+        "url": "https://bgm.tv/character/76633"
+      },
+      "evidence": "Linger Feng: 츤데레 성향을 ‘傲娇’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-181147",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 勇者アカツキ",
+        "url": "https://bgm.tv/character/77451"
+      },
+      "evidence": "Yuusha Akatsuki: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-262074",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 草薙寧々",
+        "url": "https://bgm.tv/character/77913"
+      },
+      "evidence": "Nene Kusanagi: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-175151",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 青木操",
+        "url": "https://bgm.tv/character/78010"
+      },
+      "evidence": "Misao Aoki: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-217813",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 籠手山駿河",
+        "url": "https://bgm.tv/character/78484"
+      },
+      "evidence": "Suruga Koteyama: 덜렁거리는 성향을 ‘冒失娘’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-258661",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シャイロック",
+        "url": "https://bgm.tv/character/78615"
+      },
+      "evidence": "Shylock: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-6142",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 苑田茎子",
+        "url": "https://bgm.tv/character/81412"
+      },
+      "evidence": "Keiko Sonoda: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-157214",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 吉野順平",
+        "url": "https://bgm.tv/character/85966"
+      },
+      "evidence": "요시노 준페이: 내성적인 성격을 ‘内向的’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-164775",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 輝イブ",
+        "url": "https://bgm.tv/character/86804"
+      },
+      "evidence": "Eve Kagayaki: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88351",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ルイジェルド・スペルディア",
+        "url": "https://bgm.tv/character/87232"
+      },
+      "evidence": "루이젤드 스펠디아: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-153571",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 兵藤雫",
+        "url": "https://bgm.tv/character/87249"
+      },
+      "evidence": "Shizuku Hyodo: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-161742",
+      "tag": "탐정",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シエスタ",
+        "url": "https://bgm.tv/character/87295"
+      },
+      "evidence": "시에스타: 탐정 역할을 ‘探偵として’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-198506",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 淀川逢生",
+        "url": "https://bgm.tv/character/88033"
+      },
+      "evidence": "Ao Yodogawa: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-199893",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 青沼ねいる",
+        "url": "https://bgm.tv/character/88671"
+      },
+      "evidence": "Neiru Aonuma: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-198455",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ミザリサ",
+        "url": "https://bgm.tv/character/89250"
+      },
+      "evidence": "Mizarisa: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-206200",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ワニベ",
+        "url": "https://bgm.tv/character/89295"
+      },
+      "evidence": "와니베: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-204118",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アカ",
+        "url": "https://bgm.tv/character/89881"
+      },
+      "evidence": "Acca: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-174190",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 山田杏奈",
+        "url": "https://bgm.tv/character/90574"
+      },
+      "evidence": "야마다 안나: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-206392",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ギレーヌ・デドルディア",
+        "url": "https://bgm.tv/character/90584"
+      },
+      "evidence": "길레느 데돌디어: 안대 착용을 ‘眼帯をして’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-214248",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 佃真央",
+        "url": "https://bgm.tv/character/90637"
+      },
+      "evidence": "Mao Tsukuda: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-208526",
+      "tag": "히메컷",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 小野白菊",
+        "url": "https://bgm.tv/character/90739"
+      },
+      "evidence": "Shiragiku Ono: 히메컷을 ‘姫カット’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-212923",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 札槻嘘",
+        "url": "https://bgm.tv/character/91243"
+      },
+      "evidence": "Rai Fudatsuki: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-182020",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 星崎理香",
+        "url": "https://bgm.tv/character/91630"
+      },
+      "evidence": "호시자키 리카: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-199045",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 星崎理沙",
+        "url": "https://bgm.tv/character/91633"
+      },
+      "evidence": "Risa Hoshizaki: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-215085",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ラキラ",
+        "url": "https://bgm.tv/character/91695"
+      },
+      "evidence": "라키라: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-215835",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 駒川詩",
+        "url": "https://bgm.tv/character/92465"
+      },
+      "evidence": "Uta Komagawa: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-245041",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鎧衣左近",
+        "url": "https://bgm.tv/character/92580"
+      },
+      "evidence": "Sakon Yoroi: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-260499",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ヨウコ",
+        "url": "https://bgm.tv/character/94871"
+      },
+      "evidence": "Jouko: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-170331",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 若狭サハラ",
+        "url": "https://bgm.tv/character/95455"
+      },
+      "evidence": "와카사 사하라: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-270712",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · エターナ・リンバウ",
+        "url": "https://bgm.tv/character/95788"
+      },
+      "evidence": "Eterna Rinebow: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-225130",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 瑞穂",
+        "url": "https://bgm.tv/character/95935"
+      },
+      "evidence": "Mizuho: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-235444",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ポニー",
+        "url": "https://bgm.tv/character/97985"
+      },
+      "evidence": "Pony: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-189057",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ファンビーモン",
+        "url": "https://bgm.tv/character/98014"
+      },
+      "evidence": "FanBeemon: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-206368",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 影石菫",
+        "url": "https://bgm.tv/character/98063"
+      },
+      "evidence": "카게이시 스미레: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-162213",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 蜂楽廻",
+        "url": "https://bgm.tv/character/99542"
+      },
+      "evidence": "바치라 메구루: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-20407",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · マチルダ・マティス",
+        "url": "https://bgm.tv/character/100033"
+      },
+      "evidence": "Matilda Matisse: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-216390",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 近導アキコ",
+        "url": "https://bgm.tv/character/100868"
+      },
+      "evidence": "Akiko Kondou: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-250300",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神崎明日菜",
+        "url": "https://bgm.tv/character/101797"
+      },
+      "evidence": "Asuna Kanzaki: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-168800",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ローズ・オリアナ",
+        "url": "https://bgm.tv/character/103296"
+      },
+      "evidence": "로즈 오리아나: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-191349",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · スケアクロウ",
+        "url": "https://bgm.tv/character/103739"
+      },
+      "evidence": "Scarecrow: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-246817",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 轟大吾",
+        "url": "https://bgm.tv/character/104110"
+      },
+      "evidence": "토도로키 다이고: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-254973",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 禍原ウラ美",
+        "url": "https://bgm.tv/character/104121"
+      },
+      "evidence": "마가하라 우라미: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-184813",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 八満結",
+        "url": "https://bgm.tv/character/104354"
+      },
+      "evidence": "하치미츠 유이: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-213245",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 若村麓郎",
+        "url": "https://bgm.tv/character/105793"
+      },
+      "evidence": "Rokurou Wakamura: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-251191",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 生駒達人",
+        "url": "https://bgm.tv/character/105872"
+      },
+      "evidence": "Tatsuhito Ikoma: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-152539",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ケンロス",
+        "url": "https://bgm.tv/character/106299"
+      },
+      "evidence": "켄로스: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-264521",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アオギリ",
+        "url": "https://bgm.tv/character/107233"
+      },
+      "evidence": "Aogiri: 안대 착용을 ‘眼帯をして’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-225314",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 針生健吾",
+        "url": "https://bgm.tv/character/107706"
+      },
+      "evidence": "하류 켄고: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-261993",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ゴエモン",
+        "url": "https://bgm.tv/character/107901"
+      },
+      "evidence": "Goemon: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-268375",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · イリヤ・イリューヒン",
+        "url": "https://bgm.tv/character/108603"
+      },
+      "evidence": "Ilya Ilyukhin: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-230208",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 白河千歳",
+        "url": "https://bgm.tv/character/108642"
+      },
+      "evidence": "시라카와 치토세: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-204129",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 雀田来鈴",
+        "url": "https://bgm.tv/character/108912"
+      },
+      "evidence": "Rin Jandara: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-22625",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ミノリノケロス",
+        "url": "https://bgm.tv/character/108922"
+      },
+      "evidence": "미노리노케로스: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-262590",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 花岡多絵",
+        "url": "https://bgm.tv/character/109053"
+      },
+      "evidence": "하나오카 타에: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-331375",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 熊取リク",
+        "url": "https://bgm.tv/character/110256"
+      },
+      "evidence": "Riku Kumatori: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-155704",
+      "tag": "기모노",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ハイネ",
+        "url": "https://bgm.tv/character/110496"
+      },
+      "evidence": "Haine: 기모노·와복 착용을 ‘着物を着’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-275614",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大黒岳",
+        "url": "https://bgm.tv/character/110583"
+      },
+      "evidence": "Gaku Oguro: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-287011",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 羽織",
+        "url": "https://bgm.tv/character/110899"
+      },
+      "evidence": "Haori: 안경 착용을 ‘眼鏡を掛け’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-230877",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 焼塩檸檬",
+        "url": "https://bgm.tv/character/111329"
+      },
+      "evidence": "야키시오 레몬: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-279507",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · スレッタ・マーキュリー",
+        "url": "https://bgm.tv/character/111918"
+      },
+      "evidence": "Suletta Mercury: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-274618",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · エレナ・キンバーライト",
+        "url": "https://bgm.tv/character/112125"
+      },
+      "evidence": "Elena Kimberlite: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-278692",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 中島ナツメ",
+        "url": "https://bgm.tv/character/112172"
+      },
+      "evidence": "나카시마 나츠메: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-197977",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 南雲雅",
+        "url": "https://bgm.tv/character/112384"
+      },
+      "evidence": "Miyabi Nagumo: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-313655",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · タラテクトラ",
+        "url": "https://bgm.tv/character/112659"
+      },
+      "evidence": "Taratectra: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-269689",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · キース・エイグリッド",
+        "url": "https://bgm.tv/character/114500"
+      },
+      "evidence": "Keith Eigrid: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-285228",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · クォーツ",
+        "url": "https://bgm.tv/character/115145"
+      },
+      "evidence": "Quartz: 안대 착용을 ‘眼帯を付け’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-285827",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ゆめち",
+        "url": "https://bgm.tv/character/116275"
+      },
+      "evidence": "유메치: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-280038",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 图毅",
+        "url": "https://bgm.tv/character/116423"
+      },
+      "evidence": "Tuyi: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-7867",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 吉永みどり",
+        "url": "https://bgm.tv/character/117846"
+      },
+      "evidence": "채성아: 포니테일 헤어스타일을 ‘单马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-151306",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 小石川惟子",
+        "url": "https://bgm.tv/character/118061"
+      },
+      "evidence": "코이시카와 이코: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-269682",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ゼームス・シャルル",
+        "url": "https://bgm.tv/character/118810"
+      },
+      "evidence": "James Charles: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-308648",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ネモ",
+        "url": "https://bgm.tv/character/120041"
+      },
+      "evidence": "네모: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-288234",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · エド",
+        "url": "https://bgm.tv/character/123514"
+      },
+      "evidence": "Ed: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-217214",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · フィロメラ・サージェント",
+        "url": "https://bgm.tv/character/123725"
+      },
+      "evidence": "Philomela Sergeant: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-343529",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 放虎原ひばり",
+        "url": "https://bgm.tv/character/125480"
+      },
+      "evidence": "호코바루 히바리: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-341636",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 甘夏古奈美",
+        "url": "https://bgm.tv/character/125481"
+      },
+      "evidence": "아마나츠 코나미: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-298577",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 椎名紬",
+        "url": "https://bgm.tv/character/125598"
+      },
+      "evidence": "Tsumugi Shiina: 중2병 성향을 ‘中二病’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-216792",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 小川こころ",
+        "url": "https://bgm.tv/character/126087"
+      },
+      "evidence": "Kokoro Ogawa: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-30976",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ウララ",
+        "url": "https://bgm.tv/character/126999"
+      },
+      "evidence": "Urara: 츤데레 성향을 ‘ツンデレ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-301334",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 座長",
+        "url": "https://bgm.tv/character/127023"
+      },
+      "evidence": "Zachou: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-290887",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 黒名蘭世",
+        "url": "https://bgm.tv/character/127075"
+      },
+      "evidence": "Ranze Kurona: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-259534",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 秋風もみじ",
+        "url": "https://bgm.tv/character/128356"
+      },
+      "evidence": "Momiji Akikaze: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-151775",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 朱槿",
+        "url": "https://bgm.tv/character/129747"
+      },
+      "evidence": "쥬진: 귀찮아하는 성격을 ‘面倒くさがり’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-175671",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · しろがね",
+        "url": "https://bgm.tv/character/129852"
+      },
+      "evidence": "Shirogane: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-400731",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · オミ",
+        "url": "https://bgm.tv/character/130335"
+      },
+      "evidence": "오미: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-309427",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ジョゼフィーネ＝ミル＝モルテールン",
+        "url": "https://bgm.tv/character/130368"
+      },
+      "evidence": "Josephine Morteln: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-308708",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 香川春子",
+        "url": "https://bgm.tv/character/130643"
+      },
+      "evidence": "Haruko Kagawa: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-266969",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大佛",
+        "url": "https://bgm.tv/character/130756"
+      },
+      "evidence": "Osaragi: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-187716",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アリエル・アネモイ・アスラ",
+        "url": "https://bgm.tv/character/131145"
+      },
+      "evidence": "아리엘 아네모이 아슬라: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-320740",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 神宮寺琉実",
+        "url": "https://bgm.tv/character/133512"
+      },
+      "evidence": "Rumi Jinguuji: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-18778",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 沢下条張",
+        "url": "https://bgm.tv/character/137057"
+      },
+      "evidence": "사와게조 조: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-220619",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ラフィーナ・オルカ・ヴェールガ",
+        "url": "https://bgm.tv/character/139338"
+      },
+      "evidence": "Rafina Belluga: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-220624",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · クロエ・フォークロード",
+        "url": "https://bgm.tv/character/139341"
+      },
+      "evidence": "Chloe Forkroad: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-306774",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 安堂カンナ",
+        "url": "https://bgm.tv/character/145099"
+      },
+      "evidence": "Kanna Andou: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-316673",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ネム",
+        "url": "https://bgm.tv/character/148972"
+      },
+      "evidence": "Nemu: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-195918",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 音無響",
+        "url": "https://bgm.tv/character/150707"
+      },
+      "evidence": "Hibiki Otonashi: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-324908",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 小父内涼葉",
+        "url": "https://bgm.tv/character/151672"
+      },
+      "evidence": "오부나이 스즈하: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-326565",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ミレーユ・グランジオン",
+        "url": "https://bgm.tv/character/152309"
+      },
+      "evidence": "Mireille Grangeon: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-327541",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 一条寺サクラ",
+        "url": "https://bgm.tv/character/152755"
+      },
+      "evidence": "Sakura Ichijouji: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-290638",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 獅音海",
+        "url": "https://bgm.tv/character/152887"
+      },
+      "evidence": "Kai Shion: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-266640",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 真桑悠里",
+        "url": "https://bgm.tv/character/153188"
+      },
+      "evidence": "마쿠와 유리: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-266641",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 清宮天流",
+        "url": "https://bgm.tv/character/153189"
+      },
+      "evidence": "키요미야 텐류: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-266660",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 清宮涼華",
+        "url": "https://bgm.tv/character/153190"
+      },
+      "evidence": "키요미야 스즈카: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-266645",
+      "tag": "쿨데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 甘井黒蜜",
+        "url": "https://bgm.tv/character/153193"
+      },
+      "evidence": "쿠로미츠: 쿨데레 성향을 ‘クーデレ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-266645",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 甘井黒蜜",
+        "url": "https://bgm.tv/character/153193"
+      },
+      "evidence": "쿠로미츠: 학교 교복 착용을 ‘制服を着’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-308771",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 墨璇",
+        "url": "https://bgm.tv/character/153343"
+      },
+      "evidence": "Xuan Mo: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-330502",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · キラリンベアー",
+        "url": "https://bgm.tv/character/155276"
+      },
+      "evidence": "키라린 베어: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-14190",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ケインツェル",
+        "url": "https://bgm.tv/character/158920"
+      },
+      "evidence": "Koinzell: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-190115",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · エレン・ミハイス",
+        "url": "https://bgm.tv/character/160342"
+      },
+      "evidence": "Elen Mihais: 아호게 형태의 머리을 ‘アホ毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-190118",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ジェシカ・アーネート",
+        "url": "https://bgm.tv/character/160343"
+      },
+      "evidence": "Jessica Arnet: 안경 착용을 ‘眼鏡を掛け’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-190119",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · カーサ・クルノア",
+        "url": "https://bgm.tv/character/160348"
+      },
+      "evidence": "Carsa Kurnoah: 포니테일 헤어스타일을 ‘ポニーテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-232517",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 柏木深",
+        "url": "https://bgm.tv/character/160387"
+      },
+      "evidence": "Shin Kashiwagi: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-340279",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神臣",
+        "url": "https://bgm.tv/character/160395"
+      },
+      "evidence": "Omi Jin: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-340288",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 八木橋藤十郎",
+        "url": "https://bgm.tv/character/160397"
+      },
+      "evidence": "Toujuurou Yagihashi: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-332292",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · マルグルス",
+        "url": "https://bgm.tv/character/162062"
+      },
+      "evidence": "Margulus: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-338406",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ツクルナ",
+        "url": "https://bgm.tv/character/162170"
+      },
+      "evidence": "Tukuruna: 학교 교복 착용을 ‘制服を着’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-338402",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ミルヒ",
+        "url": "https://bgm.tv/character/162172"
+      },
+      "evidence": "Miluhi: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-279072",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 灯堂理人",
+        "url": "https://bgm.tv/character/162404"
+      },
+      "evidence": "Lihito Toudo: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-376708",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 西藤悠加",
+        "url": "https://bgm.tv/character/162633"
+      },
+      "evidence": "Yuuka Nifuji: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-342773",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 周防薊",
+        "url": "https://bgm.tv/character/162940"
+      },
+      "evidence": "스오 아자미: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-395356",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 叶曦",
+        "url": "https://bgm.tv/character/164308"
+      },
+      "evidence": "Xi Ye: 천연 성향을 ‘天然呆’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-395357",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 白小桃",
+        "url": "https://bgm.tv/character/164309"
+      },
+      "evidence": "Xiaotao Bai: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-150470",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ベンガルばなにゃ",
+        "url": "https://bgm.tv/character/164467"
+      },
+      "evidence": "Bengal Bananya: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-345582",
+      "tag": "경단머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 桜森千代",
+        "url": "https://bgm.tv/character/165084"
+      },
+      "evidence": "사쿠라모리 치요: 경단머리을 ‘お団子ヘア’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-337892",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 奈川芳野",
+        "url": "https://bgm.tv/character/167309"
+      },
+      "evidence": "Yoshino Nagawa: 내성적인 성격을 ‘内向的’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-346656",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 日下部栞奈",
+        "url": "https://bgm.tv/character/168330"
+      },
+      "evidence": "Kanna Kusakabe: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-268036",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 上村亜十夢",
+        "url": "https://bgm.tv/character/168414"
+      },
+      "evidence": "우에무라 아쥬무: 츤데레 성향을 ‘ツンデレ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-349676",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ヴィルジール・ヴィエルジ",
+        "url": "https://bgm.tv/character/169004"
+      },
+      "evidence": "Virgile Vierge: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-220370",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ヴィオラ・ヴァルストロム",
+        "url": "https://bgm.tv/character/169210"
+      },
+      "evidence": "Viola Wahlstrom: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-220369",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · カティア・カンバネリス",
+        "url": "https://bgm.tv/character/169211"
+      },
+      "evidence": "Katya Kambanellis: 보브 형태의 머리을 ‘ボブヘア’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-181336",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 矢颪碇",
+        "url": "https://bgm.tv/character/169477"
+      },
+      "evidence": "Ikari Yaoroshi: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-87897",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ノヴァ・ルミナス",
+        "url": "https://bgm.tv/character/170246"
+      },
+      "evidence": "Nova Luminous: 천연 성향을 ‘天然呆’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-180033",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 真壁立涌",
+        "url": "https://bgm.tv/character/170896"
+      },
+      "evidence": "Tatewaku Makabe: 아호게 형태의 머리을 ‘アホ毛’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-341795",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 最上ガンマ",
+        "url": "https://bgm.tv/character/171216"
+      },
+      "evidence": "Ganma Mogami: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-219106",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ブロディ・ダドリー",
+        "url": "https://bgm.tv/character/171751"
+      },
+      "evidence": "Brody Dudley: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-358196",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 香玲",
+        "url": "https://bgm.tv/character/171773"
+      },
+      "evidence": "샹린: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-358118",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 誠司",
+        "url": "https://bgm.tv/character/172894"
+      },
+      "evidence": "Seiji: 중2병 성향을 ‘中二病’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-359651",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · チハル",
+        "url": "https://bgm.tv/character/173062"
+      },
+      "evidence": "구조 지하루: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-23681",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 加藤奈津実",
+        "url": "https://bgm.tv/character/173578"
+      },
+      "evidence": "Natsumi Katou: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-23681",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 加藤奈津実",
+        "url": "https://bgm.tv/character/173578"
+      },
+      "evidence": "Natsumi Katou: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-354001",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ロスト・ヴィヴァルディ",
+        "url": "https://bgm.tv/character/173689"
+      },
+      "evidence": "Lost Vivaldi: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-354003",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 三原木逢生",
+        "url": "https://bgm.tv/character/173691"
+      },
+      "evidence": "Ao Miharagi: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-360713",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ステラ・ハワード",
+        "url": "https://bgm.tv/character/173695"
+      },
+      "evidence": "Stella Howard: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-356975",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シン・ クヴァレ",
+        "url": "https://bgm.tv/character/173781"
+      },
+      "evidence": "Shin Kuvare: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-390426",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大友隆",
+        "url": "https://bgm.tv/character/173880"
+      },
+      "evidence": "Takashi Otomo: 말수가 적은 성격을 ‘沉默寡言’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-225111",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ヴァーニア",
+        "url": "https://bgm.tv/character/174158"
+      },
+      "evidence": "Vania: 덜렁거리는 성향을 ‘ドジっ子’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-363532",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 白涟素",
+        "url": "https://bgm.tv/character/175158"
+      },
+      "evidence": "Liansu Bai: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-178719",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 直道",
+        "url": "https://bgm.tv/character/176310"
+      },
+      "evidence": "Naomichi: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-359155",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · くーげる",
+        "url": "https://bgm.tv/character/176893"
+      },
+      "evidence": "Kugel: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-356813",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 狭山ヶ丘ちよ",
+        "url": "https://bgm.tv/character/177538"
+      },
+      "evidence": "Chiyo Sayamagaoka: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-220282",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 榎本円",
+        "url": "https://bgm.tv/character/177890"
+      },
+      "evidence": "Madoka Enomoto: 안경 착용을 ‘戴着眼镜’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-370390",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ブロライト",
+        "url": "https://bgm.tv/character/178270"
+      },
+      "evidence": "Vell Vareita Brolite: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-321813",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ガブちゃん",
+        "url": "https://bgm.tv/character/184198"
+      },
+      "evidence": "가브짱: 땋은 헤어스타일을 ‘三つ編み’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-376717",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · チヒロ先生",
+        "url": "https://bgm.tv/character/186282"
+      },
+      "evidence": "Chihiro-sensei: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-365176",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · クラフトユニヴァ",
+        "url": "https://bgm.tv/character/186863"
+      },
+      "evidence": "Kraft Univer: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-385669",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 小宮山勝美",
+        "url": "https://bgm.tv/character/186874"
+      },
+      "evidence": "Masami Komiyama: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-381904",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ナタリー",
+        "url": "https://bgm.tv/character/187760"
+      },
+      "evidence": "Natalie: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-374080",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ウラノス",
+        "url": "https://bgm.tv/character/189789"
+      },
+      "evidence": "Uranus: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-201399",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ザリガニ先輩",
+        "url": "https://bgm.tv/character/190307"
+      },
+      "evidence": "Zarigani-senpai: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-354099",
+      "tag": "사투리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鳴海潮",
+        "url": "https://bgm.tv/character/190590"
+      },
+      "evidence": "Ushio Narumi: 지역 사투리를 사용하는 말투을 ‘関西弁を話’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-380366",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 黒澤寧々子",
+        "url": "https://bgm.tv/character/190894"
+      },
+      "evidence": "Neneko Kurosawa: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-381600",
+      "tag": "다혈질",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ジョー",
+        "url": "https://bgm.tv/character/193340"
+      },
+      "evidence": "Joe: 쉽게 성내는 성격을 ‘短気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-370668",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 剛轟イワオ",
+        "url": "https://bgm.tv/character/196558"
+      },
+      "evidence": "고이환: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-16715",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 天王寺恵",
+        "url": "https://bgm.tv/character/202241"
+      },
+      "evidence": "Megumi Tennouji: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-392617",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 金田れい",
+        "url": "https://bgm.tv/character/203970"
+      },
+      "evidence": "카네다 레이: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-195582",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大和撫子",
+        "url": "https://bgm.tv/character/204015"
+      },
+      "evidence": "야마토 나데시코: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-245244",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 罗华",
+        "url": "https://bgm.tv/character/208734"
+      },
+      "evidence": "Hua Luo: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-394804",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 蜜羽",
+        "url": "https://bgm.tv/character/211760"
+      },
+      "evidence": "미츠바: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-373487",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 姬紫月",
+        "url": "https://bgm.tv/character/212668"
+      },
+      "evidence": "Ji Ziyue: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-399925",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · エリン・ホワイト",
+        "url": "https://bgm.tv/character/212787"
+      },
+      "evidence": "Erin White: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-400749",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 静寂きれい",
+        "url": "https://bgm.tv/character/213146"
+      },
+      "evidence": "Kirei Shijima: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-399806",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · セドリック・アシュベリー",
+        "url": "https://bgm.tv/character/213650"
+      },
+      "evidence": "Cedric Ashbury: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-399861",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 淡魂瑞火",
+        "url": "https://bgm.tv/character/214969"
+      },
+      "evidence": "Mizuhi Awadama: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-403951",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ドク",
+        "url": "https://bgm.tv/character/216478"
+      },
+      "evidence": "Doku: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-404036",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 高島あざみ",
+        "url": "https://bgm.tv/character/217104"
+      },
+      "evidence": "Azami Takashima: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-403163",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 仁科",
+        "url": "https://bgm.tv/character/217778"
+      },
+      "evidence": "Nishina: 교사 역할을 ‘英語教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-404710",
+      "tag": "기모노",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · カズシ",
+        "url": "https://bgm.tv/character/217860"
+      },
+      "evidence": "Kazushi: 기모노·와복 착용을 ‘和服姿’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-409053",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · マイカ",
+        "url": "https://bgm.tv/character/218865"
+      },
+      "evidence": "Maika: 메이드로 일하는 역할을 ‘メイドとして働’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-407572",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · アキ",
+        "url": "https://bgm.tv/character/220966"
+      },
+      "evidence": "Aki: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-409081",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ルーカス＝フォルスト",
+        "url": "https://bgm.tv/character/225070"
+      },
+      "evidence": "Lucas Forst: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-2099",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 人造人間16号",
+        "url": "https://bgm.tv/character/226704"
+      },
+      "evidence": "인조인간 16호: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-35950",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · エルキュール・バートン",
+        "url": "https://bgm.tv/character/14575"
+      },
+      "evidence": "에르큘 버튼: 책을 좋아하는 독서가이며 지식도 풍부하다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-88546",
+      "tag": "요리치",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 筧京太郎",
+        "url": "https://bgm.tv/character/16643"
+      },
+      "evidence": "Kyoutarou Kakei: 성적은 우수하지만 노래와 요리에 서툴다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-32270",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 真庭喰鮫",
+        "url": "https://bgm.tv/character/21065"
+      },
+      "evidence": "Kuizame Maniwa: 누구에게나 경어로 대하는 말투라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-88287",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 永宮幸",
+        "url": "https://bgm.tv/character/24212"
+      },
+      "evidence": "나가미야 사치: 조용한 독서가라고 직접 소개한다."
+    },
+    {
+      "id": "anime-anilist-67753",
+      "tag": "3인칭화",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ゼノ",
+        "url": "https://bgm.tv/character/26304"
+      },
+      "evidence": "제노: 자신을 이름인 제노로 부르는 경우가 더 많다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-169698",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · シノブ",
+        "url": "https://bgm.tv/character/31357"
+      },
+      "evidence": "Shinobu: 아버지를 제외한 상대에게 경어를 사용한다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-121144",
+      "tag": "요리치",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · カタリナ・アリゼ",
+        "url": "https://bgm.tv/character/44751"
+      },
+      "evidence": "카타리나 알리제: 동료들에게 요리가 서툴다는 지적을 받는 면이 명시된다."
+    },
+    {
+      "id": "anime-anilist-120299",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神林しおり",
+        "url": "https://bgm.tv/character/44822"
+      },
+      "evidence": "Shiori Kanbayashi: 다른 인물과 구별하여 실제 독서가라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-338240",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ソアラ",
+        "url": "https://bgm.tv/character/49476"
+      },
+      "evidence": "Soarer: 항상 경어를 사용해 말한다고 직접 설명한다."
+    },
+    {
+      "id": "anime-anilist-42589",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 越山識",
+        "url": "https://bgm.tv/character/51848"
+      },
+      "evidence": "코시야마 시키: 책벌레라는 표현과 깊은 지식량으로 소개한다."
+    },
+    {
+      "id": "anime-anilist-213114",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 縫ノ陰",
+        "url": "https://bgm.tv/character/63787"
+      },
+      "evidence": "Nuinoin: 독서가이며 현세의 문화에도 관심을 둔다고 소개한다."
+    },
+    {
+      "id": "anime-anilist-127273",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 叶こよみ",
+        "url": "https://bgm.tv/character/67205"
+      },
+      "evidence": "Koyomi Kanou: 독서가이며 작가를 지망한다고 소개한다."
+    },
+    {
+      "id": "anime-anilist-166103",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 小野寺キョウヤ",
+        "url": "https://bgm.tv/character/68717"
+      },
+      "evidence": "오노데라 쿄야: 매우 많은 책을 읽으며 박식하다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-262231",
+      "tag": "보쿠 소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ユニ",
+        "url": "https://bgm.tv/character/71630"
+      },
+      "evidence": "Yuni: 여성 캐릭터의 1인칭이 보쿠라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-135235",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · AI",
+        "url": "https://bgm.tv/character/74790"
+      },
+      "evidence": "AI: 항상 경어체로 말한다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-251527",
+      "tag": "보쿠 소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アルス・アルマル",
+        "url": "https://bgm.tv/character/74981"
+      },
+      "evidence": "Ars Almal: 보쿠를 사용하는 여성 마법사라고 소개한다."
+    },
+    {
+      "id": "anime-anilist-12013",
+      "tag": "보쿠 소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 越水七槻",
+        "url": "https://bgm.tv/character/77109"
+      },
+      "evidence": "Natsuki Koshimizu: 보쿠를 1인칭으로 사용하는 여성 캐릭터라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-231834",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ブシロドノミコト",
+        "url": "https://bgm.tv/character/96975"
+      },
+      "evidence": "Bushirodo no Mikoto: 누구에게나 경어로 정중하게 말하며 간혹 무사 말투가 섞인다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-255094",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · クロム",
+        "url": "https://bgm.tv/character/102400"
+      },
+      "evidence": "Chrom: 항상 경어를 사용한다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-164986",
+      "tag": "요리치",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 久保渚咲",
+        "url": "https://bgm.tv/character/116363"
+      },
+      "evidence": "쿠보 나기사: 요리가 서툴다고 직접 명시한다."
+    },
+    {
+      "id": "anime-anilist-320739",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 白崎純",
+        "url": "https://bgm.tv/character/133511"
+      },
+      "evidence": "Jun Shirasaki: 독서가이며 쉬는 시간에도 책을 읽는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-330164",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 黒江之紘",
+        "url": "https://bgm.tv/character/153390"
+      },
+      "evidence": "Yukihiro Kuroe: 책벌레라고 직접 소개한다."
+    },
+    {
+      "id": "anime-anilist-371755",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ティアラローズ・ラピス・クラメンティール",
+        "url": "https://bgm.tv/character/153712"
+      },
+      "evidence": "Tiararose Lapis Clementille: 독서가라는 성향이 명시된다."
+    },
+    {
+      "id": "anime-anilist-358195",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 柊谷満歌",
+        "url": "https://bgm.tv/character/171772"
+      },
+      "evidence": "히이라기다니 미츠카: 사람들 앞에서는 늘 경어로 말한다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-389137",
+      "tag": "보쿠 소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アルねこ",
+        "url": "https://bgm.tv/character/207435"
+      },
+      "evidence": "Aruko Sakai: 보쿠를 쓰는 여성 대학생이라고 직접 소개한다."
+    },
+    {
+      "id": "anime-anilist-127974",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 富士一子",
+        "url": "https://bgm.tv/character/50073"
+      },
+      "evidence": "Ichiko Fuji : 교사 역할을 ‘担当教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133042",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 荒城幸也",
+        "url": "https://bgm.tv/character/61847"
+      },
+      "evidence": "Yukiya Araki: 내성적인 성격을 ‘内向的’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-136240",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ルル",
+        "url": "https://bgm.tv/character/66984"
+      },
+      "evidence": "Lulu: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-13836",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アリス",
+        "url": "https://bgm.tv/character/10854"
+      },
+      "evidence": "앨리스: 츤데레 성향을 ‘傲娇’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-148031",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 春日絹代",
+        "url": "https://bgm.tv/character/70780"
+      },
+      "evidence": "카스가 키메요: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-158329",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 木ノ幡みさ",
+        "url": "https://bgm.tv/character/74521"
+      },
+      "evidence": "코노하타 미사: 학생회장 역할을 ‘生徒会長’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-160802",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 瀬良カイト",
+        "url": "https://bgm.tv/character/32895"
+      },
+      "evidence": "세라 카이토: 교사 역할을 ‘担任教師’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-163911",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · リネット",
+        "url": "https://bgm.tv/character/77744"
+      },
+      "evidence": "Lynette: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-167209",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ソール・グラマン",
+        "url": "https://bgm.tv/character/44513"
+      },
+      "evidence": "Solle Grumman: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-17648",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 藍猫",
+        "url": "https://bgm.tv/character/26681"
+      },
+      "evidence": "란마오: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-198346",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 桃花妖",
+        "url": "https://bgm.tv/character/55670"
+      },
+      "evidence": "Momo no Sei: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-198596",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 角井鳴衣",
+        "url": "https://bgm.tv/character/93257"
+      },
+      "evidence": "Mei: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-198596",
+      "tag": "경단머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 角井鳴衣",
+        "url": "https://bgm.tv/character/93257"
+      },
+      "evidence": "Mei: 경단머리을 ‘お団子頭’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-199200",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 咲",
+        "url": "https://bgm.tv/character/116237"
+      },
+      "evidence": "Saki: 내성적인 성격을 ‘内気’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-199201",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 海",
+        "url": "https://bgm.tv/character/116236"
+      },
+      "evidence": "Umi: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-208478",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 雪",
+        "url": "https://bgm.tv/character/91398"
+      },
+      "evidence": "Yuki: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-214627",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ポル・T",
+        "url": "https://bgm.tv/character/205995"
+      },
+      "evidence": "Pol Pot: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-229221",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 丹羽長秀",
+        "url": "https://bgm.tv/character/27000"
+      },
+      "evidence": "Nagahide Niwa: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-244256",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 大村佳之",
+        "url": "https://bgm.tv/character/34141"
+      },
+      "evidence": "Yoshiyuki Oomura: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-245100",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 横山みつ子",
+        "url": "https://bgm.tv/character/31081"
+      },
+      "evidence": "Mitsuko Yokoyama: 덜렁거리는 성향을 ‘ドジっ娘’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-260506",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 役人 / 辻廉太",
+        "url": "https://bgm.tv/character/42182"
+      },
+      "evidence": "Renta Tsuji: 안경 착용을 ‘眼鏡を掛け’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-271299",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 光津真澄",
+        "url": "https://bgm.tv/character/28149"
+      },
+      "evidence": "Masumi Koutsu: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-280540",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · サボテン君",
+        "url": "https://bgm.tv/character/115194"
+      },
+      "evidence": "Saboten-kun: 말수가 적은 성격을 ‘無口’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-285179",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 鏡",
+        "url": "https://bgm.tv/character/110901"
+      },
+      "evidence": "Kagami: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-321083",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · グリフィン・ アルバレスト",
+        "url": "https://bgm.tv/character/138724"
+      },
+      "evidence": "Griffin Arbalest: 내성적인 성격을 ‘性格内向’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-33181",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · ナナミ",
+        "url": "https://bgm.tv/character/41225"
+      },
+      "evidence": "Nanami: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-344931",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 柳沢",
+        "url": "https://bgm.tv/character/154361"
+      },
+      "evidence": "Yanagisawa: 안경 착용을 ‘メガネをかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-357516",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アレル",
+        "url": "https://bgm.tv/character/172579"
+      },
+      "evidence": "Arel: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-3585",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 夢原のぞみ／キュアドリーム",
+        "url": "https://bgm.tv/character/7857"
+      },
+      "evidence": "유메하라 노조미: 천연 성향을 ‘天然呆’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-3585",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 夢原のぞみ／キュアドリーム",
+        "url": "https://bgm.tv/character/7857"
+      },
+      "evidence": "유메하라 노조미: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-361952",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 舘響子",
+        "url": "https://bgm.tv/character/72214"
+      },
+      "evidence": "Kyouko Tachi: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-36358",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ジョニー・ギル",
+        "url": "https://bgm.tv/character/41388"
+      },
+      "evidence": "Johnny Gill: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-364185",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 信",
+        "url": "https://bgm.tv/character/175472"
+      },
+      "evidence": "Shino: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-382307",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 事代作吾",
+        "url": "https://bgm.tv/character/194225"
+      },
+      "evidence": "Jidai Sakugo: 열혈 성향을 ‘熱血漢’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-394752",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 越野みのり",
+        "url": "https://bgm.tv/character/69954"
+      },
+      "evidence": "Minori Koshino: 자기 페이스대로 행동하는 성격을 ‘マイペース’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-405847",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · オットー",
+        "url": "https://bgm.tv/character/218976"
+      },
+      "evidence": "Otto: 말수가 적은 성격을 ‘寡言少语’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-408988",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 蛭沼灯",
+        "url": "https://bgm.tv/character/224927"
+      },
+      "evidence": "Akari Hirunuma: 상대에게 경어를 사용하는 말투을 ‘誰にでも敬語’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-409769",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · シュミッタ",
+        "url": "https://bgm.tv/character/218126"
+      },
+      "evidence": "Schmietta: 활발한 성격을 ‘元気いっぱい’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-41244",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · ユウ・カジマ",
+        "url": "https://bgm.tv/character/69851"
+      },
+      "evidence": "Yuu Kajima: 말수가 적은 성격을 ‘寡黙’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-41402",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 見崎鳴",
+        "url": "https://bgm.tv/character/14069"
+      },
+      "evidence": "미사키 메이: 안대 착용을 ‘戴著眼罩’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-45689",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 八月一日静",
+        "url": "https://bgm.tv/character/21771"
+      },
+      "evidence": "호즈미 시즈카: 안경 착용을 ‘眼鏡をかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-49509",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 紅鈴",
+        "url": "https://bgm.tv/character/36410"
+      },
+      "evidence": "Rin Kurenai: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-54007",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 谷川柑菜",
+        "url": "https://bgm.tv/character/14695"
+      },
+      "evidence": "Kanna Tanigawa: 활발한 성격을 ‘活泼’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-57827",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 佐古俊太郎",
+        "url": "https://bgm.tv/character/31856"
+      },
+      "evidence": "Shuntarou Sako: 안경 착용을 ‘戴着眼镜’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-5855",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "Bangumi · 立野広",
+        "url": "https://bgm.tv/character/40199"
+      },
+      "evidence": "Hiroshi Tateno: 활발한 성격을 ‘活発’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-72661",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · アンチョビ / 安斎千代美",
+        "url": "https://bgm.tv/character/17441"
+      },
+      "evidence": "안초비: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-78225",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 柚季",
+        "url": "https://bgm.tv/character/166098"
+      },
+      "evidence": "Yuzuki: 안경 착용을 ‘メガネをかけ’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-82755",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 吉野まゆみ",
+        "url": "https://bgm.tv/character/21011"
+      },
+      "evidence": "Mayumi Yoshino: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88160",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 阿部ちな",
+        "url": "https://bgm.tv/character/26172"
+      },
+      "evidence": "알베르티나 2세: 독설하는 말투을 ‘毒舌’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88581",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神堂慧理那",
+        "url": "https://bgm.tv/character/27469"
+      },
+      "evidence": "Erina Shindou: 양갈래로 묶은 헤어스타일을 ‘双马尾’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-88581",
+      "tag": "학생회장",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 神堂慧理那",
+        "url": "https://bgm.tv/character/27469"
+      },
+      "evidence": "Erina Shindou: 학생회장 역할을 ‘学生会长’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-89709",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · 鈴乃木凜",
+        "url": "https://bgm.tv/character/36384"
+      },
+      "evidence": "Rin Suzunoki: 양갈래로 묶은 헤어스타일을 ‘ツインテール’라는 본인 소개 표현으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-133841",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · リネル・シンセシス・トゥエニエイト",
+        "url": "https://bgm.tv/character/68533"
+      },
+      "evidence": "Linel: 늘 경어를 사용해 말한다고 직접 명시한다."
+    },
+    {
+      "id": "anime-anilist-406836",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bangumi · フィリー・マスタフォン",
+        "url": "https://bgm.tv/character/221739"
+      },
+      "evidence": "Philly: 책벌레로서 여러 연구서를 읽는다고 소개한다."
+    }
+  ],
+  "audit": [],
+  "method": "기존 Bangumi 패키지의 정확한 ID→프로필 연결만 사용해 공식 공개 아카이브의 소개문 29,835개를 추가 분석했다. 자기소개 주어·성격/헤어/직업 구문을 제한적으로 추출하고 후보 500개 문장 전체를 수동 판독했다. 다른 인물, 부회장·비서, 과거 역할·머리형태, 추정 인상, 직업이나 성격을 연기하는 경우를 제외했다. 말투·독서·요리 관련 별도 원문 문장도 직접 판독했다. 기존 모든 패키지와 id+tag 중복을 제거했다. 새 인물 연결과 외부 조회는 하지 않았다. 이후 별칭으로 정확 연결된 별도 인물의 소개문 3711개에 같은 기준을 적용했다. 추가 후보 61개 문장을 전부 판독하고 9개를 제외했으며, 별도 말투·독서 문장도 판독했다. 최초 464개 속성은 그대로 보존했다.",
+  "credit": {
+    "title": "Bangumi 위키 기여자",
+    "url": "https://bgm.tv/about/copyright",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "adaptation": "원자료에서 인물별 사실을 대조해 한국어 태그와 근거를 작성함"
+  },
+  "release": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-11-24.210413Z.zip",
+  "coverage": {
+    "profilesAnalyzed": 33546,
+    "machineCandidatesReviewed": 561,
+    "rejectedCandidates": 70,
+    "extraSentencesReviewed": 27,
+    "newAssignments": 518,
+    "newCharacters": 506,
+    "initialProfilesAnalyzed": 29835,
+    "aliasProfilesAnalyzed": 3711,
+    "aliasMappedRecords": 4645,
+    "initialAssignments": 464,
+    "aliasAddedAssignments": 54,
+    "aliasAddedCharacters": 51
+  },
+  "limitations": [
+    "커뮤니티가 작성한 소개문의 명시 표현을 근거로 삼으며 공식 설정 검증을 뜻하지 않는다.",
+    "의미가 분명한 구문만 선택하므로 새 태그가 없는 인물도 다수 남는다.",
+    "이름·작품 연결은 기존 Bangumi 조사에서 확정한 매핑을 그대로 사용했다."
+  ]
+}

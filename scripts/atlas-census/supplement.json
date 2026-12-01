@@ -1,0 +1,4567 @@
+{
+  "terms": [
+    {
+      "name": "4차원",
+      "category": "성격·행동",
+      "description": "주변의 예상과 다른 발상이나 엉뚱한 행동이 반복되는 캐릭터 표현. 질환이나 지능에 대한 판단이 아니다.",
+      "aliases": [
+        "사차원"
+      ],
+      "sources": [
+        {
+          "title": "키타카미 레이카 — 리브레 위키의 인물 설명",
+          "url": "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%B9%B4%EB%AF%B8%20%EB%A0%88%EC%9D%B4%EC%B9%B4"
+        }
+      ]
+    },
+    {
+      "name": "슴다체",
+      "category": "말투",
+      "description": "말끝을 슴다처럼 줄여 말하는 특유의 어미 표현. 일반적인 존댓말 사용 여부와는 별도로 분류한다.",
+      "aliases": [
+        "슴다 말투"
+      ],
+      "sources": [
+        {
+          "title": "이세야 시키 — 리브레 위키의 말투 설명",
+          "url": "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC%20%EC%8B%9C%ED%82%A4"
+        }
+      ]
+    },
+    {
+      "name": "곱슬머리",
+      "category": "헤어",
+      "description": "머리카락이 곱슬거리는 것으로 명시된 외형. 잠시 흐트러진 머리와 구별한다.",
+      "aliases": [
+        "곱슬",
+        "curly hair"
+      ],
+      "sources": [
+        {
+          "title": "전율의 타츠마키 — 가온 위키의 외모 설명",
+          "url": "https://www.gaonwiki.com/w/%EC%A0%84%EC%9C%A8%EC%9D%98%20%ED%83%80%EC%B8%A0%EB%A7%88%ED%82%A4"
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "anime-anilist-12305",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠시에다 미노리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EC%8B%9C%EC%97%90%EB%8B%A4_%EB%AF%B8%EB%85%B8%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-62697",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "타니무라 유스케 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EB%8B%88%EB%AC%B4%EB%9D%BC_%EC%9C%A0%EC%8A%A4%EC%BC%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-62041",
+      "tag": "탐정",
+      "status": "출처 확인",
+      "source": {
+        "title": "아무로 토오루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%AC%B4%EB%A1%9C_%ED%86%A0%EC%98%A4%EB%A3%A8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 탐정이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83019",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "마츠오카 린 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A7%88%EC%B8%A0%EC%98%A4%EC%B9%B4_%EB%A6%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-5187",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "나츠 드래그닐 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0_%EB%93%9C%EB%9E%98%EA%B7%B8%EB%8B%90"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-4839",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "그레이 풀버스터 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B7%B8%EB%A0%88%EC%9D%B4_%ED%92%80%EB%B2%84%EC%8A%A4%ED%84%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-55131",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "오레키 호타로 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%EB%A0%88%ED%82%A4_%ED%98%B8%ED%83%80%EB%A1%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-55131",
+      "tag": "탐정",
+      "status": "출처 확인",
+      "source": {
+        "title": "오레키 호타로 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%EB%A0%88%ED%82%A4_%ED%98%B8%ED%83%80%EB%A1%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 탐정이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8294",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "렉서스 드레아 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A0%89%EC%84%9C%EC%8A%A4_%EB%93%9C%EB%A0%88%EC%95%84"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1858",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히바리 쿄야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%B0%94%EB%A6%AC_%EC%BF%84%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1858",
+      "tag": "학생회",
+      "status": "출처 확인",
+      "source": {
+        "title": "히바리 쿄야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%B0%94%EB%A6%AC_%EC%BF%84%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 학생회이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-75216",
+      "tag": "요리사",
+      "status": "출처 확인",
+      "source": {
+        "title": "유키히라 소마 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%ED%82%A4%ED%9E%88%EB%9D%BC_%EC%86%8C%EB%A7%88"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 요리사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83025",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "류가자키 레이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A5%98%EA%B0%80%EC%9E%90%ED%82%A4_%EB%A0%88%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-42804",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "카사마츠 유키오 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%82%AC%EB%A7%88%EC%B8%A0_%EC%9C%A0%ED%82%A4%EC%98%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8295",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "로키 (FAIRY TAIL) — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A1%9C%ED%82%A4_(FAIRY_TAIL)"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8297",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "미스트건 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EC%8A%A4%ED%8A%B8%EA%B1%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1535",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "고쿠데라 하야토 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BF%A0%EB%8D%B0%EB%9D%BC_%ED%95%98%EC%95%BC%ED%86%A0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-22255",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "코가네이 신지 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EA%B0%80%EB%84%A4%EC%9D%B4_%EC%8B%A0%EC%A7%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1300",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "유우키 쥬다이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%EC%9A%B0%ED%82%A4_%EC%A5%AC%EB%8B%A4%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83021",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "하즈키 나기사 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%95%98%EC%A6%88%ED%82%A4_%EB%82%98%EA%B8%B0%EC%82%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-40439",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "나츠 드라기온 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0_%EB%93%9C%EB%9D%BC%EA%B8%B0%EC%98%A8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-18343",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "모모조노 나나미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AA%A8%EB%AA%A8%EC%A1%B0%EB%85%B8_%EB%82%98%EB%82%98%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-67073",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "자이모쿠자 요시테루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9E%90%EC%9D%B4%EB%AA%A8%EC%BF%A0%EC%9E%90_%EC%9A%94%EC%8B%9C%ED%85%8C%EB%A3%A8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-88070",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "시오도메 미우나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EC%98%A4%EB%8F%84%EB%A9%94_%EB%AF%B8%EC%9A%B0%EB%82%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 초등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-88071",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히사누마 사유 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%82%AC%EB%88%84%EB%A7%88_%EC%82%AC%EC%9C%A0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 초등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-86227",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라다이라 치사키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EB%8B%A4%EC%9D%B4%EB%9D%BC_%EC%B9%98%EC%82%AC%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-2759",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "아마미 하루카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-10369",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "키사라기 치하야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-10366",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-67077",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라츠카 시즈카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%B8%A0%EC%B9%B4_%EC%8B%9C%EC%A6%88%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 선생님이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-67321",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "스가와라 코시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EA%B0%80%EC%99%80%EB%9D%BC_%EC%BD%94%EC%8B%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37513",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "미카즈키 요조라 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EC%B9%B4%EC%A6%88%ED%82%A4_%EC%9A%94%EC%A1%B0%EB%9D%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1426",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "샤나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%83%A4%EB%82%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83017",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "히이라기 시노아 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%9C%EB%85%B8%EC%95%84"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 존댓말이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83017",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히이라기 시노아 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%9C%EB%85%B8%EC%95%84"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83017",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "히이라기 시노아 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%9C%EB%85%B8%EC%95%84"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 군인이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-74587",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "카와사키 사키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%99%80%EC%82%AC%ED%82%A4_%EC%82%AC%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-79589",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "유키노시타 하루노 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%ED%95%98%EB%A3%A8%EB%85%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 대학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-88992",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히이라기 신야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%A0%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-88992",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "히이라기 신야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%A0%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 군인이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-89103",
+      "tag": "마법사",
+      "status": "출처 확인",
+      "source": {
+        "title": "아인즈 울 고운 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%9D%B8%EC%A6%88_%EC%9A%B8_%EA%B3%A0%EC%9A%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법사이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-24544",
+      "tag": "여동생",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 키리노 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%ED%82%A4%EB%A6%AC%EB%85%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 여동생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-24544",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 키리노 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%ED%82%A4%EB%A6%AC%EB%85%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-87511",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "만칸쇼쿠 마코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A7%8C%EC%B9%B8%EC%87%BC%EC%BF%A0_%EB%A7%88%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 천연이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-4602",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "이치노세 코토미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8_%EC%BD%94%ED%86%A0%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-4601",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "이부키 후코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EB%B6%80%ED%82%A4_%ED%9B%84%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-4605",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "후지바야시 쿄 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9B%84%EC%A7%80%EB%B0%94%EC%95%BC%EC%8B%9C_%EC%BF%84"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-4603",
+      "tag": "학생회",
+      "status": "출처 확인",
+      "source": {
+        "title": "사카가미 토모요 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%82%AC%EC%B9%B4%EA%B0%80%EB%AF%B8_%ED%86%A0%EB%AA%A8%EC%9A%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 학생회이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-4606",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "오카자키 토모야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%EC%B9%B4%EC%9E%90%ED%82%A4_%ED%86%A0%EB%AA%A8%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-13468",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "카츠라기 케이마 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%B8%A0%EB%9D%BC%EA%B8%B0_%EC%BC%80%EC%9D%B4%EB%A7%88"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-14015",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "엘류시아 데 루트 이마 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%97%98%EB%A5%98%EC%8B%9C%EC%95%84_%EB%8D%B0_%EB%A3%A8%ED%8A%B8_%EC%9D%B4%EB%A7%88"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-22322",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "나카가와 카논 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EA%B0%80%EC%99%80_%EC%B9%B4%EB%85%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-22322",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "나카가와 카논 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EA%B0%80%EC%99%80_%EC%B9%B4%EB%85%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-22306",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "코사카 치히로 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EC%82%AC%EC%B9%B4_%EC%B9%98%ED%9E%88%EB%A1%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-81757",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "칸바라 아키히토 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B8%EB%B0%94%EB%9D%BC_%EC%95%84%ED%82%A4%ED%9E%88%ED%86%A0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-81757",
+      "tag": "수인",
+      "status": "출처 확인",
+      "source": {
+        "title": "칸바라 아키히토 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B8%EB%B0%94%EB%9D%BC_%EC%95%84%ED%82%A4%ED%9E%88%ED%86%A0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 수인이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-81753",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "나세 미츠키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%84%B8_%EB%AF%B8%EC%B8%A0%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-81763",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "나세 히로오미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%84%B8_%ED%9E%88%EB%A1%9C%EC%98%A4%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-87629",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "니노미야 시즈쿠 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%8B%88%EB%85%B8%EB%AF%B8%EC%95%BC_%EC%8B%9C%EC%A6%88%EC%BF%A0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 선생님이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-87271",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "사쿠라 치요 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%82%AC%EC%BF%A0%EB%9D%BC_%EC%B9%98%EC%9A%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-87269",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "노자키 우메타로 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%85%B8%EC%9E%90%ED%82%A4_%EC%9A%B0%EB%A9%94%ED%83%80%EB%A1%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-75004",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "류자키 카오루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A5%98%EC%9E%90%ED%82%A4_%EC%B9%B4%EC%98%A4%EB%A3%A8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-24543",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 쿄스케 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%EC%BF%84%EC%8A%A4%EC%BC%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-31008",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "고코우 루리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BD%94%EC%9A%B0_%EB%A3%A8%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37302",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "아라가키 아야세 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%9D%BC%EA%B0%80%ED%82%A4_%EC%95%84%EC%95%BC%EC%84%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-38005",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "아케미 호무라 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%BC%80%EB%AF%B8_%ED%98%B8%EB%AC%B4%EB%9D%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-207",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "혼다 토오루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%BC%EB%8B%A4_%ED%86%A0%EC%98%A4%EB%A3%A8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-367",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "소마 모미지 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%86%8C%EB%A7%88_%EB%AA%A8%EB%AF%B8%EC%A7%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-376",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "하나지마 사키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%95%98%EB%82%98%EC%A7%80%EB%A7%88_%EC%82%AC%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-41402",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "미사키 메이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EC%82%AC%ED%82%A4_%EB%A9%94%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-41402",
+      "tag": "오드아이",
+      "status": "출처 확인",
+      "source": {
+        "title": "미사키 메이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EC%82%AC%ED%82%A4_%EB%A9%94%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 오드아이이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-13783",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "나츠메 타카시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0%EB%A9%94_%ED%83%80%EC%B9%B4%EC%8B%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-65263",
+      "tag": "여동생",
+      "status": "출처 확인",
+      "source": {
+        "title": "이츠카 코토리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 여동생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-65263",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "이츠카 코토리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 트윈테일이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-249",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "나가토 유키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EA%B0%80%ED%86%A0_%EC%9C%A0%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-249",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "나가토 유키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EA%B0%80%ED%86%A0_%EC%9C%A0%ED%82%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 안드로이드이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-39498",
+      "tag": "수인",
+      "status": "출처 확인",
+      "source": {
+        "title": "밀피오레 F. 비스코티 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%B0%80%ED%94%BC%EC%98%A4%EB%A0%88_F._%EB%B9%84%EC%8A%A4%EC%BD%94%ED%8B%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 수인이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-39498",
+      "tag": "공주",
+      "status": "출처 확인",
+      "source": {
+        "title": "밀피오레 F. 비스코티 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%B0%80%ED%94%BC%EC%98%A4%EB%A0%88_F._%EB%B9%84%EC%8A%A4%EC%BD%94%ED%8B%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 공주이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37303",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠루스 카나코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A3%A8%EC%8A%A4_%EC%B9%B4%EB%82%98%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37303",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠루스 카나코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A3%A8%EC%8A%A4_%EC%B9%B4%EB%82%98%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-36831",
+      "tag": "여동생",
+      "status": "출처 확인",
+      "source": {
+        "title": "키리가야 스구하 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EB%A6%AC%EA%B0%80%EC%95%BC_%EC%8A%A4%EA%B5%AC%ED%95%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 여동생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-13725",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "카와시마 아미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%99%80%EC%8B%9C%EB%A7%88_%EC%95%84%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-15636",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카하라 아유미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%ED%95%98%EB%9D%BC_%EC%95%84%EC%9C%A0%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-67075",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히키가야 코마치 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%ED%82%A4%EA%B0%80%EC%95%BC_%EC%BD%94%EB%A7%88%EC%B9%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-43282",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠구미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B8%A0%EA%B5%AC%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1556",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "야마모토 타케시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EB%AA%A8%ED%86%A0_%ED%83%80%EC%BC%80%EC%8B%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-53563",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카오 카즈나리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%EC%98%A4_%EC%B9%B4%EC%A6%88%EB%82%98%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-18769",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠로코 테츠야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A1%9C%EC%BD%94_%ED%85%8C%EC%B8%A0%EC%95%BC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-22253",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "미도리마 신타로 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EB%8F%84%EB%A6%AC%EB%A7%88_%EC%8B%A0%ED%83%80%EB%A1%9C"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37832",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "카나메 마도카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EB%82%98%EB%A9%94_%EB%A7%88%EB%8F%84%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37832",
+      "tag": "마법소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "카나메 마도카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EB%82%98%EB%A9%94_%EB%A7%88%EB%8F%84%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법소녀이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-40006",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "사쿠라 쿄코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%82%AC%EC%BF%A0%EB%9D%BC_%EC%BF%84%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-11476",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "아냐 알스트레임 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%83%90_%EC%95%8C%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9E%84"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-13699",
+      "tag": "수녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "인덱스 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B8%EB%8D%B1%EC%8A%A4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 수녀이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-43280",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "유즈리하 이노리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%EC%A6%88%EB%A6%AC%ED%95%98_%EC%9D%B4%EB%85%B8%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 아이돌이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-43280",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "유즈리하 이노리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%EC%A6%88%EB%A6%AC%ED%95%98_%EC%9D%B4%EB%85%B8%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-24482",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "오쿠무라 린 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%EC%BF%A0%EB%AC%B4%EB%9D%BC_%EB%A6%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-53673",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "키세 야요이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%84%B8_%EC%95%BC%EC%9A%94%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-53673",
+      "tag": "마법소녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "키세 야요이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%84%B8_%EC%95%BC%EC%9A%94%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 마법소녀이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-67069",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "유이가하마 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%EC%9D%B4%EA%B0%80%ED%95%98%EB%A7%88_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-67071",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "토츠카 사이카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EC%B8%A0%EC%B9%B4_%EC%82%AC%EC%9D%B4%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-12064",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "아이사카 타이가 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%9D%B4%EC%82%AC%EC%B9%B4_%ED%83%80%EC%9D%B4%EA%B0%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-54823",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "야마구치 켄지 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EA%B5%AC%EC%B9%98_%EC%BC%84%EC%A7%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8040",
+      "tag": "쌍둥이",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 아코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EC%95%84%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 쌍둥이이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8040",
+      "tag": "누나·언니",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 아코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EC%95%84%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 누나이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8040",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 아코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EC%95%84%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8040",
+      "tag": "학생회",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 아코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EC%95%84%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 학생회이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8041",
+      "tag": "쌍둥이",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 리코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EB%A6%AC%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 쌍둥이이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8041",
+      "tag": "누나·언니",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 리코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EB%A6%AC%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 누나이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-8041",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "스미노에 리코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EB%A6%AC%EC%BD%94"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 중학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37596",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "메루루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A9%94%EB%A3%A8%EB%A3%A8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 초등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37514",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "카시와자키 세나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%8B%9C%EC%99%80%EC%9E%90%ED%82%A4_%EC%84%B8%EB%82%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-37196",
+      "tag": "경찰",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 다이스케 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%EB%8B%A4%EC%9D%B4%EC%8A%A4%EC%BC%80"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 경찰관이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-82929",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "리아 하그리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A6%AC%EC%95%84_%ED%95%98%EA%B7%B8%EB%A6%AC"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 초등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-41465",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "아카기 세나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%B9%B4%EA%B8%B0_%EC%84%B8%EB%82%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-41465",
+      "tag": "여동생",
+      "status": "출처 확인",
+      "source": {
+        "title": "아카기 세나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%B9%B4%EA%B8%B0_%EC%84%B8%EB%82%98"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 여동생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-31007",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "타무라 마나미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EB%AC%B4%EB%9D%BC_%EB%A7%88%EB%82%98%EB%AF%B8"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-18344",
+      "tag": "수인",
+      "status": "출처 확인",
+      "source": {
+        "title": "토모에 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EB%AA%A8%EC%97%90"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 수인이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-1359",
+      "tag": "무녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "키쿄우 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%BF%84%EC%9A%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 무녀이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83023",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "나나세 하루카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EB%82%98%EC%84%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-83027",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "타치바나 마코토 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%98%EB%B0%94%EB%82%98_%EB%A7%88%EC%BD%94%ED%86%A0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-19565",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라사와 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-209",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "소마 쿄우 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%86%8C%EB%A7%88_%EC%BF%84%EC%9A%B0"
+      },
+      "evidence": "캐릭터 정보상자의 속성 필드에 고등학생이라고 명시되어 있다."
+    },
+    {
+      "id": "anime-anilist-12305",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠시에다 미노리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EC%8B%9C%EC%97%90%EB%8B%A4_%EB%AF%B8%EB%85%B8%EB%A6%AC"
+      },
+      "evidence": "친구들에게 먼저 다가가며 명랑하고, 종종 엉뚱한 행동을 하는 4차원 소녀로 설명한다."
+    },
+    {
+      "id": "anime-anilist-12305",
+      "tag": "4차원",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠시에다 미노리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EC%8B%9C%EC%97%90%EB%8B%A4_%EB%AF%B8%EB%85%B8%EB%A6%AC"
+      },
+      "evidence": "친구들에게 먼저 다가가며 명랑하고, 종종 엉뚱한 행동을 하는 4차원 소녀로 설명한다."
+    },
+    {
+      "id": "anime-anilist-5187",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "나츠 드래그닐 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0_%EB%93%9C%EB%9E%98%EA%B7%B8%EB%8B%90"
+      },
+      "evidence": "벚꽃색 머리와 엄청난 식사량을 가진 인물로 소개한다."
+    },
+    {
+      "id": "anime-anilist-5187",
+      "tag": "분홍머리",
+      "status": "해석",
+      "source": {
+        "title": "나츠 드래그닐 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0_%EB%93%9C%EB%9E%98%EA%B7%B8%EB%8B%90"
+      },
+      "evidence": "벚꽃색 머리와 엄청난 식사량을 가진 인물로 소개한다."
+    },
+    {
+      "id": "anime-anilist-1858",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "히바리 쿄야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%B0%94%EB%A6%AC_%EC%BF%84%EC%95%BC"
+      },
+      "evidence": "검은 머리이며 가쿠란을 어깨에 걸치는 교복 차림이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-1858",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "히바리 쿄야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%B0%94%EB%A6%AC_%EC%BF%84%EC%95%BC"
+      },
+      "evidence": "검은 머리이며 가쿠란을 어깨에 걸치는 교복 차림이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-83025",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "류가자키 레이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A5%98%EA%B0%80%EC%9E%90%ED%82%A4_%EB%A0%88%EC%9D%B4"
+      },
+      "evidence": "레이는 평소 주로 존댓말을 사용하는 인물로 설명된다."
+    },
+    {
+      "id": "anime-anilist-1535",
+      "tag": "은발",
+      "status": "출처 확인",
+      "source": {
+        "title": "고쿠데라 하야토 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BF%A0%EB%8D%B0%EB%9D%BC_%ED%95%98%EC%95%BC%ED%86%A0"
+      },
+      "evidence": "하야토 자신의 머리와 눈을 은발녹안으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-1535",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "고쿠데라 하야토 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BF%A0%EB%8D%B0%EB%9D%BC_%ED%95%98%EC%95%BC%ED%86%A0"
+      },
+      "evidence": "하야토 자신의 머리와 눈을 은발녹안으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-22255",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "코가네이 신지 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EA%B0%80%EB%84%A4%EC%9D%B4_%EC%8B%A0%EC%A7%80"
+      },
+      "evidence": "코가네이 본인을 매우 쾌활하고 쉽게 굴하지 않는 성격으로 설명한다."
+    },
+    {
+      "id": "anime-anilist-83021",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "하즈키 나기사 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%95%98%EC%A6%88%ED%82%A4_%EB%82%98%EA%B8%B0%EC%82%AC"
+      },
+      "evidence": "솔직하고 직설적이며 마이페이스 기질이 있다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-2282",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "오키타 소고 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%ED%82%A4%ED%83%80_%EC%86%8C%EA%B3%A0"
+      },
+      "evidence": "옅은 갈색 머리와 푸른 눈을 가졌으며 대화할 때 독설이 잦다고 소개한다."
+    },
+    {
+      "id": "anime-anilist-2282",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "오키타 소고 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%ED%82%A4%ED%83%80_%EC%86%8C%EA%B3%A0"
+      },
+      "evidence": "옅은 갈색 머리와 푸른 눈을 가졌으며 대화할 때 독설이 잦다고 소개한다."
+    },
+    {
+      "id": "anime-anilist-2282",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "오키타 소고 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%ED%82%A4%ED%83%80_%EC%86%8C%EA%B3%A0"
+      },
+      "evidence": "옅은 갈색 머리와 푸른 눈을 가졌으며 대화할 때 독설이 잦다고 소개한다."
+    },
+    {
+      "id": "anime-anilist-2282",
+      "tag": "사투리",
+      "status": "해석",
+      "source": {
+        "title": "오키타 소고 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%98%A4%ED%82%A4%ED%83%80_%EC%86%8C%EA%B3%A0"
+      },
+      "evidence": "말끝을 특유의 형태로 맺는 에도 토박이 말투가 특징이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-67073",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "자이모쿠자 요시테루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9E%90%EC%9D%B4%EB%AA%A8%EC%BF%A0%EC%9E%90_%EC%9A%94%EC%8B%9C%ED%85%8C%EB%A3%A8"
+      },
+      "evidence": "자이모쿠자가 중2병이라는 점을 작중 인물들의 발언과 함께 명시한다."
+    },
+    {
+      "id": "anime-anilist-88070",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "시오도메 미우나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EC%98%A4%EB%8F%84%EB%A9%94_%EB%AF%B8%EC%9A%B0%EB%82%98"
+      },
+      "evidence": "미우나 본인을 말수가 적은 소녀로 소개한다."
+    },
+    {
+      "id": "anime-anilist-88071",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "히사누마 사유 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EC%82%AC%EB%88%84%EB%A7%88_%EC%82%AC%EC%9C%A0"
+      },
+      "evidence": "친구 미우나와 대비하여 사유의 성격은 활발하다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-673",
+      "tag": "상식인",
+      "status": "해석",
+      "source": {
+        "title": "시무라 신파치 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EB%AC%B4%EB%9D%BC_%EC%8B%A0%ED%8C%8C%EC%B9%98"
+      },
+      "evidence": "긴토키 일행의 과한 농담에 태클을 걸며 제동을 거는 역할로 설명된다."
+    },
+    {
+      "id": "anime-anilist-64771",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "카게야마 토비오 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EA%B2%8C%EC%95%BC%EB%A7%88_%ED%86%A0%EB%B9%84%EC%98%A4"
+      },
+      "evidence": "공을 다루는 능력을 비롯한 배구 재능이 뛰어난 천재로 명시한다."
+    },
+    {
+      "id": "anime-anilist-64771",
+      "tag": "흑발",
+      "status": "해석",
+      "source": {
+        "title": "카게야마 토비오 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EA%B2%8C%EC%95%BC%EB%A7%88_%ED%86%A0%EB%B9%84%EC%98%A4"
+      },
+      "evidence": "토비오의 외형을 검은 머리와 짙은 남색 눈동자로 묘사한다."
+    },
+    {
+      "id": "anime-anilist-64771",
+      "tag": "청안",
+      "status": "해석",
+      "source": {
+        "title": "카게야마 토비오 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EA%B2%8C%EC%95%BC%EB%A7%88_%ED%86%A0%EB%B9%84%EC%98%A4"
+      },
+      "evidence": "토비오의 외형을 검은 머리와 짙은 남색 눈동자로 묘사한다."
+    },
+    {
+      "id": "anime-anilist-37513",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "미카즈키 요조라 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EC%B9%B4%EC%A6%88%ED%82%A4_%EC%9A%94%EC%A1%B0%EB%9D%BC"
+      },
+      "evidence": "요조라가 검은 머리를 길게 기르고 있다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "학창 시절부터 여러 기업의 상품 개발에 참여한 이과 천재로 설명한다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "리카는 평소 경어를 쓰지만 크게 화나면 말투가 달라진다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "초기 외형은 검은 머리의 포니테일과 안경, 교복 위 백의 차림으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "초기 외형은 검은 머리의 포니테일과 안경, 교복 위 백의 차림으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "초기 외형은 검은 머리의 포니테일과 안경, 교복 위 백의 차림으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-38942",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "시구마 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "초기 외형은 검은 머리의 포니테일과 안경, 교복 위 백의 차림으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-1426",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "샤나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%83%A4%EB%82%98"
+      },
+      "evidence": "샤나의 평상시 머리는 허리 아래로 내려오는 검은 장발이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-1426",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "샤나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%83%A4%EB%82%98"
+      },
+      "evidence": "전투할 때 머리와 눈이 붉게 변하는 설정으로 한정한다."
+    },
+    {
+      "id": "anime-anilist-1426",
+      "tag": "적안",
+      "status": "출처 확인",
+      "source": {
+        "title": "샤나 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%83%A4%EB%82%98"
+      },
+      "evidence": "전투할 때 머리와 눈이 붉게 변하는 설정으로 한정한다."
+    },
+    {
+      "id": "anime-anilist-74587",
+      "tag": "백발",
+      "status": "해석",
+      "source": {
+        "title": "카와사키 사키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%99%80%EC%82%AC%ED%82%A4_%EC%82%AC%ED%82%A4"
+      },
+      "evidence": "사키의 머리를 푸르스름한 백발이며 하나로 묶어 올린 모습으로 소개한다."
+    },
+    {
+      "id": "anime-anilist-74587",
+      "tag": "포니테일",
+      "status": "해석",
+      "source": {
+        "title": "카와사키 사키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%99%80%EC%82%AC%ED%82%A4_%EC%82%AC%ED%82%A4"
+      },
+      "evidence": "사키의 머리를 푸르스름한 백발이며 하나로 묶어 올린 모습으로 소개한다."
+    },
+    {
+      "id": "anime-anilist-24544",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 키리노 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%ED%82%A4%EB%A6%AC%EB%85%B8"
+      },
+      "evidence": "키리노 본인은 밝고 활발하며 친구들과 잘 어울리는 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-87275",
+      "tag": "책벌레",
+      "status": "해석",
+      "source": {
+        "title": "카네키 켄 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EB%84%A4%ED%82%A4_%EC%BC%84"
+      },
+      "evidence": "독서를 좋아하며 독서가인 아버지에게서 독서 취향을 물려받았다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-4602",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "이치노세 코토미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8_%EC%BD%94%ED%86%A0%EB%AF%B8"
+      },
+      "evidence": "전국 모의고사 상위권의 천재이며 평소 도서실에서 전문 서적을 집중해 읽는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-4602",
+      "tag": "책벌레",
+      "status": "출처 확인",
+      "source": {
+        "title": "이치노세 코토미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8_%EC%BD%94%ED%86%A0%EB%AF%B8"
+      },
+      "evidence": "전국 모의고사 상위권의 천재이며 평소 도서실에서 전문 서적을 집중해 읽는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-13468",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "카츠라기 케이마 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%B8%A0%EB%9D%BC%EA%B8%B0_%EC%BC%80%EC%9D%B4%EB%A7%88"
+      },
+      "evidence": "시험 출제 경향을 파악해 여러 과목에서 만점을 받는 천재형이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-13468",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "카츠라기 케이마 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%B8%A0%EB%9D%BC%EA%B8%B0_%EC%BC%80%EC%9D%B4%EB%A7%88"
+      },
+      "evidence": "주변의 나쁜 평판에 신경 쓰지 않고 자기 방식으로 게임을 즐기는 마이페이스라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-13468",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "카츠라기 케이마 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B9%B4%EC%B8%A0%EB%9D%BC%EA%B8%B0_%EC%BC%80%EC%9D%B4%EB%A7%88"
+      },
+      "evidence": "안경을 벗었을 때의 외모와 평소 인상이 대비된다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-22322",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "나카가와 카논 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EA%B0%80%EC%99%80_%EC%B9%B4%EB%85%BC"
+      },
+      "evidence": "카논의 평소 모습은 분홍색 단발과 안경으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-22322",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "나카가와 카논 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EA%B0%80%EC%99%80_%EC%B9%B4%EB%85%BC"
+      },
+      "evidence": "카논의 평소 모습은 분홍색 단발과 안경으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-22322",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "나카가와 카논 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EA%B0%80%EC%99%80_%EC%B9%B4%EB%85%BC"
+      },
+      "evidence": "카논의 평소 모습은 분홍색 단발과 안경으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-81753",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "나세 미츠키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%84%B8_%EB%AF%B8%EC%B8%A0%ED%82%A4"
+      },
+      "evidence": "미츠키가 지인에게 거침없이 평가를 내리는 독설가 기질을 지녔다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-81763",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "나세 히로오미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%84%B8_%ED%9E%88%EB%A1%9C%EC%98%A4%EB%AF%B8"
+      },
+      "evidence": "주변의 반응을 크게 신경 쓰지 않는 마이페이스 성격이라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-81929",
+      "tag": "곱슬머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "전율의 타츠마키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%A0%84%EC%9C%A8%EC%9D%98_%ED%83%80%EC%B8%A0%EB%A7%88%ED%82%A4"
+      },
+      "evidence": "타츠마키의 머리카락이 자연 곱슬이며 머리와 눈동자 모두 녹색이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-21332",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "키세 료타 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%84%B8_%EB%A3%8C%ED%83%80"
+      },
+      "evidence": "키세가 활발하여 다른 사람들과 쉽게 친해지는 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-21332",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "키세 료타 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%84%B8_%EB%A3%8C%ED%83%80"
+      },
+      "evidence": "키세의 머리색을 화려한 금발로 명시한다."
+    },
+    {
+      "id": "anime-anilist-27",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "키르아 조르딕 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EB%A5%B4%EC%95%84_%EC%A1%B0%EB%A5%B4%EB%94%95"
+      },
+      "evidence": "키르아는 암살자 가문 안에서도 천재라고 불리는 재능을 가졌다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-27",
+      "tag": "은발",
+      "status": "출처 확인",
+      "source": {
+        "title": "키르아 조르딕 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EB%A5%B4%EC%95%84_%EC%A1%B0%EB%A5%B4%EB%94%95"
+      },
+      "evidence": "키르아의 외형을 은발과 푸른 눈으로 설명한다."
+    },
+    {
+      "id": "anime-anilist-27",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "키르아 조르딕 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EB%A5%B4%EC%95%84_%EC%A1%B0%EB%A5%B4%EB%94%95"
+      },
+      "evidence": "키르아의 외형을 은발과 푸른 눈으로 설명한다."
+    },
+    {
+      "id": "anime-anilist-31008",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "고코우 루리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BD%94%EC%9A%B0_%EB%A3%A8%EB%A6%AC"
+      },
+      "evidence": "상상 속 인물의 대사와 행동을 따라 하는 쿠로네코를 중2병으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-31008",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "고코우 루리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BD%94%EC%9A%B0_%EB%A3%A8%EB%A6%AC"
+      },
+      "evidence": "루리는 낯가림이 심하고 말수가 적어 처음 모임에서도 조용하다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-31008",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "고코우 루리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BD%94%EC%9A%B0_%EB%A3%A8%EB%A6%AC"
+      },
+      "evidence": "루리는 낯가림이 심하고 말수가 적어 처음 모임에서도 조용하다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-207",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "혼다 토오루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%BC%EB%8B%A4_%ED%86%A0%EC%98%A4%EB%A3%A8"
+      },
+      "evidence": "토오루가 아버지의 말투를 따라 특유의 존댓말을 쓴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-207",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "혼다 토오루 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%BC%EB%8B%A4_%ED%86%A0%EC%98%A4%EB%A3%A8"
+      },
+      "evidence": "토오루의 다정한 성격과 함께 천연인 면이 있다고 직접 명시한다."
+    },
+    {
+      "id": "anime-anilist-376",
+      "tag": "식탐",
+      "status": "출처 확인",
+      "source": {
+        "title": "하나지마 사키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%95%98%EB%82%98%EC%A7%80%EB%A7%88_%EC%82%AC%ED%82%A4"
+      },
+      "evidence": "사키가 의외로 식탐이 있어 자주 무언가를 먹는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-41402",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "미사키 메이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%AF%B8%EC%82%AC%ED%82%A4_%EB%A9%94%EC%9D%B4"
+      },
+      "evidence": "메이는 처음에는 말수가 적다가 코이치에게 차츰 마음을 여는 인물로 설명된다."
+    },
+    {
+      "id": "anime-anilist-13783",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "나츠메 타카시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0%EB%A9%94_%ED%83%80%EC%B9%B4%EC%8B%9C"
+      },
+      "evidence": "나츠메는 상대의 말을 듣거나 짧게 대답하며 말수가 적다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65263",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "이츠카 코토리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+      },
+      "evidence": "코토리는 긴 빨간 머리를 리본으로 양쪽에 묶은 모습이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65263",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "이츠카 코토리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+      },
+      "evidence": "코토리는 긴 빨간 머리를 리본으로 양쪽에 묶은 모습이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65263",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "이츠카 코토리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+      },
+      "evidence": "검은 리본을 한 사령관 모드에서 독설이 두드러지는 설정으로 한정한다."
+    },
+    {
+      "id": "anime-anilist-249",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "나가토 유키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EA%B0%80%ED%86%A0_%EC%9C%A0%ED%82%A4"
+      },
+      "evidence": "유키는 말수가 적고 평소 독서에 몰두한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-249",
+      "tag": "책벌레",
+      "status": "해석",
+      "source": {
+        "title": "나가토 유키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%82%98%EA%B0%80%ED%86%A0_%EC%9C%A0%ED%82%A4"
+      },
+      "evidence": "유키는 말수가 적고 평소 독서에 몰두한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-1534",
+      "tag": "보쿠 소녀",
+      "status": "해석",
+      "source": {
+        "title": "후루데 리카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9B%84%EB%A3%A8%EB%8D%B0_%EB%A6%AC%EC%B9%B4"
+      },
+      "evidence": "리카는 평소 자신을 보쿠로 부르고 어른스러운 말투에서는 와타시를 쓴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-37303",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "쿠루스 카나코 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A3%A8%EC%8A%A4_%EC%B9%B4%EB%82%98%EC%BD%94"
+      },
+      "evidence": "카나코는 트윈테일을 하고 상대에게 험한 말을 거리낌 없이 하는 인물로 설명된다."
+    },
+    {
+      "id": "anime-anilist-30685",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "사토 쥰 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%82%AC%ED%86%A0_%EC%A5%B0"
+      },
+      "evidence": "사토의 외형을 한쪽 눈을 덮는 금발로 설명한다."
+    },
+    {
+      "id": "anime-anilist-15636",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카하라 아유미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%ED%95%98%EB%9D%BC_%EC%95%84%EC%9C%A0%EB%AF%B8"
+      },
+      "evidence": "아유미는 활발하며 전력으로 달릴 때 머리를 포니테일로 묶는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-15636",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카하라 아유미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%ED%95%98%EB%9D%BC_%EC%95%84%EC%9C%A0%EB%AF%B8"
+      },
+      "evidence": "아유미는 활발하며 전력으로 달릴 때 머리를 포니테일로 묶는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-43282",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠구미 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%B8%A0%EA%B5%AC%EB%AF%B8"
+      },
+      "evidence": "츠구미는 활발하고 붙임성이 좋아 주변 사람들에게 별명을 붙인다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-10863",
+      "tag": "독설가",
+      "status": "해석",
+      "source": {
+        "title": "세바스찬 미카엘리스 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%84%B8%EB%B0%94%EC%8A%A4%EC%B0%AC_%EB%AF%B8%EC%B9%B4%EC%97%98%EB%A6%AC%EC%8A%A4"
+      },
+      "evidence": "세바스찬은 정중한 태도 중에도 은근한 독설과 야유를 한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-1556",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "야마모토 타케시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EB%AA%A8%ED%86%A0_%ED%83%80%EC%BC%80%EC%8B%9C"
+      },
+      "evidence": "타케시는 항상 웃으며 일을 넘기는 쾌활한 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-1556",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "야마모토 타케시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EB%AA%A8%ED%86%A0_%ED%83%80%EC%BC%80%EC%8B%9C"
+      },
+      "evidence": "타케시의 머리와 눈은 검은 머리와 갈색 눈동자라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-1556",
+      "tag": "갈색눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "야마모토 타케시 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EB%AA%A8%ED%86%A0_%ED%83%80%EC%BC%80%EC%8B%9C"
+      },
+      "evidence": "타케시의 머리와 눈은 검은 머리와 갈색 눈동자라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-18769",
+      "tag": "존댓말 캐릭터",
+      "status": "해석",
+      "source": {
+        "title": "쿠로코 테츠야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A1%9C%EC%BD%94_%ED%85%8C%EC%B8%A0%EC%95%BC"
+      },
+      "evidence": "쿠로코는 평소 누구에게나 공손한 말투를 쓰는 것으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-672",
+      "tag": "곱슬머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "사카타 긴토키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%82%AC%EC%B9%B4%ED%83%80_%EA%B8%B4%ED%86%A0%ED%82%A4"
+      },
+      "evidence": "긴토키의 대표 외형을 은색 곱슬머리로 설명한다."
+    },
+    {
+      "id": "anime-anilist-1611",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "소노자키 미온 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%86%8C%EB%85%B8%EC%9E%90%ED%82%A4_%EB%AF%B8%EC%98%A8"
+      },
+      "evidence": "미온은 평소 쾌활하고 유쾌한 성격이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-11476",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "아냐 알스트레임 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%83%90_%EC%95%8C%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9E%84"
+      },
+      "evidence": "아냐는 말수가 적고 조용한 성격이라고 설명된다."
+    },
+    {
+      "id": "anime-anilist-43280",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "유즈리하 이노리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%EC%A6%88%EB%A6%AC%ED%95%98_%EC%9D%B4%EB%85%B8%EB%A6%AC"
+      },
+      "evidence": "이노리는 말수가 적고 노래로 마음을 표현하는 소녀라고 설명된다."
+    },
+    {
+      "id": "anime-anilist-67067",
+      "tag": "책벌레",
+      "status": "해석",
+      "source": {
+        "title": "유키노시타 유키노 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%9C%A0%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%EC%9C%A0%ED%82%A4%EB%85%B8"
+      },
+      "evidence": "독서가 취미이며 동아리방에서도 자주 책을 읽는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-67071",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "토츠카 사이카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EC%B8%A0%EC%B9%B4_%EC%82%AC%EC%9D%B4%EC%B9%B4"
+      },
+      "evidence": "사이카의 성격은 상냥하면서 소극적이라고 명시된다."
+    },
+    {
+      "id": "anime-anilist-12064",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "아이사카 타이가 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%9D%B4%EC%82%AC%EC%B9%B4_%ED%83%80%EC%9D%B4%EA%B0%80"
+      },
+      "evidence": "타이가의 외형을 긴 갈색 머리로 명시한다."
+    },
+    {
+      "id": "anime-anilist-12064",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "아이사카 타이가 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EC%9D%B4%EC%82%AC%EC%B9%B4_%ED%83%80%EC%9D%B4%EA%B0%80"
+      },
+      "evidence": "타이가의 외형을 긴 갈색 머리로 명시한다."
+    },
+    {
+      "id": "anime-anilist-82929",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "리아 하그리 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EB%A6%AC%EC%95%84_%ED%95%98%EA%B7%B8%EB%A6%AC"
+      },
+      "evidence": "리아는 활발하고 붙임성이 좋아 처음 만난 사람과도 빨리 친해진다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-18344",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "토모에 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EB%AA%A8%EC%97%90"
+      },
+      "evidence": "토모에의 성격 설명에 입이 거칠고 독설가인 면이 있다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-18344",
+      "tag": "백발",
+      "status": "출처 확인",
+      "source": {
+        "title": "토모에 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EB%AA%A8%EC%97%90"
+      },
+      "evidence": "애니메이션에서의 토모에 외형은 백발과 자안이라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-18344",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "토모에 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EB%AA%A8%EC%97%90"
+      },
+      "evidence": "애니메이션에서의 토모에 외형은 백발과 자안이라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-18344",
+      "tag": "기모노",
+      "status": "출처 확인",
+      "source": {
+        "title": "토모에 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%86%A0%EB%AA%A8%EC%97%90"
+      },
+      "evidence": "토모에는 평소 다양한 형태의 기모노를 갖춰 입는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-19565",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라사와 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "유이의 기본 외형은 갈색 머리와 갈색 눈동자로 설명된다."
+    },
+    {
+      "id": "anime-anilist-19565",
+      "tag": "갈색눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라사와 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "유이의 기본 외형은 갈색 머리와 갈색 눈동자로 설명된다."
+    },
+    {
+      "id": "anime-anilist-19565",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라사와 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "유이를 도짓코 캐릭터라고 직접 명시한다."
+    },
+    {
+      "id": "anime-anilist-19565",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라사와 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "유이는 짧은 단발이며 약간 곱슬기가 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-19565",
+      "tag": "곱슬머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "히라사와 유이 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+      },
+      "evidence": "유이는 짧은 단발이며 약간 곱슬기가 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-18823",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠쿠요 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B8%A0%EC%BF%A0%EC%9A%94"
+      },
+      "evidence": "츠쿠요는 천연인 면과 적은 말수, 겉으로 내색하지 않으며 챙겨주는 츤데레 성향으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-18823",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠쿠요 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B8%A0%EC%BF%A0%EC%9A%94"
+      },
+      "evidence": "츠쿠요는 천연인 면과 적은 말수, 겉으로 내색하지 않으며 챙겨주는 츤데레 성향으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-18823",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠쿠요 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B8%A0%EC%BF%A0%EC%9A%94"
+      },
+      "evidence": "츠쿠요는 천연인 면과 적은 말수, 겉으로 내색하지 않으며 챙겨주는 츤데레 성향으로 설명된다."
+    },
+    {
+      "id": "anime-anilist-124308",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "코우카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%BD%94%EC%9A%B0%EC%B9%B4"
+      },
+      "evidence": "코우카는 자녀들과 달리 말수가 적은 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-674",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "가구라 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EA%B0%80%EA%B5%AC%EB%9D%BC"
+      },
+      "evidence": "카구라의 성격을 활달하고 당차며 마이페이스인 독설가로 설명한다."
+    },
+    {
+      "id": "anime-anilist-674",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "가구라 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EA%B0%80%EA%B5%AC%EB%9D%BC"
+      },
+      "evidence": "카구라의 성격을 활달하고 당차며 마이페이스인 독설가로 설명한다."
+    },
+    {
+      "id": "anime-anilist-674",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "가구라 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EA%B0%80%EA%B5%AC%EB%9D%BC"
+      },
+      "evidence": "카구라의 성격을 활달하고 당차며 마이페이스인 독설가로 설명한다."
+    },
+    {
+      "id": "anime-anilist-674",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "가구라 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EA%B0%80%EA%B5%AC%EB%9D%BC"
+      },
+      "evidence": "카구라가 큰 식비를 쓸 만큼 엄청난 대식가라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65263",
+      "tag": "적안",
+      "status": "출처 확인",
+      "source": {
+        "title": "이츠카 코토리 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+      },
+      "evidence": "코토리의 눈동자는 머리와 같은 빨간색이라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-39627",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "에클레르 마르티노지 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%97%90%ED%81%B4%EB%A0%88%EB%A5%B4_%EB%A7%88%EB%A5%B4%ED%8B%B0%EB%85%B8%EC%A7%80"
+      },
+      "evidence": "에클레르는 호감을 솔직히 드러내지 못해 신쿠에게 츤데레처럼 행동한다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-7373",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "호로 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%98%B8%EB%A1%9C"
+      },
+      "evidence": "호로는 긴 머리와 끝이 흰 꼬리를 가지고 꼬리를 자주 손질한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-7373",
+      "tag": "꼬리",
+      "status": "출처 확인",
+      "source": {
+        "title": "호로 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%98%B8%EB%A1%9C"
+      },
+      "evidence": "호로는 긴 머리와 끝이 흰 꼬리를 가지고 꼬리를 자주 손질한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-12946",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "카무이 (은혼) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EB%AC%B4%EC%9D%B4_(%EC%9D%80%ED%98%BC)"
+      },
+      "evidence": "카무이 자신의 외형을 푸른 눈과 뒤로 땋은 주황 머리로 설명한다."
+    },
+    {
+      "id": "anime-anilist-12946",
+      "tag": "주황머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "카무이 (은혼) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EB%AC%B4%EC%9D%B4_(%EC%9D%80%ED%98%BC)"
+      },
+      "evidence": "카무이 자신의 외형을 푸른 눈과 뒤로 땋은 주황 머리로 설명한다."
+    },
+    {
+      "id": "anime-anilist-12946",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "카무이 (은혼) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EB%AC%B4%EC%9D%B4_(%EC%9D%80%ED%98%BC)"
+      },
+      "evidence": "카무이 자신의 외형을 푸른 눈과 뒤로 땋은 주황 머리로 설명한다."
+    },
+    {
+      "id": "anime-anilist-12946",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "카무이 (은혼) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EB%AC%B4%EC%9D%B4_(%EC%9D%80%ED%98%BC)"
+      },
+      "evidence": "카무이 본인도 카구라처럼 상당한 대식가라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-45975",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "키요시 텟페이 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%EC%9A%94%EC%8B%9C_%ED%85%9F%ED%8E%98%EC%9D%B4"
+      },
+      "evidence": "키요시는 진지한 얼굴로 어긋난 말을 하는 천연 보케인 면이 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-86225",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "키하라 츠무구 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%ED%95%98%EB%9D%BC_%EC%B8%A0%EB%AC%B4%EA%B5%AC"
+      },
+      "evidence": "츠무구는 차분하며 말수가 적다고 설명된다."
+    },
+    {
+      "id": "anime-anilist-67329",
+      "tag": "독설가",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠키시마 케이 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B8%A0%ED%82%A4%EC%8B%9C%EB%A7%88_%EC%BC%80%EC%9D%B4"
+      },
+      "evidence": "츠키시마는 타인을 주저 없이 비꼬는 냉소적인 독설가라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-67329",
+      "tag": "안경",
+      "status": "해석",
+      "source": {
+        "title": "츠키시마 케이 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B8%A0%ED%82%A4%EC%8B%9C%EB%A7%88_%EC%BC%80%EC%9D%B4"
+      },
+      "evidence": "평소 검은 뿔테 안경과 짙은 황색 눈동자를 가진 모습으로 설명한다."
+    },
+    {
+      "id": "anime-anilist-67329",
+      "tag": "금안",
+      "status": "해석",
+      "source": {
+        "title": "츠키시마 케이 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B8%A0%ED%82%A4%EC%8B%9C%EB%A7%88_%EC%BC%80%EC%9D%B4"
+      },
+      "evidence": "평소 검은 뿔테 안경과 짙은 황색 눈동자를 가진 모습으로 설명한다."
+    },
+    {
+      "id": "anime-anilist-4604",
+      "tag": "내성적",
+      "status": "출처 확인",
+      "source": {
+        "title": "후루카와 나기사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%9B%84%EB%A3%A8%EC%B9%B4%EC%99%80_%EB%82%98%EA%B8%B0%EC%82%AC"
+      },
+      "evidence": "나기사는 초반에 낯가림이 심한 내성적인 성격으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-65259",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "야토가미 토카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%BC%ED%86%A0%EA%B0%80%EB%AF%B8_%ED%86%A0%EC%B9%B4"
+      },
+      "evidence": "토카는 허벅지까지 내려오는 긴 머리를 포니테일로 묶는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65259",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "야토가미 토카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%BC%ED%86%A0%EA%B0%80%EB%AF%B8_%ED%86%A0%EC%B9%B4"
+      },
+      "evidence": "토카는 허벅지까지 내려오는 긴 머리를 포니테일로 묶는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65259",
+      "tag": "식탐",
+      "status": "해석",
+      "source": {
+        "title": "야토가미 토카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%BC%ED%86%A0%EA%B0%80%EB%AF%B8_%ED%86%A0%EC%B9%B4"
+      },
+      "evidence": "토카 본인이 먹보 속성을 지닌 캐릭터라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-70603",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "요시노 (데이트 어 라이브) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9A%94%EC%8B%9C%EB%85%B8_(%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%96%B4_%EB%9D%BC%EC%9D%B4%EB%B8%8C)"
+      },
+      "evidence": "요시노 본인의 외형은 긴 푸른 머리와 사파이어 같은 푸른 눈이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-70603",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "요시노 (데이트 어 라이브) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9A%94%EC%8B%9C%EB%85%B8_(%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%96%B4_%EB%9D%BC%EC%9D%B4%EB%B8%8C)"
+      },
+      "evidence": "요시노 본인의 외형은 긴 푸른 머리와 사파이어 같은 푸른 눈이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-70603",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "요시노 (데이트 어 라이브) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9A%94%EC%8B%9C%EB%85%B8_(%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%96%B4_%EB%9D%BC%EC%9D%B4%EB%B8%8C)"
+      },
+      "evidence": "요시노 본인의 외형은 긴 푸른 머리와 사파이어 같은 푸른 눈이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65261",
+      "tag": "백발",
+      "status": "출처 확인",
+      "source": {
+        "title": "토비이치 오리가미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%EB%B9%84%EC%9D%B4%EC%B9%98_%EC%98%A4%EB%A6%AC%EA%B0%80%EB%AF%B8"
+      },
+      "evidence": "오리가미는 기본적으로 깔끔한 흰색 단발머리를 한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65261",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "토비이치 오리가미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%EB%B9%84%EC%9D%B4%EC%B9%98_%EC%98%A4%EB%A6%AC%EA%B0%80%EB%AF%B8"
+      },
+      "evidence": "오리가미는 기본적으로 깔끔한 흰색 단발머리를 한다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65261",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "토비이치 오리가미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%EB%B9%84%EC%9D%B4%EC%B9%98_%EC%98%A4%EB%A6%AC%EA%B0%80%EB%AF%B8"
+      },
+      "evidence": "오리가미는 전국급 성적의 천재소녀이지만 말수가 매우 적다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-65261",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "토비이치 오리가미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%EB%B9%84%EC%9D%B4%EC%B9%98_%EC%98%A4%EB%A6%AC%EA%B0%80%EB%AF%B8"
+      },
+      "evidence": "오리가미는 전국급 성적의 천재소녀이지만 말수가 매우 적다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-72281",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "무라사메 레이네 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AC%B4%EB%9D%BC%EC%82%AC%EB%A9%94_%EB%A0%88%EC%9D%B4%EB%84%A4"
+      },
+      "evidence": "레이네의 기본 헤어스타일을 사이드 포니테일로 명시한다."
+    },
+    {
+      "id": "anime-anilist-54017",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "아오키 레이카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%84%EC%98%A4%ED%82%A4_%EB%A0%88%EC%9D%B4%EC%B9%B4"
+      },
+      "evidence": "레이카는 친한 친구들에게도 언제나 경어를 쓰는 인물이라고 설명된다."
+    },
+    {
+      "id": "anime-anilist-72283",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카미야 마나 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EB%AF%B8%EC%95%BC_%EB%A7%88%EB%82%98"
+      },
+      "evidence": "마나의 기본 헤어스타일을 포니테일로 명시한다."
+    },
+    {
+      "id": "anime-anilist-37832",
+      "tag": "분홍머리",
+      "status": "해석",
+      "source": {
+        "title": "카나메 마도카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EB%82%98%EB%A9%94_%EB%A7%88%EB%8F%84%EC%B9%B4"
+      },
+      "evidence": "마도카는 분홍색 머리를 양갈래로 묶는 외형으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-37832",
+      "tag": "트윈테일",
+      "status": "해석",
+      "source": {
+        "title": "카나메 마도카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EB%82%98%EB%A9%94_%EB%A7%88%EB%8F%84%EC%B9%B4"
+      },
+      "evidence": "마도카는 분홍색 머리를 양갈래로 묶는 외형으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-38005",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "아케미 호무라 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%84%EC%BC%80%EB%AF%B8_%ED%98%B8%EB%AC%B4%EB%9D%BC"
+      },
+      "evidence": "호무라는 검은 스트레이트 머리를 가진 전학생으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-38194",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "토모에 마미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%EB%AA%A8%EC%97%90_%EB%A7%88%EB%AF%B8"
+      },
+      "evidence": "마미의 머리색은 금발이라고 직접 명시한다."
+    },
+    {
+      "id": "anime-anilist-70069",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "토키사키 쿠루미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%ED%82%A4%EC%82%AC%ED%82%A4_%EC%BF%A0%EB%A3%A8%EB%AF%B8"
+      },
+      "evidence": "쿠루미는 검은 장발과 붉은 오른눈·노란 왼눈의 오드아이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-70069",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "토키사키 쿠루미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%ED%82%A4%EC%82%AC%ED%82%A4_%EC%BF%A0%EB%A3%A8%EB%AF%B8"
+      },
+      "evidence": "쿠루미는 검은 장발과 붉은 오른눈·노란 왼눈의 오드아이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-70069",
+      "tag": "오드아이",
+      "status": "출처 확인",
+      "source": {
+        "title": "토키사키 쿠루미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%ED%82%A4%EC%82%AC%ED%82%A4_%EC%BF%A0%EB%A3%A8%EB%AF%B8"
+      },
+      "evidence": "쿠루미는 검은 장발과 붉은 오른눈·노란 왼눈의 오드아이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-70069",
+      "tag": "고스로리",
+      "status": "출처 확인",
+      "source": {
+        "title": "토키사키 쿠루미 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%86%A0%ED%82%A4%EC%82%AC%ED%82%A4_%EC%BF%A0%EB%A3%A8%EB%AF%B8"
+      },
+      "evidence": "쿠루미의 영장은 붉은색과 검은색의 고딕 롤리타 드레스로 설명된다."
+    },
+    {
+      "id": "anime-anilist-38395",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "미키 사야카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%ED%82%A4_%EC%82%AC%EC%95%BC%EC%B9%B4"
+      },
+      "evidence": "사야카는 푸른 단발머리이며 활발하고 용감한 성격으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-38395",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "미키 사야카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%ED%82%A4_%EC%82%AC%EC%95%BC%EC%B9%B4"
+      },
+      "evidence": "사야카는 푸른 단발머리이며 활발하고 용감한 성격으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-38395",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "미키 사야카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%ED%82%A4_%EC%82%AC%EC%95%BC%EC%B9%B4"
+      },
+      "evidence": "사야카는 푸른 단발머리이며 활발하고 용감한 성격으로 소개된다."
+    },
+    {
+      "id": "anime-anilist-89233",
+      "tag": "내성적",
+      "status": "출처 확인",
+      "source": {
+        "title": "미카즈키 아우구스 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%B9%B4%EC%A6%88%ED%82%A4_%EC%95%84%EC%9A%B0%EA%B5%AC%EC%8A%A4"
+      },
+      "evidence": "미카즈키는 내성적이고 말수가 적어 타인과 대화하는 데 서툴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-89233",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "미카즈키 아우구스 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%B9%B4%EC%A6%88%ED%82%A4_%EC%95%84%EC%9A%B0%EA%B5%AC%EC%8A%A4"
+      },
+      "evidence": "미카즈키는 내성적이고 말수가 적어 타인과 대화하는 데 서툴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-89235",
+      "tag": "허세",
+      "status": "출처 확인",
+      "source": {
+        "title": "올가 이츠카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%98%AC%EA%B0%80_%EC%9D%B4%EC%B8%A0%EC%B9%B4"
+      },
+      "evidence": "올가는 강하고 유능한 리더의 모습을 연기하려고 허세를 부리는 인물로 설명된다."
+    },
+    {
+      "id": "anime-anilist-35253",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "시이나 마유리 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EC%9D%B4%EB%82%98_%EB%A7%88%EC%9C%A0%EB%A6%AC"
+      },
+      "evidence": "마유리는 천연·치유계로 명시되며 자신을 마유시라 부르는 3인칭 말투와 마이페이스 성격이 설명된다."
+    },
+    {
+      "id": "anime-anilist-35253",
+      "tag": "치유계",
+      "status": "출처 확인",
+      "source": {
+        "title": "시이나 마유리 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EC%9D%B4%EB%82%98_%EB%A7%88%EC%9C%A0%EB%A6%AC"
+      },
+      "evidence": "마유리는 천연·치유계로 명시되며 자신을 마유시라 부르는 3인칭 말투와 마이페이스 성격이 설명된다."
+    },
+    {
+      "id": "anime-anilist-35253",
+      "tag": "3인칭화",
+      "status": "출처 확인",
+      "source": {
+        "title": "시이나 마유리 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EC%9D%B4%EB%82%98_%EB%A7%88%EC%9C%A0%EB%A6%AC"
+      },
+      "evidence": "마유리는 천연·치유계로 명시되며 자신을 마유시라 부르는 3인칭 말투와 마이페이스 성격이 설명된다."
+    },
+    {
+      "id": "anime-anilist-35253",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "시이나 마유리 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EC%9D%B4%EB%82%98_%EB%A7%88%EC%9C%A0%EB%A6%AC"
+      },
+      "evidence": "마유리는 천연·치유계로 명시되며 자신을 마유시라 부르는 3인칭 말투와 마이페이스 성격이 설명된다."
+    },
+    {
+      "id": "anime-anilist-24735",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "아키라 (토가이누의 피) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%84%ED%82%A4%EB%9D%BC_(%ED%86%A0%EA%B0%80%EC%9D%B4%EB%88%84%EC%9D%98_%ED%94%BC)"
+      },
+      "evidence": "아키라는 타인에게 관심을 적게 보이고 말수가 매우 적다고 설명된다."
+    },
+    {
+      "id": "anime-anilist-2759",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "아마미 하루카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+      },
+      "evidence": "하루카는 천연계이며 장애물이 없는 길에서도 잘 넘어지는 덜렁거림이 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-dd1f173b622214",
+      "tag": "천연",
+      "status": "출처 확인",
+      "source": {
+        "title": "아마미 하루카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+      },
+      "evidence": "하루카는 천연계이며 장애물이 없는 길에서도 잘 넘어지는 덜렁거림이 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-2759",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "아마미 하루카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+      },
+      "evidence": "하루카는 천연계이며 장애물이 없는 길에서도 잘 넘어지는 덜렁거림이 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-dd1f173b622214",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "아마미 하루카 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+      },
+      "evidence": "하루카는 천연계이며 장애물이 없는 길에서도 잘 넘어지는 덜렁거림이 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-10369",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "키사라기 치하야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+      },
+      "evidence": "치하야의 머리를 푸른 기가 감도는 긴 검은 머리로 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-eb6481c759d9e2",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "키사라기 치하야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+      },
+      "evidence": "치하야의 머리를 푸른 기가 감도는 긴 검은 머리로 설명한다."
+    },
+    {
+      "id": "anime-anilist-10369",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "키사라기 치하야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+      },
+      "evidence": "치하야의 머리를 푸른 기가 감도는 긴 검은 머리로 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-eb6481c759d9e2",
+      "tag": "장발",
+      "status": "출처 확인",
+      "source": {
+        "title": "키사라기 치하야 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+      },
+      "evidence": "치하야의 머리를 푸른 기가 감도는 긴 검은 머리로 설명한다."
+    },
+    {
+      "id": "anime-anilist-10366",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 노래와 춤에 천재적 재능을 가졌지만 마이페이스이고 게으른 성격이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-2d58f53393a594",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 노래와 춤에 천재적 재능을 가졌지만 마이페이스이고 게으른 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-10366",
+      "tag": "마이페이스",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 노래와 춤에 천재적 재능을 가졌지만 마이페이스이고 게으른 성격이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-2d58f53393a594",
+      "tag": "마이페이스",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 노래와 춤에 천재적 재능을 가졌지만 마이페이스이고 게으른 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-10366",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 노래와 춤에 천재적 재능을 가졌지만 마이페이스이고 게으른 성격이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-2d58f53393a594",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 가온 위키 캐릭터 설명",
+        "url": "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 노래와 춤에 천재적 재능을 가졌지만 마이페이스이고 게으른 성격이라고 설명한다."
+    },
+    {
+      "id": "anime-anilist-123616",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "이세야 시키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC_%EC%8B%9C%ED%82%A4"
+      },
+      "evidence": "시키는 항상 높은 텐션을 보이는 밝은 성격의 소년이라고 소개된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-1bb01eeda2b0e6",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "이세야 시키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC_%EC%8B%9C%ED%82%A4"
+      },
+      "evidence": "시키는 항상 높은 텐션을 보이는 밝은 성격의 소년이라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-123616",
+      "tag": "슴다체",
+      "status": "출처 확인",
+      "source": {
+        "title": "이세야 시키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC_%EC%8B%9C%ED%82%A4"
+      },
+      "evidence": "시키 본인의 말투를 슴다체라고 직접 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-1bb01eeda2b0e6",
+      "tag": "슴다체",
+      "status": "출처 확인",
+      "source": {
+        "title": "이세야 시키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC_%EC%8B%9C%ED%82%A4"
+      },
+      "evidence": "시키 본인의 말투를 슴다체라고 직접 명시한다."
+    },
+    {
+      "id": "anime-anilist-123605",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "사카키 나츠키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%82%AC%EC%B9%B4%ED%82%A4_%EB%82%98%EC%B8%A0%ED%82%A4"
+      },
+      "evidence": "나츠키는 말수가 적은 성격이라고 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-635688e073a792",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "사카키 나츠키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%82%AC%EC%B9%B4%ED%82%A4_%EB%82%98%EC%B8%A0%ED%82%A4"
+      },
+      "evidence": "나츠키는 말수가 적은 성격이라고 명시한다."
+    },
+    {
+      "id": "anime-anilist-123607",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "피에르 (THE IDOLM@STER SideM) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%94%BC%EC%97%90%EB%A5%B4_(THE_IDOLM%40STER_SideM)"
+      },
+      "evidence": "피에르 본인의 머리와 눈을 금발 자안으로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-7e00b19f70b26d",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "피에르 (THE IDOLM@STER SideM) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%94%BC%EC%97%90%EB%A5%B4_(THE_IDOLM%40STER_SideM)"
+      },
+      "evidence": "피에르 본인의 머리와 눈을 금발 자안으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-123607",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "피에르 (THE IDOLM@STER SideM) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%94%BC%EC%97%90%EB%A5%B4_(THE_IDOLM%40STER_SideM)"
+      },
+      "evidence": "피에르 본인의 머리와 눈을 금발 자안으로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-7e00b19f70b26d",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "피에르 (THE IDOLM@STER SideM) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%94%BC%EC%97%90%EB%A5%B4_(THE_IDOLM%40STER_SideM)"
+      },
+      "evidence": "피에르 본인의 머리와 눈을 금발 자안으로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-1ae79166c5d771",
+      "tag": "오드아이",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카죠 쿄지 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EC%A3%A0_%EC%BF%84%EC%A7%80"
+      },
+      "evidence": "쿄지는 초록색과 청록색의 서로 다른 눈 색을 가졌다고 명시한다."
+    },
+    {
+      "id": "anime-anilist-86151",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "이부키 츠바사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+      },
+      "evidence": "츠바사는 노란 머리와 큼직한 바보털이 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-594eb455cb4bd7",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "이부키 츠바사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+      },
+      "evidence": "츠바사는 노란 머리와 큼직한 바보털이 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-86151",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "이부키 츠바사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+      },
+      "evidence": "츠바사는 노란 머리와 큼직한 바보털이 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-594eb455cb4bd7",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "이부키 츠바사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+      },
+      "evidence": "츠바사는 노란 머리와 큼직한 바보털이 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-594eb455cb4bd7",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "이부키 츠바사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+      },
+      "evidence": "츠바사는 게으르고 자기 하고 싶은 대로 행동하는 마이페이스라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-594eb455cb4bd7",
+      "tag": "마이페이스",
+      "status": "해석",
+      "source": {
+        "title": "이부키 츠바사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+      },
+      "evidence": "츠바사는 게으르고 자기 하고 싶은 대로 행동하는 마이페이스라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-3cdcb962ac268c",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "키타자와 시호 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%9E%90%EC%99%80_%EC%8B%9C%ED%98%B8"
+      },
+      "evidence": "시호는 처음에는 거리를 두다가 친애도 상승에 따라 신뢰를 드러내는 츤데레라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-3cdcb962ac268c",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "키타자와 시호 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%9E%90%EC%99%80_%EC%8B%9C%ED%98%B8"
+      },
+      "evidence": "시호의 어른스러운 인상과 달리 그림책과 귀여운 인형을 좋아하는 대비가 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-9866333a8be998",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "키타카미 레이카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%B9%B4%EB%AF%B8_%EB%A0%88%EC%9D%B4%EC%B9%B4"
+      },
+      "evidence": "레이카는 독특한 트윈테일을 하고 엉뚱한 발상과 행동을 반복하는 4차원 인물로 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-9866333a8be998",
+      "tag": "4차원",
+      "status": "출처 확인",
+      "source": {
+        "title": "키타카미 레이카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%B9%B4%EB%AF%B8_%EB%A0%88%EC%9D%B4%EC%B9%B4"
+      },
+      "evidence": "레이카는 독특한 트윈테일을 하고 엉뚱한 발상과 행동을 반복하는 4차원 인물로 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-0b832d742290b8",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "마카베 미즈키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%A7%88%EC%B9%B4%EB%B2%A0_%EB%AF%B8%EC%A6%88%ED%82%A4"
+      },
+      "evidence": "미즈키는 다른 사람들과 동물에게도 존댓말을 쓴다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-0b832d742290b8",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "마카베 미즈키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%A7%88%EC%B9%B4%EB%B2%A0_%EB%AF%B8%EC%A6%88%ED%82%A4"
+      },
+      "evidence": "미즈키는 안정감을 느껴 평소 교복을 입는다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-88500",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "요코야마 나오 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88_%EB%82%98%EC%98%A4"
+      },
+      "evidence": "나오와 미나코의 공통된 헤어스타일을 포니테일로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-ef6a05c4530af7",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "요코야마 나오 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88_%EB%82%98%EC%98%A4"
+      },
+      "evidence": "나오와 미나코의 공통된 헤어스타일을 포니테일로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-ef6a05c4530af7",
+      "tag": "사투리",
+      "status": "출처 확인",
+      "source": {
+        "title": "요코야마 나오 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88_%EB%82%98%EC%98%A4"
+      },
+      "evidence": "나오의 원어 대사에는 사투리가 있으며 한국 극장판 자막에서 표준어로 옮겨졌다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-6ac3db704bbfe2",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "야부키 카나 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%BC%EB%B6%80%ED%82%A4_%EC%B9%B4%EB%82%98"
+      },
+      "evidence": "카나는 설탕 대신 소금을 넣거나 옷을 뒤집어 입는 도짓코로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-7c6673afac8395",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "모치즈키 안나 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AA%A8%EC%B9%98%EC%A6%88%ED%82%A4_%EC%95%88%EB%82%98"
+      },
+      "evidence": "안나는 평소 조용하고 소심하지만 무대에서는 적극적인 아이돌 모습을 연기한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-7c6673afac8395",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "모치즈키 안나 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AA%A8%EC%B9%98%EC%A6%88%ED%82%A4_%EC%95%88%EB%82%98"
+      },
+      "evidence": "안나는 평소 조용하고 소심하지만 무대에서는 적극적인 아이돌 모습을 연기한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-36899d26bdc190",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "모가미 시즈카 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AA%A8%EA%B0%80%EB%AF%B8_%EC%8B%9C%EC%A6%88%EC%B9%B4"
+      },
+      "evidence": "시즈카는 친애도에 따라 의지하면서도 직접 드러내지 않는 츤데레 대사를 한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-099066cea2e689",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "마츠다 아리사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%A7%88%EC%B8%A0%EB%8B%A4_%EC%95%84%EB%A6%AC%EC%82%AC"
+      },
+      "evidence": "아리사는 트윈테일이 특징이며 자기 자신을 항상 아리사라고 부른다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-099066cea2e689",
+      "tag": "3인칭화",
+      "status": "출처 확인",
+      "source": {
+        "title": "마츠다 아리사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%A7%88%EC%B8%A0%EB%8B%A4_%EC%95%84%EB%A6%AC%EC%82%AC"
+      },
+      "evidence": "아리사는 트윈테일이 특징이며 자기 자신을 항상 아리사라고 부른다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-284484033b09b3",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카야마 사요코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EC%95%BC%EB%A7%88_%EC%82%AC%EC%9A%94%EC%BD%94"
+      },
+      "evidence": "사요코는 평소 안경을 쓰고 목표를 위해 포기하지 않는 열혈 캐릭터라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-284484033b09b3",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카야마 사요코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EC%95%BC%EB%A7%88_%EC%82%AC%EC%9A%94%EC%BD%94"
+      },
+      "evidence": "사요코는 평소 안경을 쓰고 목표를 위해 포기하지 않는 열혈 캐릭터라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-6afa2d977dbffb",
+      "tag": "상식인",
+      "status": "출처 확인",
+      "source": {
+        "title": "줄리아 (THE IDOLM@STER MILLION LIVE!) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%A4%84%EB%A6%AC%EC%95%84_(THE_IDOLM%40STER_MILLION_LIVE!)"
+      },
+      "evidence": "줄리아는 상식인으로서 주변에 태클을 거는 역할이며 머리색은 빨강이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-6afa2d977dbffb",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "줄리아 (THE IDOLM@STER MILLION LIVE!) — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%A4%84%EB%A6%AC%EC%95%84_(THE_IDOLM%40STER_MILLION_LIVE!)"
+      },
+      "evidence": "줄리아는 상식인으로서 주변에 태클을 거는 역할이며 머리색은 빨강이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-1c9f5ca3a6c275",
+      "tag": "사투리",
+      "status": "출처 확인",
+      "source": {
+        "title": "키노시타 히나타 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%ED%9E%88%EB%82%98%ED%83%80"
+      },
+      "evidence": "히나타는 홋카이도 방언 등 사투리를 쓰며 동갑과 연하에게도 존댓말을 쓴다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-1c9f5ca3a6c275",
+      "tag": "존댓말 캐릭터",
+      "status": "출처 확인",
+      "source": {
+        "title": "키노시타 히나타 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%ED%9E%88%EB%82%98%ED%83%80"
+      },
+      "evidence": "히나타는 홋카이도 방언 등 사투리를 쓰며 동갑과 연하에게도 존댓말을 쓴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-86147",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "카스가 미라이 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EC%8A%A4%EA%B0%80_%EB%AF%B8%EB%9D%BC%EC%9D%B4"
+      },
+      "evidence": "미라이는 아이돌 활동을 좋아하며 활발한 성격이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-6f4d714861eeda",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "카스가 미라이 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%B9%B4%EC%8A%A4%EA%B0%80_%EB%AF%B8%EB%9D%BC%EC%9D%B4"
+      },
+      "evidence": "미라이는 아이돌 활동을 좋아하며 활발한 성격이라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-44200782efab8f",
+      "tag": "금발",
+      "status": "해석",
+      "source": {
+        "title": "시노미야 카렌 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EB%85%B8%EB%AF%B8%EC%95%BC_%EC%B9%B4%EB%A0%8C"
+      },
+      "evidence": "카렌은 금발의 화려한 모습과 달리 소심하여 표현을 어려워하는 대비가 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-44200782efab8f",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "시노미야 카렌 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EB%85%B8%EB%AF%B8%EC%95%BC_%EC%B9%B4%EB%A0%8C"
+      },
+      "evidence": "카렌은 금발의 화려한 모습과 달리 소심하여 표현을 어려워하는 대비가 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-44200782efab8f",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "시노미야 카렌 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EB%85%B8%EB%AF%B8%EC%95%BC_%EC%B9%B4%EB%A0%8C"
+      },
+      "evidence": "카렌은 금발의 화려한 모습과 달리 소심하여 표현을 어려워하는 대비가 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-ef944f238c1201",
+      "tag": "츤데레",
+      "status": "해석",
+      "source": {
+        "title": "스오우 모모코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8A%A4%EC%98%A4%EC%9A%B0_%EB%AA%A8%EB%AA%A8%EC%BD%94"
+      },
+      "evidence": "모모코는 처음에는 쌀쌀맞지만 친애도가 높아지면 의지하고 응석을 부리는 모습으로 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-366e2b96715f4e",
+      "tag": "책벌레",
+      "status": "해석",
+      "source": {
+        "title": "나나오 유리코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%82%98%EB%82%98%EC%98%A4_%EC%9C%A0%EB%A6%AC%EC%BD%94"
+      },
+      "evidence": "유리코는 장르를 가리지 않고 책을 즐겨 읽으며 낯선 사람과의 대화를 어려워한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-366e2b96715f4e",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "나나오 유리코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%82%98%EB%82%98%EC%98%A4_%EC%9C%A0%EB%A6%AC%EC%BD%94"
+      },
+      "evidence": "유리코는 장르를 가리지 않고 책을 즐겨 읽으며 낯선 사람과의 대화를 어려워한다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-366e2b96715f4e",
+      "tag": "중2병",
+      "status": "출처 확인",
+      "source": {
+        "title": "나나오 유리코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%82%98%EB%82%98%EC%98%A4_%EC%9C%A0%EB%A6%AC%EC%BD%94"
+      },
+      "evidence": "유리코의 상상과 특유의 설정 놀이가 친구들에게 중2병으로 받아들여진다고 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-7bb72905d40d62",
+      "tag": "4차원",
+      "status": "해석",
+      "source": {
+        "title": "미야오 미야 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%95%BC%EC%98%A4_%EB%AF%B8%EC%95%BC"
+      },
+      "evidence": "미야는 엉뚱한 행동을 반복하는 4차원 성격이며 대화 중에도 금방 잠들 수 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-7bb72905d40d62",
+      "tag": "잠꾸러기",
+      "status": "해석",
+      "source": {
+        "title": "미야오 미야 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%95%BC%EC%98%A4_%EB%AF%B8%EC%95%BC"
+      },
+      "evidence": "미야는 엉뚱한 행동을 반복하는 4차원 성격이며 대화 중에도 금방 잠들 수 있다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-d1e41a0075eefb",
+      "tag": "사투리",
+      "status": "출처 확인",
+      "source": {
+        "title": "시라이시 츠무기 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EB%9D%BC%EC%9D%B4%EC%8B%9C_%EC%B8%A0%EB%AC%B4%EA%B8%B0"
+      },
+      "evidence": "츠무기는 평소 표준어를 쓰려 하지만 당황하면 카나자와 사투리가 나온다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-2d58f53393a594",
+      "tag": "잠꾸러기",
+      "status": "해석",
+      "source": {
+        "title": "호시이 미키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 때와 장소를 가리지 않고 낮잠을 즐기는 것으로 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-2d58f53393a594",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "호시이 미키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키의 대표 머리색은 염색한 금발이며 일부 각성 모습과 구분된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-2d58f53393a594",
+      "tag": "3인칭화",
+      "status": "출처 확인",
+      "source": {
+        "title": "호시이 미키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+      },
+      "evidence": "미키는 자기 자신을 이름으로 지칭하는 버릇이 있다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-6169",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "하기와라 유키호 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%95%98%EA%B8%B0%EC%99%80%EB%9D%BC_%EC%9C%A0%ED%82%A4%ED%98%B8"
+      },
+      "evidence": "유키호는 부끄럼을 많이 타고 자신감이 부족한 소극적 성격으로 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-41e1d2ccb72f40",
+      "tag": "내성적",
+      "status": "해석",
+      "source": {
+        "title": "하기와라 유키호 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%ED%95%98%EA%B8%B0%EC%99%80%EB%9D%BC_%EC%9C%A0%ED%82%A4%ED%98%B8"
+      },
+      "evidence": "유키호는 부끄럼을 많이 타고 자신감이 부족한 소극적 성격으로 설명된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-18502993d917be",
+      "tag": "츤데레",
+      "status": "출처 확인",
+      "source": {
+        "title": "미나세 이오리 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EB%82%98%EC%84%B8_%EC%9D%B4%EC%98%A4%EB%A6%AC"
+      },
+      "evidence": "이오리는 에리를 돕고 위로하면서도 솔직히 호의를 드러내지 않는 츤데레로 설명된다."
+    },
+    {
+      "id": "anime-anilist-8427",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "미우라 아즈사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%9A%B0%EB%9D%BC_%EC%95%84%EC%A6%88%EC%82%AC"
+      },
+      "evidence": "아즈사는 마이페이스인 면이 있는 정신적 지주라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-ea809a213ef69f",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "미우라 아즈사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%9A%B0%EB%9D%BC_%EC%95%84%EC%A6%88%EC%82%AC"
+      },
+      "evidence": "아즈사는 마이페이스인 면이 있는 정신적 지주라고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-ea809a213ef69f",
+      "tag": "단발",
+      "status": "출처 확인",
+      "source": {
+        "title": "미우라 아즈사 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EB%AF%B8%EC%9A%B0%EB%9D%BC_%EC%95%84%EC%A6%88%EC%82%AC"
+      },
+      "evidence": "아이돌 마스터 2 이후의 기본 디자인에서는 단발로 바뀌었다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-40012",
+      "tag": "4차원",
+      "status": "출처 확인",
+      "source": {
+        "title": "시죠 타카네 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EC%A3%A0_%ED%83%80%EC%B9%B4%EB%84%A4"
+      },
+      "evidence": "타카네는 고고한 첫인상과 달리 엉뚱한 설명을 하는 4차원 캐릭터라고 소개된다."
+    },
+    {
+      "id": "game-mobile-idolmaster-8b5f194d75d896",
+      "tag": "4차원",
+      "status": "출처 확인",
+      "source": {
+        "title": "시죠 타카네 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EC%A3%A0_%ED%83%80%EC%B9%B4%EB%84%A4"
+      },
+      "evidence": "타카네는 고고한 첫인상과 달리 엉뚱한 설명을 하는 4차원 캐릭터라고 소개된다."
+    },
+    {
+      "id": "anime-anilist-40013",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "가나하 히비키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EA%B0%80%EB%82%98%ED%95%98_%ED%9E%88%EB%B9%84%ED%82%A4"
+      },
+      "evidence": "히비키의 성격 콘셉트를 활발함으로 명시한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-44f88995264ce6",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "가나하 히비키 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EA%B0%80%EB%82%98%ED%95%98_%ED%9E%88%EB%B9%84%ED%82%A4"
+      },
+      "evidence": "히비키의 성격 콘셉트를 활발함으로 명시한다."
+    },
+    {
+      "id": "anime-anilist-6170",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "아키즈키 리츠코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%84%ED%82%A4%EC%A6%88%ED%82%A4_%EB%A6%AC%EC%B8%A0%EC%BD%94"
+      },
+      "evidence": "리츠코는 잠자거나 씻는 때를 제외하면 항상 안경을 쓴다고 설명한다."
+    },
+    {
+      "id": "game-mobile-idolmaster-bc8d6a6f5357ff",
+      "tag": "안경",
+      "status": "출처 확인",
+      "source": {
+        "title": "아키즈키 리츠코 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%95%84%ED%82%A4%EC%A6%88%ED%82%A4_%EB%A6%AC%EC%B8%A0%EC%BD%94"
+      },
+      "evidence": "리츠코는 잠자거나 씻는 때를 제외하면 항상 안경을 쓴다고 설명한다."
+    },
+    {
+      "id": "anime-anilist-71273",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "시부야 린 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EB%B6%80%EC%95%BC_%EB%A6%B0"
+      },
+      "evidence": "린은 대체로 말수가 적지만 친한 유닛 멤버들과는 수다를 떤다고 설명한다."
+    },
+    {
+      "id": "game-mobile-cinderella-e2b157849bea69",
+      "tag": "과묵",
+      "status": "해석",
+      "source": {
+        "title": "시부야 린 — 리브레 위키 캐릭터 설명",
+        "url": "https://librewiki.net/wiki/%EC%8B%9C%EB%B6%80%EC%95%BC_%EB%A6%B0"
+      },
+      "evidence": "린은 대체로 말수가 적지만 친한 유닛 멤버들과는 수다를 떤다고 설명한다."
+    }
+  ],
+  "audit": [
+    [
+      "anime-anilist-12305",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BF%A0%EC%8B%9C%EC%97%90%EB%8B%A4_%EB%AF%B8%EB%85%B8%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-62697",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%83%80%EB%8B%88%EB%AC%B4%EB%9D%BC_%EC%9C%A0%EC%8A%A4%EC%BC%80"
+    ],
+    [
+      "anime-anilist-62041",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EB%AC%B4%EB%A1%9C_%ED%86%A0%EC%98%A4%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-83019",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A7%88%EC%B8%A0%EC%98%A4%EC%B9%B4_%EB%A6%B0"
+    ],
+    [
+      "anime-anilist-5187",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0_%EB%93%9C%EB%9E%98%EA%B7%B8%EB%8B%90"
+    ],
+    [
+      "anime-anilist-4839",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EA%B7%B8%EB%A0%88%EC%9D%B4_%ED%92%80%EB%B2%84%EC%8A%A4%ED%84%B0"
+    ],
+    [
+      "anime-anilist-55131",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%98%A4%EB%A0%88%ED%82%A4_%ED%98%B8%ED%83%80%EB%A1%9C"
+    ],
+    [
+      "anime-anilist-8294",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A0%89%EC%84%9C%EC%8A%A4_%EB%93%9C%EB%A0%88%EC%95%84"
+    ],
+    [
+      "anime-anilist-1858",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EB%B0%94%EB%A6%AC_%EC%BF%84%EC%95%BC"
+    ],
+    [
+      "anime-anilist-75216",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9C%A0%ED%82%A4%ED%9E%88%EB%9D%BC_%EC%86%8C%EB%A7%88"
+    ],
+    [
+      "anime-anilist-83025",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A5%98%EA%B0%80%EC%9E%90%ED%82%A4_%EB%A0%88%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-42804",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EC%82%AC%EB%A7%88%EC%B8%A0_%EC%9C%A0%ED%82%A4%EC%98%A4"
+    ],
+    [
+      "anime-anilist-8295",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A1%9C%ED%82%A4_(FAIRY_TAIL)"
+    ],
+    [
+      "anime-anilist-8297",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%AF%B8%EC%8A%A4%ED%8A%B8%EA%B1%B4"
+    ],
+    [
+      "anime-anilist-1535",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BF%A0%EB%8D%B0%EB%9D%BC_%ED%95%98%EC%95%BC%ED%86%A0"
+    ],
+    [
+      "anime-anilist-37687",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9A%94%EC%8B%9C%EB%8B%A4_%ED%95%98%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-22255",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BD%94%EA%B0%80%EB%84%A4%EC%9D%B4_%EC%8B%A0%EC%A7%80"
+    ],
+    [
+      "anime-anilist-1300",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9C%A0%EC%9A%B0%ED%82%A4_%EC%A5%AC%EB%8B%A4%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-83021",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%95%98%EC%A6%88%ED%82%A4_%EB%82%98%EA%B8%B0%EC%82%AC"
+    ],
+    [
+      "anime-anilist-40439",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0_%EB%93%9C%EB%9D%BC%EA%B8%B0%EC%98%A8"
+    ],
+    [
+      "anime-anilist-18343",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%AA%A8%EB%AA%A8%EC%A1%B0%EB%85%B8_%EB%82%98%EB%82%98%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-67073",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9E%90%EC%9D%B4%EB%AA%A8%EC%BF%A0%EC%9E%90_%EC%9A%94%EC%8B%9C%ED%85%8C%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-88070",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8B%9C%EC%98%A4%EB%8F%84%EB%A9%94_%EB%AF%B8%EC%9A%B0%EB%82%98"
+    ],
+    [
+      "anime-anilist-88071",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EC%82%AC%EB%88%84%EB%A7%88_%EC%82%AC%EC%9C%A0"
+    ],
+    [
+      "anime-anilist-86227",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EB%8B%A4%EC%9D%B4%EB%9D%BC_%EC%B9%98%EC%82%AC%ED%82%A4"
+    ],
+    [
+      "anime-anilist-2759",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+    ],
+    [
+      "game-mobile-idolmaster-dd1f173b622214",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EB%A7%88%EB%AF%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-10369",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+    ],
+    [
+      "game-mobile-idolmaster-eb6481c759d9e2",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EC%82%AC%EB%9D%BC%EA%B8%B0_%EC%B9%98%ED%95%98%EC%95%BC"
+    ],
+    [
+      "anime-anilist-10366",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+    ],
+    [
+      "game-mobile-idolmaster-2d58f53393a594",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+    ],
+    [
+      "anime-anilist-67077",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%B8%A0%EC%B9%B4_%EC%8B%9C%EC%A6%88%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-64771",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EA%B2%8C%EC%95%BC%EB%A7%88_%ED%86%A0%EB%B9%84%EC%98%A4"
+    ],
+    [
+      "anime-anilist-64769",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EB%82%98%ED%83%80_%EC%87%BC%EC%9A%94"
+    ],
+    [
+      "anime-anilist-67321",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8A%A4%EA%B0%80%EC%99%80%EB%9D%BC_%EC%BD%94%EC%8B%9C"
+    ],
+    [
+      "anime-anilist-37513",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%AF%B8%EC%B9%B4%EC%A6%88%ED%82%A4_%EC%9A%94%EC%A1%B0%EB%9D%BC"
+    ],
+    [
+      "anime-anilist-38942",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8B%9C%EA%B5%AC%EB%A7%88_%EB%A6%AC%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-1426",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%83%A4%EB%82%98"
+    ],
+    [
+      "anime-anilist-83017",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%9C%EB%85%B8%EC%95%84"
+    ],
+    [
+      "anime-anilist-74587",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EC%99%80%EC%82%AC%ED%82%A4_%EC%82%AC%ED%82%A4"
+    ],
+    [
+      "anime-anilist-79589",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9C%A0%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%ED%95%98%EB%A3%A8%EB%85%B8"
+    ],
+    [
+      "anime-anilist-88992",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EC%9D%B4%EB%9D%BC%EA%B8%B0_%EC%8B%A0%EC%95%BC"
+    ],
+    [
+      "anime-anilist-89103",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EC%9D%B8%EC%A6%88_%EC%9A%B8_%EA%B3%A0%EC%9A%B4"
+    ],
+    [
+      "anime-anilist-24544",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%ED%82%A4%EB%A6%AC%EB%85%B8"
+    ],
+    [
+      "anime-anilist-87275",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EB%84%A4%ED%82%A4_%EC%BC%84"
+    ],
+    [
+      "anime-anilist-87511",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A7%8C%EC%B9%B8%EC%87%BC%EC%BF%A0_%EB%A7%88%EC%BD%94"
+    ],
+    [
+      "anime-anilist-4602",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8_%EC%BD%94%ED%86%A0%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-4601",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9D%B4%EB%B6%80%ED%82%A4_%ED%9B%84%EC%BD%94"
+    ],
+    [
+      "anime-anilist-4605",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9B%84%EC%A7%80%EB%B0%94%EC%95%BC%EC%8B%9C_%EC%BF%84"
+    ],
+    [
+      "anime-anilist-4603",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%82%AC%EC%B9%B4%EA%B0%80%EB%AF%B8_%ED%86%A0%EB%AA%A8%EC%9A%94"
+    ],
+    [
+      "anime-anilist-4606",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%98%A4%EC%B9%B4%EC%9E%90%ED%82%A4_%ED%86%A0%EB%AA%A8%EC%95%BC"
+    ],
+    [
+      "anime-anilist-13468",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EC%B8%A0%EB%9D%BC%EA%B8%B0_%EC%BC%80%EC%9D%B4%EB%A7%88"
+    ],
+    [
+      "anime-anilist-14015",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%97%98%EB%A5%98%EC%8B%9C%EC%95%84_%EB%8D%B0_%EB%A3%A8%ED%8A%B8_%EC%9D%B4%EB%A7%88"
+    ],
+    [
+      "anime-anilist-22322",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EA%B0%80%EC%99%80_%EC%B9%B4%EB%85%BC"
+    ],
+    [
+      "anime-anilist-22306",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BD%94%EC%82%AC%EC%B9%B4_%EC%B9%98%ED%9E%88%EB%A1%9C"
+    ],
+    [
+      "anime-anilist-81757",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B8%EB%B0%94%EB%9D%BC_%EC%95%84%ED%82%A4%ED%9E%88%ED%86%A0"
+    ],
+    [
+      "anime-anilist-81751",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A6%AC%EC%95%BC%EB%A7%88_%EB%AF%B8%EB%9D%BC%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-81753",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%84%B8_%EB%AF%B8%EC%B8%A0%ED%82%A4"
+    ],
+    [
+      "anime-anilist-81763",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%84%B8_%ED%9E%88%EB%A1%9C%EC%98%A4%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-87629",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%8B%88%EB%85%B8%EB%AF%B8%EC%95%BC_%EC%8B%9C%EC%A6%88%EC%BF%A0"
+    ],
+    [
+      "anime-anilist-87271",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%82%AC%EC%BF%A0%EB%9D%BC_%EC%B9%98%EC%9A%94"
+    ],
+    [
+      "anime-anilist-87269",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%85%B8%EC%9E%90%ED%82%A4_%EC%9A%B0%EB%A9%94%ED%83%80%EB%A1%9C"
+    ],
+    [
+      "anime-anilist-75004",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A5%98%EC%9E%90%ED%82%A4_%EC%B9%B4%EC%98%A4%EB%A3%A8"
+    ],
+    [
+      "game-mobile-cinderella-8616096b820cf2",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A5%98%EC%9E%90%ED%82%A4_%EC%B9%B4%EC%98%A4%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-24543",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%EC%BF%84%EC%8A%A4%EC%BC%80"
+    ],
+    [
+      "anime-anilist-31008",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EA%B3%A0%EC%BD%94%EC%9A%B0_%EB%A3%A8%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-37302",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EB%9D%BC%EA%B0%80%ED%82%A4_%EC%95%84%EC%95%BC%EC%84%B8"
+    ],
+    [
+      "anime-anilist-38005",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EC%BC%80%EB%AF%B8_%ED%98%B8%EB%AC%B4%EB%9D%BC"
+    ],
+    [
+      "anime-anilist-207",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%98%BC%EB%8B%A4_%ED%86%A0%EC%98%A4%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-367",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%86%8C%EB%A7%88_%EB%AA%A8%EB%AF%B8%EC%A7%80"
+    ],
+    [
+      "anime-anilist-376",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%95%98%EB%82%98%EC%A7%80%EB%A7%88_%EC%82%AC%ED%82%A4"
+    ],
+    [
+      "anime-anilist-41402",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%AF%B8%EC%82%AC%ED%82%A4_%EB%A9%94%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-13783",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%B8%A0%EB%A9%94_%ED%83%80%EC%B9%B4%EC%8B%9C"
+    ],
+    [
+      "anime-anilist-65263",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-249",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EA%B0%80%ED%86%A0_%EC%9C%A0%ED%82%A4"
+    ],
+    [
+      "anime-anilist-39498",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%B0%80%ED%94%BC%EC%98%A4%EB%A0%88_F._%EB%B9%84%EC%8A%A4%EC%BD%94%ED%8B%B0"
+    ],
+    [
+      "anime-anilist-37303",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A3%A8%EC%8A%A4_%EC%B9%B4%EB%82%98%EC%BD%94"
+    ],
+    [
+      "anime-anilist-36831",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EB%A6%AC%EA%B0%80%EC%95%BC_%EC%8A%A4%EA%B5%AC%ED%95%98"
+    ],
+    [
+      "anime-anilist-13725",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EC%99%80%EC%8B%9C%EB%A7%88_%EC%95%84%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-15636",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%ED%95%98%EB%9D%BC_%EC%95%84%EC%9C%A0%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-21173",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EC%B9%B4%EB%85%B8_%EC%95%84%EC%A6%88%EC%82%AC"
+    ],
+    [
+      "anime-anilist-67075",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%ED%82%A4%EA%B0%80%EC%95%BC_%EC%BD%94%EB%A7%88%EC%B9%98"
+    ],
+    [
+      "anime-anilist-43282",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B8%A0%EA%B5%AC%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-10863",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%84%B8%EB%B0%94%EC%8A%A4%EC%B0%AC_%EB%AF%B8%EC%B9%B4%EC%97%98%EB%A6%AC%EC%8A%A4"
+    ],
+    [
+      "anime-anilist-1556",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EB%AA%A8%ED%86%A0_%ED%83%80%EC%BC%80%EC%8B%9C"
+    ],
+    [
+      "anime-anilist-53563",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%B4%EC%98%A4_%EC%B9%B4%EC%A6%88%EB%82%98%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-18769",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BF%A0%EB%A1%9C%EC%BD%94_%ED%85%8C%EC%B8%A0%EC%95%BC"
+    ],
+    [
+      "anime-anilist-22253",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%AF%B8%EB%8F%84%EB%A6%AC%EB%A7%88_%EC%8B%A0%ED%83%80%EB%A1%9C"
+    ],
+    [
+      "anime-anilist-37832",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EB%82%98%EB%A9%94_%EB%A7%88%EB%8F%84%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-40006",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%82%AC%EC%BF%A0%EB%9D%BC_%EC%BF%84%EC%BD%94"
+    ],
+    [
+      "anime-anilist-11476",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EB%83%90_%EC%95%8C%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9E%84"
+    ],
+    [
+      "anime-anilist-13699",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9D%B8%EB%8D%B1%EC%8A%A4"
+    ],
+    [
+      "anime-anilist-43280",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9C%A0%EC%A6%88%EB%A6%AC%ED%95%98_%EC%9D%B4%EB%85%B8%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-24482",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%98%A4%EC%BF%A0%EB%AC%B4%EB%9D%BC_%EB%A6%B0"
+    ],
+    [
+      "anime-anilist-53673",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EC%84%B8_%EC%95%BC%EC%9A%94%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-67067",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9C%A0%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%EC%9C%A0%ED%82%A4%EB%85%B8"
+    ],
+    [
+      "anime-anilist-67069",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9C%A0%EC%9D%B4%EA%B0%80%ED%95%98%EB%A7%88_%EC%9C%A0%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-67071",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%86%A0%EC%B8%A0%EC%B9%B4_%EC%82%AC%EC%9D%B4%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-12064",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EC%9D%B4%EC%82%AC%EC%B9%B4_%ED%83%80%EC%9D%B4%EA%B0%80"
+    ],
+    [
+      "anime-anilist-54823",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%BC%EB%A7%88%EA%B5%AC%EC%B9%98_%EC%BC%84%EC%A7%80"
+    ],
+    [
+      "anime-anilist-8040",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EC%95%84%EC%BD%94"
+    ],
+    [
+      "anime-anilist-8041",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8A%A4%EB%AF%B8%EB%85%B8%EC%97%90_%EB%A6%AC%EC%BD%94"
+    ],
+    [
+      "anime-anilist-37596",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A9%94%EB%A3%A8%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-37514",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%B9%B4%EC%8B%9C%EC%99%80%EC%9E%90%ED%82%A4_%EC%84%B8%EB%82%98"
+    ],
+    [
+      "anime-anilist-37196",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%BD%94%EC%9A%B0%EC%82%AC%EC%B9%B4_%EB%8B%A4%EC%9D%B4%EC%8A%A4%EC%BC%80"
+    ],
+    [
+      "anime-anilist-82929",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%A6%AC%EC%95%84_%ED%95%98%EA%B7%B8%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-41465",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%95%84%EC%B9%B4%EA%B8%B0_%EC%84%B8%EB%82%98"
+    ],
+    [
+      "anime-anilist-31007",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%83%80%EB%AC%B4%EB%9D%BC_%EB%A7%88%EB%82%98%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-18344",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%86%A0%EB%AA%A8%EC%97%90"
+    ],
+    [
+      "anime-anilist-1359",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EC%BF%84%EC%9A%B0"
+    ],
+    [
+      "anime-anilist-83023",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%82%98%EB%82%98%EC%84%B8_%ED%95%98%EB%A3%A8%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-83027",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%83%80%EC%B9%98%EB%B0%94%EB%82%98_%EB%A7%88%EC%BD%94%ED%86%A0"
+    ],
+    [
+      "anime-anilist-19565",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9E%88%EB%9D%BC%EC%82%AC%EC%99%80_%EC%9C%A0%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-209",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%86%8C%EB%A7%88_%EC%BF%84%EC%9A%B0"
+    ],
+    [
+      "anime-anilist-65819",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%9D%B4%EB%88%84%EC%A6%88%EC%B9%B4_%EC%8B%9C%EB%85%B8"
+    ],
+    [
+      "anime-anilist-2282",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%98%A4%ED%82%A4%ED%83%80_%EC%86%8C%EA%B3%A0"
+    ],
+    [
+      "anime-anilist-673",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8B%9C%EB%AC%B4%EB%9D%BC_%EC%8B%A0%ED%8C%8C%EC%B9%98"
+    ],
+    [
+      "anime-anilist-81929",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%A0%84%EC%9C%A8%EC%9D%98_%ED%83%80%EC%B8%A0%EB%A7%88%ED%82%A4"
+    ],
+    [
+      "anime-anilist-89119",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%8B%9C%EB%8B%A4%EB%A0%88_%ED%98%B8%ED%83%80%EB%A3%A8"
+    ],
+    [
+      "anime-anilist-21332",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EC%84%B8_%EB%A3%8C%ED%83%80"
+    ],
+    [
+      "anime-anilist-27",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%82%A4%EB%A5%B4%EC%95%84_%EC%A1%B0%EB%A5%B4%EB%94%95"
+    ],
+    [
+      "anime-anilist-17888",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EB%B9%88%EC%84%BC%ED%8A%B8_%EB%82%98%EC%9D%B4%ED%8A%B8%EB%A0%88%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-1534",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%ED%9B%84%EB%A3%A8%EB%8D%B0_%EB%A6%AC%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-30685",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%82%AC%ED%86%A0_%EC%A5%B0"
+    ],
+    [
+      "anime-anilist-672",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%82%AC%EC%B9%B4%ED%83%80_%EA%B8%B4%ED%86%A0%ED%82%A4"
+    ],
+    [
+      "anime-anilist-1611",
+      "excerpt",
+      "https://www.gaonwiki.com/w/%EC%86%8C%EB%85%B8%EC%9E%90%ED%82%A4_%EB%AF%B8%EC%98%A8"
+    ],
+    [
+      "anime-anilist-18823",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%B8%A0%EC%BF%A0%EC%9A%94"
+    ],
+    [
+      "anime-anilist-124308",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%BD%94%EC%9A%B0%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-674",
+      "excerpt",
+      "https://librewiki.net/wiki/%EA%B0%80%EA%B5%AC%EB%9D%BC"
+    ],
+    [
+      "anime-anilist-65263",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9D%B4%EC%B8%A0%EC%B9%B4_%EC%BD%94%ED%86%A0%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-39627",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%97%90%ED%81%B4%EB%A0%88%EB%A5%B4_%EB%A7%88%EB%A5%B4%ED%8B%B0%EB%85%B8%EC%A7%80"
+    ],
+    [
+      "anime-anilist-7373",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%98%B8%EB%A1%9C"
+    ],
+    [
+      "anime-anilist-12946",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%B9%B4%EB%AC%B4%EC%9D%B4_(%EC%9D%80%ED%98%BC)"
+    ],
+    [
+      "anime-anilist-45975",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%82%A4%EC%9A%94%EC%8B%9C_%ED%85%9F%ED%8E%98%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-86225",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%82%A4%ED%95%98%EB%9D%BC_%EC%B8%A0%EB%AC%B4%EA%B5%AC"
+    ],
+    [
+      "anime-anilist-67329",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%B8%A0%ED%82%A4%EC%8B%9C%EB%A7%88_%EC%BC%80%EC%9D%B4"
+    ],
+    [
+      "anime-anilist-4604",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%9B%84%EB%A3%A8%EC%B9%B4%EC%99%80_%EB%82%98%EA%B8%B0%EC%82%AC"
+    ],
+    [
+      "anime-anilist-65259",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%BC%ED%86%A0%EA%B0%80%EB%AF%B8_%ED%86%A0%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-70603",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9A%94%EC%8B%9C%EB%85%B8_(%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%96%B4_%EB%9D%BC%EC%9D%B4%EB%B8%8C)"
+    ],
+    [
+      "anime-anilist-65261",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%86%A0%EB%B9%84%EC%9D%B4%EC%B9%98_%EC%98%A4%EB%A6%AC%EA%B0%80%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-72281",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AC%B4%EB%9D%BC%EC%82%AC%EB%A9%94_%EB%A0%88%EC%9D%B4%EB%84%A4"
+    ],
+    [
+      "anime-anilist-54017",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%84%EC%98%A4%ED%82%A4_%EB%A0%88%EC%9D%B4%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-72283",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EB%AF%B8%EC%95%BC_%EB%A7%88%EB%82%98"
+    ],
+    [
+      "anime-anilist-37832",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%B9%B4%EB%82%98%EB%A9%94_%EB%A7%88%EB%8F%84%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-38005",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%84%EC%BC%80%EB%AF%B8_%ED%98%B8%EB%AC%B4%EB%9D%BC"
+    ],
+    [
+      "anime-anilist-38194",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%86%A0%EB%AA%A8%EC%97%90_%EB%A7%88%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-87654",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%97%A4%EC%8A%A4%ED%8B%B0%EC%95%84_(%EB%8D%98%EC%A0%84%EC%97%90%EC%84%9C_%EB%A7%8C%EB%82%A8%EC%9D%84_%EC%B6%94%EA%B5%AC%ED%95%98%EB%A9%B4_%EC%95%88_%EB%90%98%EB%8A%94_%EA%B1%B8%EA%B9%8C)"
+    ],
+    [
+      "anime-anilist-70069",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%86%A0%ED%82%A4%EC%82%AC%ED%82%A4_%EC%BF%A0%EB%A3%A8%EB%AF%B8"
+    ],
+    [
+      "anime-anilist-38395",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AF%B8%ED%82%A4_%EC%82%AC%EC%95%BC%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-89233",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AF%B8%EC%B9%B4%EC%A6%88%ED%82%A4_%EC%95%84%EC%9A%B0%EA%B5%AC%EC%8A%A4"
+    ],
+    [
+      "anime-anilist-89235",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%98%AC%EA%B0%80_%EC%9D%B4%EC%B8%A0%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-35253",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EC%9D%B4%EB%82%98_%EB%A7%88%EC%9C%A0%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-24735",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%84%ED%82%A4%EB%9D%BC_(%ED%86%A0%EA%B0%80%EC%9D%B4%EB%88%84%EC%9D%98_%ED%94%BC)"
+    ],
+    [
+      "anime-anilist-123616",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC_%EC%8B%9C%ED%82%A4"
+    ],
+    [
+      "game-mobile-idolmaster-1bb01eeda2b0e6",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9D%B4%EC%84%B8%EC%95%BC_%EC%8B%9C%ED%82%A4"
+    ],
+    [
+      "anime-anilist-123605",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%82%AC%EC%B9%B4%ED%82%A4_%EB%82%98%EC%B8%A0%ED%82%A4"
+    ],
+    [
+      "game-mobile-idolmaster-635688e073a792",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%82%AC%EC%B9%B4%ED%82%A4_%EB%82%98%EC%B8%A0%ED%82%A4"
+    ],
+    [
+      "anime-anilist-123607",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%94%BC%EC%97%90%EB%A5%B4_(THE_IDOLM%40STER_SideM)"
+    ],
+    [
+      "game-mobile-idolmaster-7e00b19f70b26d",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%94%BC%EC%97%90%EB%A5%B4_(THE_IDOLM%40STER_SideM)"
+    ],
+    [
+      "game-mobile-idolmaster-1ae79166c5d771",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EC%A3%A0_%EC%BF%84%EC%A7%80"
+    ],
+    [
+      "anime-anilist-86151",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+    ],
+    [
+      "game-mobile-idolmaster-594eb455cb4bd7",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9D%B4%EB%B6%80%ED%82%A4_%EC%B8%A0%EB%B0%94%EC%82%AC"
+    ],
+    [
+      "game-mobile-idolmaster-3cdcb962ac268c",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%9E%90%EC%99%80_%EC%8B%9C%ED%98%B8"
+    ],
+    [
+      "game-mobile-idolmaster-9866333a8be998",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%82%A4%ED%83%80%EC%B9%B4%EB%AF%B8_%EB%A0%88%EC%9D%B4%EC%B9%B4"
+    ],
+    [
+      "anime-anilist-88499",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%82%AC%ED%83%80%EC%BC%80_%EB%AF%B8%EB%82%98%EC%BD%94"
+    ],
+    [
+      "game-mobile-idolmaster-6ea3d243cca36b",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%82%AC%ED%83%80%EC%BC%80_%EB%AF%B8%EB%82%98%EC%BD%94"
+    ],
+    [
+      "game-mobile-idolmaster-0b832d742290b8",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%A7%88%EC%B9%B4%EB%B2%A0_%EB%AF%B8%EC%A6%88%ED%82%A4"
+    ],
+    [
+      "anime-anilist-88500",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88_%EB%82%98%EC%98%A4"
+    ],
+    [
+      "game-mobile-idolmaster-ef6a05c4530af7",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%9A%94%EC%BD%94%EC%95%BC%EB%A7%88_%EB%82%98%EC%98%A4"
+    ],
+    [
+      "game-mobile-idolmaster-6ac3db704bbfe2",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%BC%EB%B6%80%ED%82%A4_%EC%B9%B4%EB%82%98"
+    ],
+    [
+      "game-mobile-idolmaster-7c6673afac8395",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AA%A8%EC%B9%98%EC%A6%88%ED%82%A4_%EC%95%88%EB%82%98"
+    ],
+    [
+      "game-mobile-idolmaster-36899d26bdc190",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AA%A8%EA%B0%80%EB%AF%B8_%EC%8B%9C%EC%A6%88%EC%B9%B4"
+    ],
+    [
+      "game-mobile-idolmaster-099066cea2e689",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%A7%88%EC%B8%A0%EB%8B%A4_%EC%95%84%EB%A6%AC%EC%82%AC"
+    ],
+    [
+      "game-mobile-idolmaster-284484033b09b3",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%83%80%EC%B9%B4%EC%95%BC%EB%A7%88_%EC%82%AC%EC%9A%94%EC%BD%94"
+    ],
+    [
+      "game-mobile-idolmaster-6afa2d977dbffb",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%A4%84%EB%A6%AC%EC%95%84_(THE_IDOLM%40STER_MILLION_LIVE!)"
+    ],
+    [
+      "game-mobile-idolmaster-1c9f5ca3a6c275",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%82%A4%EB%85%B8%EC%8B%9C%ED%83%80_%ED%9E%88%EB%82%98%ED%83%80"
+    ],
+    [
+      "anime-anilist-86147",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%B9%B4%EC%8A%A4%EA%B0%80_%EB%AF%B8%EB%9D%BC%EC%9D%B4"
+    ],
+    [
+      "game-mobile-idolmaster-6f4d714861eeda",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%B9%B4%EC%8A%A4%EA%B0%80_%EB%AF%B8%EB%9D%BC%EC%9D%B4"
+    ],
+    [
+      "game-mobile-idolmaster-44200782efab8f",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EB%85%B8%EB%AF%B8%EC%95%BC_%EC%B9%B4%EB%A0%8C"
+    ],
+    [
+      "game-mobile-idolmaster-ef944f238c1201",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8A%A4%EC%98%A4%EC%9A%B0_%EB%AA%A8%EB%AA%A8%EC%BD%94"
+    ],
+    [
+      "game-mobile-idolmaster-366e2b96715f4e",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%82%98%EB%82%98%EC%98%A4_%EC%9C%A0%EB%A6%AC%EC%BD%94"
+    ],
+    [
+      "game-mobile-idolmaster-7bb72905d40d62",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AF%B8%EC%95%BC%EC%98%A4_%EB%AF%B8%EC%95%BC"
+    ],
+    [
+      "game-mobile-idolmaster-d1e41a0075eefb",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EB%9D%BC%EC%9D%B4%EC%8B%9C_%EC%B8%A0%EB%AC%B4%EA%B8%B0"
+    ],
+    [
+      "game-mobile-idolmaster-2d58f53393a594",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%98%B8%EC%8B%9C%EC%9D%B4_%EB%AF%B8%ED%82%A4"
+    ],
+    [
+      "anime-anilist-6169",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%95%98%EA%B8%B0%EC%99%80%EB%9D%BC_%EC%9C%A0%ED%82%A4%ED%98%B8"
+    ],
+    [
+      "game-mobile-idolmaster-41e1d2ccb72f40",
+      "excerpt",
+      "https://librewiki.net/wiki/%ED%95%98%EA%B8%B0%EC%99%80%EB%9D%BC_%EC%9C%A0%ED%82%A4%ED%98%B8"
+    ],
+    [
+      "game-mobile-idolmaster-18502993d917be",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AF%B8%EB%82%98%EC%84%B8_%EC%9D%B4%EC%98%A4%EB%A6%AC"
+    ],
+    [
+      "anime-anilist-8427",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AF%B8%EC%9A%B0%EB%9D%BC_%EC%95%84%EC%A6%88%EC%82%AC"
+    ],
+    [
+      "game-mobile-idolmaster-ea809a213ef69f",
+      "excerpt",
+      "https://librewiki.net/wiki/%EB%AF%B8%EC%9A%B0%EB%9D%BC_%EC%95%84%EC%A6%88%EC%82%AC"
+    ],
+    [
+      "anime-anilist-40012",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EC%A3%A0_%ED%83%80%EC%B9%B4%EB%84%A4"
+    ],
+    [
+      "game-mobile-idolmaster-8b5f194d75d896",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EC%A3%A0_%ED%83%80%EC%B9%B4%EB%84%A4"
+    ],
+    [
+      "anime-anilist-40013",
+      "excerpt",
+      "https://librewiki.net/wiki/%EA%B0%80%EB%82%98%ED%95%98_%ED%9E%88%EB%B9%84%ED%82%A4"
+    ],
+    [
+      "game-mobile-idolmaster-44f88995264ce6",
+      "excerpt",
+      "https://librewiki.net/wiki/%EA%B0%80%EB%82%98%ED%95%98_%ED%9E%88%EB%B9%84%ED%82%A4"
+    ],
+    [
+      "anime-anilist-6170",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%84%ED%82%A4%EC%A6%88%ED%82%A4_%EB%A6%AC%EC%B8%A0%EC%BD%94"
+    ],
+    [
+      "game-mobile-idolmaster-bc8d6a6f5357ff",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%95%84%ED%82%A4%EC%A6%88%ED%82%A4_%EB%A6%AC%EC%B8%A0%EC%BD%94"
+    ],
+    [
+      "anime-anilist-71273",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EB%B6%80%EC%95%BC_%EB%A6%B0"
+    ],
+    [
+      "game-mobile-cinderella-e2b157849bea69",
+      "excerpt",
+      "https://librewiki.net/wiki/%EC%8B%9C%EB%B6%80%EC%95%BC_%EB%A6%B0"
+    ]
+  ],
+  "method": "가온·리브레 위키의 로컬 개별 캐릭터 원문을 대상으로 단일 인물 정보상자와 작품·원어명 정확 연결을 확인했다. 명시 속성 필드는 제한된 대응표로 정규화하고, 성격·말투·외형 문단은 주어와 시기를 개별 확인하여 선택했다. 게임 시스템의 큐트·쿨·패션은 제외했다. 기존 수록 및 보강 내부의 같은 캐릭터 ID+속성은 중복 추가하지 않았다. audit의 excerpt는 해당 인물의 정보상자 또는 선택 문단을 읽었다는 뜻이며 전체 설정이나 속성 전수 검증을 뜻하지 않는다."
+}

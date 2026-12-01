@@ -1,0 +1,2577 @@
+{
+  "terms": [
+    {
+      "name": "상냥함",
+      "category": "성격·행동",
+      "description": "본인을 친절하거나 마음씨 좋고 상냥하다고 명시하는 성격.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 에이드 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/331001?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "장난꾸러기",
+      "category": "성격·행동",
+      "description": "본인에게 장난기가 있거나 다른 사람에게 장난치는 성향이 명시된 유형.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 아르카나 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/258101?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "침착함",
+      "category": "성격·행동",
+      "description": "본인의 차분하고 침착한 성격이 명시된 유형.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 아비스타 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/244101?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "치어리더",
+      "category": "역할·직업",
+      "description": "응원단·치어리더 팀에 소속되어 응원을 수행하는 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 베이 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/355001?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "완벽주의",
+      "category": "성격·행동",
+      "description": "본인이 완벽주의자 또는 완벽주의 성격이라고 명시된 유형.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 브리드 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/207001?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "기관사",
+      "category": "역할·직업",
+      "description": "열차를 운전하는 기관사 역할이 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 브리드 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/207001?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "승무원",
+      "category": "역할·직업",
+      "description": "교통수단에서 승객을 안내하는 승무원 역할이 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 디젤 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/207201?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "마스크",
+      "category": "복장",
+      "description": "얼굴에 착용하는 마스크가 개인 소개에 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 메이든 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/218101?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "호전적",
+      "category": "성격·행동",
+      "description": "본인이 호전적이거나 대결하는 상황 자체를 즐긴다고 명시된 유형.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 밀크 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/314101?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "의리파",
+      "category": "성격·행동",
+      "description": "본인이 의리를 중시하는 성격이라고 명시된 유형.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 목단 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/328101?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "승려",
+      "category": "역할·직업",
+      "description": "승려 신분이 명시된 인물.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 나유타 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/422301?fields=id,name,details.backstory"
+        }
+      ]
+    },
+    {
+      "name": "부끄럼쟁이",
+      "category": "성격·행동",
+      "description": "본인이 부끄러움을 많이 타는 성격이라고 명시된 유형.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "NIKKE API · 누아르 · 인게임 소개",
+          "url": "https://nikke-api.pages.dev/api/nikkes/327101?fields=id,name,details.backstory"
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "id": "game-nikke-2b",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 2B · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/581001?fields=id,name,details.backstory"
+      },
+      "evidence": "2B: 요르하 부대 소속 2호 B형 안드로이드로 소개된다."
+    },
+    {
+      "id": "game-nikke-a2",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · A2 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/581101?fields=id,name,details.backstory"
+      },
+      "evidence": "A2: 요르하 부대 소속 A형 2호 안드로이드로 소개된다."
+    },
+    {
+      "id": "game-nikke-ade",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에이드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/331001?fields=id,name,details.backstory"
+      },
+      "evidence": "에이드: 차분하고 다소곳하며 친절한 성격이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-adeagentbunny",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에이드 : 에이전트 바니 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/331501?fields=id,name,details.backstory"
+      },
+      "evidence": "에이드 : 에이전트 바니: 이 의상의 에이드도 여전히 완벽한 메이드라고 소개된다."
+    },
+    {
+      "id": "game-nikke-aigis",
+      "tag": "로봇",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 아이기스 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/587201?fields=id,name,details.backstory"
+      },
+      "evidence": "아이기스: 개발된 인간형 병기이며 기계다운 언행을 보인다는 소개에 근거한다."
+    },
+    {
+      "id": "game-nikke-alice",
+      "tag": "4차원",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 앨리스 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/319101?fields=id,name,details.backstory"
+      },
+      "evidence": "앨리스: 세상을 다른 시선으로 보는 망상가라는 소개를 독특한 사고방식으로 분류했다."
+    },
+    {
+      "id": "game-nikke-anchorinnocentmaid",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 앵커 : 이노센트 메이드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/235501?fields=id,name,details.backstory"
+      },
+      "evidence": "앵커 : 이노센트 메이드: 마스트를 따라 일일 메이드가 된 이 형태라고 명시한다."
+    },
+    {
+      "id": "game-nikke-anchorinnocentmaid",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 앵커 : 이노센트 메이드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/235501?fields=id,name,details.backstory"
+      },
+      "evidence": "앵커 : 이노센트 메이드: 어레인지한 수영복을 입은 이 형태라고 명시한다."
+    },
+    {
+      "id": "game-nikke-anissparklingsummer",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 아니스 : 스파클링 서머 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/301501?fields=id,name,details.backstory"
+      },
+      "evidence": "아니스 : 스파클링 서머: 비장의 수영복을 꺼내 입은 아니스라고 소개한다."
+    },
+    {
+      "id": "game-nikke-annemiraclefairy",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 앤 : 미라클 페어리 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/112101?fields=id,name,details.backstory"
+      },
+      "evidence": "앤 : 미라클 페어리: 이 형태에서 이전보다 밝고 긍정적인 모습을 보인다고 소개한다."
+    },
+    {
+      "id": "game-nikke-arcana",
+      "tag": "사서",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 아르카나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/258101?fields=id,name,details.backstory"
+      },
+      "evidence": "아르카나: 방주 도서관을 관리하는 베스트셀러 소속이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-arcana",
+      "tag": "허당",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 아르카나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/258101?fields=id,name,details.backstory"
+      },
+      "evidence": "아르카나: 항상 밝고 장난기 있고 허당스러운 모습이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-arcana",
+      "tag": "장난꾸러기",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 아르카나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/258101?fields=id,name,details.backstory"
+      },
+      "evidence": "아르카나: 소개에 장난기 있는 성격을 명시한다."
+    },
+    {
+      "id": "game-nikke-arcanafortunemate",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 아르카나 : 포츈 메이트 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/258301?fields=id,name,details.backstory"
+      },
+      "evidence": "아르카나 : 포츈 메이트: 미미르 부속 고등학교에 등장한 전학생인 형태라고 소개한다."
+    },
+    {
+      "id": "game-nikke-aria",
+      "tag": "가수",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 아리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/343201?fields=id,name,details.backstory"
+      },
+      "evidence": "아리아: 프리마돈나 소속의 오페라 싱어라고 명시한다."
+    },
+    {
+      "id": "game-nikke-arkrangerblack",
+      "tag": "배우",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 아크레인저 블랙 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/357001?fields=id,name,details.backstory"
+      },
+      "evidence": "아크레인저 블랙: 인기 프로그램 여신전대 아크레인저에서 블랙 역할을 맡는다고 소개한다."
+    },
+    {
+      "id": "game-nikke-avistar",
+      "tag": "침착함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 아비스타 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/244101?fields=id,name,details.backstory"
+      },
+      "evidence": "아비스타: 침착한 성격으로 꼼꼼하게 업무를 처리한다고 명시한다."
+    },
+    {
+      "id": "game-nikke-bay",
+      "tag": "치어리더",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 베이 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/355001?fields=id,name,details.backstory"
+      },
+      "evidence": "베이: 방주 치어리더 팀 리와인드의 리더라고 소개한다."
+    },
+    {
+      "id": "game-nikke-belorta",
+      "tag": "장난꾸러기",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 벨로타 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/306001?fields=id,name,details.backstory"
+      },
+      "evidence": "벨로타: 짓궂은 장난으로 남을 놀리곤 한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-belortapumpkinwitch",
+      "tag": "장난꾸러기",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 벨로타 : 펌킨 위치 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/306301?fields=id,name,details.backstory"
+      },
+      "evidence": "벨로타 : 펌킨 위치: 할로윈 형태에서도 장난기 넘치는 모습은 여전하다고 명시한다."
+    },
+    {
+      "id": "game-nikke-blanc",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 블랑 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/327001?fields=id,name,details.backstory"
+      },
+      "evidence": "블랑: 블랑 본인이 매우 외향적이고 열정적인 편이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-brid",
+      "tag": "완벽주의",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 브리드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207001?fields=id,name,details.backstory"
+      },
+      "evidence": "브리드: 소개에서 본인을 워커홀릭이자 완벽주의자라고 명시한다."
+    },
+    {
+      "id": "game-nikke-brid",
+      "tag": "기관사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 브리드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207001?fields=id,name,details.backstory"
+      },
+      "evidence": "브리드: 인피니티 레일에서 기관사를 맡고 있다고 명시한다."
+    },
+    {
+      "id": "game-nikke-bridsilenttrack",
+      "tag": "기관사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 브리드 : 사일런트 트랙 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207301?fields=id,name,details.backstory"
+      },
+      "evidence": "브리드 : 사일런트 트랙: 이 형태를 AZX의 기관사로 소개한다."
+    },
+    {
+      "id": "game-nikke-centi",
+      "tag": "장인",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 센티 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/108001?fields=id,name,details.backstory"
+      },
+      "evidence": "센티: 굉장한 완력을 가진 장인으로 소개한다."
+    },
+    {
+      "id": "game-nikke-chime",
+      "tag": "비서",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 차임 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/433101?fields=id,name,details.backstory"
+      },
+      "evidence": "차임: 재빠르고 영리한 크라운 왕국의 비서라고 명시한다."
+    },
+    {
+      "id": "game-nikke-cinderellacrystalwave",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 신데렐라 : 크리스탈 웨이브 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/451501?fields=id,name,details.backstory"
+      },
+      "evidence": "신데렐라 : 크리스탈 웨이브: 그레이브가 준비한 수영복을 입은 이 형태라고 소개한다."
+    },
+    {
+      "id": "game-nikke-clay",
+      "tag": "치어리더",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 클레이 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/355101?fields=id,name,details.backstory"
+      },
+      "evidence": "클레이: 방주 치어리더 팀 리와인드의 신입 멤버로 소개한다."
+    },
+    {
+      "id": "game-nikke-clay",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 클레이 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/355101?fields=id,name,details.backstory"
+      },
+      "evidence": "클레이: 관객들의 호응을 끌어내는 밝은 에너지가 강점이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-cocoa",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 코코아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/331101?fields=id,name,details.backstory"
+      },
+      "evidence": "코코아: 메이드 포 유의 메이드장이며 메이드 일을 한다고 명시한다."
+    },
+    {
+      "id": "game-nikke-crust",
+      "tag": "요리사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 크러스트 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/352101?fields=id,name,details.backstory"
+      },
+      "evidence": "크러스트: 쿠킹오일의 요리 담당으로 음식 맛을 재현하는 연구를 한다."
+    },
+    {
+      "id": "game-nikke-crust",
+      "tag": "미식가",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 크러스트 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/352101?fields=id,name,details.backstory"
+      },
+      "evidence": "크러스트: 먹는 것을 인생의 낙으로 여기고 한 끼도 완벽하게 먹으려 한다."
+    },
+    {
+      "id": "game-nikke-delta",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 델타 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/202001?fields=id,name,details.backstory"
+      },
+      "evidence": "델타: 모범적인 군인이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-deltaninjathief",
+      "tag": "닌자",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 델타 : 닌자 시프 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/502301?fields=id,name,details.backstory"
+      },
+      "evidence": "델타 : 닌자 시프: 괴도의 특성에 맞춰 괴도 닌자가 되기로 한 이 형태라고 소개한다."
+    },
+    {
+      "id": "game-nikke-diesel",
+      "tag": "승무원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 디젤 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207201?fields=id,name,details.backstory"
+      },
+      "evidence": "디젤: 길 잃은 승객들을 안내하는 친절한 승무원으로 명시한다."
+    },
+    {
+      "id": "game-nikke-ein",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 아인 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/139101?fields=id,name,details.backstory"
+      },
+      "evidence": "아인: 미미르 부속 고등학교의 1학년 재학생으로 소개한다."
+    },
+    {
+      "id": "game-nikke-ein",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 아인 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/139101?fields=id,name,details.backstory"
+      },
+      "evidence": "아인: 까칠하고 불량해 보이지만 선배들을 아끼는 정 많은 성격의 대비가 소개된다."
+    },
+    {
+      "id": "game-nikke-elegg",
+      "tag": "기술자",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 일레그 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/150001?fields=id,name,details.backstory"
+      },
+      "evidence": "일레그: 전자제품의 동력원 분야 전문가라고 소개한다."
+    },
+    {
+      "id": "game-nikke-elegg",
+      "tag": "게임 취미",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 일레그 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/150001?fields=id,name,details.backstory"
+      },
+      "evidence": "일레그: 디스플레이가 있는 기계에 FPS 게임 BOOM을 설치하는 것이 취미라고 소개한다."
+    },
+    {
+      "id": "game-nikke-eleggboomandshock",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 일레그 : 붐 앤 쇼크 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/150201?fields=id,name,details.backstory"
+      },
+      "evidence": "일레그 : 붐 앤 쇼크: 크루즈 조사 임무를 위해 수영복으로 갈아입은 이 형태라고 명시한다."
+    },
+    {
+      "id": "game-nikke-emilia",
+      "tag": "하프엘프",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에밀리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582101?fields=id,name,details.backstory"
+      },
+      "evidence": "에밀리아: 본인을 하프엘프라고 명시한다."
+    },
+    {
+      "id": "game-nikke-emilia",
+      "tag": "은발",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에밀리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582101?fields=id,name,details.backstory"
+      },
+      "evidence": "에밀리아: 은발 머리라고 명시한다."
+    },
+    {
+      "id": "game-nikke-emilia",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에밀리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582101?fields=id,name,details.backstory"
+      },
+      "evidence": "에밀리아: 연보랏빛 눈동자라고 명시한다."
+    },
+    {
+      "id": "game-nikke-emilia",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에밀리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582101?fields=id,name,details.backstory"
+      },
+      "evidence": "에밀리아: 마음씨 좋은 성격이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-emma",
+      "tag": "허당",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 엠마 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/209001?fields=id,name,details.backstory"
+      },
+      "evidence": "엠마: 동료들을 포용하지만 가끔 허술한 면도 보인다고 소개한다."
+    },
+    {
+      "id": "game-nikke-ether",
+      "tag": "연구원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 에테르 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/129101?fields=id,name,details.backstory"
+      },
+      "evidence": "에테르: M.M.R.에서 생명공학을 담당하는 과학자로 소개한다."
+    },
+    {
+      "id": "game-nikke-eunhwa",
+      "tag": "완벽주의",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 은화 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/209201?fields=id,name,details.backstory"
+      },
+      "evidence": "은화: 특유의 완벽주의 성격이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-exia",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 엑시아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/321001?fields=id,name,details.backstory"
+      },
+      "evidence": "엑시아: 천재 해커라고 명시한다."
+    },
+    {
+      "id": "game-nikke-exia",
+      "tag": "해커",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 엑시아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/321001?fields=id,name,details.backstory"
+      },
+      "evidence": "엑시아: 프로토콜 소속 해커라고 명시한다."
+    },
+    {
+      "id": "game-nikke-flora",
+      "tag": "원예사",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 플로라 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/141101?fields=id,name,details.backstory"
+      },
+      "evidence": "플로라: 방주 정원에서 꽃을 비롯한 식물을 관리하는 일을 담당한다."
+    },
+    {
+      "id": "game-nikke-folkwang",
+      "tag": "활발함",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 폴크방 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/324201?fields=id,name,details.backstory"
+      },
+      "evidence": "폴크방: 더위를 타면서도 해맑은 에너지를 잃지 않는다고 소개한다."
+    },
+    {
+      "id": "game-nikke-guillotine",
+      "tag": "안대",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 길로틴 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/218001?fields=id,name,details.backstory"
+      },
+      "evidence": "길로틴: 본인 소개에서 안대 아래의 눈빛을 언급한다."
+    },
+    {
+      "id": "game-nikke-harran",
+      "tag": "마녀",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 하란 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/423001?fields=id,name,details.backstory"
+      },
+      "evidence": "하란: 지상의 포식자로 군림하는 마녀라고 본인을 소개한다."
+    },
+    {
+      "id": "game-nikke-helm",
+      "tag": "함장",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 헬름 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/235201?fields=id,name,details.backstory"
+      },
+      "evidence": "헬름: 전함 어드마이어 호의 함장이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-helmaquamarine",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 헬름 : 아쿠아마린 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/235301?fields=id,name,details.backstory"
+      },
+      "evidence": "헬름 : 아쿠아마린: 기부받은 수영복 위에 정복을 걸쳐 입은 이 형태라고 소개한다."
+    },
+    {
+      "id": "game-nikke-isabel",
+      "tag": "얀데레",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 이사벨 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/423101?fields=id,name,details.backstory"
+      },
+      "evidence": "이사벨: 집요한 성격이며 연인도 한 번 정하면 절대 놓아주지 않는다는 소개를 애정 집착으로 분류했다."
+    },
+    {
+      "id": "game-nikke-julia",
+      "tag": "음악가",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 율리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/115001?fields=id,name,details.backstory"
+      },
+      "evidence": "율리아: 음악의 길을 걷는 바이올리니스트라고 소개한다."
+    },
+    {
+      "id": "game-nikke-julia",
+      "tag": "악기 연주",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 율리아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/115001?fields=id,name,details.backstory"
+      },
+      "evidence": "율리아: 바이올리니스트로 활동하며 음악으로 감정을 전한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-kilo",
+      "tag": "조종사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 킬로 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/136101?fields=id,name,details.backstory"
+      },
+      "evidence": "킬로: 로봇 T.A.L.O.S.를 조종하는 파일럿이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-kurumi",
+      "tag": "해커",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 쿠루미 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/586201?fields=id,name,details.backstory"
+      },
+      "evidence": "쿠루미: 최강의 해커 월넛이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-label",
+      "tag": "사서",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 레이블 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/258201?fields=id,name,details.backstory"
+      },
+      "evidence": "레이블: 방주 도서관에서 사서로 일한다고 명시한다."
+    },
+    {
+      "id": "game-nikke-leona",
+      "tag": "사육사",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 레오나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/338201?fields=id,name,details.backstory"
+      },
+      "evidence": "레오나: 사자와 호랑이 등 맹수를 관리한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-lily",
+      "tag": "기술자",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 릴리 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/585201?fields=id,name,details.backstory"
+      },
+      "evidence": "릴리: 엔지니어링 서포터로서 부대의 바디와 장비 정비에 능통하다고 소개한다."
+    },
+    {
+      "id": "game-nikke-ludmilla",
+      "tag": "구조대원",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 루드밀라 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/319001?fields=id,name,details.backstory"
+      },
+      "evidence": "루드밀라: 추운 북쪽에서 길 잃은 니케들을 구하는 활동을 한다."
+    },
+    {
+      "id": "game-nikke-maiden",
+      "tag": "마스크",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 메이든 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/218101?fields=id,name,details.backstory"
+      },
+      "evidence": "메이든: 본인 소개에 착용한 마스크가 명시되어 있다."
+    },
+    {
+      "id": "game-nikke-mana",
+      "tag": "연구원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 마나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/129001?fields=id,name,details.backstory"
+      },
+      "evidence": "마나: M.M.R.의 연구원이자 과학자라고 소개한다."
+    },
+    {
+      "id": "game-nikke-marciana",
+      "tag": "교사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 마르차나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/232101?fields=id,name,details.backstory"
+      },
+      "evidence": "마르차나: 미미르 부속 고등학교 선생님이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-marciana",
+      "tag": "완벽주의",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 마르차나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/232101?fields=id,name,details.backstory"
+      },
+      "evidence": "마르차나: 이성적인 완벽주의자 선생님이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-marcianamarinestudy",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 마르차나 : 마린 스터디 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/232201?fields=id,name,details.backstory"
+      },
+      "evidence": "마르차나 : 마린 스터디: 수영복 위에 펭귄 옷을 덧입은 이 형태라고 소개한다."
+    },
+    {
+      "id": "game-nikke-mary",
+      "tag": "의사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 메어리 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/313001?fields=id,name,details.backstory"
+      },
+      "evidence": "메어리: 실력과 배려심을 갖춘 유능한 의사라고 명시한다."
+    },
+    {
+      "id": "game-nikke-mast",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 마스트 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/235001?fields=id,name,details.backstory"
+      },
+      "evidence": "마스트: 특유의 발랄함을 잃지 않는 배의 무드 메이커라고 소개한다."
+    },
+    {
+      "id": "game-nikke-maxwell",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 맥스웰 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/110201?fields=id,name,details.backstory"
+      },
+      "evidence": "맥스웰: 천재 연구원이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-maxwell",
+      "tag": "연구원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 맥스웰 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/110201?fields=id,name,details.backstory"
+      },
+      "evidence": "맥스웰: 기계와 지식을 사랑하는 연구원이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-maxwellordinarymechanic",
+      "tag": "연구원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 맥스웰 : 오디너리 미케닉 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/110501?fields=id,name,details.backstory"
+      },
+      "evidence": "맥스웰 : 오디너리 미케닉: 이 형태를 미실리스 최고의 연구원이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-mica",
+      "tag": "천연",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 미카 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/306101?fields=id,name,details.backstory"
+      },
+      "evidence": "미카: 순수하고 맹한 성격이라는 소개를 천연 유형으로 분류했다."
+    },
+    {
+      "id": "game-nikke-milk",
+      "tag": "호전적",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 밀크 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/314101?fields=id,name,details.backstory"
+      },
+      "evidence": "밀크: 호전적인 성격이며 다른 이와 대적하는 상황을 즐긴다고 명시한다."
+    },
+    {
+      "id": "game-nikke-mint",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 민트 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/360001?fields=id,name,details.backstory"
+      },
+      "evidence": "민트: T.T. STAR의 리더이자 방주의 대표 아이돌이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-miranda",
+      "tag": "열혈",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 미란다 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/203201?fields=id,name,details.backstory"
+      },
+      "evidence": "미란다: 모자란 면이 있어도 열정이 넘친다는 소개를 열혈 유형으로 분류했다."
+    },
+    {
+      "id": "game-nikke-modernia",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 모더니아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/426001?fields=id,name,details.backstory"
+      },
+      "evidence": "모더니아: 순수하고 상냥한 성격이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-moran",
+      "tag": "의리파",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 목단 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/328101?fields=id,name,details.backstory"
+      },
+      "evidence": "목단: 의리에 살고 의리에 죽는 의리파라고 명시한다."
+    },
+    {
+      "id": "game-nikke-n102",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · N102 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/112001?fields=id,name,details.backstory"
+      },
+      "evidence": "N102: 밝고 기운찬 순수함을 가진 성격으로 소개한다."
+    },
+    {
+      "id": "game-nikke-naga",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 나가 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/145001?fields=id,name,details.backstory"
+      },
+      "evidence": "나가: 졸업반 다즐링 펄 소속으로 소개한다."
+    },
+    {
+      "id": "game-nikke-nayuta",
+      "tag": "승려",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 나유타 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/422301?fields=id,name,details.backstory"
+      },
+      "evidence": "나유타: 세상을 떠도는 승려라고 명시한다."
+    },
+    {
+      "id": "game-nikke-neon",
+      "tag": "비밀요원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 네온 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/201101?fields=id,name,details.backstory"
+      },
+      "evidence": "네온: 본인이 스파이라는 설정을 소개에서 직접 명시한다."
+    },
+    {
+      "id": "game-nikke-neonblueocean",
+      "tag": "열혈",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 네온 : 블루 오션 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/201401?fields=id,name,details.backstory"
+      },
+      "evidence": "네온 : 블루 오션: 바캉스와 훈련 모두 최선을 다하는 열혈 소녀라고 명시한다."
+    },
+    {
+      "id": "game-nikke-nero",
+      "tag": "사육사",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 네로 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/338001?fields=id,name,details.backstory"
+      },
+      "evidence": "네로: 해피 주에서 고양이를 관리한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-neve",
+      "tag": "잠꾸러기",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 네베 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/319301?fields=id,name,details.backstory"
+      },
+      "evidence": "네베: 북극곰을 따라 자주 동면에 드는 습관이 있다고 소개한다."
+    },
+    {
+      "id": "game-nikke-nihilister",
+      "tag": "호전적",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 니힐리스타 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/426101?fields=id,name,details.backstory"
+      },
+      "evidence": "니힐리스타: 호전적이고 파괴적인 성향을 지녔다고 명시한다."
+    },
+    {
+      "id": "game-nikke-noir",
+      "tag": "쌍둥이",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 누아르 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/327101?fields=id,name,details.backstory"
+      },
+      "evidence": "누아르: 블랑과 쌍둥이 자매라고 명시한다."
+    },
+    {
+      "id": "game-nikke-noir",
+      "tag": "언니",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 누아르 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/327101?fields=id,name,details.backstory"
+      },
+      "evidence": "누아르: 쌍둥이 자매 중 누아르가 언니라고 명시한다."
+    },
+    {
+      "id": "game-nikke-noir",
+      "tag": "부끄럼쟁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 누아르 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/327101?fields=id,name,details.backstory"
+      },
+      "evidence": "누아르: 본인이 부끄러움이 많다고 명시한다."
+    },
+    {
+      "id": "game-nikke-noise",
+      "tag": "가수",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 노이즈 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/343001?fields=id,name,details.backstory"
+      },
+      "evidence": "노이즈: 싱어송라이터이며 자신의 히트곡이 있다고 소개한다."
+    },
+    {
+      "id": "game-nikke-noise",
+      "tag": "작곡가",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 노이즈 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/343001?fields=id,name,details.backstory"
+      },
+      "evidence": "노이즈: 본인을 싱어송라이터로 소개한다."
+    },
+    {
+      "id": "game-nikke-novel",
+      "tag": "탐정",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 노벨 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/321201?fields=id,name,details.backstory"
+      },
+      "evidence": "노벨: 셜록 홈즈를 동경하는 사립 탐정이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-novel",
+      "tag": "기계치",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 노벨 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/321201?fields=id,name,details.backstory"
+      },
+      "evidence": "노벨: 기계와 친하지 않다는 소개를 기계 사용에 서툰 특성으로 분류했다."
+    },
+    {
+      "id": "game-nikke-pascal",
+      "tag": "로봇",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 파스칼 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/581201?fields=id,name,details.backstory"
+      },
+      "evidence": "파스칼: 본인을 기계생명체로 명시한 소개를 로봇 상위 분류로 정리했다."
+    },
+    {
+      "id": "game-nikke-pepper",
+      "tag": "의사",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 페퍼 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/113101?fields=id,name,details.backstory"
+      },
+      "evidence": "페퍼: 환자들을 보살피는 세라핌의 의사라고 명시한다."
+    },
+    {
+      "id": "game-nikke-phantom",
+      "tag": "사서",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 팬텀 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/258001?fields=id,name,details.backstory"
+      },
+      "evidence": "팬텀: 낮에는 방주의 도서관에서 사서로 일한다고 명시한다."
+    },
+    {
+      "id": "game-nikke-poli",
+      "tag": "경찰",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 폴리 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/203001?fields=id,name,details.backstory"
+      },
+      "evidence": "폴리: 방주의 경찰이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-poli",
+      "tag": "허당",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 폴리 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/203001?fields=id,name,details.backstory"
+      },
+      "evidence": "폴리: 외형과 성격은 강아지를 닮아 조금 허술하지만 업무는 유능하다는 소개에 근거한다."
+    },
+    {
+      "id": "game-nikke-prika",
+      "tag": "아이돌",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 프리카 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/360101?fields=id,name,details.backstory"
+      },
+      "evidence": "프리카: T.T. STAR 멤버이자 방주의 대표 아이돌이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-privaty",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 프리바티 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/217001?fields=id,name,details.backstory"
+      },
+      "evidence": "프리바티: 내색하지 않는 태도와 동료를 챙기기를 좋아하는 성향의 대비가 소개된다."
+    },
+    {
+      "id": "game-nikke-privatyunkindmaid",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 프리바티 : 언카인드 메이드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/231301?fields=id,name,details.backstory"
+      },
+      "evidence": "프리바티 : 언카인드 메이드: 메이드 포 유에서 메이드로 일하는 이 형태라고 명시한다."
+    },
+    {
+      "id": "game-nikke-ram",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 람 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582201?fields=id,name,details.backstory"
+      },
+      "evidence": "람: 로즈월 저택에서 일하는 메이드라고 명시한다."
+    },
+    {
+      "id": "game-nikke-ram",
+      "tag": "쌍둥이",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 람 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582201?fields=id,name,details.backstory"
+      },
+      "evidence": "람: 쌍둥이 메이드 자매라고 명시한다."
+    },
+    {
+      "id": "game-nikke-ram",
+      "tag": "언니",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 람 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582201?fields=id,name,details.backstory"
+      },
+      "evidence": "람: 쌍둥이 메이드 중 언니라고 명시한다."
+    },
+    {
+      "id": "game-nikke-redhoodb3",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 레드 후드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/447001?fields=id,name,details.backstory"
+      },
+      "evidence": "레드 후드: 본인의 빨간 머리가 인상적이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-redhoodb3",
+      "tag": "음악 감상",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 레드 후드 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/447001?fields=id,name,details.backstory"
+      },
+      "evidence": "레드 후드: 오래된 음악을 즐겨 듣는다고 명시한다."
+    },
+    {
+      "id": "game-nikke-rem",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 렘 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582001?fields=id,name,details.backstory"
+      },
+      "evidence": "렘: 로즈월 저택에서 일하는 메이드라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rem",
+      "tag": "쌍둥이",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 렘 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582001?fields=id,name,details.backstory"
+      },
+      "evidence": "렘: 쌍둥이 메이드 자매라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rem",
+      "tag": "여동생",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 렘 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/582001?fields=id,name,details.backstory"
+      },
+      "evidence": "렘: 쌍둥이 메이드 중 여동생이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rosannachicocean",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 로산나 : 시크 오션 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/328301?fields=id,name,details.backstory"
+      },
+      "evidence": "로산나 : 시크 오션: 수영복을 입은 이 형태라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rouge",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 루주 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/327201?fields=id,name,details.backstory"
+      },
+      "evidence": "루주: 평소 매우 유능하고 친절한 성격이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rumani",
+      "tag": "트레이너",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 루마니 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/324001?fields=id,name,details.backstory"
+      },
+      "evidence": "루마니: 헬스 센터의 대표 트레이너라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rupee",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 루피 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/320001?fields=id,name,details.backstory"
+      },
+      "evidence": "루피: 본인을 쾌활한 성격이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-rupee",
+      "tag": "인터넷 방송인",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 루피 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/320001?fields=id,name,details.backstory"
+      },
+      "evidence": "루피: 쇼핑의 즐거움을 전하기 위해 온라인 쇼핑몰과 방송 채널을 운영한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-sakurabloominsummer",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 사쿠라 : 블룸 인 서머 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/328401?fields=id,name,details.backstory"
+      },
+      "evidence": "사쿠라 : 블룸 인 서머: 수영복을 입은 이 형태라고 명시한다."
+    },
+    {
+      "id": "game-nikke-scarletblackshadow",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 홍련 : 흑영 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/422501?fields=id,name,details.backstory"
+      },
+      "evidence": "홍련 : 흑영: 검의 천재라 불릴 정도로 압도적인 기량을 갖췄다고 소개한다."
+    },
+    {
+      "id": "game-nikke-signal",
+      "tag": "군인",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 시그널 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/202201?fields=id,name,details.backstory"
+      },
+      "evidence": "시그널: 스카우팅의 통신병이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-snowcrane",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 백학 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/162001?fields=id,name,details.backstory"
+      },
+      "evidence": "백학: 항상 상냥하게 웃으며 주변의 모두를 아낀다고 명시한다."
+    },
+    {
+      "id": "game-nikke-snowwhiteinnocentdays",
+      "tag": "천재",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 스노우 화이트 : 이노센트 데이즈 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/422401?fields=id,name,details.backstory"
+      },
+      "evidence": "스노우 화이트 : 이노센트 데이즈: 병기 개발에 천부적인 소질이 있다는 소개를 천재 유형으로 정리했다."
+    },
+    {
+      "id": "game-nikke-soline",
+      "tag": "승무원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 솔린 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207101?fields=id,name,details.backstory"
+      },
+      "evidence": "솔린: 인피니티 레일에서 승객을 이끄는 승무원이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-soline",
+      "tag": "허세",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 솔린 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207101?fields=id,name,details.backstory"
+      },
+      "evidence": "솔린: 자신감은 넘치지만 빈틈이 많은 허세쟁이라고 소개한다."
+    },
+    {
+      "id": "game-nikke-solinefrostticket",
+      "tag": "승무원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 솔린 : 프로스트 티켓 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207401?fields=id,name,details.backstory"
+      },
+      "evidence": "솔린 : 프로스트 티켓: 이 형태를 AZX의 승무원이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-solinefrostticket",
+      "tag": "허세",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 솔린 : 프로스트 티켓 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/207401?fields=id,name,details.backstory"
+      },
+      "evidence": "솔린 : 프로스트 티켓: 이 형태에서도 허세 넘치는 자신감은 여전하다고 명시한다."
+    },
+    {
+      "id": "game-nikke-sora",
+      "tag": "승무원",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 소라 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/253201?fields=id,name,details.backstory"
+      },
+      "evidence": "소라: 기내 승객의 안전을 지키는 승무원 일을 담당한다고 명시한다."
+    },
+    {
+      "id": "game-nikke-tia",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 티아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/145101?fields=id,name,details.backstory"
+      },
+      "evidence": "티아: 졸업반 다즐링 펄 소속으로 소개한다."
+    },
+    {
+      "id": "game-nikke-tia",
+      "tag": "미식가",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 티아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/145101?fields=id,name,details.backstory"
+      },
+      "evidence": "티아: 달콤한 디저트에 진심인 미식가라고 명시한다."
+    },
+    {
+      "id": "game-nikke-tia",
+      "tag": "디저트 좋아함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 티아 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/145101?fields=id,name,details.backstory"
+      },
+      "evidence": "티아: 달콤한 디저트를 매우 좋아한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-tove",
+      "tag": "기술자",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 토브 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/119201?fields=id,name,details.backstory"
+      },
+      "evidence": "토브: 언리미티드의 기계공으로 배치되었다고 명시한다."
+    },
+    {
+      "id": "game-nikke-tove",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 토브 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/119201?fields=id,name,details.backstory"
+      },
+      "evidence": "토브: 밝은 성격과 신입의 열정을 지녔다고 소개한다."
+    },
+    {
+      "id": "game-nikke-trina",
+      "tag": "원예사",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 트리나 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/141201?fields=id,name,details.backstory"
+      },
+      "evidence": "트리나: 보타닉 가든에서 방주 내 나무들을 관리한다고 소개한다."
+    },
+    {
+      "id": "game-nikke-trony",
+      "tag": "기술자",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 트로니 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/150101?fields=id,name,details.backstory"
+      },
+      "evidence": "트로니: 전기전자공학 분야의 선구자라고 소개한다."
+    },
+    {
+      "id": "game-nikke-velvet",
+      "tag": "메이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 벨벳 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/331601?fields=id,name,details.backstory"
+      },
+      "evidence": "벨벳: 메이드 포 유의 신입 메이드라고 명시한다."
+    },
+    {
+      "id": "game-nikke-vesti",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 베스티 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/209101?fields=id,name,details.backstory"
+      },
+      "evidence": "베스티: 눈물과 겁이 많은 심약한 모습과 최강 스쿼드의 에이스라는 실제 역량이 대비된다."
+    },
+    {
+      "id": "game-nikke-volume",
+      "tag": "가수",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 볼륨 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/343101?fields=id,name,details.backstory"
+      },
+      "evidence": "볼륨: 프리마돈나 소속의 힙합 가수라고 명시한다."
+    },
+    {
+      "id": "game-nikke-yan",
+      "tag": "사투리",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 얀 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/320101?fields=id,name,details.backstory"
+      },
+      "evidence": "얀: 본인이 방언을 사용한다고 명시한다."
+    },
+    {
+      "id": "game-nikke-zwei",
+      "tag": "학생",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 츠바이 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/239001?fields=id,name,details.backstory"
+      },
+      "evidence": "츠바이: 미미르 부속 고등학교에 재학 중이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-zwei",
+      "tag": "침착함",
+      "status": "출처 확인",
+      "source": {
+        "title": "NIKKE API · 츠바이 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/239001?fields=id,name,details.backstory"
+      },
+      "evidence": "츠바이: 성실하고 침착한 성격의 모범생이라고 명시한다."
+    },
+    {
+      "id": "game-nikke-zwei",
+      "tag": "갭 모에",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 츠바이 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/239001?fields=id,name,details.backstory"
+      },
+      "evidence": "츠바이: 침착하고 냉정해 보이는 모습과 동료를 몰래 챙기는 태도의 대비가 소개된다."
+    },
+    {
+      "id": "game-nikke-frima",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "NIKKE API · 프림 · 인게임 소개",
+        "url": "https://nikke-api.pages.dev/api/nikkes/314201?fields=id,name,details.backstory"
+      },
+      "evidence": "프림: 엄청난 게으름뱅이이며 가장 효율적인 방법을 추구한다고 소개한다."
+    },
+    {
+      "id": "game-mobile-b-guardian-android-mk-99-22cd03d",
+      "tag": "안드로이드",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mk.99 · 인게임 영웅 소개 인용",
+        "url": "https://namu.wiki/w/Mk.99"
+      },
+      "evidence": "Mk.99 본인을 부유성의 가용 전투형 안드로이드라고 소개한다."
+    },
+    {
+      "id": "game-mobile-b-guardian-android-mk-99-22cd03d",
+      "tag": "귀차니즘",
+      "status": "해석",
+      "source": {
+        "title": "Mk.99 · 인게임 영웅 소개 인용",
+        "url": "https://namu.wiki/w/Mk.99"
+      },
+      "evidence": "일하기 싫어하는 안드로이드들 중에서도 위기 대응 단계가 오기 전까지 잠들 수 있는 가장 편한 보직을 가진 Mk.99이라고 소개한다."
+    },
+    {
+      "id": "game-mobile-b-guardian-baby-dokkaebi-eunha-257a1de",
+      "tag": "요괴",
+      "status": "해석",
+      "source": {
+        "title": "은하(가디언 테일즈) · 인게임 영웅 소개 인용",
+        "url": "https://namu.wiki/w/%EC%9D%80%ED%95%98(%EA%B0%80%EB%94%94%EC%96%B8%20%ED%85%8C%EC%9D%BC%EC%A6%88)"
+      },
+      "evidence": "은하 본인을 변신술에 능한 아기 도깨비라고 명시하며, 도깨비 종족을 요괴 분류에 포함했다."
+    },
+    {
+      "id": "game-mobile-b-guardian-1st-corps-commander-5b3d806",
+      "tag": "지휘관",
+      "status": "출처 확인",
+      "source": {
+        "title": "제1군단장(가디언 테일즈) · 인게임 영웅 소개 인용",
+        "url": "https://namu.wiki/w/%EC%A0%9C1%EA%B5%B0%EB%8B%A8%EC%9E%A5(%EA%B0%80%EB%94%94%EC%96%B8%20%ED%85%8C%EC%9D%BC%EC%A6%88)"
+      },
+      "evidence": "제1군단장 본인이 능력 있는 지휘관으로 인정받고 작전 지휘를 맡는다고 소개한다."
+    }
+  ],
+  "audit": [
+    [
+      "game-nikke-2b",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/581001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-a2",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/581101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-ade",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/331001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-adeagentbunny",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/331501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-admi",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/117201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-aigis",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/587201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-alice",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/319101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-alicewonderlandbunny",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/319501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-anchor",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/235101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-anchorinnocentmaid",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/235501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-anis",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/301201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-anissparklingsummer",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/301501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-anisstar",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/301701?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-annemiraclefairy",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/112101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-arcana",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/258101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-arcanafortunemate",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/258301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-aria",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/343201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-arkrangerblack",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/357001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-avistar",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/244101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-bay",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/355001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-belorta",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/306001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-belortapumpkinwitch",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/306301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-biscuit",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/338101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-blanc",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/327001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-bready",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/352001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-brid",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/207001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-bridsilenttrack",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/207301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-centi",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/108001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-chime",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/433101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-cinderella",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/451101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-cinderellacrystalwave",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/451501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-clay",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/355101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-cocoa",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/331101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-crow",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/111001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-crown",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/433001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-crust",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/352101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-d",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/204001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-dkillerwife",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/204301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-delta",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/202001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-deltaninjathief",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/502301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-diesel",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/207201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-dieselwintersweets",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/207501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-dolla",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/320201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-dorothy",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/423301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-dorothyserendipity",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/423401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-drake",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/110101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-drakegreatvillain",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/110401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-eh",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/211301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-ein",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/139101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-elegg",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/150001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-eleggboomandshock",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/150201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-emilia",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/582101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-emma",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/209001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-emmatacticalupgrade",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/209301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-epinel",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/324101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-ether",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/129101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-eunhwa",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/209201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-eunhwatacticalupgrade",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/209501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-eve",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/585001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-exia",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/321001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-flora",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/141101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-folkwang",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/324201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-grave",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/451401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-guillotine",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/218001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-guillotinewinterslayer",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/218201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-guilty",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/140001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-guiltymightybunny",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/140401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-harran",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/423001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-helm",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/235201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-helmaquamarine",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/235301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-himeno",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/580201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-isabel",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/423101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-jackal",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/111101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-julia",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/115001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-k",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/204101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-kilo",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/136101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-kurumi",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/586201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-label",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/258201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-laplace",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/110001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-laplaceultimatehero",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/110301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-leona",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/338201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-liberalio",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/426201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-lily",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/585201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-liter",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/108201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-ludmilla",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/319001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-ludmillawinterowner",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/319401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-maiden",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/218101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-maidenicerose",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/218301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-makima",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/580001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mana",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/129001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-marciana",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/232101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-marcianamarinestudy",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/232201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mary",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/313001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-marybaygoddess",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/313201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mast",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/235001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mastromanticmaid",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/235401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-maxwell",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/110201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-maxwellordinarymechanic",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/110501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mica",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/306101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-micasnowbuddy",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/306201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mihara",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/116101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-miharabondingchain",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/116201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-milk",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/314101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-milkbloomingbunny",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/314301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mint",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/360001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-miranda",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/203201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-modernia",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/426001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-moran",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/328101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-mori",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/159001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-n102",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/112001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-naga",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/145001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-nayuta",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-neon",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/201101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-neonblueocean",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/201401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-neonvisioneye",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/101801?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-nero",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/338001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-neve",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/319301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-nihilister",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/426101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-noah",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/423201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-noir",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/327101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-noise",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/343001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-novel",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/321201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-pascal",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/581201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-pepper",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/113101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-phantom",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/258001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-poli",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/203001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-power",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/580101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-prika",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/360101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-privaty",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/217001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-privatyunkindmaid",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/231301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-product08",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/130201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-product12",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/130301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-product23",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/130701?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-quency",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/140201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-quencyescapequeen",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/140301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-quiry",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/203301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-ram",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/582201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rapi",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/201001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rapiredhood",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/201601?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rapunzel",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rapunzelpuregrace",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422601?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-raven",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/585101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-redhoodb3",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/447001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rem",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/582001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rosanna",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/228001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rosannachicocean",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/328301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rouge",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/327201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rumani",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/324001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rupee",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/320001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-rupeewintershopper",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/320301?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-sakurabloominsummer",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/328401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-scarlet",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-scarletblackshadow",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-signal",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/202201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-sin",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/140101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-sinswiftbunny",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/140501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-snowcrane",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/162001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-snowwhite",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-snowwhiteheavyarms",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/447101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-snowwhiteinnocentdays",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/422401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-soda",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/331201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-sodatwinklingbunny",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/331401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-soldiereg",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/230001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-soldierfa",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/230101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-soldierow",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/230601?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-soline",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/207101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-solinefrostticket",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/207401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-sora",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/253201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-sugar",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/314001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-tia",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/145101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-tove",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/119201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-trina",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/141201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-trony",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/150101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-velvet",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/331601?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-vesti",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/209101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-vestitacticalupgrade",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/209401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-viper",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/311201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-volume",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/343101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-yan",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/320101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-yulha",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/317101?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-yuni",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/116001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-zwei",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/239001?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-frima",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/314201?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-idollflower",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/330401?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-idollocean",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/330501?fields=id,name,details.backstory"
+    ],
+    [
+      "game-nikke-idollsun",
+      "profile",
+      "https://nikke-api.pages.dev/api/nikkes/330801?fields=id,name,details.backstory"
+    ],
+    [
+      "game-mobile-b-guardian-android-mk-99-22cd03d",
+      "profile",
+      "https://namu.wiki/w/Mk.99"
+    ],
+    [
+      "game-mobile-b-guardian-baby-dokkaebi-eunha-257a1de",
+      "profile",
+      "https://namu.wiki/w/%EC%9D%80%ED%95%98(%EA%B0%80%EB%94%94%EC%96%B8%20%ED%85%8C%EC%9D%BC%EC%A6%88)"
+    ],
+    [
+      "game-mobile-b-guardian-1st-corps-commander-5b3d806",
+      "profile",
+      "https://namu.wiki/w/%EC%A0%9C1%EA%B5%B0%EB%8B%A8%EC%9E%A5(%EA%B0%80%EB%94%94%EC%96%B8%20%ED%85%8C%EC%9D%BC%EC%A6%88)"
+    ]
+  ],
+  "method": "니케 공개 NIKKE API의 인게임 한국어 backstory를 기존 작품 안에서 전체 영문 이름(형태 이름 포함)이 일대일 일치하는 항목에만 연결하고, 모든 수신 소개문을 읽어 태그를 선별했다. 가디언 테일즈는 정확한 항목에 연결되어 있던 나무위키 개별 문서 캐시의 인게임 영웅 소개만 사용했다. 다른 인물·스쿼드 설명, 장비 특성, 부정문, 정체와 과거를 드러내는 스포일러, 성적 속성은 제외했다. 기본형을 의상·애장품 변형에 복사하지 않았다. 원문이 직접 명시한 속성은 출처 확인, 성격 유형이나 상위 분류로 정리한 것은 해석으로 구분했다. profile은 실제 인물 소개문 확인을 뜻하며 모든 속성이나 공식 출처의 독립 검증을 뜻하지 않는다.",
+  "observedAt": "2026-12-01T15:50:48.999Z",
+  "coverage": {
+    "nikkeExistingRows": 224,
+    "nikkeExactFullNameMatches": 186,
+    "nikkeReceivedProfiles": 186,
+    "guardianCachedProfiles": 3,
+    "newAssignments": 145,
+    "newAssignedCharacters": 111,
+    "duplicateAssignmentsRemoved": 4,
+    "unmatchedNikkeRows": 38
+  },
+  "limitations": [
+    "동명 Rei·Sakura, 영문 축약명 콜라보, 애장품 변형 등 정확한 전체 이름 연결이 되지 않은 니케 38행은 이번 수집에서 제외했다.",
+    "소개문에 명시되지 않은 헤어·복장·종족·성격은 추가하지 않았다.",
+    "니케 원문은 비공식 팬 개발자가 공개한 API가 제공하는 인게임 소개이며, 공식 API라는 뜻은 아니다.",
+    "가디언 테일즈의 나머지 명단 전용 항목은 추가 인물 본문을 확보하지 못해 그대로 둔다."
+  ],
+  "credits": [
+    {
+      "title": "NIKKE API · leegunwoooo",
+      "url": "https://github.com/leegunwoooo/nikke-api/blob/main/API.md",
+      "note": "팬 개발자가 공개한 비로그인 캐릭터 API. 원본 게임 데이터·캐릭터의 권리는 SHIFT UP 및 Level Infinite에 있으며, 공개 파일에는 짧은 한국어 근거 요약과 출처만 제공한다."
+    },
+    {
+      "title": "나무위키 · 가디언 테일즈 인물 문서 기여자",
+      "url": "https://namu.wiki",
+      "note": "이전에 저장된 개별 문서의 인게임 영웅 소개를 읽어 짧은 근거로 정리했다. 이번에는 나무위키 추가 요청을 하지 않았다."
+    }
+  ]
+}

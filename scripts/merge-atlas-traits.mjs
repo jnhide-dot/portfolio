@@ -22,7 +22,7 @@ function coverage(characters) {
   return total;
 }
 
-export function mergeAtlasTraits(db, bundles, glosses={}) {
+export function mergeAtlasTraits(db, bundles, glosses={}, {revision='2026-12-01',coverageKey='traitExpansion'}={}) {
   const byId = new Map(db.characters.map(c=>[c.id,c]));
   const terms = new Map(db.taxonomy.map(t=>[t.name,t]));
   const ids = new Set(db.taxonomy.map(t=>t.id));
@@ -92,7 +92,7 @@ export function mergeAtlasTraits(db, bundles, glosses={}) {
     departments[department]={submitted:seen.size,added:added.size,existing:updates};
   }
   const after=coverage(db.characters);
-  const report={revision:'2026-12-01',before,after,affectedCharacters:affected.size,refined,departments,terms:db.taxonomy.length};
-  db.coverage.traitExpansion=report;
+  const report={revision,before,after,affectedCharacters:affected.size,refined,departments,terms:db.taxonomy.length};
+  db.coverage[coverageKey]=report;
   return report;
 }
