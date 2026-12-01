@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "f05a6b9c697ff076",
+  "version": "d2bd1697aca06c6e",
   "sourceHash": "d4e4b2a7f1007ab91b824cd5455652e9377c4daf755fe3bb4bef2a5a17b4b797",
-  "generatedAt": "2026-12-01T14:52:08.046Z",
+  "generatedAt": "2026-12-01T14:54:44.067Z",
   "title": "캐릭터 아틀라스",
   "asOf": "2026-10-25",
   "updatedAt": "2026-11-04",
@@ -15,10 +15,10 @@
   },
   "reader": {
     "shared": {
-      "path": "data/reader-meta.6fdb17f08abb0a00.json.gz",
-      "bytes": 25530,
-      "decodedBytes": 102858,
-      "sha256": "6fdb17f08abb0a0099b5336415744f5fff8497f66209632ae314bdf2c429d902"
+      "path": "data/reader-meta.82a8665d5e57ca34.json.gz",
+      "bytes": 26197,
+      "decodedBytes": 101403,
+      "sha256": "82a8665d5e57ca34a5a6f2ec242f8a5f982ea68103b76d29d1187982e65d6bcf"
     },
     "parts": [
       {
@@ -162,7 +162,7 @@
         "records": 59
       }
     ],
-    "transferBytes": 7340967
+    "transferBytes": 7341634
   },
   "research": {
     "fields": {
@@ -442,10 +442,10 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-taxonomy-000.72b6b33c178273bb.json.gz",
-            "bytes": 10489,
-            "decodedBytes": 69740,
-            "sha256": "72b6b33c178273bb355a8a659b21cb4f60e9993f6dead2a748b1e26fc1d9a5c6",
+            "path": "data/research-taxonomy-000.da110712b5a5c3a4.json.gz",
+            "bytes": 11173,
+            "decodedBytes": 68285,
+            "sha256": "da110712b5a5c3a4813db09ccd8aba1e9533a6173041186e72871a83c8410273",
             "records": 141
           }
         ]
@@ -557,7 +557,7 @@
         ]
       }
     },
-    "transferBytes": 24613891,
+    "transferBytes": 24614575,
     "characterIndex": {
       "path": "data/source-index.2cf958c1a2f473b8.json.gz",
       "bytes": 385153,
@@ -4665,8 +4665,8 @@
       "bytes": 221476
     },
     {
-      "path": "data/reader-meta.6fdb17f08abb0a00.json.gz",
-      "bytes": 25530
+      "path": "data/reader-meta.82a8665d5e57ca34.json.gz",
+      "bytes": 26197
     },
     {
       "path": "data/reader-000.6c97990180e7121a.json.gz",
@@ -4897,8 +4897,8 @@
       "bytes": 3894
     },
     {
-      "path": "data/research-taxonomy-000.72b6b33c178273bb.json.gz",
-      "bytes": 10489
+      "path": "data/research-taxonomy-000.da110712b5a5c3a4.json.gz",
+      "bytes": 11173
     },
     {
       "path": "data/research-coverage.d34ea51c6b6caaa3.json.gz",
@@ -4954,7 +4954,7 @@
     },
     {
       "path": "app.js",
-      "bytes": 39423
+      "bytes": 39389
     },
     {
       "path": "research.js",

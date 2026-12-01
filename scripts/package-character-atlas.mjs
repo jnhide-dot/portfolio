@@ -18,7 +18,7 @@ const traitFiles={외형과복장:'appearance',성격과행동:'personality',역
 const traitInputs=Object.values(traitFiles).map(name=>path.join(root,'scripts','atlas-traits',name+'.json'));
 const versionInputs = [
   fileURLToPath(import.meta.url),
-  path.join(root,'scripts','merge-atlas-traits.mjs'),...traitInputs,
+  path.join(root,'scripts','merge-atlas-traits.mjs'),path.join(root,'scripts','atlas-trait-glosses.json'),...traitInputs,
   ...['index.html','research.html','app.js','research.js','style.css'].map(file => path.join(source,file)),
   ...['atlas-hosted-loader.js','atlas-fan-discovery.js','atlas-fan-discovery-labels.json','atlas-game-details.json','atlas-travelers.json','enrich-atlas.mjs','atlas-game-art/bluearchive-overlay.json'].map(name => path.join(root,'scripts',name))
 ];
@@ -48,7 +48,8 @@ const publicDB=sanitize(db),images=[];
 const discovery = enrichAtlas(publicDB, path.join(root,'scripts'), output, generated);
 const traitBundles=Object.fromEntries(Object.entries(traitFiles).map(([label,name])=>[
   label,JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-traits',name+'.json'),'utf8').replace(/^\uFEFF/,''))]));
-const traitReport=mergeAtlasTraits(publicDB,traitBundles);
+const traitReport=mergeAtlasTraits(publicDB,traitBundles,
+  JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-trait-glosses.json'),'utf8')));
 for(const c of publicDB.characters){
  if(!c.imageDataUrl)continue;
  const match=c.imageDataUrl.match(/^data:(image\/(?:webp|png|jpeg|gif));base64,([A-Za-z0-9+/=]+)$/);

@@ -22,7 +22,7 @@ function coverage(characters) {
   return total;
 }
 
-export function mergeAtlasTraits(db, bundles) {
+export function mergeAtlasTraits(db, bundles, glosses={}) {
   const byId = new Map(db.characters.map(c=>[c.id,c]));
   const terms = new Map(db.taxonomy.map(t=>[t.name,t]));
   const ids = new Set(db.taxonomy.map(t=>t.id));
@@ -40,7 +40,7 @@ export function mergeAtlasTraits(db, bundles) {
       }
       const id='trait-'+term.name;
       if (ids.has(id)) throw Error('Trait ID collision: '+id);
-      const record={id, name:term.name, category:term.category, description:term.description,
+      const record={id, name:term.name, category:term.category, description:glosses[term.name]||term.description,
         aliases:[...new Set(term.aliases||[])], sourceUrl:term.sources[0].url,
         sources:term.sources, sourceStatus:'용어 분류 참고', assignmentRule:term.assignmentRule||term.description};
       terms.set(term.name,record);
