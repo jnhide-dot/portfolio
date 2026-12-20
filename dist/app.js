@@ -45,7 +45,7 @@ main.innerHTML=window.PORTFOLIO_THEME.home();
 function profileSection(){return '<section class="home-section home-profile" aria-labelledby="home-profile-title"><div class="section-title"><div><p class="eyebrow">ABOUT ME</p><h2 id="home-profile-title">프로필</h2></div></div><a class="profile-card" href="#/about"><div class="profile-identity"><span class="profile-handle">JNHIDE</span><h3>어 식</h3><p>캐릭터 기획</p></div><div class="profile-summary"><dl><div><dt>전공</dt><dd>컴퓨터공학</dd></div><div><dt>경험</dt><dd><ul class="profile-experience"><li>자연어 처리 학부연구생 · 1년</li><li><strong>매스 블리츠</strong><span>개인 프로젝트</span></li><li><strong>ProjectG</strong><span>첫 팀 프로젝트 · 캐릭터 전투 기획·서브 개발</span></li><li><strong>ProjectMD</strong><span>기업 협약 프로젝트 · PM·팀장·개발 총괄</span></li></ul></dd></div><div><dt>자격·어학</dt><dd>MOS Master · JLPT N3</dd></div></dl><span class="profile-view">프로필·연혁·사용 가능한 툴 보기 <span aria-hidden="true">↗</span></span></div></a></section>';}
 function documentCover(d){
  if(d.deck==='consumption')return '<div class="document-card-art consumption-card-art"><div class="consumption-cover-panels" aria-hidden="true"><div><img src="images/consumption/acheron-icon.png" alt="" loading="lazy"></div><div><img src="images/consumption/ineffa.png" alt="" loading="lazy"></div><div><img src="images/consumption/lucy.png" alt="" loading="lazy"></div></div><div class="cover-copy"><span class="cover-kicker">PURCHASE & CHOICE</span><strong>소비 분석<br>리포트</strong><span class="cover-caption">구매 경험에서 설계 기준으로</span></div><span class="cover-index" aria-hidden="true">04</span></div>';
- if(d.deck==='character')return '<div class="document-card-art spirit-card-art"><div class="cover-copy"><span class="cover-kicker">CHARACTER DESIGN</span><strong>PROJECT<br>SPIRITS</strong><span class="cover-caption">초기 캐릭터 전투 제안</span></div><img class="spirit-cover-portrait" src="images/portfolio-20261002/spirit-keyvisual.png" alt="프로젝트 스피릿 키 비주얼" loading="lazy"><span class="cover-index" aria-hidden="true">02</span></div>';
+ if(d.deck==='character')return '<div class="document-card-art spirit-card-art"><div class="cover-copy"><span class="cover-kicker">PROJECT SPIRITS</span><strong>첫 전투를 이끄는<br>이도류 검사</strong><span class="cover-caption">공개 원화를 바탕으로 한 개인 설계</span></div><img class="spirit-cover-portrait" src="'+E(d.cover)+'" alt="프로젝트 스피릿 공개 원화 속 이도류 검사와 동료"></div>';
  if(d.deck==='analysis')return '<div class="document-card-art combat-card-art"><div class="cover-panels">'+['wuwa','genshin','zzz'].map((g,i)=>'<img src="images/portfolio-20261002/'+g+'.jpg" alt="'+['명조','원신','젠레스 존 제로'][i]+'" loading="lazy">').join('')+'</div><div class="cover-copy"><span class="cover-kicker">COMBAT SYSTEMS</span><strong>액션 전투<br>분석</strong><span class="cover-caption">명조 · 원신 · 젠레스 존 제로</span></div><span class="cover-index" aria-hidden="true">01</span></div>';
  return '<div class="nikke-card-art leona-card-art"><span>NIKKE<br><b>CHARACTER PROPOSAL</b></span><img src="images/nikke-proposal/leona.webp" alt="레오나: 미드나잇 서커스" loading="lazy"></div>';
 }
@@ -92,9 +92,46 @@ aboutSection('qualifications-tools');const skills=main.innerHTML.replace(/<heade
 main.innerHTML=profile.replace('<h1>프로필·연혁</h1>','<h1>About Me</h1>')+skills;document.title='About Me — Jnhide';
 }
 function collection(kind){
-const types={analysis:['COMBAT ANALYSIS','전투 분석','공통 전투 구조와 게임별 고유 시스템.',docs.filter(d=>['분석','도출'].includes(d.group))],design:['SYSTEM & CHARACTER','캐릭터 전투·스킬 제안','초기 캐릭터 분석 · 전투 전제 · 캐릭터와 스킬 제안',docs.filter(d=>d.group==='제안')],projects:['PROJECTS','프로젝트','개인 프로젝트, 첫 팀 프로젝트, 기업 협약 프로젝트.',[]]};
+const types={analysis:['COMBAT ANALYSIS','전투 분석','공통 전투 구조와 게임별 고유 시스템.',docs.filter(d=>['분석','도출'].includes(d.group))],design:['CHARACTER DESIGN','캐릭터 전투 설계','검사의 역할과 매력 · 전투 시스템 · 캐릭터 조작과 스킬',docs.filter(d=>d.deck==='character')],projects:['PROJECTS','프로젝트','개인 프로젝트, 첫 팀 프로젝트, 기업 협약 프로젝트.',[]]};
 const [eyebrow,title,desc,items]=types[kind];main.className='collection-main';main.innerHTML='<header class="collection-head"><p class="eyebrow">'+eyebrow+'</p><h1>'+title+'</h1><p class="intro">'+desc+'</p></header>'+(kind==='projects'?projects():items.map(row).join(''));document.title=title+' — Jnhide';
 }
+const spiritPageNames=["캐릭터 전투 설계","목차","기획 목적 및 범위","검사의 역할과 매력","기획 개요 및 구성","첫 전투에서 이도류 검사를 체험하는 이유","첫 전투를 이끄는 이도류 검사","공개 외형의 해석과 액션 연출","전투 시스템","전투 시스템 개요 및 구성","교대형 QTE · 연계 시점 비교","협공 방식 · 두 공격이 겹치는 교대","연계 조건과 시간 · 동료 필살기 적중 후 4초","적용 규칙 · 공통 전투 규칙","캐릭터 조작과 스킬","설계 개요 및 구성","역할과 기능의 참고 사례","직접 전투와 교대 연계","입력과 반응","스킬 구성","일반 공격 · 연속 입력","강공격 · 길게 누르기","낙하 공격 · 공중 입력","전투 스킬 · 돌진 베기","필살기 · 제자리 발도","연계기 · QTE 교대","엄호기 · QTE 교대","패시브 · 충전과 표식","첫 전투에서 검사가 맡는 역할"];
+function spiritSlides(d, requestedPage){
+  const total=spiritPageNames.length;
+  const page=Math.max(1,Math.min(total,Number.parseInt(requestedPage,10)||1));
+  const title=spiritPageNames[page-1];
+  main.className='reader-main sp-deck';
+  document.title=title+' · '+d.title+' — Jnhide';
+  main.innerHTML=`
+    <a class="back-link" href="${link(d)}">← ${E(d.title)} 본문</a>
+    <section class="sp-viewer" aria-label="슬라이드 전체 보기">
+      <div class="sp-controls">
+        <button type="button" data-skip="-1" ${page===1?'disabled':''}>← 이전</button>
+        <select aria-label="슬라이드 선택">${spiritPageNames.map((t,i)=>'<option value="'+(i+1)+'" '+(i+1===page?'selected':'')+'>'+String(i+1).padStart(2,'0')+'　'+E(t)+'</option>').join('')}</select>
+        <button type="button" data-skip="1" ${page===total?'disabled':''}>다음 →</button>
+      </div>
+      <div class="sp-canvas" tabindex="0"><img width="1600" height="900" src="images/spirits-combat/${String(page).padStart(2,'0')}.webp" alt="${E(title)}"></div>
+      <div class="sp-deck-meta"><span role="status">${page} / ${total}　${E(title)}</span><button type="button" aria-pressed="false">확대</button></div>
+    </section>`;
+  const viewer=main.querySelector('.sp-viewer');
+  const go=n=>{
+    const path=link(d)+'/slides/'+n;
+    history.replaceState(history.state,'',path);
+    spiritSlides(d,n);
+  };
+  viewer.querySelector('select').onchange=e=>go(+e.target.value);
+  viewer.querySelectorAll('[data-skip]').forEach(b=>b.onclick=()=>go(page+Number(b.dataset.skip)));
+  viewer.querySelector('.sp-deck-meta button').onclick=e=>{
+    const zoom=viewer.querySelector('.sp-canvas').classList.toggle('is-zoom');
+    e.currentTarget.setAttribute('aria-pressed',String(zoom));
+    e.currentTarget.textContent=zoom?'화면에 맞춤':'확대';
+  };
+}
+window.addEventListener('keydown',e=>{
+  if(!pageMain.classList.contains('sp-deck')||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('select, input, .is-zoom'))return;
+  const step=e.key==='ArrowLeft'?-1:e.key==='ArrowRight'?1:0;
+  if(step){e.preventDefault();pageMain.querySelector('[data-skip="'+step+'"]')?.click();}
+});
 function documentPage(d){
 main.className='reader-main'+(d.id==='nikke-meta'?' nikke-document':d.id==='consumption-report'?' consumption-document':d.cover?' synced-document '+d.deck+'-document':'');
 main.innerHTML='<a class="back-link" href="#/'+(d.type?'projects':'portfolio/spirit')+'">← '+(d.type?'프로젝트':'문서')+'</a><header class="document-head"><p class="eyebrow">'+(d.type?'PROJECT':'DOCUMENT')+' '+d.number+'</p><h1>'+d.title+'</h1><p class="intro">'+d.description+'</p><div class="doc-info"><span class="badge">'+d.status+'</span><span>Jnhide</span></div></header>'+(d.cover?'<div class="document-hero-cover">'+documentCover(d)+'</div>':'')+'<div class="doc-layout"><article class="article">'+d.body+'</article><aside class="toc" aria-label="이 문서의 목차"><strong>목차</strong></aside></div><section class="attachments"><h2>첨부 자료</h2><div id="assets"></div></section><nav class="doc-pager" aria-label="이전 다음 문서">'+(docs.indexOf(d)>0?'<a href="'+link(docs[docs.indexOf(d)-1])+'">← 이전 문서</a>':'<a href="#/portfolio/spirit">← 문서</a>')+(docs.indexOf(d)<docs.length-1?'<a href="'+link(docs[docs.indexOf(d)+1])+'">다음 문서 →</a>':'<a href="#/projects">프로젝트 →</a>')+'</nav>';
@@ -140,6 +177,7 @@ else if(kind==='portfolio'&&(!id||id==='spirit'))portfolioPage(id==='spirit');
 else if(['analysis','design'].includes(kind))portfolioPage(true);
 else if(kind==='projects')collection(kind);
 else if(kind==='tools')toolsPage();
+else if(kind==='docs'&&doc?.id==='character-proposal'&&parts[2]==='slides')spiritSlides(doc,parts[3]);
 else if(kind==='docs'&&doc)documentPage(doc);
 else if(kind==='artifacts'&&attachments.some(a=>a.id===id&&a.body))artifactPage(attachments.find(a=>a.id===id));
 else if(kind==='previews'&&previews.some(p=>p.id===id))previewPage(previews.find(p=>p.id===id),parts[2]);

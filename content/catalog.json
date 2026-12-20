@@ -16,16 +16,16 @@
   {
     "id": "character-proposal",
     "number": "02",
-    "title": "프로젝트 스피릿 — 캐릭터 전투·스킬 제안서",
-    "group": "제안",
-    "description": "초반 진행 지원 · 기본 전투와 조건부 연계 학습 · 캐릭터 전투·스킬 설계",
+    "title": "프로젝트 스피릿 — 캐릭터 전투 설계",
+    "group": "캐릭터 설계",
+    "description": "첫 전투에서 이도류 연격과 발도술을 체험하고, 교대 한 번으로 동료와 합을 맞추는 검사",
     "status": "완성본",
     "source": "3c6ec130625581ba934dfbbc7465ee04",
-    "syncedAt": "2026-10-02",
+    "syncedAt": "2026-12-21",
     "deck": "character",
     "primary": true,
-    "slidesUrl": "https://docs.google.com/presentation/d/1rh2lRpKIzMaOsd4xn71-rcOJD3PcHY_W8bS2VfK2OCI/edit",
-    "cover": "images/portfolio-20261002/character-cover.png"
+    "contentFormat": "html",
+    "cover": "images/portfolio-20261002/spirit-keyvisual.png"
   },
   {
     "id": "nikke-meta",

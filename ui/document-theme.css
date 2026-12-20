@@ -8,7 +8,7 @@ html:has(main.reader-main){background:#e9ecf1;color-scheme:light}
 }
 /* Accents follow each existing cover and native document treatment. */
 #portfolio-theme .reader-main[data-document="action-foundations"]{--blue:#286878;--reader-accent:#214752;--reader-tint:#edf5f6;--reader-line:#669ca3;--doc-accent:#669ca3;--doc-tint:#edf5f6;--doc-ink:#214752}
-#portfolio-theme .reader-main[data-document="character-proposal"]{--blue:#3f704a;--reader-accent:#2b4a31;--reader-tint:#f0f5ed;--reader-line:#7d9f6f;--doc-accent:#7d9f6f;--doc-tint:#f0f5ed;--doc-ink:#2b4a31}
+#portfolio-theme .reader-main[data-document="character-proposal"]{--blue:#006e71;--reader-accent:#11263e;--reader-tint:#eef7f6;--reader-line:#087d7b;--doc-accent:#087d7b;--doc-tint:#eef7f6;--doc-ink:#11263e}
 #portfolio-theme .reader-main[data-document="nikke-meta"]{--blue:#176c9b;--reader-accent:#203951;--reader-tint:#edf5fa;--reader-line:#6b9fbd;--nk-blue:#176c9b;--nk-cyan:#6b9fbd;--nk-dark:#303234;--nk-muted:#596575;--nk-line:#d6e0e7;--nk-tint:#edf5fa}
 #portfolio-theme .reader-main[data-document="consumption-report"]{--blue:#235e96;--reader-accent:#233e5c;--reader-tint:#edf2f8;--reader-line:#7799bf;--cr-blue:#235e96;--cr-line:#d6e0eb;--cr-tint:#edf2f8}
 #portfolio-theme .reader-main[data-document="math-blitz"]{--blue:#55518a;--reader-accent:#343b60;--reader-tint:#f0eff7;--reader-line:#8b86b5}
@@ -70,3 +70,54 @@ html:has(main.reader-main){background:#e9ecf1;color-scheme:light}
 #portfolio-theme:has(main.reader-main) footer{background:#dce2eb;color:#596575;border-color:#c9d2df}
 #portfolio-theme:has(main.reader-main) footer .wordmark{color:#344258}
 @media print{#portfolio-theme .reader-main{background:#fff;color:#303846}}
+/* Project Spirits — character design article and full-slide reader. */
+#portfolio-theme .eh-document[href="#/docs/character-proposal"] .eh-document-copy :is(h3,p),
+#portfolio-theme .character-document .document-head :is(h1,.intro){text-wrap:balance;word-break:keep-all}
+#portfolio-theme .character-document .spirit-card-art{background:#0c2137;color:white;border:0}
+#portfolio-theme .character-document .spirit-card-art:after{background:linear-gradient(95deg,#0c2137 0%,#0c2137 45%,#0c2137a3 50%,transparent 65%)}
+#portfolio-theme .character-document .spirit-cover-portrait{width:57%;object-position:45% 28%}
+#portfolio-theme .character-document .spirit-card-art .cover-kicker{color:#f6cf91;font-size:2.05cqi;letter-spacing:.17em}
+#portfolio-theme .character-document .spirit-card-art strong{font-size:5.7cqi;line-height:1.19;color:#fff}
+#portfolio-theme .character-document .spirit-card-art .cover-caption{color:#dae7f3;font-size:2.24cqi;line-height:1.4}
+#portfolio-theme .sp-reader{word-break:keep-all;overflow-wrap:anywhere}
+#portfolio-theme .sp-reader h3{margin:2.1em 0 .6em;color:#11263e;font-size:1.24em;line-height:1.45}
+#portfolio-theme .sp-reader .sp-links{display:flex;gap:10px;flex-wrap:wrap;margin:1.5em 0}
+#portfolio-theme .reader-main .article .sp-reader .sp-links a{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border:0;background:#eaf5f5;color:#006866;font-size:15px;line-height:1.5;font-weight:700;text-decoration:none;border-radius:5px}
+#portfolio-theme .reader-main .article .sp-reader .sp-links .sp-original{background:#112a44;color:white}
+#portfolio-theme .reader-main .article .sp-reader .sp-links a:is(:hover,:focus-visible){background:#056e71;color:white}
+#portfolio-theme .sp-reader .sp-rows{margin:1.2em 0 2em;border-top:2px solid #147979}
+#portfolio-theme .sp-rows>div{display:grid;grid-template-columns:7em 1fr;gap:1em;padding:1em 0;border-bottom:1px solid #dce4e9}
+#portfolio-theme .sp-rows dt{font-weight:750;color:#056b6d}
+#portfolio-theme .sp-rows dd{margin:0}
+#portfolio-theme .sp-reader .sp-fig{display:block;padding:0;margin:1.8em 0 2.6em;width:100%;overflow:visible;max-width:100%}
+#portfolio-theme .sp-reader .sp-fig a{display:block;width:100%;text-decoration:none;border:0}
+#portfolio-theme .sp-reader .sp-fig img{display:block;width:100%;max-width:100%;height:auto;max-height:none;object-fit:contain;margin:0;box-shadow:0 3px 14px #1225381c;border-radius:3px}
+#portfolio-theme .sp-reader .sp-fig span{display:flex;justify-content:space-between;gap:12px;font-size:13px;line-height:1.55;text-align:left;margin-top:10px;color:#516173}
+#portfolio-theme .sp-reader .sp-fig b{color:#006e71;flex:none}
+#portfolio-theme .sp-reader .sp-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;list-style:none;padding:0;background:#fff;margin:1.3em 0}
+#portfolio-theme .sp-reader .sp-flow li{background:#eef7f6;list-style:none;padding:18px 16px;margin:0;font-size:.95em;line-height:1.65}
+#portfolio-theme .sp-reader .sp-flow b{display:block;color:#006365;margin-bottom:5px}
+#portfolio-theme main.sp-deck{max-width:1600px;width:96%;padding:20px clamp(10px,2vw,32px) 32px;margin:18px auto}
+#portfolio-theme .sp-deck .back-link{display:inline-block;margin:0 0 16px;font-size:15px}
+#portfolio-theme .sp-controls,#portfolio-theme .sp-deck-meta{display:flex;gap:10px;align-items:center;justify-content:space-between;color:#2d455e;font-size:14px;word-break:keep-all}
+#portfolio-theme .sp-viewer :is(button,select){font:inherit;padding:0 12px;border:1px solid #cdd9e3;min-height:42px;border-radius:5px;color:#12324b;background:white;cursor:pointer}
+#portfolio-theme .sp-viewer button{flex:none;font-weight:700}
+#portfolio-theme .sp-viewer button:disabled{opacity:.42;cursor:default}
+#portfolio-theme .sp-viewer button:enabled:hover{background:#e6f5f3}
+#portfolio-theme .sp-controls select{flex:1;min-width:0;max-width:410px;text-overflow:ellipsis;font-weight:600}
+#portfolio-theme .sp-canvas{overflow:auto;margin:12px 0;background:#f0f2f4;max-height:calc(100dvh - 282px);min-height:100px}
+#portfolio-theme .sp-canvas img{display:block;width:100%;height:auto;max-height:calc(100dvh - 282px);min-height:100px;object-fit:contain}
+#portfolio-theme .sp-canvas.is-zoom img{width:max(155%,1600px);max-height:none;max-width:none}
+@media(max-width:700px){
+ #portfolio-theme .sp-reader .sp-flow{grid-template-columns:1fr}
+ #portfolio-theme .sp-rows>div{grid-template-columns:1fr;gap:.3em}
+ #portfolio-theme .sp-reader .sp-links a{width:100%;justify-content:center}
+ #portfolio-theme .sp-controls{gap:6px;font-size:13px}
+ #portfolio-theme .sp-viewer :is(button,select){padding:0 8px}
+ #portfolio-theme .sp-deck-meta{font-size:13px}
+ #portfolio-theme .character-document .spirit-card-art .cover-caption{max-width:44cqi;font-size:2.65cqi;word-break:keep-all}
+ #portfolio-theme .character-document .spirit-card-art .cover-kicker{font-size:2.6cqi}
+}
+@media(max-height:520px){
+ #portfolio-theme .sp-canvas,#portfolio-theme .sp-canvas img{max-height:none}
+}
