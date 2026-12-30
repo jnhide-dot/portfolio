@@ -8,6 +8,7 @@ import {mergeAtlasTraits} from './merge-atlas-traits.mjs';
 import {applyCensus,levelNames,writeCensusFiles} from './atlas-census.mjs';
 import {censusPage,characterSurveySection} from './atlas-census-page.mjs';
 import {writeWorkReport} from './atlas-work-report.mjs';
+import {applyProfiles,profileFiles} from './atlas-profiles.mjs';
 
 // Publish a separate derived package. The source atlas and its offline HTML are never changed.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -25,7 +26,7 @@ for(const required of ['anime.json','games.json','bangumi.json','supplement.json
 const versionInputs = [
   path.join(root,'scripts','atlas-moe.mjs'),
   fileURLToPath(import.meta.url),
-  ...['atlas-census.mjs','atlas-census-page.mjs','atlas-work-report.mjs','atlas-work-scope.json'].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
+  ...['atlas-census.mjs','atlas-census-page.mjs','atlas-work-report.mjs','atlas-work-scope.json','atlas-profiles.mjs',...profileFiles].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
   path.join(root,'scripts','merge-atlas-traits.mjs'),path.join(root,'scripts','atlas-trait-glosses.json'),...traitInputs,
   ...['index.html','research.html','app.js','research.js','style.css'].map(file => path.join(source,file)),
   ...['atlas-hosted-loader.js','atlas-fan-discovery.js','atlas-fan-discovery-labels.json','atlas-game-details.json','atlas-travelers.json','enrich-atlas.mjs','atlas-game-art/bluearchive-overlay.json'].map(name => path.join(root,'scripts',name))
@@ -44,7 +45,9 @@ const email=/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/i;
 function sanitize(value,key=''){
  if(privateKeys.test(key)){privacy.privateFields++;return undefined;}
  if(typeof value==='string'){
-  if(absolutePath.test(value)||credentialQuery.test(value)||email.test(value)){privacy.privateStrings++;return undefined;}
+  // Atlas Academy uses an @ suffix for the resolution of the artwork.
+  const publicArt=/^https:\/\/static\.atlasacademy\.io\/(?:JP|NA)\/CharaGraph\/\d+\/[\da-z]+@\d+\.png$/i.test(value);
+  if(absolutePath.test(value)||credentialQuery.test(value)||(email.test(value)&&!publicArt)){privacy.privateStrings++;return undefined;}
   if(internalFile.test(value)){privacy.internalFileReferences++;return undefined;}
   return value;
  }
@@ -60,6 +63,7 @@ const traitReport=mergeAtlasTraits(publicDB,traitBundles,
   JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-trait-glosses.json'),'utf8')));
 const censusBundles=Object.fromEntries(censusNames.map(file=>[file.slice(0,-5),JSON.parse(fs.readFileSync(path.join(censusDir,file),'utf8').replace(/^\uFEFF/,''))]));
 const census=applyCensus(publicDB,censusBundles);
+const profileReport=applyProfiles(publicDB,path.join(root,'scripts'),sanitize,output,generated);
 for(const c of publicDB.characters){
  if(!c.imageDataUrl)continue;
  const match=c.imageDataUrl.match(/^data:(image\/(?:webp|png|jpeg|gif));base64,([A-Za-z0-9+/=]+)$/);
@@ -93,6 +97,7 @@ function lean(c){
  if(c.detailAsset)row.detailAsset=c.detailAsset;
  if(c.fallbackAsset)row.fallbackAsset=c.fallbackAsset;
  if(c.gameFacts)row.gameFacts=c.gameFacts;
+ if(c.intro)row.intro=c.intro;
  if(c.imageUpgrade?.rule)row.imageUpgrade={rule:c.imageUpgrade.rule};
  for(const k of ['variants','battlesuits'])if(c[k])row[k]=c[k].map(v=>typeof v==='string'?v:{name:v.name,nameKorean:v.nameKorean,title:v.title});
  return row;
@@ -112,12 +117,16 @@ const manifest={schemaVersion:1,version,sourceHash,generatedAt:new Date().toISOS
 
 const loader = fs.readFileSync(path.join(root, 'scripts/atlas-hosted-loader.js'), 'utf8');
 manifest.research.characterIndex = sourceIndex;
+manifest.profiles=profileReport;
 manifest.traitCoverage = traitReport;
 manifest.traitCensus = census;
 manifest.censusFiles = censusFiles;
 manifest.traitWorkFollowup = workReport;
 write('data.js',loader);
 let app=fs.readFileSync(path.join(source,'app.js'),'utf8');
+app=app.replace("+'</p><dl>'+(detailGender?", "+'</p>'+(c.intro?'<p class=\"character-intro\">'+esc(c.intro)+'</p>':'')+'<dl>'+(detailGender?");
+app=app.replace("c.imageUpgrade?.rule==='genshindev-exact-identity-portrait'?", "c.imageUpgrade?.rule==='representative-illustration'?' class=\"representative-art\"':c.imageUpgrade?.rule==='genshindev-exact-identity-portrait'?");
+if(!app.includes('class="character-intro"')||!app.includes('class="representative-art"'))throw Error('Profile adapters missing');
 app=app.replace("+'</div>'+(names.length>1?", "+'</div>'+(c.settings?.length?'<h3>캐릭터 설정</h3><p>'+c.settings.map(esc).join(' · ')+'</p>':'')+(names.length>1?");
 app=app.replace("lastRouteHash=location.hash;applyingRoute=false;}","lastRouteHash=location.hash;applyingRoute=false;if(params.getAll('tag').some(t=>!state.tags.includes(t)))writeRoute();}");
 app=app.replace('new URL(v)','new URL(v,location.href)');
@@ -131,6 +140,9 @@ const surveyHeading="+ '<h3>모에속성 근거</h3>'";
 if(!research.includes(surveyHeading)) throw Error('Missing character evidence section');
 research=research.replace(surveyHeading,"+ characterSurveySection(c,esc,link) + '<h3>모에속성 근거</h3>'");
 research=research.replace('const coverageNames = {',"const coverageNames = {traitCensus:'전수조사 자료 수준과 수록 현황',censusChanges:'전수조사 모에속성 추가 기록',");
+research=research.replace("traitExpansion:'분야별 모에속성 확장 기록'","traitExpansion:'12월 1일 속성·설정 편집 기록'")
+ .replace("taxonomy:'속성 분류 근거'","taxonomy:'10월 25일 초기 속성·설정 분류 기록'")
+ .replace("enrichment:'속성 서술 해석 기록'","enrichment:'초기 속성·설정 근거 기록'");
 research='const levelNames='+JSON.stringify(levelNames)+';\n'+characterSurveySection.toString()+'\n'+research;
 research=research.replace('new URL(value)','new URL(value,location.href)');
 research=research.replace('function render() {', `function render() {
@@ -145,6 +157,8 @@ research=research.slice(0,start)+'  function download(value, filename) { return 
 research=research.replaceAll('이 캐릭터 원본 JSON','이 캐릭터 공개 기록 JSON').replaceAll('전체 데이터 JSON','전체 데이터 JSON · 이미지 포함').replaceAll('캐릭터 원본 전체 필드','캐릭터 공개 기록 전체 필드');
 write('research.js',research);
 const css=fs.readFileSync(path.join(source,'style.css'),'utf8')+String.raw`
+.detail-info .character-intro{line-height:1.7;word-break:keep-all;overflow-wrap:anywhere;margin:12px 0 18px}
+.portrait img.representative-art,.table-portrait img.representative-art,.detail-picture img.representative-art,.image-viewer-picture img.representative-art{object-fit:contain;object-position:center;transform:none}
 .atlas-loading{position:fixed;z-index:1000;top:20px;left:50%;transform:translateX(-50%);width:min(520px,calc(100% - 32px));padding:20px 24px;border:1px solid #d7d0c8;border-radius:14px;background:#fffaf4;color:#34302c;box-shadow:0 10px 38px #0002}.atlas-loading[hidden]{display:none}.atlas-loading p{margin:0 0 12px;font-weight:650}.atlas-loading progress{display:block;width:100%;height:8px;accent-color:#b86b45}.atlas-loading button{margin-top:14px;padding:8px 14px;cursor:pointer}.atlas-is-loading #collection,.atlas-is-loading #research-tabs,.atlas-is-loading .research-page .search-box{pointer-events:none;opacity:.55}.portfolio-back{display:block;margin:10px 0 14px;font-size:13px;text-decoration:none}.research-page .portfolio-back{display:inline-block;margin:0 14px 0 0}
 `;
 write('style.css',css);

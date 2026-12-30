@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "643d208921db97db",
+  "version": "5760ec20630e4fd6",
   "sourceHash": "d4e4b2a7f1007ab91b824cd5455652e9377c4daf755fe3bb4bef2a5a17b4b797",
-  "generatedAt": "2026-12-01T16:50:11.420Z",
+  "generatedAt": "2026-12-30T17:18:33.667Z",
   "title": "캐릭터 아틀라스",
   "asOf": "2026-10-25",
   "updatedAt": "2026-11-04",
@@ -10,159 +10,159 @@
     "characters": 95059,
     "anime": 78034,
     "games": 17025,
-    "koreanNames": 21626,
+    "koreanNames": 95059,
     "embeddedImages": 151
   },
   "reader": {
     "shared": {
-      "path": "data/reader-meta.b411b0f841fad936.json.gz",
-      "bytes": 23568,
-      "decodedBytes": 81788,
-      "sha256": "b411b0f841fad936022490c5fb90355cafa7d7fdc34133bf8675945c7a5569fe"
+      "path": "data/reader-meta.b72367b9150a1ddc.json.gz",
+      "bytes": 24918,
+      "decodedBytes": 90034,
+      "sha256": "b72367b9150a1ddcef48bb2f1dcc950047eed75636afe9cba3e4f25105accbd3"
     },
     "parts": [
       {
-        "path": "data/reader-000.86b32ee526f6747e.json.gz",
-        "bytes": 914322,
-        "decodedBytes": 4901322,
-        "sha256": "86b32ee526f6747e625db07fd6e3fbbbd9ad615ff84dbdf6e16b4e865fe771cc",
+        "path": "data/reader-000.a1a3a98780744e5e.json.gz",
+        "bytes": 1179713,
+        "decodedBytes": 5491042,
+        "sha256": "a1a3a98780744e5e03ad184543f9b991f5c9e398ea22ad8afe003ec33fac39b6",
         "records": 5000
       },
       {
-        "path": "data/reader-001.b08524a2d6a51e58.json.gz",
-        "bytes": 662250,
-        "decodedBytes": 3679664,
-        "sha256": "b08524a2d6a51e587f7649e621b3c6bd0eff43f93b3126ede54c80bfcc2baf2a",
+        "path": "data/reader-001.fbfe2f9dcff6106c.json.gz",
+        "bytes": 754481,
+        "decodedBytes": 3995213,
+        "sha256": "fbfe2f9dcff6106c9fe3a0cdf25d9be94fbe5e82248c8d4cdac575fe7b4e69ef",
         "records": 5000
       },
       {
-        "path": "data/reader-002.06f87ab4f24451b9.json.gz",
-        "bytes": 576777,
-        "decodedBytes": 3337901,
-        "sha256": "06f87ab4f24451b9d8f3ea9baa81c83c3fe84cca45bdc794f30209459d7fd828",
+        "path": "data/reader-002.3690de02e0c522dc.json.gz",
+        "bytes": 675138,
+        "decodedBytes": 3683483,
+        "sha256": "3690de02e0c522dc6ab35d318fe7c803c4ec80279769d00903e2b2ce07203702",
         "records": 5000
       },
       {
-        "path": "data/reader-003.4be8ee7984a8103f.json.gz",
-        "bytes": 517806,
-        "decodedBytes": 3149540,
-        "sha256": "4be8ee7984a8103f61b6f101708ea566a4f17176d9d27db808bd611c36118aa3",
+        "path": "data/reader-003.aaa4975a9f92d511.json.gz",
+        "bytes": 623692,
+        "decodedBytes": 3519616,
+        "sha256": "aaa4975a9f92d511db5f934167964efea2c1cf9a44122293c0bc01691570b434",
         "records": 5000
       },
       {
-        "path": "data/reader-004.1bff46646098ac9a.json.gz",
-        "bytes": 471930,
-        "decodedBytes": 3013444,
-        "sha256": "1bff46646098ac9a258b459275b4663b41178dc9ddeec9e405bb5962812d0569",
+        "path": "data/reader-004.47dbff81faec3062.json.gz",
+        "bytes": 578255,
+        "decodedBytes": 3388330,
+        "sha256": "47dbff81faec3062c41c1a7c7e13b486cc922ef5d3b279c6a7d2044060fb7e18",
         "records": 5000
       },
       {
-        "path": "data/reader-005.e64e21626517334e.json.gz",
-        "bytes": 432977,
-        "decodedBytes": 2886092,
-        "sha256": "e64e21626517334e060de2324264f1116a4e136c613fe7e0c17ebfcb8be17333",
+        "path": "data/reader-005.c1dc8b9d86fb654e.json.gz",
+        "bytes": 541307,
+        "decodedBytes": 3269981,
+        "sha256": "c1dc8b9d86fb654e8882e8a0e854a9c02f7ec02a655ac63eb5ce371f9a9b40ed",
         "records": 5000
       },
       {
-        "path": "data/reader-006.89acff2df37c199c.json.gz",
-        "bytes": 405381,
-        "decodedBytes": 2828578,
-        "sha256": "89acff2df37c199c02edd96108d3c8c71a0ebf10c419e1d43f3fbabe7a97cd00",
+        "path": "data/reader-006.51916f933f7fd818.json.gz",
+        "bytes": 513897,
+        "decodedBytes": 3210174,
+        "sha256": "51916f933f7fd8186f51c1c1aa7d7bb72d8909784eac2893148241816a84ef6b",
         "records": 5000
       },
       {
-        "path": "data/reader-007.682824b6a0f6d1a4.json.gz",
-        "bytes": 375314,
-        "decodedBytes": 2758972,
-        "sha256": "682824b6a0f6d1a4ffe5227a0c7a054cf78de1d283cf369e2ec87a1465ba727a",
+        "path": "data/reader-007.c231699050bcaac0.json.gz",
+        "bytes": 481517,
+        "decodedBytes": 3136823,
+        "sha256": "c231699050bcaac083e1576982c5abd828e2e9068b4266870a6c413f2c32b1df",
         "records": 5000
       },
       {
-        "path": "data/reader-008.3523f8b6a016f7cc.json.gz",
-        "bytes": 330986,
-        "decodedBytes": 2687413,
-        "sha256": "3523f8b6a016f7cc5059616a20751f7f6886b9d1bb20bbd8653fd71d997459bf",
+        "path": "data/reader-008.60e9f4a799ef10b2.json.gz",
+        "bytes": 439493,
+        "decodedBytes": 3078380,
+        "sha256": "60e9f4a799ef10b274a79d8e1625ce53f17000903c038b2f3eb0171e53d0eee9",
         "records": 5000
       },
       {
-        "path": "data/reader-009.b851e617446ba597.json.gz",
-        "bytes": 325418,
-        "decodedBytes": 2645715,
-        "sha256": "b851e617446ba597180dd3cadf44e2677801d8d19715f9be1f40444b0bd4fc7e",
+        "path": "data/reader-009.2b1123a04e083a18.json.gz",
+        "bytes": 429531,
+        "decodedBytes": 3022323,
+        "sha256": "2b1123a04e083a18c90dd81cbca5a04ab9b4f7f2df70e0e1f1bf747dc2d75ddc",
         "records": 5000
       },
       {
-        "path": "data/reader-010.00284dee9d7fe52d.json.gz",
-        "bytes": 253035,
-        "decodedBytes": 2583385,
-        "sha256": "00284dee9d7fe52d79d816313f2036bd05a76c5729130dbc2c99b54602d1667d",
+        "path": "data/reader-010.2d03c4c57384a804.json.gz",
+        "bytes": 359481,
+        "decodedBytes": 2980429,
+        "sha256": "2d03c4c57384a804dfd707a9de69c68942f95a6afa9e8a1a2c370396078d6d24",
         "records": 5000
       },
       {
-        "path": "data/reader-011.f62f597c70a01452.json.gz",
-        "bytes": 261818,
-        "decodedBytes": 2511412,
-        "sha256": "f62f597c70a0145255cfa3a3fae95d24c956178cc4485732de5f7d36baa3b7bb",
+        "path": "data/reader-011.fff0de0c85309af0.json.gz",
+        "bytes": 364863,
+        "decodedBytes": 2882782,
+        "sha256": "fff0de0c85309af00a72c5595053bd88e4adfcefe9cec8c0037f551ee4fb8f2a",
         "records": 5000
       },
       {
-        "path": "data/reader-012.d0fe6ff4841daeff.json.gz",
-        "bytes": 256798,
-        "decodedBytes": 2515970,
-        "sha256": "d0fe6ff4841daeffd735ff4c10e98fedfb93d6d35dff6de196bfc6d1962ab7d0",
+        "path": "data/reader-012.a749a163889b881c.json.gz",
+        "bytes": 355145,
+        "decodedBytes": 2882168,
+        "sha256": "a749a163889b881cf314f94fccab1b054627dce82d9719f3b290c5ebc195c9e1",
         "records": 5000
       },
       {
-        "path": "data/reader-013.b57ae9b9a2b9dec8.json.gz",
-        "bytes": 257167,
-        "decodedBytes": 2589060,
-        "sha256": "b57ae9b9a2b9dec8c2298678cb4a0b986fffbe94f47dd6e78f018d0e5c2f6fb7",
+        "path": "data/reader-013.10cd61f7de3a7309.json.gz",
+        "bytes": 356597,
+        "decodedBytes": 2972698,
+        "sha256": "10cd61f7de3a7309349ff47a761f2a847346f7622506dd087d29435fbba39f58",
         "records": 5000
       },
       {
-        "path": "data/reader-014.879244be455db0ad.json.gz",
-        "bytes": 253815,
-        "decodedBytes": 2529233,
-        "sha256": "879244be455db0ad77d8d09e5e35e2b032907fcd3fc0c752d32b545ec36b9657",
+        "path": "data/reader-014.c5c40a521ee1cedc.json.gz",
+        "bytes": 357115,
+        "decodedBytes": 2913113,
+        "sha256": "c5c40a521ee1cedce169641a4ca1f398f278adfbce13aaf2f92fc7305c2a83d3",
         "records": 5000
       },
       {
-        "path": "data/reader-015.e8b38d8b33b1ae43.json.gz",
-        "bytes": 309813,
-        "decodedBytes": 3386156,
-        "sha256": "e8b38d8b33b1ae4346032e75096d07143962f5c9a00929be36fa07b9f2a422d7",
+        "path": "data/reader-015.4da38c47dfb8e953.json.gz",
+        "bytes": 487319,
+        "decodedBytes": 3907449,
+        "sha256": "4da38c47dfb8e953c0a94d58811dd3e78a3d71c50db393b08ae0ee7da068db14",
         "records": 5000
       },
       {
-        "path": "data/reader-016.33c0835575a9364e.json.gz",
-        "bytes": 294967,
-        "decodedBytes": 3197611,
-        "sha256": "33c0835575a9364ec20371c3ecb76ff9b7419e363422ba4316d1ff3f9bac5b6f",
+        "path": "data/reader-016.4ec60e71bc42f878.json.gz",
+        "bytes": 379362,
+        "decodedBytes": 3668331,
+        "sha256": "4ec60e71bc42f878f73dbd171641d528b3f0788a78baf3f6c256d6527ed16fec",
         "records": 5000
       },
       {
-        "path": "data/reader-017.b67e808e4247998d.json.gz",
-        "bytes": 239687,
-        "decodedBytes": 2872458,
-        "sha256": "b67e808e4247998d37f412e9f55d5bffe8386de1801f2d5e0201f084b64ae99c",
+        "path": "data/reader-017.37d7d336371480ca.json.gz",
+        "bytes": 448070,
+        "decodedBytes": 4291545,
+        "sha256": "37d7d336371480caa013b0e8baf8417588ebbe5ca4455c06c5bbc0873bdc1d53",
         "records": 5000
       },
       {
-        "path": "data/reader-018.6ab07b2f74b24fdb.json.gz",
-        "bytes": 283831,
-        "decodedBytes": 2930646,
-        "sha256": "6ab07b2f74b24fdb50c61f1b13655d142937bd300a42388bd6ff042775953079",
+        "path": "data/reader-018.9c15b977eb642177.json.gz",
+        "bytes": 402043,
+        "decodedBytes": 3292406,
+        "sha256": "9c15b977eb642177349c8bb512b53282bfac3da34b4e4969705628e7acacd8ae",
         "records": 5000
       },
       {
-        "path": "data/reader-019.8fba6f793151d398.json.gz",
-        "bytes": 3832,
-        "decodedBytes": 27881,
-        "sha256": "8fba6f793151d3981856676d7088ac9ad0730124671333cf22277ae7e3e7b828",
+        "path": "data/reader-019.cab2b6966e916f1b.json.gz",
+        "bytes": 5910,
+        "decodedBytes": 37417,
+        "sha256": "cab2b6966e916f1bff27bc5b18095bc5f7d6c4ffc28745add58ad48f066962de",
         "records": 59
       }
     ],
-    "transferBytes": 7451492
+    "transferBytes": 9757847
   },
   "research": {
     "fields": {
@@ -170,10 +170,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-meta.c836e7d75cec0e61.json.gz",
+            "path": "data/research-meta.c127534e5c8c8209.json.gz",
             "bytes": 293,
             "decodedBytes": 327,
-            "sha256": "c836e7d75cec0e61ef8b5953f5b2bf0bca3069adc3be9d5b7a099c4dcf6461b5"
+            "sha256": "c127534e5c8c820990f8c5f2b389145331e42e158c27aab64bff4e2ea9e12948"
           }
         ]
       },
@@ -181,10 +181,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-labels.1464a76f04a86cbf.json.gz",
-            "bytes": 12751,
+            "path": "data/research-labels.6342f31aa52804ad.json.gz",
+            "bytes": 12752,
             "decodedBytes": 26325,
-            "sha256": "1464a76f04a86cbfef201b92d4c02bafc84ed43548f365d86610efaf47506c7e"
+            "sha256": "6342f31aa52804add9bbdea10bacbab56d9eda97f0911c0e215408c37d47b544"
           }
         ]
       },
@@ -192,263 +192,291 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-characters-000.8f5fba2b35349c02.json.gz",
-            "bytes": 1118820,
-            "decodedBytes": 8384335,
-            "sha256": "8f5fba2b35349c022157e758c33bea558cbb79022ac7d741950af81c32b8a6de",
-            "records": 1123
+            "path": "data/research-characters-000.dedb1b42930aa0ff.json.gz",
+            "bytes": 1204247,
+            "decodedBytes": 8388047,
+            "sha256": "dedb1b42930aa0ff21fe851378bc79080d3c3a2aa49cf7856c6df8375a8d1201",
+            "records": 1060
           },
           {
-            "path": "data/research-characters-001.d1c7b71f34076fbe.json.gz",
-            "bytes": 1010520,
-            "decodedBytes": 8385887,
-            "sha256": "d1c7b71f34076fbe631f274915f2c1f82f3ee50f5fe2f6b2bd38eb9b31c70eb0",
-            "records": 1526
+            "path": "data/research-characters-001.d8378accf74fcce4.json.gz",
+            "bytes": 1135271,
+            "decodedBytes": 8388317,
+            "sha256": "d8378accf74fcce42ddad171cb12b078d5815b6e25a9ee5860557b81596c4bf5",
+            "records": 1396
           },
           {
-            "path": "data/research-characters-002.a16b301afdd067c3.json.gz",
-            "bytes": 976419,
-            "decodedBytes": 8387245,
-            "sha256": "a16b301afdd067c3d94d766394f9d4540e215fd116a8e52e8ddf18bafb586a39",
-            "records": 1727
+            "path": "data/research-characters-002.4da040f50e7ab58d.json.gz",
+            "bytes": 1009878,
+            "decodedBytes": 8386569,
+            "sha256": "4da040f50e7ab58d44d94c6cb11749faed14baf2dbb3d2022f9f2608aefe8b72",
+            "records": 1641
           },
           {
-            "path": "data/research-characters-003.a5701a1b0ceffd1e.json.gz",
-            "bytes": 951243,
-            "decodedBytes": 8386849,
-            "sha256": "a5701a1b0ceffd1e5b13aee6d2fbadeeb10968ab71f12a806c1d4d51a8848102",
-            "records": 1898
+            "path": "data/research-characters-003.ecceb86859df1c32.json.gz",
+            "bytes": 988586,
+            "decodedBytes": 8388394,
+            "sha256": "ecceb86859df1c3290401cdae1bf19032f905aee09b6fd3734ebe4f887dda679",
+            "records": 1782
           },
           {
-            "path": "data/research-characters-004.dbe43901a6003f22.json.gz",
-            "bytes": 949443,
-            "decodedBytes": 8384864,
-            "sha256": "dbe43901a6003f22a598cc4bd431990957cb4e8b733bbc526608c181ade4627d",
-            "records": 2027
+            "path": "data/research-characters-004.9ce596227059e73c.json.gz",
+            "bytes": 983991,
+            "decodedBytes": 8386973,
+            "sha256": "9ce596227059e73ce3d342547d1c3b0c9b135aaa4c8a8829617f58c4defd7a04",
+            "records": 1897
           },
           {
-            "path": "data/research-characters-005.854013a7be17071b.json.gz",
-            "bytes": 928881,
-            "decodedBytes": 8385626,
-            "sha256": "854013a7be17071baa6cc518db5d5b70b390405ab82d84ef45037ea305ac97f4",
-            "records": 2176
-          },
-          {
-            "path": "data/research-characters-006.97abe32306d11d2d.json.gz",
-            "bytes": 912191,
-            "decodedBytes": 8386657,
-            "sha256": "97abe32306d11d2d1ed6cbd328f3d1e1ea017170d228192bb23d7dcc465162f4",
-            "records": 2291
-          },
-          {
-            "path": "data/research-characters-007.82d50c356c9987df.json.gz",
-            "bytes": 892112,
-            "decodedBytes": 8386237,
-            "sha256": "82d50c356c9987dff986bee1d391354071bd6eb321cbea962a36db72e92d3948",
-            "records": 2379
-          },
-          {
-            "path": "data/research-characters-008.71be40731e468bae.json.gz",
-            "bytes": 859333,
-            "decodedBytes": 8385608,
-            "sha256": "71be40731e468bae1df71f811a1e9601bff0124279ce71af1aaa9167c66723cb",
-            "records": 2455
-          },
-          {
-            "path": "data/research-characters-009.e8cdb30346990a1f.json.gz",
-            "bytes": 838401,
-            "decodedBytes": 8388057,
-            "sha256": "e8cdb30346990a1f18222321a318be16a4cfe2012f0b676b0cb6ca11dd9d6e62",
-            "records": 2501
-          },
-          {
-            "path": "data/research-characters-010.7bc5bb569b434e4b.json.gz",
-            "bytes": 811517,
-            "decodedBytes": 8388007,
-            "sha256": "7bc5bb569b434e4bb720fad95ee73d8a579addf6120929431b3d6b2a6708902f",
-            "records": 2566
-          },
-          {
-            "path": "data/research-characters-011.a49c1f09f85864b8.json.gz",
-            "bytes": 792371,
-            "decodedBytes": 8387228,
-            "sha256": "a49c1f09f85864b89545ab6e123ca8dd9b69e697570cb9ba5915d7ac7a9de656",
-            "records": 2610
-          },
-          {
-            "path": "data/research-characters-012.9507918f623467af.json.gz",
-            "bytes": 765299,
-            "decodedBytes": 8386240,
-            "sha256": "9507918f623467af3b04010f0b7d24cef6b17216f8c704afc77d07cb81ea6edb",
-            "records": 2661
-          },
-          {
-            "path": "data/research-characters-013.74dac1adc8043797.json.gz",
-            "bytes": 740631,
-            "decodedBytes": 8386062,
-            "sha256": "74dac1adc8043797189c812ff4ba76e11f642d3d56da1fa270706b6d33e7a270",
-            "records": 2693
-          },
-          {
-            "path": "data/research-characters-014.3ed6949280ad930f.json.gz",
-            "bytes": 715438,
-            "decodedBytes": 8387938,
-            "sha256": "3ed6949280ad930f6a90e18a226b433252cf6909212bac8189de2428e325e8fe",
-            "records": 2732
-          },
-          {
-            "path": "data/research-characters-015.ecaf88750db3879c.json.gz",
-            "bytes": 704613,
-            "decodedBytes": 8388073,
-            "sha256": "ecaf88750db3879cf77da62ea194a125ed9dd7fe619f3185543fd1a19d24d37e",
-            "records": 2754
-          },
-          {
-            "path": "data/research-characters-016.df8a390c8768742e.json.gz",
-            "bytes": 645250,
-            "decodedBytes": 8386119,
-            "sha256": "df8a390c8768742e29135553325b02dff7123fef2233367895057bb777255285",
-            "records": 2812
-          },
-          {
-            "path": "data/research-characters-017.41fa3e95615d05e9.json.gz",
-            "bytes": 642110,
-            "decodedBytes": 8388361,
-            "sha256": "41fa3e95615d05e94c890a243e6306c267f68ba6e57b3c97865509982591e7a1",
-            "records": 2834
-          },
-          {
-            "path": "data/research-characters-018.986ed70c53424ea9.json.gz",
-            "bytes": 537260,
+            "path": "data/research-characters-005.1fae6f1b32c6a19b.json.gz",
+            "bytes": 972033,
             "decodedBytes": 8386821,
-            "sha256": "986ed70c53424ea9118d37426be7eb212d0aecf28d91929471ddb71338d33867",
-            "records": 2893
+            "sha256": "1fae6f1b32c6a19b7b1c73a69d1fddc9ec0f413757638e3f0d307f2d8ee7e3fe",
+            "records": 2015
           },
           {
-            "path": "data/research-characters-019.b400602df68e54bc.json.gz",
-            "bytes": 576024,
-            "decodedBytes": 8386371,
-            "sha256": "b400602df68e54bcc59ece3a31b5396da491fae2982c9b2477e2d1ccc5bc83ac",
-            "records": 2915
+            "path": "data/research-characters-006.c6576cb195ea0202.json.gz",
+            "bytes": 948670,
+            "decodedBytes": 8386625,
+            "sha256": "c6576cb195ea0202d0490721c40020b87b7e990b6b8c2467c70672ad8ee70141",
+            "records": 2118
           },
           {
-            "path": "data/research-characters-020.7362d050550bd203.json.gz",
-            "bytes": 576886,
-            "decodedBytes": 8387947,
-            "sha256": "7362d050550bd2037dfae642bdf506b6df102f6dd5396ebea341bf3c4551323a",
-            "records": 2882
+            "path": "data/research-characters-007.d543f85bdaff51b7.json.gz",
+            "bytes": 937510,
+            "decodedBytes": 8385953,
+            "sha256": "d543f85bdaff51b71468b3b94bd5c78b0738e6875e71038fa9cee69dd7e80de8",
+            "records": 2175
           },
           {
-            "path": "data/research-characters-021.4cdeb12c9f5443db.json.gz",
-            "bytes": 419580,
-            "decodedBytes": 8386767,
-            "sha256": "4cdeb12c9f5443dbb66f9f453953e83cb60955103ce5ed5bc97afd19b93cfc23",
-            "records": 2938
-          },
-          {
-            "path": "data/research-characters-022.2541834f66a32d84.json.gz",
-            "bytes": 385386,
-            "decodedBytes": 8387754,
-            "sha256": "2541834f66a32d845c5258cce93871acc4bddcd7a5d4d655bf772ac2ffea0f72",
-            "records": 2986
-          },
-          {
-            "path": "data/research-characters-023.2e54a698342bc933.json.gz",
-            "bytes": 400376,
-            "decodedBytes": 8388472,
-            "sha256": "2e54a698342bc9338f86a02d11f759d3f9967f1c845e7f8c756b8c1e866901ba",
-            "records": 3061
-          },
-          {
-            "path": "data/research-characters-024.ae1a0fd80924be66.json.gz",
-            "bytes": 410564,
-            "decodedBytes": 8388435,
-            "sha256": "ae1a0fd80924be667f91eb3a71580b70574160ca785d851fa0c87e796d536623",
-            "records": 3048
-          },
-          {
-            "path": "data/research-characters-025.9c4480e2e0cd868c.json.gz",
-            "bytes": 396168,
-            "decodedBytes": 8387907,
-            "sha256": "9c4480e2e0cd868cda23236394117e5c9000e014fbd3bc7f715a7be73d45d3fd",
-            "records": 3014
-          },
-          {
-            "path": "data/research-characters-026.3f9479fc709f1002.json.gz",
-            "bytes": 392284,
-            "decodedBytes": 8386683,
-            "sha256": "3f9479fc709f1002c0aa7e61eb5e160b59bdff6552ad17f06e7c333402af3404",
-            "records": 2971
-          },
-          {
-            "path": "data/research-characters-027.e9828bfa5e23426d.json.gz",
-            "bytes": 387140,
-            "decodedBytes": 8386988,
-            "sha256": "e9828bfa5e23426d4e39c6290c7ba9b1a539bc811d4ed34a66d902361accac79",
-            "records": 3049
-          },
-          {
-            "path": "data/research-characters-028.8b3f4ed645b3b217.json.gz",
-            "bytes": 433487,
-            "decodedBytes": 8388576,
-            "sha256": "8b3f4ed645b3b217af9ba6fc126a2fca1af6f7b96c7fc91f07f4d22eb70ec924",
-            "records": 2984
-          },
-          {
-            "path": "data/research-characters-029.70a3ab5ce23a6931.json.gz",
-            "bytes": 449060,
-            "decodedBytes": 8385796,
-            "sha256": "70a3ab5ce23a6931ca54da8bc2abee5ba14550a55cdaafdac4b936efa082ce50",
-            "records": 2219
-          },
-          {
-            "path": "data/research-characters-030.12952333c1678b56.json.gz",
-            "bytes": 464186,
-            "decodedBytes": 8387221,
-            "sha256": "12952333c1678b56b8d551b4f88d7abfdbe3b5667d1968bd2118d22e19fcb018",
-            "records": 2154
-          },
-          {
-            "path": "data/research-characters-031.306d7ab609481d13.json.gz",
-            "bytes": 324337,
-            "decodedBytes": 8387467,
-            "sha256": "306d7ab609481d133a2fef889296bfc89e6a77a4168a6414a9e980482ddadd13",
-            "records": 2927
-          },
-          {
-            "path": "data/research-characters-032.3ade062c4eee0444.json.gz",
-            "bytes": 315747,
-            "decodedBytes": 8387157,
-            "sha256": "3ade062c4eee04442650c442b48af3b7dbe94516124c9eeac31cff281a2a97f5",
+            "path": "data/research-characters-008.5e28641e187c107d.json.gz",
+            "bytes": 914779,
+            "decodedBytes": 8385116,
+            "sha256": "5e28641e187c107dd7cc565a8505bb7ff48ed912541e3345353c330874e51263",
             "records": 2249
           },
           {
-            "path": "data/research-characters-033.ee562c54865805f6.json.gz",
-            "bytes": 374451,
-            "decodedBytes": 8386911,
-            "sha256": "ee562c54865805f6107a49c6808e9448ddb78a7ce7d7b82fac96ee1ad7d1347e",
-            "records": 3201
+            "path": "data/research-characters-009.28f5474821908ad6.json.gz",
+            "bytes": 890879,
+            "decodedBytes": 8388113,
+            "sha256": "28f5474821908ad64a34722a965acd51d776f984040111aab30a8b52d3e7299d",
+            "records": 2277
           },
           {
-            "path": "data/research-characters-034.c147c8202e6983c4.json.gz",
-            "bytes": 280486,
-            "decodedBytes": 8388577,
-            "sha256": "c147c8202e6983c4506c0d762c78279f72002952d1e2baf5c6774455ddd8f5d6",
-            "records": 2927
+            "path": "data/research-characters-010.1d6c31ffb266eaaa.json.gz",
+            "bytes": 870075,
+            "decodedBytes": 8387077,
+            "sha256": "1d6c31ffb266eaaa37d14f6cde2bf3b1f410d861fff4ba2795b6b4bfe7410d08",
+            "records": 2343
           },
           {
-            "path": "data/research-characters-035.237931c4fc477d51.json.gz",
-            "bytes": 347394,
-            "decodedBytes": 8387252,
-            "sha256": "237931c4fc477d516e7325fe528a071ded2bbe33e4c59d1f13531d369750e7a6",
-            "records": 2835
+            "path": "data/research-characters-011.59d76c5ff0eee765.json.gz",
+            "bytes": 844590,
+            "decodedBytes": 8387291,
+            "sha256": "59d76c5ff0eee76517882ebfc47e246b0b481737e401319fdbf35010d20c3a4c",
+            "records": 2366
           },
           {
-            "path": "data/research-characters-036.9da4e590f17e092a.json.gz",
-            "bytes": 206712,
-            "decodedBytes": 5193440,
-            "sha256": "9da4e590f17e092a19d8fb70d4991ab65c432ecef3b44547c19b88cf545ca973",
-            "records": 2041
+            "path": "data/research-characters-012.f20e1d0b50eae5f5.json.gz",
+            "bytes": 833456,
+            "decodedBytes": 8388144,
+            "sha256": "f20e1d0b50eae5f5106be7b6d695d71e8ac702cc832a155186b3757fa7657fa7",
+            "records": 2390
+          },
+          {
+            "path": "data/research-characters-013.0e2ac878ad0e7236.json.gz",
+            "bytes": 809532,
+            "decodedBytes": 8387573,
+            "sha256": "0e2ac878ad0e72368530363241c5f84091c70588f6f306ea4166632ab22b905d",
+            "records": 2448
+          },
+          {
+            "path": "data/research-characters-014.cf5371f846ecb254.json.gz",
+            "bytes": 787614,
+            "decodedBytes": 8387276,
+            "sha256": "cf5371f846ecb25492477f7df3917427e3fcf2d79bbad9166bba718c4057a0ce",
+            "records": 2455
+          },
+          {
+            "path": "data/research-characters-015.6e96945906d76f71.json.gz",
+            "bytes": 768704,
+            "decodedBytes": 8384876,
+            "sha256": "6e96945906d76f71bb1b15269299bc5140ee8475ddc98aa30595b32e3b354af5",
+            "records": 2489
+          },
+          {
+            "path": "data/research-characters-016.de61f3a087971883.json.gz",
+            "bytes": 740530,
+            "decodedBytes": 8387792,
+            "sha256": "de61f3a0879718830cf957eea51a217ba23b62827b93e104f3ee4cd375148310",
+            "records": 2517
+          },
+          {
+            "path": "data/research-characters-017.716f18494be58e4b.json.gz",
+            "bytes": 714529,
+            "decodedBytes": 8385879,
+            "sha256": "716f18494be58e4bc167a963e732b41da063ff96c2cfb30f0ef340afc12be599",
+            "records": 2513
+          },
+          {
+            "path": "data/research-characters-018.5b73d15af9a69e32.json.gz",
+            "bytes": 701199,
+            "decodedBytes": 8386972,
+            "sha256": "5b73d15af9a69e328ce2cc7a1fa31ef9129a3d4134a2ed4c7af6677ed28d128e",
+            "records": 2609
+          },
+          {
+            "path": "data/research-characters-019.fbf216709d28e24c.json.gz",
+            "bytes": 622474,
+            "decodedBytes": 8386417,
+            "sha256": "fbf216709d28e24cab1218851a1447bf3c97edee928b671dee162c5fca8d122b",
+            "records": 2557
+          },
+          {
+            "path": "data/research-characters-020.61a1a2e6b05de38b.json.gz",
+            "bytes": 627870,
+            "decodedBytes": 8386219,
+            "sha256": "61a1a2e6b05de38b9931434a75e6853e56a5a952029e6264d9f1e87fc5e614b4",
+            "records": 2621
+          },
+          {
+            "path": "data/research-characters-021.70fd886159e86ad3.json.gz",
+            "bytes": 626632,
+            "decodedBytes": 8386657,
+            "sha256": "70fd886159e86ad32c09a6c0b9fbf8063665fed0fcc114dde6ef043895c891a1",
+            "records": 2651
+          },
+          {
+            "path": "data/research-characters-022.1f08e39266f43bfb.json.gz",
+            "bytes": 596973,
+            "decodedBytes": 8387521,
+            "sha256": "1f08e39266f43bfb6b66623a3ee77d2a73cbf76d310259ccbf63ac41fb9cea04",
+            "records": 2589
+          },
+          {
+            "path": "data/research-characters-023.16d1ef3e79261d04.json.gz",
+            "bytes": 458180,
+            "decodedBytes": 8386327,
+            "sha256": "16d1ef3e79261d043c0dc5988e09f2158a05737ea7fbf98d226e7be236cc0022",
+            "records": 2659
+          },
+          {
+            "path": "data/research-characters-024.f2a871588c4df97c.json.gz",
+            "bytes": 473490,
+            "decodedBytes": 8387950,
+            "sha256": "f2a871588c4df97c74722bdba7759d6c8a3c7de9f2f23d605e7544a42d4efdf9",
+            "records": 2664
+          },
+          {
+            "path": "data/research-characters-025.81388bd7dfaa09cd.json.gz",
+            "bytes": 456938,
+            "decodedBytes": 8387614,
+            "sha256": "81388bd7dfaa09cd0e4b13e453408b766c2d68dc7e1f5aa54358aa0a84ce5422",
+            "records": 2769
+          },
+          {
+            "path": "data/research-characters-026.e3dfc4e062b7429f.json.gz",
+            "bytes": 459614,
+            "decodedBytes": 8388502,
+            "sha256": "e3dfc4e062b7429fa505a7b08abf91ca9596c92e79cc97ea287a45555338eb2e",
+            "records": 2767
+          },
+          {
+            "path": "data/research-characters-027.72a65107cfbf9569.json.gz",
+            "bytes": 473737,
+            "decodedBytes": 8385252,
+            "sha256": "72a65107cfbf956947fb2dcc625675f4233a2e6a3e87c559232806ac60748044",
+            "records": 2725
+          },
+          {
+            "path": "data/research-characters-028.8b6fb3cf35dd62bd.json.gz",
+            "bytes": 445801,
+            "decodedBytes": 8387152,
+            "sha256": "8b6fb3cf35dd62bdda4756c43cd4073806be64dbe18c8bd341a9295381283ad6",
+            "records": 2689
+          },
+          {
+            "path": "data/research-characters-029.3f0550425e34dbc6.json.gz",
+            "bytes": 441407,
+            "decodedBytes": 8388302,
+            "sha256": "3f0550425e34dbc663a8b532b9f7258bb4c80d033051b0959ffa95eebc1dee28",
+            "records": 2735
+          },
+          {
+            "path": "data/research-characters-030.22e7c09f5ec1e0a9.json.gz",
+            "bytes": 448173,
+            "decodedBytes": 8386407,
+            "sha256": "22e7c09f5ec1e0a9e34bbd57086eb4ea30b6520e75b1ff86a57817a9c06b837e",
+            "records": 2784
+          },
+          {
+            "path": "data/research-characters-031.eb773f1479cd1bda.json.gz",
+            "bytes": 545224,
+            "decodedBytes": 8385843,
+            "sha256": "eb773f1479cd1bda4cfc9dbc3db6f8495fee7f27c124a27af79e84a154e75bfc",
+            "records": 2519
+          },
+          {
+            "path": "data/research-characters-032.cecb259c18e10e6a.json.gz",
+            "bytes": 489437,
+            "decodedBytes": 8386149,
+            "sha256": "cecb259c18e10e6a3ea604e82bfbe97860089ace15f2353b3a96d729fbb3cccf",
+            "records": 1789
+          },
+          {
+            "path": "data/research-characters-033.8689ee6f20729ae6.json.gz",
+            "bytes": 535905,
+            "decodedBytes": 8387468,
+            "sha256": "8689ee6f20729ae6b2f2b02b50ef90ca8920c604c1036f3cb2284f3cb7ae3671",
+            "records": 2032
+          },
+          {
+            "path": "data/research-characters-034.7c751cfd79510bf4.json.gz",
+            "bytes": 383129,
+            "decodedBytes": 8386538,
+            "sha256": "7c751cfd79510bf49676d43a5c3107a7265ad23855a52c777e1c834c296133c5",
+            "records": 2385
+          },
+          {
+            "path": "data/research-characters-035.e0001a63a882d6c4.json.gz",
+            "bytes": 364772,
+            "decodedBytes": 8386536,
+            "sha256": "e0001a63a882d6c443d91d1e4534d2b0bab250c2f19ee69839bfe5625383f926",
+            "records": 2033
+          },
+          {
+            "path": "data/research-characters-036.a1156a2722baf16c.json.gz",
+            "bytes": 438508,
+            "decodedBytes": 8385282,
+            "sha256": "a1156a2722baf16cf7f69f03d49e37992be3e75a0e51136af81de88fc81c3384",
+            "records": 2132
+          },
+          {
+            "path": "data/research-characters-037.edfcd5e0a1598c2d.json.gz",
+            "bytes": 443489,
+            "decodedBytes": 8387287,
+            "sha256": "edfcd5e0a1598c2d998f984c9235c8e0e6d81657b73634b7c4ea2ad0a358521e",
+            "records": 2155
+          },
+          {
+            "path": "data/research-characters-038.54331751f02af0d0.json.gz",
+            "bytes": 356307,
+            "decodedBytes": 8387918,
+            "sha256": "54331751f02af0d0dcdac4fec13854ec2eec02b5fc78a2ff5071d0d1cbad8572",
+            "records": 2330
+          },
+          {
+            "path": "data/research-characters-039.119d1ceca6366c17.json.gz",
+            "bytes": 465356,
+            "decodedBytes": 8386027,
+            "sha256": "119d1ceca6366c172807cffb5da832830242024418615d83989969f44e1c7d82",
+            "records": 2406
+          },
+          {
+            "path": "data/research-characters-040.cd003c3cd804c5db.json.gz",
+            "bytes": 355063,
+            "decodedBytes": 7158421,
+            "sha256": "cd003c3cd804c5dbcd59c35ff8d1d74cea9cafef98511b6c1a26863fc9ae39ae",
+            "records": 2328
           }
         ]
       },
@@ -456,11 +484,11 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-taxonomy-000.c3a7397e3f14f539.json.gz",
-            "bytes": 8590,
-            "decodedBytes": 48670,
-            "sha256": "c3a7397e3f14f5390c33ad73b0a2898ad418e407826c98f9fd9e8a0a4e3bb38c",
-            "records": 95
+            "path": "data/research-taxonomy-000.01a690b5bedfffdf.json.gz",
+            "bytes": 9917,
+            "decodedBytes": 56916,
+            "sha256": "01a690b5bedfffdfe7a497314f0690bc4dfa8173b8c705ccdb352cbe79775535",
+            "records": 108
           }
         ]
       },
@@ -468,10 +496,10 @@
         "type": "value",
         "parts": [
           {
-            "path": "data/research-coverage.da4ccdcd09345cf5.json.gz",
-            "bytes": 534892,
-            "decodedBytes": 5695624,
-            "sha256": "da4ccdcd09345cf556f7a57597c8f5afbbb9a6effc8251eea2f6f61b88e49031"
+            "path": "data/research-coverage.d8d88ae23bd88db6.json.gz",
+            "bytes": 534983,
+            "decodedBytes": 5695977,
+            "sha256": "d8d88ae23bd88db69ef9d03ad8df4b7558f947df649a479e098332c9854259dd"
           }
         ]
       },
@@ -574,21 +602,21 @@
         "type": "array",
         "parts": [
           {
-            "path": "data/research-settingTaxonomy-000.31c4d98863f44635.json.gz",
-            "bytes": 18784,
-            "decodedBytes": 161528,
-            "sha256": "31c4d98863f446357b4023b17011dbcfd166bacadb3a6be5346fb8b8c3641202",
-            "records": 241
+            "path": "data/research-settingTaxonomy-000.34ce6d049d02fc60.json.gz",
+            "bytes": 19942,
+            "decodedBytes": 166730,
+            "sha256": "34ce6d049d02fc60814ecc268eb9fffa6de3d0d30e215b983400628d96849bff",
+            "records": 248
           }
         ]
       }
     },
-    "transferBytes": 27068454,
+    "transferBytes": 31703463,
     "characterIndex": {
-      "path": "data/source-index.7e03e8d5de655659.json.gz",
-      "bytes": 384727,
-      "decodedBytes": 2648672,
-      "sha256": "7e03e8d5de6556593b973ed94c011f075baecced30f82886e96a19836358ad85"
+      "path": "data/source-index.b386bb3b311e58d9.json.gz",
+      "bytes": 384896,
+      "decodedBytes": 2650165,
+      "sha256": "b386bb3b311e58d9adab111a07cf387f99ca69646b60054f79162d38b831207f"
     }
   },
   "images": {
@@ -1664,6 +1692,27 @@
     "images": "JSON 내보내기 시 별도 보관한 원래 이미지 바이트를 imageDataUrl로 복원합니다.",
     "omitted": "비공개 작업 경로·전송 진단만 공개본에서 제외합니다."
   },
+  "profiles": {
+    "anime": {
+      "total": 78034,
+      "hangul": 78034,
+      "biographies": 12147,
+      "summary": 683,
+      "withoutBiography": 65887
+    },
+    "game": {
+      "total": 17025,
+      "hangul": 16641,
+      "biographies": 17024,
+      "summary": 0,
+      "withoutBiography": 1
+    },
+    "portraits": {
+      "replaced": 13152,
+      "retained": 638,
+      "missing": 3235
+    }
+  },
   "traitCoverage": {
     "revision": "2026-12-01",
     "before": {
@@ -1705,58 +1754,58 @@
     "revision": "2026-12-02",
     "total": {
       "total": 95059,
-      "profile": 54486,
-      "excerpt": 7889,
-      "roster": 32684,
+      "profile": 55502,
+      "excerpt": 13157,
+      "roster": 26400,
       "unavailable": 0,
-      "tagged": 4992,
-      "newlyTagged": 4057,
-      "added": 7360
+      "tagged": 5426,
+      "newlyTagged": 4491,
+      "added": 8111
     },
     "media": {
       "anime": {
         "total": 78034,
-        "profile": 46789,
-        "excerpt": 6860,
-        "roster": 24385,
+        "profile": 46826,
+        "excerpt": 11372,
+        "roster": 19836,
         "unavailable": 0,
-        "tagged": 4271,
-        "newlyTagged": 3841,
-        "added": 7041
+        "tagged": 4500,
+        "newlyTagged": 4070,
+        "added": 7489
       },
       "game": {
         "total": 17025,
-        "profile": 7697,
-        "excerpt": 1029,
-        "roster": 8299,
+        "profile": 8676,
+        "excerpt": 1785,
+        "roster": 6564,
         "unavailable": 0,
-        "tagged": 721,
-        "newlyTagged": 216,
-        "added": 319
+        "tagged": 926,
+        "newlyTagged": 421,
+        "added": 622
       }
     },
     "games": [
       {
         "name": "괴리성 밀리언아서",
         "total": 4352,
-        "profile": 201,
+        "profile": 469,
         "excerpt": 0,
-        "roster": 4151,
+        "roster": 3883,
         "unavailable": 0,
-        "tagged": 31,
-        "newlyTagged": 31,
-        "added": 32
+        "tagged": 86,
+        "newlyTagged": 86,
+        "added": 97
       },
       {
         "name": "파이어 엠블렘 히어로즈",
         "total": 1427,
-        "profile": 1079,
+        "profile": 1421,
         "excerpt": 0,
-        "roster": 348,
+        "roster": 6,
         "unavailable": 0,
-        "tagged": 4,
-        "newlyTagged": 4,
-        "added": 4
+        "tagged": 12,
+        "newlyTagged": 12,
+        "added": 12
       },
       {
         "name": "그랑블루 판타지",
@@ -1773,12 +1822,12 @@
         "name": "벽람항로",
         "total": 902,
         "profile": 146,
-        "excerpt": 0,
-        "roster": 756,
+        "excerpt": 756,
+        "roster": 0,
         "unavailable": 0,
-        "tagged": 12,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 49,
+        "newlyTagged": 37,
+        "added": 40
       },
       {
         "name": "Fate/Grand Order",
@@ -2091,13 +2140,13 @@
       {
         "name": "러브 라이브! 모바일 게임 시리즈",
         "total": 126,
-        "profile": 0,
+        "profile": 63,
         "excerpt": 0,
-        "roster": 126,
+        "roster": 63,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 55,
+        "newlyTagged": 55,
+        "added": 115
       },
       {
         "name": "세븐나이츠 리버스",
@@ -2113,9 +2162,9 @@
       {
         "name": "에테리아: 리스타트",
         "total": 100,
-        "profile": 0,
+        "profile": 48,
         "excerpt": 0,
-        "roster": 100,
+        "roster": 52,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2267,9 +2316,9 @@
       {
         "name": "젠레스 존 제로",
         "total": 65,
-        "profile": 1,
+        "profile": 63,
         "excerpt": 0,
-        "roster": 64,
+        "roster": 2,
         "unavailable": 0,
         "tagged": 8,
         "newlyTagged": 0,
@@ -2322,9 +2371,9 @@
       {
         "name": "스타세이비어",
         "total": 57,
-        "profile": 0,
+        "profile": 57,
         "excerpt": 0,
-        "roster": 57,
+        "roster": 0,
         "unavailable": 0,
         "tagged": 0,
         "newlyTagged": 0,
@@ -2410,13 +2459,13 @@
       {
         "name": "D4DJ Groovy Mix",
         "total": 40,
-        "profile": 0,
+        "profile": 39,
         "excerpt": 0,
-        "roster": 40,
+        "roster": 1,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 30,
+        "newlyTagged": 30,
+        "added": 54
       },
       {
         "name": "러브앤딥스페이스 / 연애심공",
@@ -2432,13 +2481,13 @@
       {
         "name": "Obey Me! / Obey Me! Nightbringer",
         "total": 38,
-        "profile": 0,
+        "profile": 38,
         "excerpt": 0,
-        "roster": 38,
+        "roster": 0,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 12,
+        "newlyTagged": 12,
+        "added": 12
       },
       {
         "name": "명일방주: 엔드필드",
@@ -2454,13 +2503,13 @@
       {
         "name": "아이돌마스터 샤이니 컬러즈 Song for Prism",
         "total": 28,
-        "profile": 0,
+        "profile": 28,
         "excerpt": 0,
-        "roster": 28,
+        "roster": 0,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 2,
+        "newlyTagged": 2,
+        "added": 2
       },
       {
         "name": "IDOLY PRIDE",
@@ -2498,13 +2547,13 @@
       {
         "name": "히프노시스 마이크 -Alternative Rap Battle-",
         "total": 27,
-        "profile": 0,
+        "profile": 21,
         "excerpt": 0,
-        "roster": 27,
+        "roster": 6,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 2,
+        "newlyTagged": 2,
+        "added": 3
       },
       {
         "name": "프로젝트 세카이 컬러풀 스테이지! feat. 하츠네 미쿠",
@@ -2564,13 +2613,13 @@
       {
         "name": "학원 아이돌마스터",
         "total": 15,
-        "profile": 0,
+        "profile": 13,
         "excerpt": 0,
-        "roster": 15,
+        "roster": 2,
         "unavailable": 0,
-        "tagged": 0,
-        "newlyTagged": 0,
-        "added": 0
+        "tagged": 4,
+        "newlyTagged": 4,
+        "added": 4
       },
       {
         "name": "림버스 컴퍼니",
@@ -2605,13 +2654,13 @@
         "distinct": 71
       },
       "after": {
-        "anime": 4271,
-        "game": 721,
-        "tags": 8818,
-        "confirmed": 8290,
-        "distinct": 93
+        "anime": 4500,
+        "game": 926,
+        "tags": 9569,
+        "confirmed": 8996,
+        "distinct": 107
       },
-      "affectedCharacters": 4193,
+      "affectedCharacters": 4633,
       "refined": 0,
       "departments": {
         "anime": {
@@ -2674,14 +2723,19 @@
           "added": 205,
           "existing": 0
         },
+        "work-azur": {
+          "submitted": 41,
+          "added": 40,
+          "existing": 1
+        },
         "work-b": {
           "submitted": 1765,
           "added": 1765,
           "existing": 0
         },
         "work-bgm": {
-          "submitted": 66,
-          "added": 64,
+          "submitted": 76,
+          "added": 74,
           "existing": 2
         },
         "work-c": {
@@ -2695,14 +2749,19 @@
           "existing": 0
         },
         "work-ja": {
-          "submitted": 228,
-          "added": 224,
-          "existing": 4
+          "submitted": 326,
+          "added": 312,
+          "existing": 14
         },
         "work-ma": {
-          "submitted": 32,
-          "added": 32,
+          "submitted": 97,
+          "added": 97,
           "existing": 0
+        },
+        "work-mal-full": {
+          "submitted": 219,
+          "added": 191,
+          "existing": 28
         },
         "work-mal": {
           "submitted": 10,
@@ -2710,30 +2769,35 @@
           "existing": 2
         },
         "work-mobile": {
-          "submitted": 198,
-          "added": 198,
+          "submitted": 396,
+          "added": 396,
           "existing": 0
         },
         "work-namu": {
           "submitted": 181,
-          "added": 167,
-          "existing": 14
+          "added": 162,
+          "existing": 19
         },
         "work-persona": {
           "submitted": 1319,
-          "added": 1113,
-          "existing": 206
+          "added": 1104,
+          "existing": 215
+        },
+        "work-vn": {
+          "submitted": 180,
+          "added": 173,
+          "existing": 7
         }
       },
-      "terms": 95
+      "terms": 108
     }
   },
   "censusFiles": {
     "csv": {
-      "path": "data/census.e9313d4749ead810.csv.gz",
-      "sha256": "e9313d4749ead8100e95162fb831a5f7916ea68d16ec7500e0064c1672d1f26f",
-      "bytes": 3315026,
-      "decodedBytes": 18986274,
+      "path": "data/census.8a7b11fa3cdff18d.csv.gz",
+      "sha256": "8a7b11fa3cdff18d1b97ff31bf8c1a192bd6042e6fddc4ae47846e920cb79734",
+      "bytes": 3477826,
+      "decodedBytes": 20213315,
       "records": 95059
     },
     "vndb": {
@@ -2760,19 +2824,19 @@
     "media": {
       "anime": {
         "total": 36624,
-        "profile": 6149,
-        "excerpt": 6090,
-        "roster": 24385,
-        "tagged": 2659,
-        "added": 4010
+        "profile": 6186,
+        "excerpt": 10602,
+        "roster": 19836,
+        "tagged": 2888,
+        "added": 4458
       },
       "game": {
         "total": 10158,
-        "profile": 1859,
-        "excerpt": 0,
-        "roster": 8299,
-        "tagged": 158,
-        "added": 230
+        "profile": 2838,
+        "excerpt": 756,
+        "roster": 6564,
+        "tagged": 364,
+        "added": 533
       }
     },
     "assets": [
@@ -2785,6 +2849,14 @@
         "sha256": "c8824f1efe923e486de366b8a8cd15ca7d2b70c5f72fd72b0fc54ce7bf6792e3"
       },
       {
+        "key": "work-azur",
+        "label": "벽람항로 함선별 인게임 소개",
+        "path": "data/followup-work-azur.c0eeeaac72a7b27e.json.gz",
+        "bytes": 13462,
+        "decodedBytes": 154876,
+        "sha256": "c0eeeaac72a7b27e9c2d0ab3c4694ef43227832c7184d3efdce0400b42bb14ee"
+      },
+      {
         "key": "work-b",
         "label": "작품별 전문 위키 인물 소개",
         "path": "data/followup-work-b.c77ce9b2b2dcd463.json.gz",
@@ -2795,10 +2867,10 @@
       {
         "key": "work-bgm",
         "label": "Bangumi 인물 소개",
-        "path": "data/followup-work-bgm.f4bcac55e7568a28.json.gz",
-        "bytes": 21771,
-        "decodedBytes": 197514,
-        "sha256": "f4bcac55e7568a2825f3907e295a568fe80dedd83442c5655837110d8a84bfbb"
+        "path": "data/followup-work-bgm.2d457535ed862070.json.gz",
+        "bytes": 22740,
+        "decodedBytes": 201572,
+        "sha256": "2d457535ed8620702dd7cd44ec5a336ee8050d841c594f32d9df71e264fc74fe"
       },
       {
         "key": "work-c",
@@ -2819,18 +2891,26 @@
       {
         "key": "work-ja",
         "label": "일본어 위키백과 인물·작품 문서",
-        "path": "data/followup-work-ja.5862162cf95668b2.json.gz",
-        "bytes": 101460,
-        "decodedBytes": 1306787,
-        "sha256": "5862162cf95668b2fcb09485a636c9f09cb3005b859a3427fe6be8a434ba362a"
+        "path": "data/followup-work-ja.675e7c4ff5c5b487.json.gz",
+        "bytes": 109534,
+        "decodedBytes": 1356635,
+        "sha256": "675e7c4ff5c5b4873e1f862483dc302507bd110b00106f8e2d77c90ef3992ae6"
       },
       {
         "key": "work-ma",
         "label": "괴리성 밀리언아서 카드 자료",
-        "path": "data/followup-work-ma.bb4a55007a81edee.json.gz",
-        "bytes": 13303,
-        "decodedBytes": 79371,
-        "sha256": "bb4a55007a81edee777d8cc6fdfba26116d33bbfb8854775ef83373ab0c6b5b6"
+        "path": "data/followup-work-ma.9d624dd69d22370f.json.gz",
+        "bytes": 28732,
+        "decodedBytes": 215694,
+        "sha256": "9d624dd69d22370fc1648c8dc783731971e0bb2537109addb6332457b4bd8385"
+      },
+      {
+        "key": "work-mal-full",
+        "label": "MyAnimeList 작품별 출연표·캐릭터 소개",
+        "path": "data/followup-work-mal-full.c8e0c23154f10b33.json.gz",
+        "bytes": 278262,
+        "decodedBytes": 1740701,
+        "sha256": "c8e0c23154f10b333706f0ffed1b3aad8522306c4f43e43fc4c362e907c6f614"
       },
       {
         "key": "work-mal",
@@ -2843,10 +2923,10 @@
       {
         "key": "work-mobile",
         "label": "모바일 게임별 캐릭터 자료",
-        "path": "data/followup-work-mobile.16f6a45bdf67856d.json.gz",
-        "bytes": 33896,
-        "decodedBytes": 211033,
-        "sha256": "16f6a45bdf67856d0e88c6e4524578b7b405e0c230508d5d203e31cdac4c74d0"
+        "path": "data/followup-work-mobile.52899b02f6aaa61a.json.gz",
+        "bytes": 57130,
+        "decodedBytes": 356084,
+        "sha256": "52899b02f6aaa61a7a84c46ef5936912a81ab2b4831fdb8f4c77e3d73ce2e36a"
       },
       {
         "key": "work-namu",
@@ -2863,11 +2943,19 @@
         "bytes": 71414,
         "decodedBytes": 672498,
         "sha256": "a1966c13de94655fd7f20c6b203f104b2680e7b9d5e97be9008e6751f5f33966"
+      },
+      {
+        "key": "work-vn",
+        "label": "애니 원작 비주얼 노벨의 인물 정보",
+        "path": "data/followup-work-vn.9724adc7f3d80b4d.json.gz",
+        "bytes": 3499,
+        "decodedBytes": 57543,
+        "sha256": "9724adc7f3d80b4d8d19f95575aea42286068fb88f4aeed5a388d1e2995a3647"
       }
     ],
     "csv": {
-      "path": "data/work-survey.f881a2cd6fe03b78.csv",
-      "sha256": "f881a2cd6fe03b78fcafcb34ece4abdd093a9e5d2324cafafa901914a432e402",
+      "path": "data/work-survey.dff9566cb0de703c.csv",
+      "sha256": "dff9566cb0de703c8c72acee9ebf39d6e4ed7b85143fe8b55b81a2bf55fed2f3",
       "records": 4587
     }
   },
@@ -5257,6 +5345,1762 @@
       "bytes": 134650
     },
     {
+      "path": "game-art/main-efbf72ae941132c59d03.webp",
+      "bytes": 88804
+    },
+    {
+      "path": "game-art/main-d9e7fe7a0a591cb17b84.webp",
+      "bytes": 28186
+    },
+    {
+      "path": "game-art/main-50d73417f310a7314bbf.webp",
+      "bytes": 64086
+    },
+    {
+      "path": "game-art/main-0196971c70700043966a.webp",
+      "bytes": 39006
+    },
+    {
+      "path": "game-art/main-262a814ad333cb88f757.webp",
+      "bytes": 29256
+    },
+    {
+      "path": "game-art/main-c834505028f86ed5b586.webp",
+      "bytes": 34140
+    },
+    {
+      "path": "game-art/main-73623df6a012ba5b35cb.webp",
+      "bytes": 39202
+    },
+    {
+      "path": "game-art/main-bde1bd974dcef3cbfad9.webp",
+      "bytes": 36058
+    },
+    {
+      "path": "game-art/main-7585155b1779b0e14252.webp",
+      "bytes": 80672
+    },
+    {
+      "path": "game-art/main-45d6e9a0858a2a640c66.webp",
+      "bytes": 37466
+    },
+    {
+      "path": "game-art/main-6c80b93c8ba9d72fe4de.webp",
+      "bytes": 99188
+    },
+    {
+      "path": "game-art/main-164e48cadf8d14e873ae.webp",
+      "bytes": 79632
+    },
+    {
+      "path": "game-art/main-d48572243d88be0ae77a.webp",
+      "bytes": 44504
+    },
+    {
+      "path": "game-art/main-19b33deda24e5343d119.webp",
+      "bytes": 54786
+    },
+    {
+      "path": "game-art/main-dc2c9c3528859e79122c.webp",
+      "bytes": 44216
+    },
+    {
+      "path": "game-art/main-bc2da45968437aaa1cac.webp",
+      "bytes": 54140
+    },
+    {
+      "path": "game-art/main-0d93700097664b38f94d.webp",
+      "bytes": 63676
+    },
+    {
+      "path": "game-art/main-fce0252c755fa463b46e.webp",
+      "bytes": 61690
+    },
+    {
+      "path": "game-art/main-d49bee37ce7b67b5490f.webp",
+      "bytes": 34736
+    },
+    {
+      "path": "game-art/main-8fdb2b3d34969cc8f5a2.webp",
+      "bytes": 108126
+    },
+    {
+      "path": "game-art/main-9160ed1618d2d6cc50b3.webp",
+      "bytes": 51930
+    },
+    {
+      "path": "game-art/main-e84e280187261b7d5c9a.webp",
+      "bytes": 66418
+    },
+    {
+      "path": "game-art/main-955336cbc2808142b3f2.webp",
+      "bytes": 54264
+    },
+    {
+      "path": "game-art/main-50a156847f762df8e9a8.webp",
+      "bytes": 75062
+    },
+    {
+      "path": "game-art/main-6a69c7044228a0e3319b.webp",
+      "bytes": 60860
+    },
+    {
+      "path": "game-art/main-91caa356af8630dcc583.webp",
+      "bytes": 45142
+    },
+    {
+      "path": "game-art/main-5354ee727426e5c19eb5.webp",
+      "bytes": 95664
+    },
+    {
+      "path": "game-art/main-0024d298b349f2ae5fbd.webp",
+      "bytes": 26654
+    },
+    {
+      "path": "game-art/main-d70d89c3a4a3676c8029.webp",
+      "bytes": 25810
+    },
+    {
+      "path": "game-art/main-575ce930db5376fe675c.webp",
+      "bytes": 76308
+    },
+    {
+      "path": "game-art/main-7ae8f2b52c5a001defd5.webp",
+      "bytes": 39074
+    },
+    {
+      "path": "game-art/main-ab618f47f78fb96a1dc4.webp",
+      "bytes": 63000
+    },
+    {
+      "path": "game-art/main-b6f370b439787e303cd0.webp",
+      "bytes": 97214
+    },
+    {
+      "path": "game-art/main-92a13447988fdfe6bb42.webp",
+      "bytes": 115448
+    },
+    {
+      "path": "game-art/main-baeca685f9325922f704.webp",
+      "bytes": 39596
+    },
+    {
+      "path": "game-art/main-0760866b46cf10421221.webp",
+      "bytes": 79946
+    },
+    {
+      "path": "game-art/main-2481ed3b9648d17fcdd9.webp",
+      "bytes": 96672
+    },
+    {
+      "path": "game-art/main-ab616e60b86442281af4.webp",
+      "bytes": 112006
+    },
+    {
+      "path": "game-art/main-923e39c276f6550b67a4.webp",
+      "bytes": 53132
+    },
+    {
+      "path": "game-art/main-667c08ec7b7948605f24.webp",
+      "bytes": 56210
+    },
+    {
+      "path": "game-art/main-c24ec71369876f543f28.webp",
+      "bytes": 67304
+    },
+    {
+      "path": "game-art/main-193e5a3ca5a2529cc055.webp",
+      "bytes": 63994
+    },
+    {
+      "path": "game-art/main-5d28fcf98d65adb2f3a3.webp",
+      "bytes": 74476
+    },
+    {
+      "path": "game-art/main-d799a1e5594c501f8c50.webp",
+      "bytes": 88724
+    },
+    {
+      "path": "game-art/main-a7619ed7388ca795329a.webp",
+      "bytes": 38960
+    },
+    {
+      "path": "game-art/main-dbf1952ca9329ca57ed5.webp",
+      "bytes": 35404
+    },
+    {
+      "path": "game-art/main-3124ddbb36401282a171.webp",
+      "bytes": 34840
+    },
+    {
+      "path": "game-art/main-d7c76d7e998f38739cfc.webp",
+      "bytes": 54252
+    },
+    {
+      "path": "game-art/main-6601c782491ad4f740ae.webp",
+      "bytes": 58792
+    },
+    {
+      "path": "game-art/main-9de86b953e52cd8213a4.webp",
+      "bytes": 29720
+    },
+    {
+      "path": "game-art/main-9b1a3ee02d715c48aa37.webp",
+      "bytes": 59600
+    },
+    {
+      "path": "game-art/main-7047b5aad5d2a411ad3a.webp",
+      "bytes": 73618
+    },
+    {
+      "path": "game-art/main-26fd0fa8513ad3d3139e.webp",
+      "bytes": 56162
+    },
+    {
+      "path": "game-art/main-098e7587e6f9992b77e7.webp",
+      "bytes": 25442
+    },
+    {
+      "path": "game-art/main-c87fe05b0ce409814819.webp",
+      "bytes": 37926
+    },
+    {
+      "path": "game-art/main-6d325e9c15e50e24494a.webp",
+      "bytes": 26530
+    },
+    {
+      "path": "game-art/main-85259db52cdc657c8264.webp",
+      "bytes": 58032
+    },
+    {
+      "path": "game-art/main-f2e2dcba211d05bb7757.webp",
+      "bytes": 92168
+    },
+    {
+      "path": "game-art/main-03ebf8304bbdbda8d14b.webp",
+      "bytes": 91394
+    },
+    {
+      "path": "game-art/main-7ac97aeefbdecb01ea56.webp",
+      "bytes": 28900
+    },
+    {
+      "path": "game-art/main-f3f57581214fa100cd10.webp",
+      "bytes": 45946
+    },
+    {
+      "path": "game-art/main-f61113c1d7b8c61c7446.webp",
+      "bytes": 62260
+    },
+    {
+      "path": "game-art/main-5612b8cabf967b9b009d.webp",
+      "bytes": 44308
+    },
+    {
+      "path": "game-art/main-9ceb6c1af88a25dcf50e.webp",
+      "bytes": 65372
+    },
+    {
+      "path": "game-art/main-0af8e6a63c4e49e3dc48.webp",
+      "bytes": 35898
+    },
+    {
+      "path": "game-art/main-388d6207d9a1f2ef126d.webp",
+      "bytes": 101176
+    },
+    {
+      "path": "game-art/main-cdc25a68b73190d86f73.webp",
+      "bytes": 66324
+    },
+    {
+      "path": "game-art/main-3f87cc3809784d387bca.webp",
+      "bytes": 49472
+    },
+    {
+      "path": "game-art/main-addf6480a3f07c9e177d.webp",
+      "bytes": 57284
+    },
+    {
+      "path": "game-art/main-61b30e772504db48a06e.webp",
+      "bytes": 78988
+    },
+    {
+      "path": "game-art/main-0aa5f7134b9a77eae54b.webp",
+      "bytes": 98060
+    },
+    {
+      "path": "game-art/main-1016c822886a49dc7ad9.webp",
+      "bytes": 61490
+    },
+    {
+      "path": "game-art/main-b0bc0f6cd407e72d8496.webp",
+      "bytes": 43254
+    },
+    {
+      "path": "game-art/main-acc5120375a789c6ee73.webp",
+      "bytes": 40070
+    },
+    {
+      "path": "game-art/main-0fe7bb686462030dc237.webp",
+      "bytes": 46414
+    },
+    {
+      "path": "game-art/main-c5818993708f219cc48b.webp",
+      "bytes": 74236
+    },
+    {
+      "path": "game-art/main-502a31ad6e7921262d90.webp",
+      "bytes": 64276
+    },
+    {
+      "path": "game-art/main-1963b0a76b71145e8128.webp",
+      "bytes": 42304
+    },
+    {
+      "path": "game-art/main-4064d0035b5b8dae2921.webp",
+      "bytes": 65198
+    },
+    {
+      "path": "game-art/main-2c5bfbb989d1ba75d10e.webp",
+      "bytes": 19230
+    },
+    {
+      "path": "game-art/main-9bebbcccc723ae665fa7.webp",
+      "bytes": 99268
+    },
+    {
+      "path": "game-art/main-3ae956a462aec914eb7a.webp",
+      "bytes": 95636
+    },
+    {
+      "path": "game-art/main-408549acf7fd79735f35.webp",
+      "bytes": 72756
+    },
+    {
+      "path": "game-art/main-d69517e324c16c52eb2f.webp",
+      "bytes": 68312
+    },
+    {
+      "path": "game-art/main-c9da163d69bf976b3338.webp",
+      "bytes": 119026
+    },
+    {
+      "path": "game-art/main-8a6f2742a69320894620.webp",
+      "bytes": 59834
+    },
+    {
+      "path": "game-art/main-9ee05c73f00aeeaca0fb.webp",
+      "bytes": 101576
+    },
+    {
+      "path": "game-art/main-e833386a9498c9c03a78.webp",
+      "bytes": 75612
+    },
+    {
+      "path": "game-art/main-2388376cf501c935ee74.webp",
+      "bytes": 57716
+    },
+    {
+      "path": "game-art/main-8cb8fc96d0e58de4a724.webp",
+      "bytes": 54054
+    },
+    {
+      "path": "game-art/main-29a2ba3cec9e012149ef.webp",
+      "bytes": 76796
+    },
+    {
+      "path": "game-art/main-1ff7ffb538aaa7b49410.webp",
+      "bytes": 86810
+    },
+    {
+      "path": "game-art/main-a927e6bb5bfca8e5842d.webp",
+      "bytes": 57914
+    },
+    {
+      "path": "game-art/main-19a89433ed021d84302b.webp",
+      "bytes": 69310
+    },
+    {
+      "path": "game-art/main-4a348b999b32257256a5.webp",
+      "bytes": 33746
+    },
+    {
+      "path": "game-art/main-2f47a2eb003ee3bab0e2.webp",
+      "bytes": 66950
+    },
+    {
+      "path": "game-art/main-9edaef2a33eae0f161f2.webp",
+      "bytes": 66316
+    },
+    {
+      "path": "game-art/main-a16a53582f98b9c9e095.webp",
+      "bytes": 59942
+    },
+    {
+      "path": "game-art/main-8eb8c3751d7430199712.webp",
+      "bytes": 32494
+    },
+    {
+      "path": "game-art/main-0deef81480b4c9482828.webp",
+      "bytes": 56048
+    },
+    {
+      "path": "game-art/main-4365e18f7560195d708e.webp",
+      "bytes": 100666
+    },
+    {
+      "path": "game-art/main-c80d4f5bcfe8a312de0f.webp",
+      "bytes": 62634
+    },
+    {
+      "path": "game-art/main-48e6cbb0b5f1a38bb0c0.webp",
+      "bytes": 28026
+    },
+    {
+      "path": "game-art/main-eeaf15ca6a175ea1589b.webp",
+      "bytes": 82620
+    },
+    {
+      "path": "game-art/main-f5afb3387a81d8f1c69a.webp",
+      "bytes": 80302
+    },
+    {
+      "path": "game-art/main-8abe86be1714ccbf80e5.webp",
+      "bytes": 106154
+    },
+    {
+      "path": "game-art/main-1ac8e9c27fea76fe37cf.webp",
+      "bytes": 58076
+    },
+    {
+      "path": "game-art/main-d62a0d2f83c9ef4ee9bd.webp",
+      "bytes": 33820
+    },
+    {
+      "path": "game-art/main-2908dcd30a13d44a05a9.webp",
+      "bytes": 32894
+    },
+    {
+      "path": "game-art/main-3f4a26630d1cbbc4926a.webp",
+      "bytes": 29482
+    },
+    {
+      "path": "game-art/main-205543b8d44989af8257.webp",
+      "bytes": 65364
+    },
+    {
+      "path": "game-art/main-e3e01304822eb8cdfa82.webp",
+      "bytes": 51128
+    },
+    {
+      "path": "game-art/main-0efa7e9b0373667da81d.webp",
+      "bytes": 74646
+    },
+    {
+      "path": "game-art/main-747585610440e5f9f737.webp",
+      "bytes": 79818
+    },
+    {
+      "path": "game-art/main-b6c25e4b17c4a4f0a11f.webp",
+      "bytes": 63410
+    },
+    {
+      "path": "game-art/main-092c384b642bf21baf4e.webp",
+      "bytes": 31322
+    },
+    {
+      "path": "game-art/main-f2fbac072f97ba4a9ddc.webp",
+      "bytes": 81496
+    },
+    {
+      "path": "game-art/main-1db3c4b1b64e086d4f5c.webp",
+      "bytes": 40442
+    },
+    {
+      "path": "game-art/main-d492b11c411d0aa82bef.webp",
+      "bytes": 81280
+    },
+    {
+      "path": "game-art/main-cb3eb9c9fcf5ab2a7ae7.webp",
+      "bytes": 32616
+    },
+    {
+      "path": "game-art/main-5c1f0f30777c38a09cf4.webp",
+      "bytes": 47824
+    },
+    {
+      "path": "game-art/main-d76822781fd25991ed93.webp",
+      "bytes": 98234
+    },
+    {
+      "path": "game-art/main-7acbff11b5b9858cd32f.webp",
+      "bytes": 54898
+    },
+    {
+      "path": "game-art/main-491f50b08d1768bed4ce.webp",
+      "bytes": 56504
+    },
+    {
+      "path": "game-art/main-64ddcba419f22905c2ef.webp",
+      "bytes": 30644
+    },
+    {
+      "path": "game-art/main-f14f379112d9b87a555f.webp",
+      "bytes": 71902
+    },
+    {
+      "path": "game-art/main-911d94782e8daa651f04.webp",
+      "bytes": 44534
+    },
+    {
+      "path": "game-art/main-070a176d91f8237d342f.webp",
+      "bytes": 32554
+    },
+    {
+      "path": "game-art/main-46bec01ec1fafe658f48.webp",
+      "bytes": 91440
+    },
+    {
+      "path": "game-art/main-d1c824227d10b12831a3.webp",
+      "bytes": 24368
+    },
+    {
+      "path": "game-art/main-a4c48fddcae5245ef42a.webp",
+      "bytes": 41548
+    },
+    {
+      "path": "game-art/main-82d0358d000d3c2023fa.webp",
+      "bytes": 36084
+    },
+    {
+      "path": "game-art/main-bb2e9068cc7bc5556114.webp",
+      "bytes": 34724
+    },
+    {
+      "path": "game-art/main-d42251d901449368b2e5.webp",
+      "bytes": 35738
+    },
+    {
+      "path": "game-art/main-f42cd502567883e4edb1.webp",
+      "bytes": 65938
+    },
+    {
+      "path": "game-art/main-8a042b0f17567b8e0e6d.webp",
+      "bytes": 34788
+    },
+    {
+      "path": "game-art/main-14cdb4f7b19f09d832bb.webp",
+      "bytes": 41296
+    },
+    {
+      "path": "game-art/main-e3d3cc9adbab25b0453c.webp",
+      "bytes": 53038
+    },
+    {
+      "path": "game-art/main-d9a0bec3f02508d15733.webp",
+      "bytes": 54790
+    },
+    {
+      "path": "game-art/main-812b8722275df922aa7a.webp",
+      "bytes": 50466
+    },
+    {
+      "path": "game-art/main-fecea72593ec198cdc17.webp",
+      "bytes": 48092
+    },
+    {
+      "path": "game-art/main-15a58d3e5193aa89de8f.webp",
+      "bytes": 21938
+    },
+    {
+      "path": "game-art/main-54daceb9d9747ead2f0a.webp",
+      "bytes": 44720
+    },
+    {
+      "path": "game-art/main-18de70f9db0d731b3687.webp",
+      "bytes": 21494
+    },
+    {
+      "path": "game-art/main-489eb768e8c3349c90af.webp",
+      "bytes": 25380
+    },
+    {
+      "path": "game-art/main-3abc2bc971e8305355d8.webp",
+      "bytes": 41890
+    },
+    {
+      "path": "game-art/main-3713ff3c658735846ca6.webp",
+      "bytes": 37668
+    },
+    {
+      "path": "game-art/main-e2a94ac923903f898eaa.webp",
+      "bytes": 49826
+    },
+    {
+      "path": "game-art/main-e435fcc718fc6a222b82.webp",
+      "bytes": 81698
+    },
+    {
+      "path": "game-art/main-a4fcabad97ebfaa966b6.webp",
+      "bytes": 61092
+    },
+    {
+      "path": "game-art/main-1b307027838c0d8a7e6b.webp",
+      "bytes": 39760
+    },
+    {
+      "path": "game-art/main-e9f821aa250eeb1aea12.webp",
+      "bytes": 45266
+    },
+    {
+      "path": "game-art/main-7e71344f2dd24c31d528.webp",
+      "bytes": 40070
+    },
+    {
+      "path": "game-art/main-e7dc2480dec165654592.webp",
+      "bytes": 62478
+    },
+    {
+      "path": "game-art/main-a9ed74ce092d4ff6d0bf.webp",
+      "bytes": 44492
+    },
+    {
+      "path": "game-art/main-8ccef5b214e7b53221ce.webp",
+      "bytes": 52334
+    },
+    {
+      "path": "game-art/main-397e450c622c631ed86a.webp",
+      "bytes": 43474
+    },
+    {
+      "path": "game-art/main-2de58d1509b0f03a80a1.webp",
+      "bytes": 48152
+    },
+    {
+      "path": "game-art/main-56d8db9b32affd2ad877.webp",
+      "bytes": 57142
+    },
+    {
+      "path": "game-art/main-46a0adadd474d79074fb.webp",
+      "bytes": 39288
+    },
+    {
+      "path": "game-art/main-920fe66f21885e4556e8.webp",
+      "bytes": 39104
+    },
+    {
+      "path": "game-art/main-429c6138541fcfa3ed44.webp",
+      "bytes": 57842
+    },
+    {
+      "path": "game-art/main-259f0812af322de07787.webp",
+      "bytes": 38284
+    },
+    {
+      "path": "game-art/main-9ced2e251ab0829666b3.webp",
+      "bytes": 44834
+    },
+    {
+      "path": "game-art/main-8e7f7ed1866f432bc574.webp",
+      "bytes": 45720
+    },
+    {
+      "path": "game-art/main-580d87f8a66cf5561286.webp",
+      "bytes": 42214
+    },
+    {
+      "path": "game-art/main-859cd922327d32f9b2fc.webp",
+      "bytes": 22224
+    },
+    {
+      "path": "game-art/main-5ac517d3186f1c3c0aa4.webp",
+      "bytes": 54410
+    },
+    {
+      "path": "game-art/main-25ccbfb449dbe62ed617.webp",
+      "bytes": 34414
+    },
+    {
+      "path": "game-art/main-95152e923502d00680c4.webp",
+      "bytes": 41224
+    },
+    {
+      "path": "game-art/main-3c987ce87b0b5fee4997.webp",
+      "bytes": 36034
+    },
+    {
+      "path": "game-art/main-9c63f64bda0bdae00ce8.webp",
+      "bytes": 45068
+    },
+    {
+      "path": "game-art/main-c736823712f0e5c7b3b5.webp",
+      "bytes": 41218
+    },
+    {
+      "path": "game-art/main-2b6e053227766ed6187c.webp",
+      "bytes": 40456
+    },
+    {
+      "path": "game-art/main-ec6e3c421ce84cdf4bf3.webp",
+      "bytes": 38426
+    },
+    {
+      "path": "game-art/main-17c426a0a6386740799f.webp",
+      "bytes": 41046
+    },
+    {
+      "path": "game-art/main-9e5ce8898308d2afaf87.webp",
+      "bytes": 44032
+    },
+    {
+      "path": "game-art/main-dcd67b5c8a80792c36e6.webp",
+      "bytes": 34324
+    },
+    {
+      "path": "game-art/main-26fe807f760482b8a92a.webp",
+      "bytes": 43034
+    },
+    {
+      "path": "game-art/main-078b37ee26dda6eaeb86.webp",
+      "bytes": 45784
+    },
+    {
+      "path": "game-art/main-c0bcdf9896b5844440db.webp",
+      "bytes": 34306
+    },
+    {
+      "path": "game-art/main-559478cdc73c609701a8.webp",
+      "bytes": 51040
+    },
+    {
+      "path": "game-art/main-e1abce2edb54a0a95d21.webp",
+      "bytes": 25322
+    },
+    {
+      "path": "game-art/main-0763c38f6fe4e4818a14.webp",
+      "bytes": 16244
+    },
+    {
+      "path": "game-art/main-94c8e165714359dfc12e.webp",
+      "bytes": 59070
+    },
+    {
+      "path": "game-art/main-176c40d1d55f7ca5f1a2.webp",
+      "bytes": 52068
+    },
+    {
+      "path": "game-art/main-6759e3ac9c2bd7a2f02d.webp",
+      "bytes": 45040
+    },
+    {
+      "path": "game-art/main-1b69afd824e6f1b34005.webp",
+      "bytes": 25726
+    },
+    {
+      "path": "game-art/main-0e77122b2d28136ab877.webp",
+      "bytes": 47784
+    },
+    {
+      "path": "game-art/main-bf34b0f003469f2bb15d.webp",
+      "bytes": 44208
+    },
+    {
+      "path": "game-art/main-0dbd56b5c4233d059809.webp",
+      "bytes": 27702
+    },
+    {
+      "path": "game-art/main-57cba0bef7d0fdea1ca8.webp",
+      "bytes": 33948
+    },
+    {
+      "path": "game-art/main-b66ffe99bac6127fd550.webp",
+      "bytes": 46276
+    },
+    {
+      "path": "game-art/main-be58370d00f01417e60e.webp",
+      "bytes": 41126
+    },
+    {
+      "path": "game-art/main-df38309bf8f592176a01.webp",
+      "bytes": 40138
+    },
+    {
+      "path": "game-art/main-b2882200ab991df1145a.webp",
+      "bytes": 46304
+    },
+    {
+      "path": "game-art/main-9bde2285b7e5444ff475.webp",
+      "bytes": 21524
+    },
+    {
+      "path": "game-art/main-d49dff476765cb3d6ad7.webp",
+      "bytes": 34154
+    },
+    {
+      "path": "game-art/main-90ca40feab4a25da0744.webp",
+      "bytes": 43220
+    },
+    {
+      "path": "game-art/main-454157e2953decd6c861.webp",
+      "bytes": 42196
+    },
+    {
+      "path": "game-art/main-aadbf8b626c8b4b3f506.webp",
+      "bytes": 10242
+    },
+    {
+      "path": "game-art/main-13c0d3e17c6d95dd473f.webp",
+      "bytes": 133516
+    },
+    {
+      "path": "game-art/main-0ebdd96d883282c1abf5.webp",
+      "bytes": 109854
+    },
+    {
+      "path": "game-art/main-647788b06916ff8d0ece.webp",
+      "bytes": 63280
+    },
+    {
+      "path": "game-art/main-c4f3e6dddc0b52013695.webp",
+      "bytes": 73684
+    },
+    {
+      "path": "game-art/main-77464250d1995f7633cf.webp",
+      "bytes": 60292
+    },
+    {
+      "path": "game-art/main-2bd9308811b293ca2952.webp",
+      "bytes": 102870
+    },
+    {
+      "path": "game-art/main-679d0815f8760aaf8f60.webp",
+      "bytes": 63038
+    },
+    {
+      "path": "game-art/main-a6a7464c48d4cd7ac60b.webp",
+      "bytes": 82654
+    },
+    {
+      "path": "game-art/main-d0f97c1ca86e8c18bebb.webp",
+      "bytes": 130678
+    },
+    {
+      "path": "game-art/main-839131ce94f3a1d77a44.webp",
+      "bytes": 138410
+    },
+    {
+      "path": "game-art/main-4c6d5dcd3cfdbdc19835.webp",
+      "bytes": 89472
+    },
+    {
+      "path": "game-art/main-e31dfb5e354346b6c7ab.webp",
+      "bytes": 60146
+    },
+    {
+      "path": "game-art/main-48aeaf9191522f646c33.webp",
+      "bytes": 142306
+    },
+    {
+      "path": "game-art/main-c3a167e99b7dce5c4c65.webp",
+      "bytes": 123802
+    },
+    {
+      "path": "game-art/main-2c0beee301bcbd0eb232.webp",
+      "bytes": 132702
+    },
+    {
+      "path": "game-art/main-5a28cbae782b405ba1d8.webp",
+      "bytes": 143670
+    },
+    {
+      "path": "game-art/main-358552a88fe924618a9c.webp",
+      "bytes": 44576
+    },
+    {
+      "path": "game-art/main-32cdcd1a336b946e1ac8.webp",
+      "bytes": 131394
+    },
+    {
+      "path": "game-art/main-c5bda24c40128e4cd14a.webp",
+      "bytes": 182610
+    },
+    {
+      "path": "game-art/main-09c2bf11c350e62750d0.webp",
+      "bytes": 67408
+    },
+    {
+      "path": "game-art/main-b7a9eb195e4f111ea7ca.webp",
+      "bytes": 38198
+    },
+    {
+      "path": "game-art/main-c8e8086906d245ebe975.webp",
+      "bytes": 204820
+    },
+    {
+      "path": "game-art/main-f716708ab4354d9435fd.webp",
+      "bytes": 221428
+    },
+    {
+      "path": "game-art/main-794b81ca2a9f1b744a72.webp",
+      "bytes": 260398
+    },
+    {
+      "path": "game-art/main-aa336fefb301ebe428fe.webp",
+      "bytes": 165060
+    },
+    {
+      "path": "game-art/main-cab8e6dc7d73ef2510aa.webp",
+      "bytes": 82028
+    },
+    {
+      "path": "game-art/main-45558fc8218e5cc67117.webp",
+      "bytes": 42832
+    },
+    {
+      "path": "game-art/main-fdf4c71eaf1a7fe0a062.webp",
+      "bytes": 145682
+    },
+    {
+      "path": "game-art/main-ac06302108193fb495d0.webp",
+      "bytes": 191538
+    },
+    {
+      "path": "game-art/main-7dfb4573ed7a71cf1aa0.webp",
+      "bytes": 84138
+    },
+    {
+      "path": "game-art/main-48f37665a8ca7f5f4ab4.webp",
+      "bytes": 91844
+    },
+    {
+      "path": "game-art/main-b0a328ff187e9ad4029f.webp",
+      "bytes": 195730
+    },
+    {
+      "path": "game-art/main-4dca0a09d857410319b9.webp",
+      "bytes": 152386
+    },
+    {
+      "path": "game-art/main-c4d6797ef44a37136a75.webp",
+      "bytes": 91886
+    },
+    {
+      "path": "game-art/main-58b9465020572bdf7666.webp",
+      "bytes": 167900
+    },
+    {
+      "path": "game-art/main-28a053599ec17cb5d854.webp",
+      "bytes": 166124
+    },
+    {
+      "path": "game-art/main-e71ea89a25eb259259ab.webp",
+      "bytes": 32496
+    },
+    {
+      "path": "game-art/main-4c18208dabcf9b47e338.webp",
+      "bytes": 163258
+    },
+    {
+      "path": "game-art/main-89682969e6d10e65ff32.webp",
+      "bytes": 174796
+    },
+    {
+      "path": "game-art/main-95e82930822221d3c4ff.webp",
+      "bytes": 99632
+    },
+    {
+      "path": "game-art/main-ef051d8ead12bae70298.webp",
+      "bytes": 127894
+    },
+    {
+      "path": "game-art/main-5ff9d2a892ac83663c55.webp",
+      "bytes": 47340
+    },
+    {
+      "path": "game-art/main-50b6a30c4ad495e53a33.webp",
+      "bytes": 114172
+    },
+    {
+      "path": "game-art/main-420d04ce55462f01e54e.webp",
+      "bytes": 165284
+    },
+    {
+      "path": "game-art/main-a49c65d8fb19b3a57c69.webp",
+      "bytes": 188680
+    },
+    {
+      "path": "game-art/main-c1897dd5c2151916f661.webp",
+      "bytes": 246916
+    },
+    {
+      "path": "game-art/main-c1215e9804e69ead281b.webp",
+      "bytes": 54976
+    },
+    {
+      "path": "game-art/main-73f29e2ba63c92447566.webp",
+      "bytes": 54248
+    },
+    {
+      "path": "game-art/main-f9a8b82c8d13ec571d26.webp",
+      "bytes": 56948
+    },
+    {
+      "path": "game-art/main-cddc87f26a2a6239f2d4.webp",
+      "bytes": 347564
+    },
+    {
+      "path": "game-art/main-9f7db48b7fe921aa1c6c.webp",
+      "bytes": 256952
+    },
+    {
+      "path": "game-art/main-863b758a95e1174b1667.webp",
+      "bytes": 179638
+    },
+    {
+      "path": "game-art/main-d3eaaa2df15baca86351.webp",
+      "bytes": 214844
+    },
+    {
+      "path": "game-art/main-fc801d74ffc6209f4f06.webp",
+      "bytes": 76882
+    },
+    {
+      "path": "game-art/main-848a9081317585bf57b3.webp",
+      "bytes": 257988
+    },
+    {
+      "path": "game-art/main-146e2e065d9849993386.webp",
+      "bytes": 149120
+    },
+    {
+      "path": "game-art/main-ef476abfe09dff998653.webp",
+      "bytes": 254448
+    },
+    {
+      "path": "game-art/main-21d03547e13dd5db3108.webp",
+      "bytes": 198222
+    },
+    {
+      "path": "game-art/main-9ad118ae116c451489e0.webp",
+      "bytes": 184610
+    },
+    {
+      "path": "game-art/main-77c41e9eb19596cb0c09.webp",
+      "bytes": 132196
+    },
+    {
+      "path": "game-art/main-6446a133f72bc351f213.webp",
+      "bytes": 171716
+    },
+    {
+      "path": "game-art/main-c1d0c70a410313b6d794.webp",
+      "bytes": 81126
+    },
+    {
+      "path": "game-art/main-45581fb08de93cc079e3.webp",
+      "bytes": 87610
+    },
+    {
+      "path": "game-art/main-1845d7dca27b8999c9a6.webp",
+      "bytes": 39770
+    },
+    {
+      "path": "game-art/main-c70da03808e612f94988.webp",
+      "bytes": 165502
+    },
+    {
+      "path": "game-art/main-685eef9c5f46c64660a2.webp",
+      "bytes": 53076
+    },
+    {
+      "path": "game-art/main-4fdb1af91a852b9f5fb5.webp",
+      "bytes": 139476
+    },
+    {
+      "path": "game-art/main-fdad00f1c596b87338f0.webp",
+      "bytes": 41570
+    },
+    {
+      "path": "game-art/main-15ec5b3575ba4d95d00f.webp",
+      "bytes": 47080
+    },
+    {
+      "path": "game-art/main-cfc0e100df1e5819a313.webp",
+      "bytes": 159214
+    },
+    {
+      "path": "game-art/main-dca4cced9bacb233a614.webp",
+      "bytes": 50028
+    },
+    {
+      "path": "game-art/main-64debc660a27e2053405.webp",
+      "bytes": 68938
+    },
+    {
+      "path": "game-art/main-b7b533e14fe52c432b4d.webp",
+      "bytes": 124210
+    },
+    {
+      "path": "game-art/main-ce09d754d548dfea9ff8.webp",
+      "bytes": 70470
+    },
+    {
+      "path": "game-art/main-8772fbb1e5c73276125d.webp",
+      "bytes": 115250
+    },
+    {
+      "path": "game-art/main-7af2a592624fa49e0774.webp",
+      "bytes": 174366
+    },
+    {
+      "path": "game-art/main-08060887834dca982060.webp",
+      "bytes": 132966
+    },
+    {
+      "path": "game-art/main-a76061e8bce489d6f7a3.webp",
+      "bytes": 159186
+    },
+    {
+      "path": "game-art/main-bd25e1fe0d127ae68c6c.webp",
+      "bytes": 159068
+    },
+    {
+      "path": "game-art/main-fc8fa46287c4978410f6.webp",
+      "bytes": 231462
+    },
+    {
+      "path": "game-art/main-a9bcc284ef1b246e3456.webp",
+      "bytes": 58190
+    },
+    {
+      "path": "game-art/main-c3b17a01bca1ab7f410f.webp",
+      "bytes": 273136
+    },
+    {
+      "path": "game-art/main-e0a9b9055a2700498f70.webp",
+      "bytes": 95500
+    },
+    {
+      "path": "game-art/main-930163f184ed4ed75df0.webp",
+      "bytes": 135622
+    },
+    {
+      "path": "game-art/main-7116d97a4ab650437606.webp",
+      "bytes": 61024
+    },
+    {
+      "path": "game-art/main-e96ce87621792c0fb302.webp",
+      "bytes": 103886
+    },
+    {
+      "path": "game-art/main-5c750b8e0a2b8b09002d.webp",
+      "bytes": 306046
+    },
+    {
+      "path": "game-art/main-022485828293d05afb4d.webp",
+      "bytes": 72562
+    },
+    {
+      "path": "game-art/main-5e72af3aac8648edb90d.webp",
+      "bytes": 282302
+    },
+    {
+      "path": "game-art/main-3bfa5a0cbe91aa5ebea3.webp",
+      "bytes": 54244
+    },
+    {
+      "path": "game-art/main-2d102d028510b0996fa1.webp",
+      "bytes": 156484
+    },
+    {
+      "path": "game-art/main-5823801c0c1e32c94367.webp",
+      "bytes": 195668
+    },
+    {
+      "path": "game-art/main-a1313bf1f2bc87fe0a07.webp",
+      "bytes": 24360
+    },
+    {
+      "path": "game-art/main-91926b46669b192a5d1b.webp",
+      "bytes": 95032
+    },
+    {
+      "path": "game-art/main-d87c178ac0080336a342.webp",
+      "bytes": 95322
+    },
+    {
+      "path": "game-art/main-579f18258f656b9bfa6f.webp",
+      "bytes": 184618
+    },
+    {
+      "path": "game-art/main-662410b20c0aee9b81e4.webp",
+      "bytes": 77502
+    },
+    {
+      "path": "game-art/main-3345f4db07d1e0899514.webp",
+      "bytes": 200554
+    },
+    {
+      "path": "game-art/main-7a0c8addb3ba5992c41c.webp",
+      "bytes": 153988
+    },
+    {
+      "path": "game-art/main-694e394cc5de2627d381.webp",
+      "bytes": 273186
+    },
+    {
+      "path": "game-art/main-719b223402302da5bc0e.webp",
+      "bytes": 164300
+    },
+    {
+      "path": "game-art/main-81cddd6583b3ff43ea1c.webp",
+      "bytes": 101714
+    },
+    {
+      "path": "game-art/main-173034f5dc27f31ab1f5.webp",
+      "bytes": 168524
+    },
+    {
+      "path": "game-art/main-04054be7274704c98131.webp",
+      "bytes": 117654
+    },
+    {
+      "path": "game-art/main-180a5f33fbce7044c79a.webp",
+      "bytes": 165548
+    },
+    {
+      "path": "game-art/main-29173303509211599541.webp",
+      "bytes": 64336
+    },
+    {
+      "path": "game-art/main-0a28946e44e9b18a0c67.webp",
+      "bytes": 112728
+    },
+    {
+      "path": "game-art/main-e84b76b5c434d5b90461.webp",
+      "bytes": 172754
+    },
+    {
+      "path": "game-art/main-6666173842a84e3e8166.webp",
+      "bytes": 194436
+    },
+    {
+      "path": "game-art/main-362d127a9510a7719d3f.webp",
+      "bytes": 80124
+    },
+    {
+      "path": "game-art/main-e134ab565c095f7d6776.webp",
+      "bytes": 82146
+    },
+    {
+      "path": "game-art/main-0ad1d5f83b352e9b867c.webp",
+      "bytes": 72798
+    },
+    {
+      "path": "game-art/main-e02c885395e3c1dd4404.webp",
+      "bytes": 97388
+    },
+    {
+      "path": "game-art/main-ac3c5c4d1bcccc9821e2.webp",
+      "bytes": 109716
+    },
+    {
+      "path": "game-art/main-39010a567712571806bb.webp",
+      "bytes": 54716
+    },
+    {
+      "path": "game-art/main-37ea3f705b6ea0d945b5.webp",
+      "bytes": 116346
+    },
+    {
+      "path": "game-art/main-eec64fab2fa921abb8ec.webp",
+      "bytes": 79922
+    },
+    {
+      "path": "game-art/main-5d7af2c2b82c59e14a39.webp",
+      "bytes": 199926
+    },
+    {
+      "path": "game-art/main-a81a4adca35b2cb68340.webp",
+      "bytes": 171156
+    },
+    {
+      "path": "game-art/main-4d82b73e0509fb25e31e.webp",
+      "bytes": 74998
+    },
+    {
+      "path": "game-art/main-9eb33aa825f644f8131b.webp",
+      "bytes": 111442
+    },
+    {
+      "path": "game-art/main-c812d809a04cc998c784.webp",
+      "bytes": 184596
+    },
+    {
+      "path": "game-art/main-29703ef53f2411dc0aa1.webp",
+      "bytes": 130362
+    },
+    {
+      "path": "game-art/main-2a2a4430ed67ef615f66.webp",
+      "bytes": 35510
+    },
+    {
+      "path": "game-art/main-0001bf833af2fc4d242b.webp",
+      "bytes": 44204
+    },
+    {
+      "path": "game-art/main-286692c6c98978156254.webp",
+      "bytes": 43182
+    },
+    {
+      "path": "game-art/main-a96ce7a4bc15bc8fabe1.webp",
+      "bytes": 32624
+    },
+    {
+      "path": "game-art/main-d6fe5c61f8af811d9c11.webp",
+      "bytes": 40970
+    },
+    {
+      "path": "game-art/main-0733920adbedb1600a62.webp",
+      "bytes": 97460
+    },
+    {
+      "path": "game-art/main-212f863283026fd09a45.webp",
+      "bytes": 90206
+    },
+    {
+      "path": "game-art/main-c2fa468a2d46853d1e19.webp",
+      "bytes": 157390
+    },
+    {
+      "path": "game-art/main-db4b8b24563bee4c92f0.webp",
+      "bytes": 156830
+    },
+    {
+      "path": "game-art/main-650ea67073f9ef82799a.webp",
+      "bytes": 108410
+    },
+    {
+      "path": "game-art/main-124c2731dd6bf124d3ae.webp",
+      "bytes": 160544
+    },
+    {
+      "path": "game-art/main-9f68042854e317cd3149.webp",
+      "bytes": 171236
+    },
+    {
+      "path": "game-art/main-e0d7f6251eb8d97bdcee.webp",
+      "bytes": 72236
+    },
+    {
+      "path": "game-art/main-e887c65b57342f5a0374.webp",
+      "bytes": 49926
+    },
+    {
+      "path": "game-art/main-a1fce81cf6e478bc68fc.webp",
+      "bytes": 157828
+    },
+    {
+      "path": "game-art/main-49696ab4e90f36232d7c.webp",
+      "bytes": 159420
+    },
+    {
+      "path": "game-art/main-4b3b68f075323967e5ea.webp",
+      "bytes": 88048
+    },
+    {
+      "path": "game-art/main-fd0a7726e67939a273db.webp",
+      "bytes": 67704
+    },
+    {
+      "path": "game-art/main-f1335d854c38fea9c941.webp",
+      "bytes": 121054
+    },
+    {
+      "path": "game-art/main-eee4755e4a9a1eedbf15.webp",
+      "bytes": 92176
+    },
+    {
+      "path": "game-art/main-61f9c5775f3c9f64f22e.webp",
+      "bytes": 125654
+    },
+    {
+      "path": "game-art/main-94b91670fefa9464ab90.webp",
+      "bytes": 69906
+    },
+    {
+      "path": "game-art/main-b729bd5d30c2b72f5b04.webp",
+      "bytes": 53944
+    },
+    {
+      "path": "game-art/main-8fa188f5f2990d17a4e6.webp",
+      "bytes": 65074
+    },
+    {
+      "path": "game-art/main-fcdd25665c98b719eebc.webp",
+      "bytes": 63010
+    },
+    {
+      "path": "game-art/main-f43ea56e68205cfd537a.webp",
+      "bytes": 41872
+    },
+    {
+      "path": "game-art/main-a5971ccc95b1216e33ff.webp",
+      "bytes": 61602
+    },
+    {
+      "path": "game-art/main-2d7a6a4b8902fb7d28e3.webp",
+      "bytes": 76080
+    },
+    {
+      "path": "game-art/main-1e965a065c1767694ef7.webp",
+      "bytes": 62110
+    },
+    {
+      "path": "game-art/main-0b38fb30ecc8ee7685a6.webp",
+      "bytes": 47454
+    },
+    {
+      "path": "game-art/main-78a4816b5381021da13a.webp",
+      "bytes": 43648
+    },
+    {
+      "path": "game-art/main-fbe3ad354cb89dd7c507.webp",
+      "bytes": 111320
+    },
+    {
+      "path": "game-art/main-e639ff9ff55054a84e83.webp",
+      "bytes": 39472
+    },
+    {
+      "path": "game-art/main-b77f9d66dd7db5c4a670.webp",
+      "bytes": 44758
+    },
+    {
+      "path": "game-art/main-315462cddd480c0a92b6.webp",
+      "bytes": 52866
+    },
+    {
+      "path": "game-art/main-dfc88455d8ff4fefc45d.webp",
+      "bytes": 60160
+    },
+    {
+      "path": "game-art/main-8e0bdbdc9199418763fd.webp",
+      "bytes": 42962
+    },
+    {
+      "path": "game-art/main-646c5a8a53c6be17f452.webp",
+      "bytes": 53176
+    },
+    {
+      "path": "game-art/main-27a828db61f38767b8dd.webp",
+      "bytes": 63112
+    },
+    {
+      "path": "game-art/main-3d9227d04575c2c1af1e.webp",
+      "bytes": 84116
+    },
+    {
+      "path": "game-art/main-6c7290b55c7ae263ffc1.webp",
+      "bytes": 77928
+    },
+    {
+      "path": "game-art/main-bd8a1dfc56d282b0f402.webp",
+      "bytes": 50056
+    },
+    {
+      "path": "game-art/main-4ac638d737d1ed97b044.webp",
+      "bytes": 51030
+    },
+    {
+      "path": "game-art/main-8aceecf5774000f10cb0.webp",
+      "bytes": 55336
+    },
+    {
+      "path": "game-art/main-5e9b2faf34602f2d9d97.webp",
+      "bytes": 59146
+    },
+    {
+      "path": "game-art/main-6364b973d1a19f0a0014.webp",
+      "bytes": 36538
+    },
+    {
+      "path": "game-art/main-124052af61f0868422a7.webp",
+      "bytes": 68602
+    },
+    {
+      "path": "game-art/main-f961c22bdb5cb28550f9.webp",
+      "bytes": 35502
+    },
+    {
+      "path": "game-art/main-b1561a0f7cafb7add3f8.webp",
+      "bytes": 55092
+    },
+    {
+      "path": "game-art/main-6447ece5c7785704d611.webp",
+      "bytes": 52026
+    },
+    {
+      "path": "game-art/main-6f9a6522b56ed6d24962.webp",
+      "bytes": 48466
+    },
+    {
+      "path": "game-art/main-e2cbd7038a0c8f886c0e.webp",
+      "bytes": 46336
+    },
+    {
+      "path": "game-art/main-fc7d414bedd2a1a7377d.webp",
+      "bytes": 68712
+    },
+    {
+      "path": "game-art/main-33d33cab4638afc2fd30.webp",
+      "bytes": 93780
+    },
+    {
+      "path": "game-art/main-3c7985870e2e156c52fb.webp",
+      "bytes": 51846
+    },
+    {
+      "path": "game-art/main-2e26b186bbd092f4738d.webp",
+      "bytes": 38696
+    },
+    {
+      "path": "game-art/main-2b633905fe04389b0e0c.webp",
+      "bytes": 65866
+    },
+    {
+      "path": "game-art/main-b96bdbede320ed62ef98.webp",
+      "bytes": 57212
+    },
+    {
+      "path": "game-art/main-477ef2f09b89bc8a184f.webp",
+      "bytes": 57414
+    },
+    {
+      "path": "game-art/main-6ca86821e1c869990552.webp",
+      "bytes": 55462
+    },
+    {
+      "path": "game-art/main-f47a47514549383421ce.webp",
+      "bytes": 45120
+    },
+    {
+      "path": "game-art/main-ed8479279f58b62e8951.webp",
+      "bytes": 60842
+    },
+    {
+      "path": "game-art/main-e1af6ce0e171412657df.webp",
+      "bytes": 45936
+    },
+    {
+      "path": "game-art/main-f383fb84a0bd48e0476f.webp",
+      "bytes": 70704
+    },
+    {
+      "path": "game-art/main-cae0a4f0becf1bf04426.webp",
+      "bytes": 57462
+    },
+    {
+      "path": "game-art/main-0cd10624687341b62d04.webp",
+      "bytes": 46596
+    },
+    {
+      "path": "game-art/main-67995c89fb471ebeabbf.webp",
+      "bytes": 46196
+    },
+    {
+      "path": "game-art/main-04a181880a700d84b02e.webp",
+      "bytes": 60058
+    },
+    {
+      "path": "game-art/main-dd60f63e49f42a619185.webp",
+      "bytes": 60686
+    },
+    {
+      "path": "game-art/main-a5a3560772e9b757069d.webp",
+      "bytes": 40450
+    },
+    {
+      "path": "game-art/main-7d8eeedb2e97c8732116.webp",
+      "bytes": 59678
+    },
+    {
+      "path": "game-art/main-d752ad209829dfa4c62f.webp",
+      "bytes": 54408
+    },
+    {
+      "path": "game-art/main-936de45af43cc4ebe482.webp",
+      "bytes": 69038
+    },
+    {
+      "path": "game-art/main-b2e6d9a490d467e882c2.webp",
+      "bytes": 72386
+    },
+    {
+      "path": "game-art/main-f5535f67b2cb5983a2a5.webp",
+      "bytes": 41590
+    },
+    {
+      "path": "game-art/main-51190a5c6431f46fad93.webp",
+      "bytes": 59718
+    },
+    {
+      "path": "game-art/main-8f969489c37f6f28acd0.webp",
+      "bytes": 44826
+    },
+    {
+      "path": "game-art/main-145fcfa1c87cb4c157c5.webp",
+      "bytes": 71424
+    },
+    {
+      "path": "game-art/main-f8d3f19473acb9f70e0c.webp",
+      "bytes": 53016
+    },
+    {
+      "path": "game-art/main-318d31f748df76fd41ae.webp",
+      "bytes": 54060
+    },
+    {
+      "path": "game-art/main-65b7cf8942117726b1d9.webp",
+      "bytes": 56792
+    },
+    {
+      "path": "game-art/main-bc3b556512c90af418ef.webp",
+      "bytes": 56106
+    },
+    {
+      "path": "game-art/main-a289aa338865e3ccf1fe.webp",
+      "bytes": 49294
+    },
+    {
+      "path": "game-art/main-96185cb930af8c34ba02.webp",
+      "bytes": 58478
+    },
+    {
+      "path": "game-art/main-30a2734bbed3ba6e374e.webp",
+      "bytes": 53100
+    },
+    {
+      "path": "game-art/main-73d7c6eb8193068df32f.webp",
+      "bytes": 62714
+    },
+    {
+      "path": "game-art/main-32bcb5aad6f072fccd6e.webp",
+      "bytes": 42316
+    },
+    {
+      "path": "game-art/main-06bc5d02d400e40e9049.webp",
+      "bytes": 47284
+    },
+    {
+      "path": "game-art/main-669e665adc9417978f91.webp",
+      "bytes": 47688
+    },
+    {
+      "path": "game-art/main-2bce505720a4e74976d4.webp",
+      "bytes": 48672
+    },
+    {
+      "path": "game-art/main-6a34f208431ef5060fde.webp",
+      "bytes": 49870
+    },
+    {
+      "path": "game-art/main-7c08331a985651a8b266.webp",
+      "bytes": 42130
+    },
+    {
+      "path": "game-art/main-e6cd1df7fa9b051b0f8d.webp",
+      "bytes": 61968
+    },
+    {
+      "path": "game-art/main-01f5f2c8669470ce0445.webp",
+      "bytes": 48492
+    },
+    {
+      "path": "game-art/main-86d3e63f94ea2286c8a8.webp",
+      "bytes": 148246
+    },
+    {
+      "path": "game-art/main-0d6b2f51568f2adb3960.webp",
+      "bytes": 175970
+    },
+    {
+      "path": "game-art/main-a6f4d0bcc036cc3f9bbc.webp",
+      "bytes": 117820
+    },
+    {
+      "path": "game-art/main-9772fab8d15bb6efebe9.webp",
+      "bytes": 98228
+    },
+    {
+      "path": "game-art/main-a39d3e3fe454c75bc4be.webp",
+      "bytes": 81398
+    },
+    {
+      "path": "game-art/main-90ac48bf59f5b179b66f.webp",
+      "bytes": 78160
+    },
+    {
+      "path": "game-art/main-d75739a99deb4c21a62c.webp",
+      "bytes": 148862
+    },
+    {
+      "path": "game-art/main-a4fcc145a86b2c7eb7b5.webp",
+      "bytes": 145208
+    },
+    {
+      "path": "game-art/main-10a50f5d26d8ab486be2.webp",
+      "bytes": 86200
+    },
+    {
+      "path": "game-art/main-099492d5749a8812298a.webp",
+      "bytes": 194088
+    },
+    {
+      "path": "game-art/main-35c16715e745379af939.webp",
+      "bytes": 147506
+    },
+    {
+      "path": "game-art/main-76d9d307bb116c42bec4.webp",
+      "bytes": 173520
+    },
+    {
+      "path": "game-art/main-819f6ab37838ac89a879.webp",
+      "bytes": 98118
+    },
+    {
+      "path": "game-art/main-e54e31cc4f8758113716.webp",
+      "bytes": 208070
+    },
+    {
+      "path": "game-art/main-2447ddc8631c16a8f234.webp",
+      "bytes": 159626
+    },
+    {
+      "path": "game-art/main-9ed328b9f9a63fea2dca.webp",
+      "bytes": 201136
+    },
+    {
+      "path": "game-art/main-ef913b52012b411c979d.webp",
+      "bytes": 113752
+    },
+    {
+      "path": "game-art/main-7e62bdb889a8dbcf7442.webp",
+      "bytes": 131270
+    },
+    {
+      "path": "game-art/main-61a0eec048535a327367.webp",
+      "bytes": 117392
+    },
+    {
+      "path": "game-art/main-18ebdf39472ab5a55fb1.webp",
+      "bytes": 180884
+    },
+    {
+      "path": "game-art/main-607e43f1699c523cd996.webp",
+      "bytes": 129062
+    },
+    {
       "path": "images/cfd5d2e23c67d0396b742df3.webp",
       "bytes": 49738
     },
@@ -5861,8 +7705,8 @@
       "bytes": 221476
     },
     {
-      "path": "data/census.e9313d4749ead810.csv.gz",
-      "bytes": 3315026
+      "path": "data/census.8a7b11fa3cdff18d.csv.gz",
+      "bytes": 3477826
     },
     {
       "path": "data/census-vndb.624f44fa34db4fb9.json.gz",
@@ -5877,12 +7721,16 @@
       "bytes": 39260
     },
     {
+      "path": "data/followup-work-azur.c0eeeaac72a7b27e.json.gz",
+      "bytes": 13462
+    },
+    {
       "path": "data/followup-work-b.c77ce9b2b2dcd463.json.gz",
       "bytes": 69884
     },
     {
-      "path": "data/followup-work-bgm.f4bcac55e7568a28.json.gz",
-      "bytes": 21771
+      "path": "data/followup-work-bgm.2d457535ed862070.json.gz",
+      "bytes": 22740
     },
     {
       "path": "data/followup-work-c.9a5a27ed880ad2e5.json.gz",
@@ -5893,20 +7741,24 @@
       "bytes": 13674
     },
     {
-      "path": "data/followup-work-ja.5862162cf95668b2.json.gz",
-      "bytes": 101460
+      "path": "data/followup-work-ja.675e7c4ff5c5b487.json.gz",
+      "bytes": 109534
     },
     {
-      "path": "data/followup-work-ma.bb4a55007a81edee.json.gz",
-      "bytes": 13303
+      "path": "data/followup-work-ma.9d624dd69d22370f.json.gz",
+      "bytes": 28732
+    },
+    {
+      "path": "data/followup-work-mal-full.c8e0c23154f10b33.json.gz",
+      "bytes": 278262
     },
     {
       "path": "data/followup-work-mal.440e29394ab69cd1.json.gz",
       "bytes": 4248
     },
     {
-      "path": "data/followup-work-mobile.16f6a45bdf67856d.json.gz",
-      "bytes": 33896
+      "path": "data/followup-work-mobile.52899b02f6aaa61a.json.gz",
+      "bytes": 57130
     },
     {
       "path": "data/followup-work-namu.0f600336b56b8b04.json.gz",
@@ -5917,264 +7769,284 @@
       "bytes": 71414
     },
     {
-      "path": "data/work-survey.f881a2cd6fe03b78.csv",
-      "bytes": 296563
+      "path": "data/followup-work-vn.9724adc7f3d80b4d.json.gz",
+      "bytes": 3499
+    },
+    {
+      "path": "data/work-survey.dff9566cb0de703c.csv",
+      "bytes": 296556
     },
     {
       "path": "works.html",
-      "bytes": 542046
+      "bytes": 542455
     },
     {
       "path": "census.html",
-      "bytes": 21057
+      "bytes": 21327
     },
     {
-      "path": "data/reader-meta.b411b0f841fad936.json.gz",
-      "bytes": 23568
+      "path": "data/reader-meta.b72367b9150a1ddc.json.gz",
+      "bytes": 24918
     },
     {
-      "path": "data/reader-000.86b32ee526f6747e.json.gz",
-      "bytes": 914322
+      "path": "data/reader-000.a1a3a98780744e5e.json.gz",
+      "bytes": 1179713
     },
     {
-      "path": "data/reader-001.b08524a2d6a51e58.json.gz",
-      "bytes": 662250
+      "path": "data/reader-001.fbfe2f9dcff6106c.json.gz",
+      "bytes": 754481
     },
     {
-      "path": "data/reader-002.06f87ab4f24451b9.json.gz",
-      "bytes": 576777
+      "path": "data/reader-002.3690de02e0c522dc.json.gz",
+      "bytes": 675138
     },
     {
-      "path": "data/reader-003.4be8ee7984a8103f.json.gz",
-      "bytes": 517806
+      "path": "data/reader-003.aaa4975a9f92d511.json.gz",
+      "bytes": 623692
     },
     {
-      "path": "data/reader-004.1bff46646098ac9a.json.gz",
-      "bytes": 471930
+      "path": "data/reader-004.47dbff81faec3062.json.gz",
+      "bytes": 578255
     },
     {
-      "path": "data/reader-005.e64e21626517334e.json.gz",
-      "bytes": 432977
+      "path": "data/reader-005.c1dc8b9d86fb654e.json.gz",
+      "bytes": 541307
     },
     {
-      "path": "data/reader-006.89acff2df37c199c.json.gz",
-      "bytes": 405381
+      "path": "data/reader-006.51916f933f7fd818.json.gz",
+      "bytes": 513897
     },
     {
-      "path": "data/reader-007.682824b6a0f6d1a4.json.gz",
-      "bytes": 375314
+      "path": "data/reader-007.c231699050bcaac0.json.gz",
+      "bytes": 481517
     },
     {
-      "path": "data/reader-008.3523f8b6a016f7cc.json.gz",
-      "bytes": 330986
+      "path": "data/reader-008.60e9f4a799ef10b2.json.gz",
+      "bytes": 439493
     },
     {
-      "path": "data/reader-009.b851e617446ba597.json.gz",
-      "bytes": 325418
+      "path": "data/reader-009.2b1123a04e083a18.json.gz",
+      "bytes": 429531
     },
     {
-      "path": "data/reader-010.00284dee9d7fe52d.json.gz",
-      "bytes": 253035
+      "path": "data/reader-010.2d03c4c57384a804.json.gz",
+      "bytes": 359481
     },
     {
-      "path": "data/reader-011.f62f597c70a01452.json.gz",
-      "bytes": 261818
+      "path": "data/reader-011.fff0de0c85309af0.json.gz",
+      "bytes": 364863
     },
     {
-      "path": "data/reader-012.d0fe6ff4841daeff.json.gz",
-      "bytes": 256798
+      "path": "data/reader-012.a749a163889b881c.json.gz",
+      "bytes": 355145
     },
     {
-      "path": "data/reader-013.b57ae9b9a2b9dec8.json.gz",
-      "bytes": 257167
+      "path": "data/reader-013.10cd61f7de3a7309.json.gz",
+      "bytes": 356597
     },
     {
-      "path": "data/reader-014.879244be455db0ad.json.gz",
-      "bytes": 253815
+      "path": "data/reader-014.c5c40a521ee1cedc.json.gz",
+      "bytes": 357115
     },
     {
-      "path": "data/reader-015.e8b38d8b33b1ae43.json.gz",
-      "bytes": 309813
+      "path": "data/reader-015.4da38c47dfb8e953.json.gz",
+      "bytes": 487319
     },
     {
-      "path": "data/reader-016.33c0835575a9364e.json.gz",
-      "bytes": 294967
+      "path": "data/reader-016.4ec60e71bc42f878.json.gz",
+      "bytes": 379362
     },
     {
-      "path": "data/reader-017.b67e808e4247998d.json.gz",
-      "bytes": 239687
+      "path": "data/reader-017.37d7d336371480ca.json.gz",
+      "bytes": 448070
     },
     {
-      "path": "data/reader-018.6ab07b2f74b24fdb.json.gz",
-      "bytes": 283831
+      "path": "data/reader-018.9c15b977eb642177.json.gz",
+      "bytes": 402043
     },
     {
-      "path": "data/reader-019.8fba6f793151d398.json.gz",
-      "bytes": 3832
+      "path": "data/reader-019.cab2b6966e916f1b.json.gz",
+      "bytes": 5910
     },
     {
-      "path": "data/research-meta.c836e7d75cec0e61.json.gz",
+      "path": "data/research-meta.c127534e5c8c8209.json.gz",
       "bytes": 293
     },
     {
-      "path": "data/research-labels.1464a76f04a86cbf.json.gz",
-      "bytes": 12751
+      "path": "data/research-labels.6342f31aa52804ad.json.gz",
+      "bytes": 12752
     },
     {
-      "path": "data/research-characters-000.8f5fba2b35349c02.json.gz",
-      "bytes": 1118820
+      "path": "data/research-characters-000.dedb1b42930aa0ff.json.gz",
+      "bytes": 1204247
     },
     {
-      "path": "data/research-characters-001.d1c7b71f34076fbe.json.gz",
-      "bytes": 1010520
+      "path": "data/research-characters-001.d8378accf74fcce4.json.gz",
+      "bytes": 1135271
     },
     {
-      "path": "data/research-characters-002.a16b301afdd067c3.json.gz",
-      "bytes": 976419
+      "path": "data/research-characters-002.4da040f50e7ab58d.json.gz",
+      "bytes": 1009878
     },
     {
-      "path": "data/research-characters-003.a5701a1b0ceffd1e.json.gz",
-      "bytes": 951243
+      "path": "data/research-characters-003.ecceb86859df1c32.json.gz",
+      "bytes": 988586
     },
     {
-      "path": "data/research-characters-004.dbe43901a6003f22.json.gz",
-      "bytes": 949443
+      "path": "data/research-characters-004.9ce596227059e73c.json.gz",
+      "bytes": 983991
     },
     {
-      "path": "data/research-characters-005.854013a7be17071b.json.gz",
-      "bytes": 928881
+      "path": "data/research-characters-005.1fae6f1b32c6a19b.json.gz",
+      "bytes": 972033
     },
     {
-      "path": "data/research-characters-006.97abe32306d11d2d.json.gz",
-      "bytes": 912191
+      "path": "data/research-characters-006.c6576cb195ea0202.json.gz",
+      "bytes": 948670
     },
     {
-      "path": "data/research-characters-007.82d50c356c9987df.json.gz",
-      "bytes": 892112
+      "path": "data/research-characters-007.d543f85bdaff51b7.json.gz",
+      "bytes": 937510
     },
     {
-      "path": "data/research-characters-008.71be40731e468bae.json.gz",
-      "bytes": 859333
+      "path": "data/research-characters-008.5e28641e187c107d.json.gz",
+      "bytes": 914779
     },
     {
-      "path": "data/research-characters-009.e8cdb30346990a1f.json.gz",
-      "bytes": 838401
+      "path": "data/research-characters-009.28f5474821908ad6.json.gz",
+      "bytes": 890879
     },
     {
-      "path": "data/research-characters-010.7bc5bb569b434e4b.json.gz",
-      "bytes": 811517
+      "path": "data/research-characters-010.1d6c31ffb266eaaa.json.gz",
+      "bytes": 870075
     },
     {
-      "path": "data/research-characters-011.a49c1f09f85864b8.json.gz",
-      "bytes": 792371
+      "path": "data/research-characters-011.59d76c5ff0eee765.json.gz",
+      "bytes": 844590
     },
     {
-      "path": "data/research-characters-012.9507918f623467af.json.gz",
-      "bytes": 765299
+      "path": "data/research-characters-012.f20e1d0b50eae5f5.json.gz",
+      "bytes": 833456
     },
     {
-      "path": "data/research-characters-013.74dac1adc8043797.json.gz",
-      "bytes": 740631
+      "path": "data/research-characters-013.0e2ac878ad0e7236.json.gz",
+      "bytes": 809532
     },
     {
-      "path": "data/research-characters-014.3ed6949280ad930f.json.gz",
-      "bytes": 715438
+      "path": "data/research-characters-014.cf5371f846ecb254.json.gz",
+      "bytes": 787614
     },
     {
-      "path": "data/research-characters-015.ecaf88750db3879c.json.gz",
-      "bytes": 704613
+      "path": "data/research-characters-015.6e96945906d76f71.json.gz",
+      "bytes": 768704
     },
     {
-      "path": "data/research-characters-016.df8a390c8768742e.json.gz",
-      "bytes": 645250
+      "path": "data/research-characters-016.de61f3a087971883.json.gz",
+      "bytes": 740530
     },
     {
-      "path": "data/research-characters-017.41fa3e95615d05e9.json.gz",
-      "bytes": 642110
+      "path": "data/research-characters-017.716f18494be58e4b.json.gz",
+      "bytes": 714529
     },
     {
-      "path": "data/research-characters-018.986ed70c53424ea9.json.gz",
-      "bytes": 537260
+      "path": "data/research-characters-018.5b73d15af9a69e32.json.gz",
+      "bytes": 701199
     },
     {
-      "path": "data/research-characters-019.b400602df68e54bc.json.gz",
-      "bytes": 576024
+      "path": "data/research-characters-019.fbf216709d28e24c.json.gz",
+      "bytes": 622474
     },
     {
-      "path": "data/research-characters-020.7362d050550bd203.json.gz",
-      "bytes": 576886
+      "path": "data/research-characters-020.61a1a2e6b05de38b.json.gz",
+      "bytes": 627870
     },
     {
-      "path": "data/research-characters-021.4cdeb12c9f5443db.json.gz",
-      "bytes": 419580
+      "path": "data/research-characters-021.70fd886159e86ad3.json.gz",
+      "bytes": 626632
     },
     {
-      "path": "data/research-characters-022.2541834f66a32d84.json.gz",
-      "bytes": 385386
+      "path": "data/research-characters-022.1f08e39266f43bfb.json.gz",
+      "bytes": 596973
     },
     {
-      "path": "data/research-characters-023.2e54a698342bc933.json.gz",
-      "bytes": 400376
+      "path": "data/research-characters-023.16d1ef3e79261d04.json.gz",
+      "bytes": 458180
     },
     {
-      "path": "data/research-characters-024.ae1a0fd80924be66.json.gz",
-      "bytes": 410564
+      "path": "data/research-characters-024.f2a871588c4df97c.json.gz",
+      "bytes": 473490
     },
     {
-      "path": "data/research-characters-025.9c4480e2e0cd868c.json.gz",
-      "bytes": 396168
+      "path": "data/research-characters-025.81388bd7dfaa09cd.json.gz",
+      "bytes": 456938
     },
     {
-      "path": "data/research-characters-026.3f9479fc709f1002.json.gz",
-      "bytes": 392284
+      "path": "data/research-characters-026.e3dfc4e062b7429f.json.gz",
+      "bytes": 459614
     },
     {
-      "path": "data/research-characters-027.e9828bfa5e23426d.json.gz",
-      "bytes": 387140
+      "path": "data/research-characters-027.72a65107cfbf9569.json.gz",
+      "bytes": 473737
     },
     {
-      "path": "data/research-characters-028.8b3f4ed645b3b217.json.gz",
-      "bytes": 433487
+      "path": "data/research-characters-028.8b6fb3cf35dd62bd.json.gz",
+      "bytes": 445801
     },
     {
-      "path": "data/research-characters-029.70a3ab5ce23a6931.json.gz",
-      "bytes": 449060
+      "path": "data/research-characters-029.3f0550425e34dbc6.json.gz",
+      "bytes": 441407
     },
     {
-      "path": "data/research-characters-030.12952333c1678b56.json.gz",
-      "bytes": 464186
+      "path": "data/research-characters-030.22e7c09f5ec1e0a9.json.gz",
+      "bytes": 448173
     },
     {
-      "path": "data/research-characters-031.306d7ab609481d13.json.gz",
-      "bytes": 324337
+      "path": "data/research-characters-031.eb773f1479cd1bda.json.gz",
+      "bytes": 545224
     },
     {
-      "path": "data/research-characters-032.3ade062c4eee0444.json.gz",
-      "bytes": 315747
+      "path": "data/research-characters-032.cecb259c18e10e6a.json.gz",
+      "bytes": 489437
     },
     {
-      "path": "data/research-characters-033.ee562c54865805f6.json.gz",
-      "bytes": 374451
+      "path": "data/research-characters-033.8689ee6f20729ae6.json.gz",
+      "bytes": 535905
     },
     {
-      "path": "data/research-characters-034.c147c8202e6983c4.json.gz",
-      "bytes": 280486
+      "path": "data/research-characters-034.7c751cfd79510bf4.json.gz",
+      "bytes": 383129
     },
     {
-      "path": "data/research-characters-035.237931c4fc477d51.json.gz",
-      "bytes": 347394
+      "path": "data/research-characters-035.e0001a63a882d6c4.json.gz",
+      "bytes": 364772
     },
     {
-      "path": "data/research-characters-036.9da4e590f17e092a.json.gz",
-      "bytes": 206712
+      "path": "data/research-characters-036.a1156a2722baf16c.json.gz",
+      "bytes": 438508
     },
     {
-      "path": "data/research-taxonomy-000.c3a7397e3f14f539.json.gz",
-      "bytes": 8590
+      "path": "data/research-characters-037.edfcd5e0a1598c2d.json.gz",
+      "bytes": 443489
     },
     {
-      "path": "data/research-coverage.da4ccdcd09345cf5.json.gz",
-      "bytes": 534892
+      "path": "data/research-characters-038.54331751f02af0d0.json.gz",
+      "bytes": 356307
+    },
+    {
+      "path": "data/research-characters-039.119d1ceca6366c17.json.gz",
+      "bytes": 465356
+    },
+    {
+      "path": "data/research-characters-040.cd003c3cd804c5db.json.gz",
+      "bytes": 355063
+    },
+    {
+      "path": "data/research-taxonomy-000.01a690b5bedfffdf.json.gz",
+      "bytes": 9917
+    },
+    {
+      "path": "data/research-coverage.d8d88ae23bd88db6.json.gz",
+      "bytes": 534983
     },
     {
       "path": "data/research-reviews-000.06897b75bc47c29c.json.gz",
@@ -6217,12 +8089,12 @@
       "bytes": 127909
     },
     {
-      "path": "data/research-settingTaxonomy-000.31c4d98863f44635.json.gz",
-      "bytes": 18784
+      "path": "data/research-settingTaxonomy-000.34ce6d049d02fc60.json.gz",
+      "bytes": 19942
     },
     {
-      "path": "data/source-index.7e03e8d5de655659.json.gz",
-      "bytes": 384727
+      "path": "data/source-index.b386bb3b311e58d9.json.gz",
+      "bytes": 384896
     },
     {
       "path": "data.js",
@@ -6230,15 +8102,15 @@
     },
     {
       "path": "app.js",
-      "bytes": 39554
+      "bytes": 39703
     },
     {
       "path": "research.js",
-      "bytes": 24407
+      "bytes": 24445
     },
     {
       "path": "style.css",
-      "bytes": 29306
+      "bytes": 29629
     },
     {
       "path": "index.html",
