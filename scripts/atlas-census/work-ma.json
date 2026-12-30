@@ -1,6 +1,35 @@
 {
   "terms": [
     {
+      "name": "성실함",
+      "category": "성격·행동",
+      "description": "인물의 평소 성품이 진지하고 성실하다고 명시되거나 꾸준한 일상 행동으로 설명됨.",
+      "aliases": [
+        "真面目",
+        "生真面目"
+      ],
+      "sources": [
+        {
+          "title": "【無双の英傑】聖騎型ガレス（傭兵） · Gamerch 개별 카드 프로필",
+          "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+        }
+      ]
+    },
+    {
+      "name": "외로움을 잘 탐",
+      "category": "성격·행동",
+      "description": "쉽게 외로움을 느끼거나 함께 지낼 상대를 찾는 성향이 본인의 소개에 명시됨.",
+      "aliases": [
+        "寂しがり屋"
+      ],
+      "sources": [
+        {
+          "title": "【弄放なる愛猫】外敵型シアン · Gamerch 개별 카드 프로필",
+          "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%84%E6%94%BE%E3%81%AA%E3%82%8B%E6%84%9B%E7%8C%AB%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%82%B7%E3%82%A2%E3%83%B3"
+        }
+      ]
+    },
+    {
       "name": "갑옷",
       "category": "복장",
       "description": "해당 인물·카드 판본이 갑옷이나 갑주를 착용한다고 명시됨.",
@@ -17,6 +46,34 @@
       ]
     },
     {
+      "name": "여장",
+      "category": "복장",
+      "description": "해당 인물·판본이 여장을 하고 있다고 소개에서 명시됨. 성별 정체성이나 성적 성향을 뜻하지 않음.",
+      "aliases": [
+        "女装"
+      ],
+      "sources": [
+        {
+          "title": "【月光魔術王】宵月型アーサー 魔法の派（富豪） · Gamerch 개별 카드 프로필",
+          "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E9%AD%94%E8%A1%93%E7%8E%8B%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+        }
+      ]
+    },
+    {
+      "name": "어눌한 말투",
+      "category": "말투",
+      "description": "단어를 끊어 말하거나 유창하지 않은 말투가 개인 소개에 명시됨.",
+      "aliases": [
+        "カタコト"
+      ],
+      "sources": [
+        {
+          "title": "【先見の魔女】魔創型スクルド（富豪） · Gamerch 개별 카드 프로필",
+          "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%88%E8%A6%8B%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E3%82%B9%E3%82%AF%E3%83%AB%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+        }
+      ]
+    },
+    {
       "name": "길치",
       "category": "성격·행동",
       "description": "방향을 잘 찾지 못하는 성향이 인물 소개에 명시됨.",
@@ -27,6 +84,20 @@
         {
           "title": "【門のルーン】交響型ガラハッド（傭兵） · Gamerch 개별 카드 프로필",
           "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+        }
+      ]
+    },
+    {
+      "name": "인형 좋아함",
+      "category": "취향·습관",
+      "description": "인형을 좋아한다는 소개 또는 인형을 일상적으로 곁에 두고 아끼는 습관. 후자는 해석으로 표시.",
+      "aliases": [
+        "ぬいぐるみ好き"
+      ],
+      "sources": [
+        {
+          "title": "【安らかな夜】添寝型エヴェイン（盗賊） · Gamerch 개별 카드 프로필",
+          "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%89%E3%82%89%E3%81%8B%E3%81%AA%E5%A4%9C%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%82%A8%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
         }
       ]
     },
@@ -72,6 +143,21 @@
           "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E5%89%8B%E3%81%AE%E6%A1%9C%E5%90%B9%E9%9B%AA%E3%80%91%E5%A4%A9%E5%89%8B%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%B7%E3%82%A8"
         }
       ]
+    },
+    {
+      "name": "게으름",
+      "category": "성격·행동",
+      "description": "평소 빈둥거리거나 해야 할 일을 미루는 행동 패턴이 개인 소개에 명시됨.",
+      "aliases": [
+        "ぐーたら",
+        "lazy"
+      ],
+      "sources": [
+        {
+          "title": "【一夏の魔女】炎夏型スカアハ · Gamerch 개별 카드 프로필",
+          "url": "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%80%E5%A4%8F%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A2%E3%83%8F"
+        }
+      ]
     }
   ],
   "assignments": [
@@ -86,6 +172,116 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-0479447b735b76",
+      "tag": "기모노",
+      "evidence": "화전형 도적&가희 아서의 이 카드 소개에서 기모노를 입은 두 인물이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【百花嶺蘭】和戦型 盗賊＆歌姫アーサー（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%99%BE%E8%8A%B1%E5%B6%BA%E8%98%AD%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-0879d3fe83d360",
+      "tag": "디저트 좋아함",
+      "evidence": "요정 미디르의 해당 카드 소개에서 단 음식을 좋아하지만 본인은 숨기려 한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【エリンの聖域】妖精ミディール（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-0879d3fe83d360",
+      "tag": "천연",
+      "evidence": "요정 미디르의 이 카드 소개에서 든든해 보이는 인상과 달리 의외로 천연스러운 성격이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【エリンの聖域】妖精ミディール（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-094b23b1073182",
+      "tag": "오드아이",
+      "evidence": "교향형 모드레드의 해당 판본 소개에서 좌우 눈동자의 색이 서로 다르다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【雹のルーン】交響型モードレッド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%9B%B9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-0b1f0cb664c804",
+      "tag": "상냥함",
+      "evidence": "아리안로드의 이 카드 소개에서 온화하고 자애로운 성격으로 지친 마음을 달래 준다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【極光王位妖精】アリアンロッド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E5%85%89%E7%8E%8B%E4%BD%8D%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%AD%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-0f97dc67820c21",
+      "tag": "성실함",
+      "evidence": "성기형 가레스는 성실한 성격 때문에 매일 빠짐없이 실전 훈련을 일과로 삼는다고 해당 판본 소개에 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【無双の英傑】聖騎型ガレス（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-11544b2ea6a59d",
+      "tag": "활발함",
+      "evidence": "성야형 페리도드의 해당 판본 소개에서 한없이 밝은 성격이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【死神サンタ】聖夜型ペリドッド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%BB%E7%A5%9E%E3%82%B5%E3%83%B3%E3%82%BF%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-12f88fdbbc4149",
+      "tag": "요리치",
+      "evidence": "암타형 실비아의 해당 카드 소개에서 요리를 여전히 파괴적으로 못한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【真誠の強さ】闇堕型シルヴィア（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E8%AA%A0%E3%81%AE%E5%BC%B7%E3%81%95%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-13692c176c33b0",
+      "tag": "상냥함",
+      "evidence": "이계형 에리스의 이 카드 소개에서 부드럽고 상냥한 태도라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【上げ底の理想】異界型エリス（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E3%81%92%E5%BA%95%E3%81%AE%E7%90%86%E6%83%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-1398ef9558a5e5",
+      "tag": "상냥함",
+      "evidence": "이계형 레피야의 해당 카드 소개에서 마음이 상냥한 성격을 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【千の妖精】異界型レフィーヤ（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8D%83%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%95%E3%82%A3%E3%83%BC%E3%83%A4%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-1522d715d597e7",
+      "tag": "디저트 좋아함",
+      "evidence": "요정 미디르의 해당 카드 소개에서 단 음식을 좋아하지만 본인은 숨기려 한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【エリンの聖域】妖精ミディール（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-1522d715d597e7",
       "tag": "천연",
       "evidence": "요정 미디르의 이 카드 소개에서 든든해 보이는 인상과 달리 의외로 천연스러운 성격이라고 명시한다.",
@@ -93,6 +289,36 @@
       "source": {
         "title": "【エリンの聖域】妖精ミディール（傭兵） · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-1785803c3dc970",
+      "tag": "냥체",
+      "evidence": "마창형 가희 아서의 해당 카드 소개에서 말끝에 냥(にゃん)을 붙이고, 곤란할 때 고양이 말투로 귀여움을 어필한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【黒猫娘の悪戯】魔創型歌姫アーサー（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%92%E7%8C%AB%E5%A8%98%E3%81%AE%E6%82%AA%E6%88%AF%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-17f526259a2aa8",
+      "tag": "독설가",
+      "evidence": "렘 -수영복-의 이 카드 소개에서 공손하지만 무례한 독설 담당이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【可憐な水色】異界型レム -水着-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-17f526259a2aa8",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "evidence": "실제 개별 카드 페이지의 전체 판본명에 -水着-(수영복)이 명시되어 있다. 기본형이나 다른 의상에는 적용하지 않았다.",
+      "source": {
+        "title": "【可憐な水色】異界型レム -水着-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -106,6 +332,56 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-1c0d18851e4e9b",
+      "tag": "상냥함",
+      "evidence": "외적형 시안의 해당 카드 소개에서 원래 사람이 좋은 성격이라 도적 생활이 맞지 않아 그만두었다고 설명한다.",
+      "status": "해석",
+      "source": {
+        "title": "【弄放なる愛猫】外敵型シアン · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%84%E6%94%BE%E3%81%AA%E3%82%8B%E6%84%9B%E7%8C%AB%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%82%B7%E3%82%A2%E3%83%B3"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-1c0d18851e4e9b",
+      "tag": "외로움을 잘 탐",
+      "evidence": "외적형 시안은 외로움을 잘 타며 함께 놀아 주는 사람에게 쉽게 정을 붙인다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【弄放なる愛猫】外敵型シアン · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%84%E6%94%BE%E3%81%AA%E3%82%8B%E6%84%9B%E7%8C%AB%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%82%B7%E3%82%A2%E3%83%B3"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-1e2fbe938c43ea",
+      "tag": "디저트 좋아함",
+      "evidence": "요정 미디르의 해당 카드 소개에서 단 음식을 좋아하지만 본인은 숨기려 한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【エリンの聖域】妖精ミディール（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-1e2fbe938c43ea",
+      "tag": "천연",
+      "evidence": "요정 미디르의 이 카드 소개에서 든든해 보이는 인상과 달리 의외로 천연스러운 성격이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【エリンの聖域】妖精ミディール（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-23e61e9311e2db",
+      "tag": "마이페이스",
+      "evidence": "사복형 우아사하의 해당 판본은 배려하는 존재라는 제작 의도와 달리 자기 즐거움을 우선하는 자유로운 성격으로 태어났다고 명시한다.",
+      "status": "해석",
+      "source": {
+        "title": "【いつでも一緒】私装型ウアサハ（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82%E4%B8%80%E7%B7%92%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-241012ac17c780",
       "tag": "갑옷",
       "evidence": "이 카드의 엑터 드 마리스는 마법 갑옷을 입고 싸운다고 명시한다.",
@@ -113,6 +389,26 @@
       "source": {
         "title": "【魔鎧の騎士】第二型エクタードマリス · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E9%8E%A7%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%A8%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%89%E3%83%9E%E3%83%AA%E3%82%B9"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-24449076c5bdd0",
+      "tag": "여장",
+      "evidence": "소월형 아서 마법의 파의 이 카드 소개에서 여성 옷을 입고 이후에도 여장을 계속한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【月光魔術王】宵月型アーサー 魔法の派（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E9%AD%94%E8%A1%93%E7%8E%8B%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-257a1c782ac1fb",
+      "tag": "식탐",
+      "evidence": "사복형 비스크라브렛은 식욕의 가을을 즐기는 데 전력을 쏟고, 평소보다도 식욕이 왕성해 별미를 찾아낸다고 소개한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秋みつけ女王】私装型ビスクラヴレット（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%8B%E3%81%BF%E3%81%A4%E3%81%91%E5%A5%B3%E7%8E%8B%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%93%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B4%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
       }
     },
     {
@@ -126,6 +422,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-2d7b7e9aa2a1dd",
+      "tag": "오드아이",
+      "evidence": "교향형 모드레드의 해당 판본 소개에서 좌우 눈동자의 색이 서로 다르다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【雹のルーン】交響型モードレッド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%9B%B9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-2f78606341c901",
       "tag": "활발함",
       "evidence": "성야형 페리도트의 해당 카드 소개에서 한없이 밝은 성격을 명시한다.",
@@ -133,6 +439,76 @@
       "source": {
         "title": "【死神サンタ】聖夜型ペリドッド（傭兵） · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%BB%E7%A5%9E%E3%82%B5%E3%83%B3%E3%82%BF%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-3160c6d7c57c85",
+      "tag": "마이페이스",
+      "evidence": "반역형 연금 아서의 해당 카드 소개에서 마이페이스 성격을 직접 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秀才の錬金王】叛逆型 錬金アーサー（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-3160c6d7c57c85",
+      "tag": "덜렁이",
+      "evidence": "반역형 연금 아서의 해당 카드 소개에서 덜렁이(ドジっ娘)라고 직접 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秀才の錬金王】叛逆型 錬金アーサー（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-32cc6365ff09a8",
+      "tag": "상냥함",
+      "evidence": "감사형 도적 아서의 해당 복제 개체 소개에서 타인을 향한 상냥함과 배려를 숨기려는 경향을 명시한다. 원형과 같다는 설명도 본문에 직접 연결되어 있다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【一つの記念日】感謝型 盗賊アーサー · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%80%E3%81%A4%E3%81%AE%E8%A8%98%E5%BF%B5%E6%97%A5%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-333901f86bfca7",
+      "tag": "갑옷",
+      "evidence": "화전형 용병 아서의 이 판본은 일본풍 갑주를 몸에 두른 모습이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【豪勇無双】和戦型 傭兵アーサー（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%B1%AA%E5%8B%87%E7%84%A1%E5%8F%8C%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-333901f86bfca7",
+      "tag": "상냥함",
+      "evidence": "화전형 용병 아서는 적과 아군을 가리지 않고 곤란한 사람을 돕는 인정 많은 성격으로 소개된다.",
+      "status": "해석",
+      "source": {
+        "title": "【豪勇無双】和戦型 傭兵アーサー（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%B1%AA%E5%8B%87%E7%84%A1%E5%8F%8C%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-39091e15739caa",
+      "tag": "악기 연주",
+      "evidence": "복제형 탈리에신의 해당 카드 소개에서 시간이 날 때마다 음악을 연주한다고 명시한다. 원형의 시인 직업은 태그로 옮기지 않았다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【新たな英雄譚】複製型タリエシン（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E3%81%9F%E3%81%AA%E8%8B%B1%E9%9B%84%E8%AD%9A%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%BF%E3%83%AA%E3%82%A8%E3%82%B7%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-39186a5fe3662a",
+      "tag": "성실함",
+      "evidence": "교향형 가레스의 해당 판본 소개에서 본래 성실한 성격(根は真面目)이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【贈物のルーン】交響型ガレス（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%B4%88%E7%89%A9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
       }
     },
     {
@@ -146,6 +522,56 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-39611734126167",
+      "tag": "성실함",
+      "evidence": "교향형 가레스의 해당 판본 소개에서 본래 성실한 성격(根は真面目)이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【贈物のルーン】交響型ガレス（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%B4%88%E7%89%A9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-39d0a0ed6340e1",
+      "tag": "상냥함",
+      "evidence": "이계형 에리스의 이 카드 소개에서 부드럽고 상냥한 태도라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【上げ底の理想】異界型エリス（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E3%81%92%E5%BA%95%E3%81%AE%E7%90%86%E6%83%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-3d69bf18391a38",
+      "tag": "독설가",
+      "evidence": "렘 -수영복-의 이 카드 소개에서 공손하지만 무례한 독설 담당이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【可憐な水色】異界型レム -水着-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-3d69bf18391a38",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "evidence": "실제 개별 카드 페이지의 전체 판본명에 -水着-(수영복)이 명시되어 있다. 기본형이나 다른 의상에는 적용하지 않았다.",
+      "source": {
+        "title": "【可憐な水色】異界型レム -水着-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-3e3f1647e720f7",
+      "tag": "냥체",
+      "evidence": "마창형 가희 아서의 해당 카드 소개에서 말끝에 냥(にゃん)을 붙이고, 곤란할 때 고양이 말투로 귀여움을 어필한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【黒猫娘の悪戯】魔創型歌姫アーサー（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%92%E7%8C%AB%E5%A8%98%E3%81%AE%E6%82%AA%E6%88%AF%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-46c329ca555faf",
       "tag": "잠꾸러기",
       "evidence": "햇볕 쬐기를 좋아하며 맑은 날에는 양지에서 잠든 채 움직이지 않고, 억지로 깨우면 불쾌해한다고 소개한다.",
@@ -156,6 +582,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-46f17a37cd578e",
+      "tag": "요리 취미",
+      "evidence": "이계형 나루미 츠바메의 해당 카드 소개에서 요리를 좋아하며 자주 모미지에게 만들어 준다고 명시한다. 프로그래머 직업은 속성에 넣지 않았다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【正騎士？】異界型 鳴海ツバメ · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%A3%E9%A8%8E%E5%A3%AB%EF%BC%9F%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E9%B3%B4%E6%B5%B7%E3%83%84%E3%83%90%E3%83%A1"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-47eb4a16224a15",
       "tag": "수다쟁이",
       "evidence": "리틀 키라리는 수다를 좋아하며 여럿이 모이면 며칠 동안 끊임없이 말한다고 명시한다.",
@@ -163,6 +599,16 @@
       "source": {
         "title": "【螺旋の妖精】リトルファイアキラリー · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-4c295b96e3c966",
+      "tag": "마이페이스",
+      "evidence": "순백형 파르살리아의 해당 카드 소개에서 명령을 듣지 않고 마음대로 신부 모습을 즐긴다고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【終世の花嫁】純白型ファルサリア（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%82%E4%B8%96%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -186,6 +632,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-54152ecba720f6",
+      "tag": "어눌한 말투",
+      "evidence": "마창형 스쿨드의 이 카드 소개에서 카타코토(단어를 끊어 말하는 서툰 말투)로 말한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【先見の魔女】魔創型スクルド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%88%E8%A6%8B%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E3%82%B9%E3%82%AF%E3%83%AB%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-56569465d8b258",
       "tag": "갭 모에",
       "evidence": "화려하고 요염한 인상과 달리 소박한 정의감과 진심을 좋아하는 가정적인 성격이라고 대비하여 소개한다.",
@@ -193,6 +649,26 @@
       "source": {
         "title": "【騎士】支援型ラグネル · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%A9%E3%82%B0%E3%83%8D%E3%83%AB"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-581aeb53413195",
+      "tag": "요리치",
+      "evidence": "암타형 실비아의 해당 카드 소개에서 요리를 여전히 파괴적으로 못한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【真誠の強さ】闇堕型シルヴィア（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E8%AA%A0%E3%81%AE%E5%BC%B7%E3%81%95%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-595253b690d539",
+      "tag": "식탐",
+      "evidence": "사복형 비스크라브렛은 식욕의 가을을 즐기는 데 전력을 쏟고, 평소보다도 식욕이 왕성해 별미를 찾아낸다고 소개한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秋みつけ女王】私装型ビスクラヴレット（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%8B%E3%81%BF%E3%81%A4%E3%81%91%E5%A5%B3%E7%8E%8B%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%93%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B4%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -206,6 +682,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-5aaae627996b6d",
+      "tag": "어눌한 말투",
+      "evidence": "마창형 스쿨드의 이 카드 소개에서 카타코토(단어를 끊어 말하는 서툰 말투)로 말한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【先見の魔女】魔創型スクルド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%88%E8%A6%8B%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E3%82%B9%E3%82%AF%E3%83%AB%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-5babceb7c6439e",
       "tag": "수영복",
       "evidence": "염하형 페리도트의 이 판본은 해상 전투를 위해 만들어져 수영복을 착용한다고 명시한다.",
@@ -213,6 +699,16 @@
       "source": {
         "title": "【常夏妖艶死神】炎夏型ペリドッド · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%B8%B8%E5%A4%8F%E5%A6%96%E8%89%B6%E6%AD%BB%E7%A5%9E%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-5d6e0a25bd13e3",
+      "tag": "마이페이스",
+      "evidence": "감사형 파르살리아는 누구의 지시도 받지 않고 자기 마음대로 즐긴다고 해당 카드 소개에 명시한다.",
+      "status": "해석",
+      "source": {
+        "title": "乖離性ミリオンアーサー：【新世界の導者】感謝型ファルサリア（富豪）の評価とステータス · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E4%B8%96%E7%95%8C%E3%81%AE%E5%B0%8E%E8%80%85%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
       }
     },
     {
@@ -226,6 +722,36 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-6d2e06418a56fb",
+      "tag": "웨딩드레스",
+      "evidence": "순백형 에니드의 해당 판본은 능력 강화를 위해 웨딩드레스를 입힌 모습이라고 소개한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【幸福の魔導砲】純白型エニード（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%B9%B8%E7%A6%8F%E3%81%AE%E9%AD%94%E5%B0%8E%E7%A0%B2%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%83%8B%E3%83%BC%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-73ba699e950ce1",
+      "tag": "성실함",
+      "evidence": "성기형 가레스는 성실한 성격 때문에 매일 빠짐없이 실전 훈련을 일과로 삼는다고 해당 판본 소개에 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【無双の英傑】聖騎型ガレス（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-73e3b079b74175",
+      "tag": "상냥함",
+      "evidence": "이계형 에리스의 이 카드 소개에서 부드럽고 상냥한 태도라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【上げ底の理想】異界型エリス（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E3%81%92%E5%BA%95%E3%81%AE%E7%90%86%E6%83%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-7429c53684a5b5",
       "tag": "천진난만",
       "evidence": "첨침형 페어리즈의 해당 카드 소개에서 이 요정들의 천진하고 순진한 태도(無邪気さ)를 명시한다.",
@@ -233,6 +759,46 @@
       "source": {
         "title": "【無邪気な睡眠】添寝型フェアリーズ（傭兵） · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E9%82%AA%E6%B0%97%E3%81%AA%E7%9D%A1%E7%9C%A0%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BA%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-74f6da1e881d9c",
+      "tag": "은발",
+      "evidence": "이계형 에밀리아 -네코미미-의 해당 카드 소개에서 은색 머리라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【慈愛の猫耳】異界型エミリア -ネコミミ-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%85%88%E6%84%9B%E3%81%AE%E7%8C%AB%E8%80%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%9F%E3%83%AA%E3%82%A2%20-%E3%83%8D%E3%82%B3%E3%83%9F%E3%83%9F-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-74f6da1e881d9c",
+      "tag": "자안",
+      "evidence": "이계형 에밀리아 -네코미미-의 해당 카드 소개에서 자주빛 눈동자라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【慈愛の猫耳】異界型エミリア -ネコミミ-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%85%88%E6%84%9B%E3%81%AE%E7%8C%AB%E8%80%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%9F%E3%83%AA%E3%82%A2%20-%E3%83%8D%E3%82%B3%E3%83%9F%E3%83%9F-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-74f6da1e881d9c",
+      "tag": "상냥함",
+      "evidence": "이계형 에밀리아 -네코미미-의 해당 카드 소개에서 사람이 좋고 남을 잘 돌보는 성격이라고 설명한다.",
+      "status": "해석",
+      "source": {
+        "title": "【慈愛の猫耳】異界型エミリア -ネコミミ-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%85%88%E6%84%9B%E3%81%AE%E7%8C%AB%E8%80%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%9F%E3%83%AA%E3%82%A2%20-%E3%83%8D%E3%82%B3%E3%83%9F%E3%83%9F-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-75c7bbb62691f3",
+      "tag": "기모노",
+      "status": "출처 확인",
+      "evidence": "실제 개별 카드 페이지의 전체 판본명에 -白無垢-(시로무쿠, 흰색 일본 전통 혼례복)가 명시되어 있다. 기본형이나 다른 신부 의상에는 적용하지 않았다.",
+      "source": {
+        "title": "【真・婚姻稼業】純白型ロウエナ -白無垢-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E3%83%BB%E5%A9%9A%E5%A7%BB%E7%A8%BC%E6%A5%AD%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%AD%E3%82%A6%E3%82%A8%E3%83%8A%20-%E7%99%BD%E7%84%A1%E5%9E%A2-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -246,6 +812,36 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-77b784cbf9c17f",
+      "tag": "수영복",
+      "evidence": "스즈카제 아오바 -수영복- 판본의 이름과 소개문에 바다에서 수영복을 입고 논다고 명시되어 있다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【水着の小悪魔】異界型 涼風青葉 -水着-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E7%9D%80%E3%81%AE%E5%B0%8F%E6%82%AA%E9%AD%94%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%B6%BC%E9%A2%A8%E9%9D%92%E8%91%89%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-78ae4113e48b3b",
+      "tag": "기모노",
+      "evidence": "소월형 우아사하의 해당 카드 소개에서 스카하가 마련해 준 기모노를 마음에 들어한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【家政婦月姫】宵月型ウアサハ（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%B6%E6%94%BF%E5%A9%A6%E6%9C%88%E5%A7%AB%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-79248a9b8cd20e",
+      "tag": "침착함",
+      "evidence": "감사형 용병 아서는 전쟁터에서도 항상 냉정한 판단을 내린다고 이 카드 소개에 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【戦場での報恩】感謝型 傭兵アーサー · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%88%A6%E5%A0%B4%E3%81%A7%E3%81%AE%E5%A0%B1%E6%81%A9%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-79d009f6e8da3b",
       "tag": "상냥함",
       "evidence": "아리안로드의 이 카드 소개에서 온화하고 자애로운 성격으로 지친 마음을 달래 준다고 명시한다.",
@@ -256,6 +852,76 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-7e811491f578d7",
+      "tag": "마이페이스",
+      "evidence": "순백형 파르살리아의 해당 카드 소개에서 명령을 듣지 않고 마음대로 신부 모습을 즐긴다고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【終世の花嫁】純白型ファルサリア（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%82%E4%B8%96%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-7efcba26a5e524",
+      "tag": "여장",
+      "evidence": "염하형 아서 마법의 파의 이 카드 소개에서 남성다움을 찾다가 여성 옷을 입게 되었다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【太陽の魔術師】炎夏型アーサー 魔法の派 · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%AA%E9%99%BD%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-7f73053c976875",
+      "tag": "내성적",
+      "evidence": "히후미의 이 카드 소개에서 사람들과 소통하는 데 서툴지만 친해지고 싶어 하며, 메신저나 코스프레를 할 때에는 말할 수 있다고 설명한다.",
+      "status": "해석",
+      "source": {
+        "title": "【小動物大好き】異界型 滝本ひふみ -水着-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-7f73053c976875",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "evidence": "실제 개별 카드 페이지의 전체 판본명에 -水着-(수영복)이 명시되어 있다. 기본형이나 다른 의상에는 적용하지 않았다.",
+      "source": {
+        "title": "【小動物大好き】異界型 滝本ひふみ -水着-（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-7fa1d4ee44821e",
+      "tag": "독설가",
+      "evidence": "렘 -수영복-의 이 카드 소개에서 공손하지만 무례한 독설 담당이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【可憐な水色】異界型レム -水着-（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-7fa1d4ee44821e",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "evidence": "실제 개별 카드 페이지의 전체 판본명에 -水着-(수영복)이 명시되어 있다. 기본형이나 다른 의상에는 적용하지 않았다.",
+      "source": {
+        "title": "【可憐な水色】異界型レム -水着-（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-7fb802cf61261b",
+      "tag": "마이페이스",
+      "evidence": "순백형 파르살리아의 해당 카드 소개에서 명령을 듣지 않고 마음대로 신부 모습을 즐긴다고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【終世の花嫁】純白型ファルサリア（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%82%E4%B8%96%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-7fd7fefa0ba3dc",
       "tag": "수다쟁이",
       "evidence": "리틀 키라리는 수다를 좋아하며 여럿이 모이면 며칠 동안 끊임없이 말한다고 명시한다.",
@@ -263,6 +929,36 @@
       "source": {
         "title": "【螺旋の妖精】リトルアイスキラリー · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-82bf1ccecfb0ae",
+      "tag": "식탐",
+      "evidence": "사복형 비스크라브렛은 식욕의 가을을 즐기는 데 전력을 쏟고, 평소보다도 식욕이 왕성해 별미를 찾아낸다고 소개한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秋みつけ女王】私装型ビスクラヴレット（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%8B%E3%81%BF%E3%81%A4%E3%81%91%E5%A5%B3%E7%8E%8B%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%93%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B4%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-851fa0e13a0b8b",
+      "tag": "웨딩드레스",
+      "evidence": "이계형 렘 -웨딩-의 해당 판본은 웨딩 대회 때문에 입게 된 드레스 차림이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【花嫁の誓い】異界型レム-ウェディング-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%8A%B1%E5%AB%81%E3%81%AE%E8%AA%93%E3%81%84%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-851fa0e13a0b8b",
+      "tag": "독설가",
+      "evidence": "이계형 렘 -웨딩-의 해당 카드 소개에서 공손하면서도 무례한 독설 담당이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【花嫁の誓い】異界型レム-ウェディング-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%8A%B1%E5%AB%81%E3%81%AE%E8%AA%93%E3%81%84%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -296,6 +992,26 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-870493d50d6b6d",
+      "tag": "인형 좋아함",
+      "evidence": "첨침형 에베인의 해당 판본은 잘 때 여러 봉제 인형에 둘러싸여 자며 잠들기 어려운 이에게 인형을 빌려준다고 소개한다. 이 생활 습관을 인형 애호로 해석했다.",
+      "status": "해석",
+      "source": {
+        "title": "【安らかな夜】添寝型エヴェイン（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%89%E3%82%89%E3%81%8B%E3%81%AA%E5%A4%9C%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%82%A8%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-8b5eabbe1f22fe",
+      "tag": "천연",
+      "evidence": "반역형 티타니아는 동료의 행동에 지적하면서도 자신 역시 천연스러운 실수를 한다고 소개된다. 동료의 저돌적인 성격은 옮기지 않았다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【うざかわ妖精】叛逆型ティターニア · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%86%E3%81%96%E3%81%8B%E3%82%8F%E5%A6%96%E7%B2%BE%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%83%86%E3%82%A3%E3%82%BF%E3%83%BC%E3%83%8B%E3%82%A2"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-8b7291c6a348fd",
       "tag": "활발함",
       "evidence": "본인을 매우 활발하고 거침없는 성격(おてんば)으로 소개한다.",
@@ -303,6 +1019,26 @@
       "source": {
         "title": "【騎士】支援型ブランシュフルール · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B7%E3%83%A5%E3%83%95%E3%83%AB%E3%83%BC%E3%83%AB"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-8bc843c11089f9",
+      "tag": "마이페이스",
+      "evidence": "사복형 우아사하의 해당 판본은 배려하는 존재라는 제작 의도와 달리 자기 즐거움을 우선하는 자유로운 성격으로 태어났다고 명시한다.",
+      "status": "해석",
+      "source": {
+        "title": "【いつでも一緒】私装型ウアサハ（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82%E4%B8%80%E7%B7%92%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-8c2f502eeee117",
+      "tag": "여장",
+      "evidence": "소월형 아서 마법의 파의 이 카드 소개에서 여성 옷을 입고 이후에도 여장을 계속한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【月光魔術王】宵月型アーサー 魔法の派（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E9%AD%94%E8%A1%93%E7%8E%8B%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
       }
     },
     {
@@ -336,6 +1072,26 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-94b0ffb1d7c5ec",
+      "tag": "과묵",
+      "evidence": "순백형 이터널 플레임의 해당 카드 소개에서 조용한 성격(物静かな性格)을 명시한다.",
+      "status": "해석",
+      "source": {
+        "title": "【誓約の双炎】純白型エターナル・フレイム（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%AA%93%E7%B4%84%E3%81%AE%E5%8F%8C%E7%82%8E%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-96b383efd8f51a",
+      "tag": "성실함",
+      "evidence": "교향형 가레스의 해당 판본 소개에서 본래 성실한 성격(根は真面目)이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【贈物のルーン】交響型ガレス（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%B4%88%E7%89%A9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-970f7e1ac42c72",
       "tag": "마이페이스",
       "evidence": "로스메르타는 구름처럼 자유롭게 행동하며 기본적으로 남을 따르지 않는다고 소개한다.",
@@ -343,6 +1099,96 @@
       "source": {
         "title": "【風塵招来】ロスメルタ（傭兵） · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A2%A8%E5%A1%B5%E6%8B%9B%E6%9D%A5%E3%80%91%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%AB%E3%82%BF%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-9b08c8081def1e",
+      "tag": "활발함",
+      "evidence": "성야형 페리도드의 해당 판본 소개에서 한없이 밝은 성격이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【死神サンタ】聖夜型ペリドッド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%BB%E7%A5%9E%E3%82%B5%E3%83%B3%E3%82%BF%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-9c4214822a42d6",
+      "tag": "마이페이스",
+      "evidence": "반역형 연금 아서의 해당 카드 소개에서 마이페이스 성격을 직접 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秀才の錬金王】叛逆型 錬金アーサー（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-9c4214822a42d6",
+      "tag": "덜렁이",
+      "evidence": "반역형 연금 아서의 해당 카드 소개에서 덜렁이(ドジっ娘)라고 직접 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秀才の錬金王】叛逆型 錬金アーサー（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a0257726157ba0",
+      "tag": "갑옷",
+      "evidence": "이테르의 이 카드 소개에서 본인이 호화로운 갑옷을 몸에 두르고 있다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【騎士】支援型イテール · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%82%A4%E3%83%86%E3%83%BC%E3%83%AB"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a083a6a528b85d",
+      "tag": "활발함",
+      "evidence": "교향형 라타토스크의 해당 카드 소개에서 명랑하고 밝은 활기찬 성격을 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【有能？サポ妖】交響型ラタトスク（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%89%E8%83%BD%EF%BC%9F%E3%82%B5%E3%83%9D%E5%A6%96%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%82%BF%E3%83%88%E3%82%B9%E3%82%AF%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a324a583a4ca18",
+      "tag": "기모노",
+      "evidence": "화전형 도적&가희 아서의 이 카드 소개에서 기모노를 입은 두 인물이라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【百花嶺蘭】和戦型 盗賊＆歌姫アーサー（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%99%BE%E8%8A%B1%E5%B6%BA%E8%98%AD%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a35c7818ab5b29",
+      "tag": "길치",
+      "evidence": "교향형 갤러해드의 이 판본을 극심한 방향치라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【門のルーン】交響型ガラハッド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a35c7818ab5b29",
+      "tag": "활발함",
+      "evidence": "교향형 갤러해드의 해당 판본을 명랑하고 쾌활하다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【門のルーン】交響型ガラハッド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a35c7818ab5b29",
+      "tag": "천연",
+      "evidence": "교향형 갤러해드의 해당 판본을 천연스럽고 어딘가 얼빠진 행동을 자주 한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【門のルーン】交響型ガラハッド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -356,6 +1202,36 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-a888f049459c14",
+      "tag": "길치",
+      "evidence": "교향형 갤러해드의 이 판본을 극심한 방향치라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【門のルーン】交響型ガラハッド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a888f049459c14",
+      "tag": "활발함",
+      "evidence": "교향형 갤러해드의 해당 판본을 명랑하고 쾌활하다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【門のルーン】交響型ガラハッド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-a888f049459c14",
+      "tag": "천연",
+      "evidence": "교향형 갤러해드의 해당 판본을 천연스럽고 어딘가 얼빠진 행동을 자주 한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【門のルーン】交響型ガラハッド（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-a90651a7a4cade",
       "tag": "수다쟁이",
       "evidence": "리틀 키라리는 수다를 좋아하며 여럿이 모이면 며칠 동안 끊임없이 말한다고 명시한다.",
@@ -366,6 +1242,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-aa094741f352a7",
+      "tag": "음악 감상",
+      "evidence": "풍장형 모르간의 해당 카드 소개에서 광장에서 음악을 듣는 것이 취미라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【広場の魔女】風装型モーガン（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%BA%83%E5%A0%B4%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%A2%A8%E8%A3%85%E5%9E%8B%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-ac41125b62e759",
       "tag": "갑옷",
       "evidence": "이 카드의 엑터 드 마리스는 마법 갑옷을 입고 싸운다고 명시한다.",
@@ -373,6 +1259,16 @@
       "source": {
         "title": "【騎士】第二型エクタードマリス · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%A8%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%89%E3%83%9E%E3%83%AA%E3%82%B9"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-ad1835876a4a43",
+      "tag": "음악 감상",
+      "evidence": "풍장형 모르간의 해당 카드 소개에서 광장에서 음악을 듣는 것이 취미라고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【広場の魔女】風装型モーガン（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%BA%83%E5%A0%B4%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%A2%A8%E8%A3%85%E5%9E%8B%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
       }
     },
     {
@@ -406,6 +1302,66 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-bb6570dd679a7a",
+      "tag": "내성적",
+      "evidence": "히후미의 이 카드 소개에서 사람들과 소통하는 데 서툴지만 친해지고 싶어 하며, 메신저나 코스프레를 할 때에는 말할 수 있다고 설명한다.",
+      "status": "해석",
+      "source": {
+        "title": "【小動物大好き】異界型 滝本ひふみ -水着-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-bb6570dd679a7a",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "evidence": "실제 개별 카드 페이지의 전체 판본명에 -水着-(수영복)이 명시되어 있다. 기본형이나 다른 의상에는 적용하지 않았다.",
+      "source": {
+        "title": "【小動物大好き】異界型 滝本ひふみ -水着-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-bc746662233376",
+      "tag": "수영복",
+      "evidence": "스즈카제 아오바 -수영복- 판본의 이름과 소개문에 바다에서 수영복을 입고 논다고 명시되어 있다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【水着の小悪魔】異界型 涼風青葉 -水着-（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E7%9D%80%E3%81%AE%E5%B0%8F%E6%82%AA%E9%AD%94%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%B6%BC%E9%A2%A8%E9%9D%92%E8%91%89%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-c08493575fb90f",
+      "tag": "과묵",
+      "evidence": "순백형 이터널 플레임의 해당 카드 소개에서 조용한 성격(物静かな性格)을 명시한다.",
+      "status": "해석",
+      "source": {
+        "title": "【誓約の双炎】純白型エターナル・フレイム（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E8%AA%93%E7%B4%84%E3%81%AE%E5%8F%8C%E7%82%8E%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-c4402ee28c66d2",
+      "tag": "성실함",
+      "evidence": "성기형 가레스는 성실한 성격 때문에 매일 빠짐없이 실전 훈련을 일과로 삼는다고 해당 판본 소개에 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【無双の英傑】聖騎型ガレス（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-c5aa759d5f4a88",
+      "tag": "활발함",
+      "evidence": "교향형 라타토스크의 해당 카드 소개에서 명랑하고 밝은 활기찬 성격을 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【有能？サポ妖】交響型ラタトスク（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%89%E8%83%BD%EF%BC%9F%E3%82%B5%E3%83%9D%E5%A6%96%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%82%BF%E3%83%88%E3%82%B9%E3%82%AF%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-c76fb173a2371f",
       "tag": "잠꾸러기",
       "evidence": "햇볕 쬐기를 좋아하며 맑은 날에는 양지에서 잠든 채 움직이지 않고, 억지로 깨우면 불쾌해한다고 소개한다.",
@@ -416,6 +1372,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-ca148c60ba2c54",
+      "tag": "냥체",
+      "evidence": "마창형 가희 아서의 해당 카드 소개에서 말끝에 냥(にゃん)을 붙이고, 곤란할 때 고양이 말투로 귀여움을 어필한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【黒猫娘の悪戯】魔創型歌姫アーサー（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%92%E7%8C%AB%E5%A8%98%E3%81%AE%E6%82%AA%E6%88%AF%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-cb268567cb2558",
       "tag": "과묵",
       "evidence": "이계형 아이즈의 해당 카드 소개에서 조용한 소녀(物静かな少女)라고 소개한다.",
@@ -423,6 +1389,16 @@
       "source": {
         "title": "【天つ風の剣姫】異界型アイズ（傭兵） · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E3%81%A4%E9%A2%A8%E3%81%AE%E5%89%A3%E5%A7%AB%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%BA%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-ccd8174251606c",
+      "tag": "과묵",
+      "evidence": "이계형 아이즈의 해당 카드 소개에서 조용한 소녀(物静かな少女)라고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【天つ風の剣姫】異界型アイズ（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E3%81%A4%E9%A2%A8%E3%81%AE%E5%89%A3%E5%A7%AB%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%BA%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
       }
     },
     {
@@ -446,6 +1422,26 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-ce8ab59da02c81",
+      "tag": "마이페이스",
+      "evidence": "감사형 파르살리아는 누구의 지시도 받지 않고 자기 마음대로 즐긴다고 해당 카드 소개에 명시한다.",
+      "status": "해석",
+      "source": {
+        "title": "乖離性ミリオンアーサー：【新世界の導者】感謝型ファルサリア（盗賊）の評価とステータス · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E4%B8%96%E7%95%8C%E3%81%AE%E5%B0%8E%E8%80%85%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-cf12fd3815b953",
+      "tag": "천진난만",
+      "evidence": "첨침형 페어리즈의 해당 카드 소개에서 이 요정들의 천진하고 순진한 태도(無邪気さ)를 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【無邪気な睡眠】添寝型フェアリーズ（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E9%82%AA%E6%B0%97%E3%81%AA%E7%9D%A1%E7%9C%A0%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BA%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-d345ced48debbc",
       "tag": "요리치",
       "evidence": "암타형 실비아의 해당 카드 소개에서 요리를 여전히 파괴적으로 못한다고 명시한다.",
@@ -466,6 +1462,26 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-d4033970e36355",
+      "tag": "상냥함",
+      "evidence": "아리안로드의 이 카드 소개에서 온화하고 자애로운 성격으로 지친 마음을 달래 준다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【極光王位妖精】アリアンロッド（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E5%85%89%E7%8E%8B%E4%BD%8D%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%AD%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-df47feced239a8",
+      "tag": "활발함",
+      "evidence": "교향형 라타토스크의 해당 카드 소개에서 명랑하고 밝은 활기찬 성격을 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【有能？サポ妖】交響型ラタトスク（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%89%E8%83%BD%EF%BC%9F%E3%82%B5%E3%83%9D%E5%A6%96%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%82%BF%E3%83%88%E3%82%B9%E3%82%AF%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-e1eb21e9813a06",
       "tag": "장난꾸러기",
       "evidence": "치아리는 장난을 좋아하며 사람에게도 해롭지 않은 귀여운 장난을 건다고 명시한다.",
@@ -473,6 +1489,26 @@
       "source": {
         "title": "【応援の妖精】チアリー · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%BF%9C%E6%8F%B4%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%81%E3%82%A2%E3%83%AA%E3%83%BC"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-e4cf0502316f19",
+      "tag": "기모노",
+      "evidence": "소월형 우아사하의 해당 카드 소개에서 스카하가 마련해 준 기모노를 마음에 들어한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【家政婦月姫】宵月型ウアサハ（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%B6%E6%94%BF%E5%A9%A6%E6%9C%88%E5%A7%AB%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-e93781a3f62a83",
+      "tag": "어눌한 말투",
+      "evidence": "마창형 스쿨드의 이 카드 소개에서 카타코토(단어를 끊어 말하는 서툰 말투)로 말한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【先見の魔女】魔創型スクルド（傭兵） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%88%E8%A6%8B%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E3%82%B9%E3%82%AF%E3%83%AB%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
       }
     },
     {
@@ -506,6 +1542,16 @@
       }
     },
     {
+      "id": "game-mobile-millionarthur-ee5fbdfe8a8510",
+      "tag": "과묵",
+      "evidence": "이계형 아이즈의 해당 카드 소개에서 조용한 소녀(物静かな少女)라고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【天つ風の剣姫】異界型アイズ（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E3%81%A4%E9%A2%A8%E3%81%AE%E5%89%A3%E5%A7%AB%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%BA%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
+    },
+    {
       "id": "game-mobile-millionarthur-eeb1a82d67b17c",
       "tag": "애주가",
       "evidence": "천극형 세리시에의 해당 카드 소개에서 라이젤과 저녁술을 즐기는 것이 낙이라고 명시한다.",
@@ -534,6 +1580,76 @@
         "title": "【家政婦月姫】宵月型ウアサハ（傭兵） · Gamerch 개별 카드 프로필",
         "url": "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%B6%E6%94%BF%E5%A9%A6%E6%9C%88%E5%A7%AB%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
       }
+    },
+    {
+      "id": "game-mobile-millionarthur-f4367fcafccb97",
+      "tag": "게으름",
+      "evidence": "염하형 스카하의 해당 판본은 본인만의 피서 연구에 빠진 뒤 빈둥거리다 자주 지적받는다고 소개한다. 처음에는 성실했다는 서술은 현재 성격으로 옮기지 않았다.",
+      "status": "해석",
+      "source": {
+        "title": "【一夏の魔女】炎夏型スカアハ · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%80%E5%A4%8F%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A2%E3%83%8F"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-f6dc0ac78a8470",
+      "tag": "마이페이스",
+      "evidence": "반역형 연금 아서의 해당 카드 소개에서 마이페이스 성격을 직접 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秀才の錬金王】叛逆型 錬金アーサー（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-f6dc0ac78a8470",
+      "tag": "덜렁이",
+      "evidence": "반역형 연금 아서의 해당 카드 소개에서 덜렁이(ドジっ娘)라고 직접 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【秀才の錬金王】叛逆型 錬金アーサー（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-f800cbd27da8a2",
+      "tag": "마이페이스",
+      "evidence": "로스메르타는 구름처럼 자유롭게 행동하며 기본적으로 남을 따르지 않는다고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【風塵招来】ロスメルタ（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A2%A8%E5%A1%B5%E6%8B%9B%E6%9D%A5%E3%80%91%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%AB%E3%82%BF%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-fc8ffccd99add4",
+      "tag": "여장",
+      "evidence": "소월형 아서 마법의 파의 이 카드 소개에서 여성 옷을 입고 이후에도 여장을 계속한다고 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【月光魔術王】宵月型アーサー 魔法の派（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E9%AD%94%E8%A1%93%E7%8E%8B%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-fd60417d0f48f5",
+      "tag": "천진난만",
+      "evidence": "첨침형 페어리즈의 해당 카드 소개에서 이 요정들의 천진하고 순진한 태도(無邪気さ)를 명시한다.",
+      "status": "출처 확인",
+      "source": {
+        "title": "【無邪気な睡眠】添寝型フェアリーズ（盗賊） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E9%82%AA%E6%B0%97%E3%81%AA%E7%9D%A1%E7%9C%A0%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BA%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+      }
+    },
+    {
+      "id": "game-mobile-millionarthur-fe6b926ee3399e",
+      "tag": "마이페이스",
+      "evidence": "로스메르타는 구름처럼 자유롭게 행동하며 기본적으로 남을 따르지 않는다고 소개한다.",
+      "status": "해석",
+      "source": {
+        "title": "【風塵招来】ロスメルタ（富豪） · Gamerch 개별 카드 프로필",
+        "url": "https://million-arthurs.gamerch.com/%E3%80%90%E9%A2%A8%E5%A1%B5%E6%8B%9B%E6%9D%A5%E3%80%91%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%AB%E3%82%BF%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+      }
     }
   ],
   "audit": [
@@ -548,9 +1664,69 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%AA%E9%99%BD%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-00dae013b39bce",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%B7%E8%82%B2%E7%9A%84%E6%8C%87%E5%B0%8E%E3%80%91%E7%AB%9C%E9%A8%8E%E5%9E%8B%E3%82%AA%E3%82%A4%E3%83%95%E3%82%A7%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-01086ce4fddc59",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E4%BD%8D%E3%82%92%E7%9B%97%E3%82%80%E8%80%85%E3%80%91%E7%BE%A9%E8%B3%8A%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-01778832440d65",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E3%81%AE%E5%BD%B1%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-019abbb4ba0eef",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%95%B0%E7%AB%AF%E3%82%AC%E3%83%B3%E3%83%9E%E3%83%B3%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E6%B5%81%E6%B5%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-032c8f13337851",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A6%96%E7%B2%BE%E5%9B%BD%E6%8E%A2%E6%B1%82%E8%80%85%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A2%E3%83%8F%20-%E5%B9%BC%E9%AD%94%E5%A5%B3-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-03605347f224c3",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E6%80%A7%E3%81%AE%E8%96%94%E8%96%87%E3%80%91%E7%BE%8E%E5%A7%AB%E5%9E%8B%E3%83%AD%E3%82%A6%E3%82%A8%E3%83%8A%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-0479447b735b76",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%99%BE%E8%8A%B1%E5%B6%BA%E8%98%AD%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-079ecb48e75e07",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%82%8E%E5%A4%A9%E4%B8%8B%E6%B3%A1%E5%B0%91%E5%A5%B3%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%83%8B%E3%83%A0%E3%82%A8%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-07af279ee47641",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A3%BA%E6%8C%AF%E3%82%8A%E3%81%AE%E5%A4%A9%E6%89%8D%E3%80%91%E5%8D%9A%E6%89%93%E5%9E%8B%E3%82%BF%E3%83%BC%E3%82%AF%E3%82%A3%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-0879d3fe83d360",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-0904613c67a9bc",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A9%B6%E6%A5%B5%E3%81%AE%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%80%91%E8%B1%AA%E5%95%86%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-094b23b1073182",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%9B%B9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-095f7a4ba420a1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BF%83%E5%BC%BE%E3%82%80%E4%B8%89%E3%81%8C%E6%97%A5%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%E3%82%B3%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-0a1437d3ae763b",
@@ -558,14 +1734,49 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E4%BC%9D%E8%AA%AC%E3%81%AE%E8%81%96%E5%89%A3%E5%A3%AB%E3%80%91%E6%88%B4%E5%86%A0%E5%9E%8B%EF%BD%BA%EF%BE%9D%EF%BD%BD%EF%BE%80%EF%BE%9D%EF%BE%83%EF%BD%A8%EF%BE%9D%20-%EF%BD%BA%EF%BE%99%EF%BE%8C%EF%BE%9E%EF%BE%97%EF%BE%9D%EF%BE%84%EF%BE%9E-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-0adf2dea93ae26",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E9%BA%A6%E9%87%8E%EF%BC%86%E3%83%95%E3%83%AC%E3%83%B3%E3%83%80%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-0b1f0cb664c804",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E5%85%89%E7%8E%8B%E4%BD%8D%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%AD%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-0c20ec19480acb",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%87%E8%B7%A1%E3%81%AE%E6%84%9B%E7%9B%97%E3%82%8B%E3%80%91%E5%AD%A6%E5%BE%92%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-0f8b78fdabdf47",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%AC%BC%E3%81%8C%E3%81%8B%E3%82%8A%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E9%AC%BC%E5%8C%96-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-0f97dc67820c21",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-1045b6a9608030",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E6%AF%85%E6%9E%9C%E6%96%AD%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89"
+    ],
+    [
       "game-mobile-millionarthur-107a807d140f8c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%83%8A%E3%83%BC%E3%82%B8%E3%82%A7%E3%82%B8%E3%82%BF"
+    ],
+    [
+      "game-mobile-millionarthur-10aaa2dcb86986",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B5%B7%E5%B2%B8%E7%B7%9A%E3%81%AE%E6%81%8B%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-11544b2ea6a59d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%BB%E7%A5%9E%E3%82%B5%E3%83%B3%E3%82%BF%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-12d35f6cf0d5a4",
@@ -578,9 +1789,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%AC%BC%E3%81%8C%E3%81%8B%E3%82%8A%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E9%AC%BC%E5%8C%96-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-12f88fdbbc4149",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E8%AA%A0%E3%81%AE%E5%BC%B7%E3%81%95%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-13692c176c33b0",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E3%81%92%E5%BA%95%E3%81%AE%E7%90%86%E6%83%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-136f7b55c74929",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%86%A7%E3%82%8C%E3%81%AE%E6%AD%A6%E5%81%B5%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%83%AA%E3%82%A2%20-%E6%97%A5%E5%B8%B8-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-1398ef9558a5e5",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8D%83%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%95%E3%82%A3%E3%83%BC%E3%83%A4%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-13afd57bf3d96f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%81%8F%E5%BF%83%E3%81%A8%E7%9C%9F%E5%BF%83%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BE%83%EF%BD%A8%EF%BD%B5%EF%BE%85%EF%BC%86%EF%BE%83%EF%BD%A8%EF%BD%B5%EF%BE%88%20-%E5%A7%89%E5%A6%B9%E7%84%A1%E5%8F%8C-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-14bfa6b08bdba2",
@@ -598,9 +1829,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-16725f0f58c014",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%BC%9D%E8%AA%AC%E3%81%AE%E8%81%96%E5%89%A3%E5%A3%AB%E3%80%91%E6%88%B4%E5%86%A0%E5%9E%8B%EF%BD%BA%EF%BE%9D%EF%BD%BD%EF%BE%80%EF%BE%9D%EF%BE%83%EF%BD%A8%EF%BE%9D%20-%EF%BD%BA%EF%BE%99%EF%BE%8C%EF%BE%9E%EF%BE%97%EF%BE%9D%EF%BE%84%EF%BE%9E-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-16e2095564587d",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%81%AE%E6%84%9B%E3%80%91%E7%99%BD%E6%81%8B%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89-%E7%99%BD%E9%A8%8E%E5%A3%AB-"
+    ],
+    [
+      "game-mobile-millionarthur-1750fc321260f0",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%BF%BD%E5%8A%A0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BB%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-1785803c3dc970",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%92%E7%8C%AB%E5%A8%98%E3%81%AE%E6%82%AA%E6%88%AF%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-17f526259a2aa8",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-18f8f9168eb55a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%88%A6%E5%A3%AB%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%99%E3%83%87%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-190c78c267e62f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%B7%E8%82%B2%E7%9A%84%E6%8C%87%E5%B0%8E%E3%80%91%E7%AB%9C%E9%A8%8E%E5%9E%8B%E3%82%AA%E3%82%A4%E3%83%95%E3%82%A7%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-191bfd0c8fa184",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B9%B8%E3%81%9B%E3%81%AE%E6%89%8B%E5%BC%95%E6%9B%B8%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A8%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-1ab8bff7c46ebe",
@@ -608,9 +1874,39 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%99%BE%E8%8A%B1%E5%B6%BA%E8%98%AD%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-1bb246ba223e98",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E3%81%AE%E5%BD%B1%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-1c0d18851e4e9b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%84%E6%94%BE%E3%81%AA%E3%82%8B%E6%84%9B%E7%8C%AB%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%82%B7%E3%82%A2%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-1cd66c8195bcaa",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%80%AA%E7%9B%97%E7%BE%A9%E7%90%86%E4%BA%BA%E6%83%85%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+    ],
+    [
+      "game-mobile-millionarthur-1d25803fddc82a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%85%8C%E3%82%81%E3%81%8F%E7%AC%91%E9%A1%94%E3%80%91%E8%99%B9%E7%85%8C%E5%9E%8B%20%E5%82%AD%E5%85%B5%EF%BC%86%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-1d4589ec8b1363",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%BF%83%E3%81%AB%E5%AE%BF%E3%82%8B%E7%82%8E%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%AB%E3%83%85%E3%82%AD%EF%BC%86%E3%82%BF%E3%82%A4%E3%82%AC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-1e2fbe938c43ea",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A8%E3%83%AA%E3%83%B3%E3%81%AE%E8%81%96%E5%9F%9F%E3%80%91%E5%A6%96%E7%B2%BE%E3%83%9F%E3%83%87%E3%82%A3%E3%83%BC%E3%83%AB%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-1e7778df2fb5ac",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%AC%91%E9%A1%94%E3%81%AE%E5%A5%B3%E7%A5%9E%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E5%A5%B3%E7%A5%9E%E3%83%98%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-1f4fbffbb50367",
@@ -618,14 +1914,54 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%A5%9E%E7%A7%98%E3%81%AE%E5%A6%96%E7%B2%BE%E5%A6%BB%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%89%E3%83%A2%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%A4%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-201f604dd81d1e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%87%8D%E7%81%AB%E5%8A%9B%E6%AD%A6%E8%A3%85%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E5%B1%B1%E7%8C%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2048a227c3b4a1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%82%8E%E5%A4%A9%E4%B8%8B%E6%B3%A1%E5%B0%91%E5%A5%B3%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%83%8B%E3%83%A0%E3%82%A8%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-22ae2ab316a6ff",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%92%BC%E8%96%94%E8%96%87%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%AC%E3%83%8D%E3%82%A4%E3%83%80%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-22f12581e122fe",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A6%96%E7%B2%BE%E3%81%AE%E8%89%B2%E6%B0%97%E3%80%91%E6%9C%AA%E6%9D%A5%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-23ad8a6e634626",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%80%E9%AB%98%E3%81%AE%E4%BB%B2%E9%96%93%E3%80%91%E7%9B%B8%E6%A3%92%E5%9E%8B%20%E5%82%AD%E5%85%B5%EF%BC%86%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-23e61e9311e2db",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82%E4%B8%80%E7%B7%92%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-241012ac17c780",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E9%8E%A7%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%A8%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%89%E3%83%9E%E3%83%AA%E3%82%B9"
+    ],
+    [
+      "game-mobile-millionarthur-2412b2cef24a0a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%87%8E%E5%BF%83%E3%81%AE%E8%B2%A1%E9%96%A5%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%96%A3%E4%B8%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-24449076c5bdd0",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E9%AD%94%E8%A1%93%E7%8E%8B%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-24a7fea9cbceca",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E7%B4%9A%E8%81%B7%E3%83%88%E3%83%AA%E3%82%AA%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BD%B1%EF%BD%B8%EF%BD%B1%EF%BC%86%E3%82%81%E3%81%90%E3%81%BF%E3%82%93%EF%BC%86%EF%BE%80%EF%BE%9E%EF%BD%B8%EF%BE%88%EF%BD%BD%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-2553308f19fd76",
@@ -643,9 +1979,49 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%B3%E8%85%95%E3%81%AE%E5%8B%B2%E7%AB%A0%E3%80%91%E7%8E%8B%E4%BD%8D%E5%9E%8B%E3%83%95%E3%82%A7%E3%83%87%E3%83%AB%E3%83%9E%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-26215cad3e4130",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E3%83%BB%E8%81%96%E6%9D%AF%E3%81%AE%E7%8E%8B%E3%80%91%E7%B5%B1%E5%90%88%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-26e3fa8f71feee",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%96%E7%95%8C%E5%B9%B3%E5%92%8C%E3%81%AE%E6%AD%8C%E3%80%91%E6%AD%8C%E5%8A%87%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-274502367bc6f1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%89%A3%E3%81%AE%E5%8A%9B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BE%97%EF%BE%9D%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BC%86%EF%BE%8C%EF%BE%9F%EF%BE%98%EF%BE%91%EF%BC%86%EF%BE%8E%EF%BE%9F%EF%BE%8E%EF%BE%9F%EF%BD%B2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-27f6b7efb0bbed",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%89%93%E5%80%92%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%E3%80%91%E6%AD%8C%E5%8A%87%E5%9E%8B%EF%BE%8C%EF%BD%AA%EF%BD%B2%EF%BC%86%EF%BE%98%EF%BD%B0%EF%BE%8C%EF%BD%AA%EF%BC%86%EF%BD%B4%EF%BE%99%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-282ecafe8227cd",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%BC%9D%E8%AA%AC%E3%81%AE%E8%81%96%E5%89%A3%E5%A3%AB%E3%80%91%E6%88%B4%E5%86%A0%E5%9E%8B%EF%BD%BA%EF%BE%9D%EF%BD%BD%EF%BE%80%EF%BE%9D%EF%BE%83%EF%BD%A8%EF%BE%9D%20-%EF%BD%BA%EF%BE%99%EF%BE%8C%EF%BE%9E%EF%BE%97%EF%BE%9D%EF%BE%84%EF%BE%9E-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-29104134bb6028",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8B%90%E3%81%AE%E5%AB%81%E5%85%A5%E3%82%8A%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E7%8E%89%E8%97%BB%E3%81%AE%E5%89%8D%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2931b3f1d62ffb",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%BF%BD%E5%8A%A0%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BB%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-295e3d9cc48b15",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E7%B4%9A%E8%81%B7%E3%83%88%E3%83%AA%E3%82%AA%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BD%B1%EF%BD%B8%EF%BD%B1%EF%BC%86%E3%82%81%E3%81%90%E3%81%BF%E3%82%93%EF%BC%86%EF%BE%80%EF%BE%9E%EF%BD%B8%EF%BE%88%EF%BD%BD%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-297c2159993b64",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E5%89%8B%E7%B7%8B%E6%9C%88%E3%83%8E%E5%89%A3%E3%80%91%E5%A4%A9%E5%89%8B%E5%9E%8B%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%A2-%E6%9C%88%E5%BD%B1-"
     ],
     [
       "game-mobile-millionarthur-2a82417e8d725d",
@@ -653,9 +2029,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%99%E3%82%A4%E3%83%A9%E3%83%B3"
     ],
     [
+      "game-mobile-millionarthur-2b3db6e535a855",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E8%AD%B7%E7%B4%B3%E5%A3%AB%E3%80%91%E7%B4%B3%E5%A3%AB%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E5%89%A3%E8%A1%93%E3%81%AE%E5%9F%8E%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2c37ba1f178342",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%95%B0%E7%AB%AF%E3%82%AC%E3%83%B3%E3%83%9E%E3%83%B3%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E6%B5%81%E6%B5%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2ccb01006813ae",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%A4%9C%E3%81%AE%E7%95%AA%E4%BA%BA%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B92017%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-2d25ff3e74f325",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%86%A7%E3%82%8C%E3%81%AE%E6%AD%A6%E5%81%B5%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%83%AA%E3%82%A2%20-%E6%97%A5%E5%B8%B8-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2d7b7e9aa2a1dd",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%9B%B9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2df3e0749470e2",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%84%9B%E3%81%84%E3%81%AF%E6%AD%A3%E7%BE%A9%E3%80%91%E7%8C%AB%E8%80%B3%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E6%8A%80%E5%B7%A7%E3%81%AE%E5%A0%B4"
     ],
     [
       "game-mobile-millionarthur-2e798c3aae8173",
@@ -663,9 +2064,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%AF%E3%83%9E%E3%81%AE%E6%93%8D%E7%B8%A6%E5%A3%AB%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%95%E3%82%A3%E3%83%B3%E3%83%B4%E3%82%A1%E3%83%A9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-2edbbc76a926f6",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%AF%E3%83%9E%E3%81%AE%E6%93%8D%E7%B8%A6%E5%A3%AB%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%95%E3%82%A3%E3%83%B3%E3%83%B4%E3%82%A1%E3%83%A9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-2f78606341c901",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%BB%E7%A5%9E%E3%82%B5%E3%83%B3%E3%82%BF%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-2f87ca619a3a9d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%97%87%E8%89%B2%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%E3%82%BF%E3%83%AA%E3%82%A8%E3%82%B7%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-31449b5447f070",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%87%E9%87%91%E3%81%AE%E8%96%94%E8%96%87%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+    ],
+    [
+      "game-mobile-millionarthur-3160c6d7c57c85",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-31da3777611515",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%AF%9D%E5%8F%B0%E3%81%AE%E6%AD%8C%E5%A7%AB%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-32310578be05a1",
@@ -678,9 +2104,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%88%E3%82%8A%E3%81%9F%E3%81%84%E3%82%82%E3%81%AE%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-328087337ea32e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BD%A9%E8%99%B9%E3%81%AE%E5%A5%B3%E7%8E%8B%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-32cc6365ff09a8",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%80%E3%81%A4%E3%81%AE%E8%A8%98%E5%BF%B5%E6%97%A5%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+    ],
+    [
+      "game-mobile-millionarthur-333901f86bfca7",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%B1%AA%E5%8B%87%E7%84%A1%E5%8F%8C%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-33636970046d27",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%88%A9%E5%B0%8E%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E4%BE%8D%E5%BE%93%E5%9E%8B%E3%83%89%E3%83%A2%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%A4"
+    ],
+    [
+      "game-mobile-millionarthur-3372e962b85df5",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E7%A5%9E%E3%81%AE%E7%A7%8B%E4%BC%91%E3%81%BF%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-33e5f39db19838",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%89%A3%E3%81%AE%E5%8A%9B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BE%97%EF%BE%9D%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BC%86%EF%BE%8C%EF%BE%9F%EF%BE%98%EF%BE%91%EF%BC%86%EF%BE%8E%EF%BE%9F%EF%BE%8E%EF%BE%9F%EF%BD%B2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-353a00e011e2ff",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E6%AF%85%E5%A4%A9%E5%89%8B%E9%A8%8E%E5%A3%AB%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%B7%E3%82%A8%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-358d7e847f159d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%B6%E5%AF%BE%E9%9B%B6%E5%BA%A6%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%A8"
     ],
     [
       "game-mobile-millionarthur-35a948c98118fd",
@@ -693,9 +2154,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E4%BA%8C%E4%BA%BA%E3%81%AE%E7%B4%84%E6%9D%9F%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%9C%9B%E6%9C%88%E7%B4%85%E8%91%89%EF%BC%86%E9%B3%B4%E6%B5%B7%E3%83%84%E3%83%90%E3%83%A1"
     ],
     [
+      "game-mobile-millionarthur-36acc618d06ae2",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B4%A0%E7%9B%B4%E3%81%AA%E6%B0%97%E6%8C%81%E3%81%A1%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%EF%BD%B1%EF%BD%B0%EF%BD%BB%EF%BD%B0%EF%BC%86%EF%BE%8C%EF%BD%AA%EF%BD%B1%EF%BE%98%EF%BD%B0%EF%BD%BD%EF%BE%9E%20-Girls-"
+    ],
+    [
+      "game-mobile-millionarthur-371240d654a32d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%BC%86%E9%BB%92%E3%81%AE%E5%88%88%E9%AD%82%E8%80%85%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-372a7763a5000e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A3%BA%E6%8C%AF%E3%82%8A%E3%81%AE%E5%A4%A9%E6%89%8D%E3%80%91%E5%8D%9A%E6%89%93%E5%9E%8B%E3%82%BF%E3%83%BC%E3%82%AF%E3%82%A3%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-389eb2922402c3",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%A4%9C%E3%81%AE%E4%BC%9D%E8%A8%80%E4%BA%BA%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%82%A8%E3%83%8B%E3%83%BC%E3%83%89"
+    ],
+    [
+      "game-mobile-millionarthur-39091e15739caa",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E3%81%9F%E3%81%AA%E8%8B%B1%E9%9B%84%E8%AD%9A%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%BF%E3%83%AA%E3%82%A8%E3%82%B7%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-39186a5fe3662a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%B4%88%E7%89%A9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-3956109c9e3af1",
@@ -703,9 +2189,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%AB%E3%83%AD%E3%82%B0%E3%83%AC%E3%83%8A%E3%83%B3%E3%83%88"
     ],
     [
+      "game-mobile-millionarthur-39611734126167",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%B4%88%E7%89%A9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-396fef339b60aa",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%82%BE%E5%9F%8E%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E6%AE%8A%E5%9E%8B%E3%83%AD%E3%82%A6%E3%82%A8%E3%83%8A"
+    ],
+    [
+      "game-mobile-millionarthur-39c0204103fa5f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%84%E9%87%91%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%91%E7%B4%8D%E6%B6%BC%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-39d0a0ed6340e1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E3%81%92%E5%BA%95%E3%81%AE%E7%90%86%E6%83%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-3a09f9becad068",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%AD%A4%E9%AB%98%E3%81%AE%E6%9A%B4%E5%90%9B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E5%A4%A7%E5%92%8C%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-3adcbbcab20984",
@@ -713,9 +2219,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%BF%E3%83%BC%E3%82%AF%E3%82%A3%E3%83%B3"
     ],
     [
+      "game-mobile-millionarthur-3d59c0e054df67",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E7%82%B9%E5%8F%8E%E6%9D%9F%E5%BD%A2%E6%85%8B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BE%88%EF%BE%9B%EF%BC%86%E7%8E%89%E8%97%BB%E3%81%AE%E5%89%8D-%EF%BE%91%EF%BD%B0%EF%BE%9D%EF%BD%B8%EF%BE%97%EF%BE%9D%EF%BE%81-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-3d69bf18391a38",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-3d99d91c348cbc",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A3%BA%E6%8C%AF%E3%82%8A%E3%81%AE%E5%A4%A9%E6%89%8D%E3%80%91%E5%8D%9A%E6%89%93%E5%9E%8B%E3%82%BF%E3%83%BC%E3%82%AF%E3%82%A3%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-3e3f1647e720f7",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%92%E7%8C%AB%E5%A8%98%E3%81%AE%E6%82%AA%E6%88%AF%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-3eab74fcabec5c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%AD%A4%E9%AB%98%E3%81%AE%E6%9A%B4%E5%90%9B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E5%A4%A7%E5%92%8C%E3%82%A2%E3%83%AC%E3%82%AF%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-3f0ba80eaa9377",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%85%88%E6%84%9B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%83%89%E3%83%A2%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%A4%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-40be7a5ce4e467",
@@ -723,9 +2254,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%88%A6%E5%A3%AB%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%99%E3%83%87%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-4102834286001d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E5%82%91%E3%81%AE%E5%89%A3%E8%81%96%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%83%95%E3%82%A7%E3%83%AB%E3%83%87%E3%82%A3%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-413cc1492c7c04",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A1%98%E3%81%84%E3%81%AE%E8%A1%8C%E6%96%B9%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-443274ea77647b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B9%85%E9%81%A0%E3%81%AE%E7%B5%86%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%B7%E3%83%B3%EF%BC%86%E3%83%AB%E3%83%B0%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-44c1ca29212abf",
@@ -743,9 +2284,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%8E%E3%82%A2"
     ],
     [
+      "game-mobile-millionarthur-46a71b54a76737",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E7%82%B9%E5%8F%8E%E6%9D%9F%E5%BD%A2%E6%85%8B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BE%88%EF%BE%9B%EF%BC%86%E7%8E%89%E8%97%BB%E3%81%AE%E5%89%8D-%EF%BE%91%EF%BD%B0%EF%BE%9D%EF%BD%B8%EF%BE%97%EF%BE%9D%EF%BE%81-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-46a8b9cbb602e1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%81%BD%E3%82%8A%E3%81%AE%E8%81%96%E7%8E%8B%E3%80%91%E5%BD%B1%E7%8E%8B%E5%9E%8B%E3%82%B3%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-46c329ca555faf",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
+    ],
+    [
+      "game-mobile-millionarthur-46f17a37cd578e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%A3%E9%A8%8E%E5%A3%AB%EF%BC%9F%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E9%B3%B4%E6%B5%B7%E3%83%84%E3%83%90%E3%83%A1"
+    ],
+    [
+      "game-mobile-millionarthur-4779cb20c88318",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%20%E8%BC%9D%E5%A4%9C%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-47eb4a16224a15",
@@ -753,14 +2314,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-482c4e8cc1ad28",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%83%B3%E6%85%95%E3%81%AE%E6%B0%B4%E5%BA%95%E3%80%91%E8%BF%BD%E6%86%B6%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-4863ea8788e83b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%99%B9%E9%9C%93%E4%BE%8D%E5%BE%93%E5%A6%96%E7%B2%BE%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-48cb1640a7485d",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%84%E9%87%91%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%91%E7%B4%8D%E6%B6%BC%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-4922cb72052734",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B8%8C%E6%9C%9B%E3%81%A8%E5%8F%9B%E9%80%86%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%81%BE%E3%81%A9%E3%81%8B%EF%BC%86%E3%81%BB%E3%82%80%E3%82%89%20-%E5%A5%87%E8%B7%A1-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-499c72c6a866a7",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%91%E3%83%BC%E3%82%B7%E3%83%B4%E3%82%A1%E3%83%AB"
+    ],
+    [
+      "game-mobile-millionarthur-49c191caff1163",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A9%B6%E6%A5%B5%E3%81%AE%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%80%91%E8%B1%AA%E5%95%86%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-49d897d10ad4cd",
@@ -778,6 +2359,11 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%82%8E%E5%A4%A9%E4%B8%8B%E6%B3%A1%E5%B0%91%E5%A5%B3%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%83%8B%E3%83%A0%E3%82%A8%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-4c295b96e3c966",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%82%E4%B8%96%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-4c3474b087553a",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%9B%B9%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
@@ -788,14 +2374,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E6%AF%85%E5%A4%A9%E5%89%8B%E9%A8%8E%E5%A3%AB%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%B7%E3%82%A8%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-4d83c0ee3a0833",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%A9%E7%B4%9A%E3%81%AE%E7%9C%BC%E9%8F%A1%E3%80%91%E5%AD%A6%E5%BE%92%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-4d8790e2c70cce",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-4dbadf3fcc5071",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%82%E3%81%AE%E6%95%91%E6%B8%88%E8%80%85%E3%80%91%E5%A4%A9%E4%BD%BF%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-4e6718d96a6e2b",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%B1%8A%E3%81%8B%E3%81%AC%E6%83%B3%E3%81%84%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%20%E9%87%91%E9%AB%AA%E3%81%AE%E3%82%A4%E3%82%BE%E3%83%AB%E3%83%87%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-4f4fedd7dd15de",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%89%B6%E3%82%84%E3%81%8B%E3%81%AA%E7%A5%9D%E7%A6%8F%E3%80%91%E7%A4%BC%E8%A3%85%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC2017"
     ],
     [
       "game-mobile-millionarthur-5055c967105353",
@@ -808,6 +2409,21 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E5%89%A3%E6%8A%9C%E5%88%80%E5%B0%91%E5%A5%B3%E3%80%91%E5%8F%AF%E6%86%90%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89-cute-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-50f68c8bf19827",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%AC%E5%BD%93%E3%81%AE%E6%83%B3%E3%81%84%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%83%AB%E3%83%86%E3%83%A9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-5247d7764d4336",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E3%83%BB%E8%81%96%E6%9D%AF%E3%81%AE%E7%8E%8B%E3%80%91%E7%B5%B1%E5%90%88%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-526ebc279803d6",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%83%B3%E6%85%95%E3%81%AE%E6%B0%B4%E5%BA%95%E3%80%91%E8%BF%BD%E6%86%B6%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-5351f6b0747961",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%89"
@@ -816,6 +2432,11 @@
       "game-mobile-millionarthur-540e405da6df88",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%B7%E8%82%B2%E7%9A%84%E6%8C%87%E5%B0%8E%E3%80%91%E7%AB%9C%E9%A8%8E%E5%9E%8B%E3%82%AA%E3%82%A4%E3%83%95%E3%82%A7%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-54152ecba720f6",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%88%E8%A6%8B%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E3%82%B9%E3%82%AF%E3%83%AB%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-5449e68846d9c5",
@@ -828,6 +2449,31 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%B1%8A%E7%A9%A3%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%91%E3%83%BC%E3%82%B7%E3%83%B4%E3%82%A1%E3%83%AB%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-55138158b42572",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E5%9C%B0%E7%A5%9E%E6%A7%8D%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9"
+    ],
+    [
+      "game-mobile-millionarthur-555ec1f82f9915",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%81%BD%E3%82%8A%E3%81%AE%E8%81%96%E7%8E%8B%E3%80%91%E5%BD%B1%E7%8E%8B%E5%9E%8B%E3%82%B3%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-5569e9042c0252",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%BB%85%E4%BA%A1%E3%81%AE%E8%A6%87%E8%80%85%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-56388806e95940",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%BC%86%E9%BB%92%E3%81%AE%E5%88%88%E9%AD%82%E8%80%85%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-5642d276cb702b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B4%94%E7%99%BD%E3%81%AE%E5%8F%8C%E5%AE%9D%E7%9F%B3%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%EF%BE%90%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BD%B0%EF%BE%99%EF%BC%86%EF%BD%B4%EF%BD%B0%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BE%9D%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-56569465d8b258",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%A9%E3%82%B0%E3%83%8D%E3%83%AB"
@@ -838,14 +2484,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%83%B3%E6%85%95%E3%81%AE%E6%B0%B4%E5%BA%95%E3%80%91%E8%BF%BD%E6%86%B6%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-581aeb53413195",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E8%AA%A0%E3%81%AE%E5%BC%B7%E3%81%95%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-58b4adebb4cd05",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E5%89%A3%E9%9B%AA%E6%9C%88%E8%8A%B1%E3%80%91%E7%B4%8D%E6%B6%BC%E5%9E%8B%E3%83%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%B3"
     ],
     [
+      "game-mobile-millionarthur-595253b690d539",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%8B%E3%81%BF%E3%81%A4%E3%81%91%E5%A5%B3%E7%8E%8B%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%93%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B4%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-59977f6dc8ed68",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E4%B8%96%E7%95%8C%E3%81%AE%E5%B0%8E%E8%80%85%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-5aaae627996b6d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%88%E8%A6%8B%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E3%82%B9%E3%82%AF%E3%83%AB%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-5b6b52008d15bd",
@@ -858,9 +2519,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%B8%B8%E5%A4%8F%E5%A6%96%E8%89%B6%E6%AD%BB%E7%A5%9E%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89"
     ],
     [
+      "game-mobile-millionarthur-5c034805d1e2e4",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%83%E5%BD%A9%E9%9B%BB%E8%84%B3%E5%B0%91%E5%A5%B3%E3%80%91%E4%BB%AE%E6%83%B3%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-5d252c5ba4d74d",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%8D%85%E5%AD%90%E8%9B%AE%E5%8B%87%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-5d6e0a25bd13e3",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E4%B8%96%E7%95%8C%E3%81%AE%E5%B0%8E%E8%80%85%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-5ee8b8e4893137",
@@ -871,6 +2542,21 @@
       "game-mobile-millionarthur-604bd23bb262fa",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%9D%BE%E6%98%8E%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%A2%E3%82%B0%E3%83%A9%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-6297fdeb4d3946",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%83%A5%E5%80%96%E3%81%AE%E5%B7%AB%E5%A5%B3%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20-%E5%B7%AB-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-62b3d7eff327ba",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%8C%E9%A0%AD%E3%81%AE%E9%9B%B7%E5%85%89%E9%BE%8D%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%82%AF%E3%83%BC%E3%83%9B%E3%83%AA%E3%83%B3%EF%BC%86%E3%83%AC%E3%82%A6%E3%82%A3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-62e0eaa8f22d46",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%82%E3%81%AE%E7%BD%AA%E3%83%BB%E7%A0%B4%E9%AD%94%E3%80%91%E7%83%88%E6%88%A6%E5%9E%8B%E3%82%B7%E3%83%AB%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-62fe6ef6b93e36",
@@ -903,6 +2589,11 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E6%80%A7%E3%81%AE%E8%96%94%E8%96%87%E3%80%91%E7%BE%8E%E5%A7%AB%E5%9E%8B%E3%83%AD%E3%82%A6%E3%82%A8%E3%83%8A%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-68b1cc4afb4692",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%86%A7%E3%82%8C%E3%81%AE%E6%AD%A6%E5%81%B5%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%83%AA%E3%82%A2%20-%E6%97%A5%E5%B8%B8-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-691ce7f95ef418",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E7%9C%9F%E7%88%9B%E6%BC%AB%E5%A6%96%E7%B2%BE%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%83%8A%E3%83%83%E3%82%AF%E3%83%A9%E3%83%B4%E3%82%A3"
@@ -911,6 +2602,26 @@
       "game-mobile-millionarthur-6935e789514f2b",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%A4%9C%E3%81%AE%E7%95%AA%E4%BA%BA%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B92017%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-69730f9eaa0890",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%A3%E7%BE%A9%E3%81%AE%E7%95%A5%E5%A5%AA%E8%80%85%E3%80%91%E9%A2%A8%E8%A3%85%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-6985de99b77b3e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%A6%9A%E9%86%92%E3%81%AE%E6%B9%96%E5%89%A3%E5%A3%AB%E3%80%91%E5%86%86%E5%8D%93%E5%9E%8B%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88"
+    ],
+    [
+      "game-mobile-millionarthur-69c29bcf5eea29",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%AC%E5%BD%93%E3%81%AE%E6%83%B3%E3%81%84%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%83%AB%E3%83%86%E3%83%A9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-69f645055c264b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%A4%E4%BB%8A%E7%84%A1%E5%8F%8C%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88"
     ],
     [
       "game-mobile-millionarthur-6b56328578ce62",
@@ -928,9 +2639,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AC%E5%96%9A%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%AA%E3%83%8D%E3%83%83%E3%83%88"
     ],
     [
+      "game-mobile-millionarthur-6d2e06418a56fb",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B9%B8%E7%A6%8F%E3%81%AE%E9%AD%94%E5%B0%8E%E7%A0%B2%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%83%8B%E3%83%BC%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-6db358c7158e62",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BD%A9%E8%99%B9%E3%81%AE%E5%A5%B3%E7%8E%8B%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-6fd5e5f23251c8",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%9D%92%E3%81%AE%E5%AE%88%E8%AD%B7%E9%AD%94%E5%B0%8E%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A8%E3%83%AB"
+    ],
+    [
+      "game-mobile-millionarthur-73ba699e950ce1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-73e3b079b74175",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E3%81%92%E5%BA%95%E3%81%AE%E7%90%86%E6%83%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%AA%E3%82%B9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-74151935751a0b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%A1%E6%85%A7%E9%AD%94%E7%9C%BC%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+    ],
+    [
       "game-mobile-millionarthur-7429c53684a5b5",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E9%82%AA%E6%B0%97%E3%81%AA%E7%9D%A1%E7%9C%A0%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BA%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-74f6da1e881d9c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%85%88%E6%84%9B%E3%81%AE%E7%8C%AB%E8%80%B3%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A8%E3%83%9F%E3%83%AA%E3%82%A2%20-%E3%83%8D%E3%82%B3%E3%83%9F%E3%83%9F-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-7531239957e510",
@@ -943,9 +2689,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%96%E3%83%A9%E3%83%B3%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3"
     ],
     [
+      "game-mobile-millionarthur-75c7bbb62691f3",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E3%83%BB%E5%A9%9A%E5%A7%BB%E7%A8%BC%E6%A5%AD%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%AD%E3%82%A6%E3%82%A8%E3%83%8A%20-%E7%99%BD%E7%84%A1%E5%9E%A2-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-76a799dc16a256",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%AF%9D%E5%8F%B0%E3%81%AE%E6%AD%8C%E5%A7%AB%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-77124d32e1b8ed",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E4%BD%8D%E7%B5%B1%E6%8B%AC%E8%80%85%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E5%9B%A3%E9%95%B7%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-77225e0ffb3e12",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%A9%E7%B4%9A%E3%81%AE%E7%9C%BC%E9%8F%A1%E3%80%91%E5%AD%A6%E5%BE%92%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-7727f11e3cebd1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B8%85%E6%8E%83%E3%83%A1%E3%82%A4%E3%83%89%E3%80%91%E4%BE%8D%E5%BE%93%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-77455d8d6df64c",
@@ -958,9 +2724,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%8B%E7%A9%BA%E3%81%AB%E9%9F%BF%E3%81%8F%E6%AD%8C%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20-%E7%A7%8B%E6%97%A5-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-778761928bc5e3",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%82%E3%81%AE%E6%95%91%E6%B8%88%E8%80%85%E3%80%91%E5%A4%A9%E4%BD%BF%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-77b784cbf9c17f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E7%9D%80%E3%81%AE%E5%B0%8F%E6%82%AA%E9%AD%94%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%B6%BC%E9%A2%A8%E9%9D%92%E8%91%89%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-784cf5d45d1d65",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%95%99%E7%B7%B4%E5%9E%8B%E3%82%B1%E3%82%A4"
+    ],
+    [
+      "game-mobile-millionarthur-78634e91173c0c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B7%B1%E6%85%AE%E9%81%A0%E8%AC%80%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-78ae4113e48b3b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%B6%E6%94%BF%E5%A9%A6%E6%9C%88%E5%A7%AB%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-79248a9b8cd20e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%88%A6%E5%A0%B4%E3%81%A7%E3%81%AE%E5%A0%B1%E6%81%A9%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
     ],
     [
       "game-mobile-millionarthur-79d009f6e8da3b",
@@ -968,14 +2759,59 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E5%85%89%E7%8E%8B%E4%BD%8D%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%AD%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-7ae087a4fda320",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%20%E8%BC%9D%E5%A4%9C%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-7e811491f578d7",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%82%E4%B8%96%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-7efcba26a5e524",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%AA%E9%99%BD%E3%81%AE%E9%AD%94%E8%A1%93%E5%B8%AB%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE"
+    ],
+    [
+      "game-mobile-millionarthur-7f73053c976875",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-7fa1d4ee44821e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%AF%E6%86%90%E3%81%AA%E6%B0%B4%E8%89%B2%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-7fb802cf61261b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%82%E4%B8%96%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-7fd7fefa0ba3dc",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-7ff061c7190793",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%87%8D%E7%81%AB%E5%8A%9B%E6%AD%A6%E8%A3%85%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E5%B1%B1%E7%8C%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-8187267d52301a",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%8D%A3%E6%8E%A2%E3%81%97%E3%81%AE%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%8E%E3%82%A2"
+    ],
+    [
+      "game-mobile-millionarthur-818981b51e2630",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%91%AA%E3%82%8F%E3%82%8C%E3%81%97%E5%B9%BC%E5%89%A3%E3%80%91%E9%80%86%E8%A1%8C%E5%9E%8B%E3%83%99%E3%82%A4%E3%83%AA%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-81d57bc7975e24",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B9%B8%E3%81%9B%E3%81%AE%E6%89%8B%E5%BC%95%E6%9B%B8%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A8%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-826bb670443fee",
@@ -988,9 +2824,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E7%99%BD%E6%89%8B%E3%81%AE%E3%82%A4%E3%82%BE%E3%83%AB%E3%83%87"
     ],
     [
+      "game-mobile-millionarthur-82bf1ccecfb0ae",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%8B%E3%81%BF%E3%81%A4%E3%81%91%E5%A5%B3%E7%8E%8B%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%93%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B4%E3%83%AC%E3%83%83%E3%83%88%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-84009e1e478a82",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E9%BA%A6%E9%87%8E%EF%BC%86%E3%83%95%E3%83%AC%E3%83%B3%E3%83%80%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-84d15a1ce15610",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B5%AE%E3%81%8D%E3%81%9F%E3%81%A4%E5%BF%83%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A92018%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-84eae2bafd819e",
@@ -998,14 +2844,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E5%82%91%E3%81%AE%E5%89%A3%E8%81%96%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%83%95%E3%82%A7%E3%83%AB%E3%83%87%E3%82%A3%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-851fa0e13a0b8b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%8A%B1%E5%AB%81%E3%81%AE%E8%AA%93%E3%81%84%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%83%AC%E3%83%A0-%E3%82%A6%E3%82%A7%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-865788bbbd0cf1",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-870493d50d6b6d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%89%E3%82%89%E3%81%8B%E3%81%AA%E5%A4%9C%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%82%A8%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-87f5ae8bd8c5ee",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%AA%E9%99%BD%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-8822fb6c7fc6d1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%85%8C%E3%82%81%E3%81%8F%E7%AC%91%E9%A1%94%E3%80%91%E8%99%B9%E7%85%8C%E5%9E%8B%20%E5%82%AD%E5%85%B5%EF%BC%86%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-886fbe8016d109",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%94%BB%E6%92%83%E9%96%8B%E5%A7%8B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%B9%E3%82%AB%EF%BC%86%E3%83%AC%E3%82%A4%20-%E7%8E%8B%E4%BD%8D-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-893b040fa7f21f",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%AC%E3%83%BC%E3%83%AD%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-894c1f037568db",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A3%AE%E4%B8%81%E3%81%AE%E4%B9%99%E5%A5%B3%E3%80%91%E5%8F%AF%E6%86%90%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89-cool-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-89da0f5ed0fd94",
@@ -1018,9 +2894,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%A9%9F%E5%B7%A5%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%B9"
     ],
     [
+      "game-mobile-millionarthur-8b5eabbe1f22fe",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%86%E3%81%96%E3%81%8B%E3%82%8F%E5%A6%96%E7%B2%BE%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%83%86%E3%82%A3%E3%82%BF%E3%83%BC%E3%83%8B%E3%82%A2"
+    ],
+    [
       "game-mobile-millionarthur-8b7291c6a348fd",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B7%E3%83%A5%E3%83%95%E3%83%AB%E3%83%BC%E3%83%AB"
+    ],
+    [
+      "game-mobile-millionarthur-8b8ed11d3425b5",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%B1%8A%E7%A9%A3%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%91%E3%83%BC%E3%82%B7%E3%83%B4%E3%82%A1%E3%83%AB%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-8bb0e08448407c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E9%81%93%E8%B8%8F%E7%A0%B4%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%AB%E3%83%9E%E3%83%BC%E3%83%8B%E3%83%A5%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-8bc843c11089f9",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82%E4%B8%80%E7%B7%92%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-8c2f502eeee117",
@@ -1033,6 +2929,11 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%92%BC%E8%96%94%E8%96%87%E3%81%AE%E8%8A%B1%E5%AB%81%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%AC%E3%83%8D%E3%82%A4%E3%83%80%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-8c9a8896006a15",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E6%AF%85%E5%A4%A9%E5%89%8B%E9%A8%8E%E5%A3%AB%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%B7%E3%82%A8%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-8d95bc44b7ce87",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E5%88%B6%E5%BE%A1%E5%9E%8B%E3%83%99%E3%83%87%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2"
@@ -1041,6 +2942,11 @@
       "game-mobile-millionarthur-8de5d0c4d7eeb2",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%85%89%E5%88%83%E3%81%AE%E5%A5%B3%E7%A5%9E%E3%80%91%E7%A5%9E%E8%A3%85%E5%9E%8B%E3%82%AF%E3%83%A9%E3%82%A6%E3%82%BD%E3%83%A9%E3%82%B9"
+    ],
+    [
+      "game-mobile-millionarthur-8e0c4780a7380c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%96%E7%95%8C%E5%B9%B3%E5%92%8C%E3%81%AE%E6%AD%8C%E3%80%91%E6%AD%8C%E5%8A%87%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-8e2ffefbab7c51",
@@ -1058,14 +2964,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A0%98%E4%B8%BB%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%86%E3%83%AB%E3%83%A9%E3%83%A0%E3%83%B3%E3%83%88"
     ],
     [
+      "game-mobile-millionarthur-903c2db4318b8f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%94%BB%E6%92%83%E9%96%8B%E5%A7%8B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%B9%E3%82%AB%EF%BC%86%E3%83%AC%E3%82%A4%20-%E7%8E%8B%E4%BD%8D-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-9098585f1db96c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%B0%E3%83%AD%E3%83%9E%E3%83%BC%E3%82%BD%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%A7%E3%82%A2"
     ],
     [
+      "game-mobile-millionarthur-909d645e930a8b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%83%E5%BD%A9%E9%9B%BB%E8%84%B3%E5%B0%91%E5%A5%B3%E3%80%91%E4%BB%AE%E6%83%B3%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-90c3c8d1020411",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B8%8C%E6%9C%9B%E3%81%A8%E5%8F%9B%E9%80%86%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%81%BE%E3%81%A9%E3%81%8B%EF%BC%86%E3%81%BB%E3%82%80%E3%82%89%20-%E5%A5%87%E8%B7%A1-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-90e77510db0483",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%88%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%A0"
+    ],
+    [
+      "game-mobile-millionarthur-9170abb1896ba9",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%8C%E9%A0%AD%E3%81%AE%E9%9B%B7%E5%85%89%E9%BE%8D%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%82%AF%E3%83%BC%E3%83%9B%E3%83%AA%E3%83%B3%EF%BC%86%E3%83%AC%E3%82%A6%E3%82%A3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-91b7ce488f3920",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E5%82%91%E3%81%AE%E5%89%A3%E8%81%96%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%83%95%E3%82%A7%E3%83%AB%E3%83%87%E3%82%A3%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-92575ec7cd1319",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%A4%9C%E3%81%AE%E7%95%AA%E4%BA%BA%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B92017%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-92e7619a359348",
@@ -1076,6 +3012,36 @@
       "game-mobile-millionarthur-93f756e1801092",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E5%A4%96%E6%95%B5%E5%9E%8B%E3%83%9C%E3%83%BC%E3%83%AB%E3%82%B9"
+    ],
+    [
+      "game-mobile-millionarthur-944588895eeb66",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E5%89%8B%E8%92%BC%E6%98%9F%E3%83%8E%E7%9B%BE%E3%80%91%E5%A4%A9%E5%89%8B%E5%9E%8B%E3%83%A9%E3%82%A4%E3%82%BC%E3%83%AB-%E8%92%BC%E9%A2%A8-"
+    ],
+    [
+      "game-mobile-millionarthur-946b81b542990d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E6%A7%8D%E7%84%A1%E5%8F%8C%E3%80%91%E8%81%96%E6%A7%8D%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-94b0ffb1d7c5ec",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%AA%93%E7%B4%84%E3%81%AE%E5%8F%8C%E7%82%8E%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-94d77532e92be3",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%95%B0%E7%AB%AF%E3%82%AC%E3%83%B3%E3%83%9E%E3%83%B3%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E6%B5%81%E6%B5%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-95a48b1cd55ec7",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9D%BE%E6%98%8E%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%A2%E3%82%B0%E3%83%A9%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-96912a4831bf38",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%AC%91%E9%A1%94%E3%81%AE%E5%A5%B3%E7%A5%9E%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E5%A5%B3%E7%A5%9E%E3%83%98%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-96b383efd8f51a",
@@ -1098,9 +3064,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%94%A6%E3%82%8B%E5%8F%A4%E7%8E%8B%E3%80%91%E5%BE%A9%E5%85%83%E5%9E%8B%E3%82%A6%E3%83%BC%E3%82%B5%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-98f9778a83abdf",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E9%BA%A6%E9%87%8E%EF%BC%86%E3%83%95%E3%83%AC%E3%83%B3%E3%83%80%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-99bee4fc3e0d35",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%81%8B%E6%84%9B%E8%AB%8B%E8%B2%A0%E4%BA%BA%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BB%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-99d5e2d4d10564",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E6%98%A5%E6%95%99%E5%AE%98%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A2%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-9ac97ac3fab70a",
@@ -1113,9 +3089,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%94%B7%E8%A3%85%E3%81%AE%E9%BA%97%E4%BA%BA%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%83%8A%E3%83%BC%E3%82%B8%E3%82%A7%E3%82%B8%E3%82%BF"
     ],
     [
+      "game-mobile-millionarthur-9b08c8081def1e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%BB%E7%A5%9E%E3%82%B5%E3%83%B3%E3%82%BF%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-9ba6e9e6d764e7",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%8A%9B%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%B0%E3%83%AD%E3%83%9E%E3%83%BC%E3%82%BD%E3%83%9E%E3%83%BC%E3%82%B8%E3%83%A7%E3%82%A2"
+    ],
+    [
+      "game-mobile-millionarthur-9c4214822a42d6",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-9c86b350d6c0f2",
@@ -1123,9 +3109,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%A1%E3%83%AC%E3%82%A2%E3%82%AC%E3%83%B3%E3%82%B9"
     ],
     [
+      "game-mobile-millionarthur-9d05afb2f02991",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%AF%E3%83%9E%E3%81%AE%E6%93%8D%E7%B8%A6%E5%A3%AB%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%E3%83%95%E3%82%A3%E3%83%B3%E3%83%B4%E3%82%A1%E3%83%A9%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-9d4d3bc9f4b18e",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%83%95%E9%81%94%E3%81%AEpride%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%B3%E3%82%A6%E3%82%B8%EF%BC%86%E3%83%92%E3%83%AD%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-9e57a4a26404f5",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%80%E9%AB%98%E3%81%AE%E4%BB%B2%E9%96%93%E3%80%91%E7%9B%B8%E6%A3%92%E5%9E%8B%20%E5%82%AD%E5%85%B5%EF%BC%86%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-9e8b987184826c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%8C%E5%A7%AB%E3%81%AB%E6%8D%A7%E3%81%92%E3%82%8B%E3%80%91%E5%A3%B0%E6%8F%B4%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-9f3a638c557c2b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E4%BD%8D%E7%B5%B1%E6%8B%AC%E8%80%85%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E5%9B%A3%E9%95%B7%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-9f51b187c5d9eb",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%83%A1%E3%82%A4%E3%83%89%E3%83%8F%E3%83%B3%E3%83%88%E3%80%91%E4%BE%8D%E5%BE%93%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E6%8A%80%E5%B7%A7%E3%81%AE%E5%A0%B4"
     ],
     [
       "game-mobile-millionarthur-a0257726157ba0",
@@ -1133,14 +3144,39 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%82%A4%E3%83%86%E3%83%BC%E3%83%AB"
     ],
     [
+      "game-mobile-millionarthur-a083a6a528b85d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%89%E8%83%BD%EF%BC%9F%E3%82%B5%E3%83%9D%E5%A6%96%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%82%BF%E3%83%88%E3%82%B9%E3%82%AF%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-a0e15611da78c6",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%89%B6%E7%BE%8E%E3%81%AE%E5%89%A3%E9%96%83%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%E3%83%AC%E3%82%A6%E3%82%A3"
     ],
     [
+      "game-mobile-millionarthur-a324a583a4ca18",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%99%BE%E8%8A%B1%E5%B6%BA%E8%98%AD%E3%80%91%E5%92%8C%E6%88%A6%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-a35c7818ab5b29",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-a35eca13365d57",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%AA%E9%99%BD%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-a41b85787dead4",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%82%AA%E3%83%AB%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88"
+    ],
+    [
+      "game-mobile-millionarthur-a4253c218aa71f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E3%81%AA%E3%82%8B%E5%A5%AA%E5%8F%96%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-a4aeed86d86b99",
@@ -1153,6 +3189,16 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%83%80%E3%83%BC%E3%82%AF%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-a7c3149825bb93",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B5%86%E3%81%AE%E7%82%8E%E3%80%91%E7%9B%B8%E6%A3%92%E5%9E%8B%20%E5%82%AD%E5%85%B5%EF%BD%B1%EF%BD%B0%EF%BD%BB%EF%BD%B0%EF%BC%86%EF%BD%B4%EF%BE%80%EF%BD%B0%EF%BE%85%EF%BE%99%EF%BE%8C%EF%BE%9A%EF%BD%B2%EF%BE%91%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-a888f049459c14",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%96%80%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-a90651a7a4cade",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
@@ -1163,9 +3209,24 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%AF%92%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9E%E3%83%AD%E3%83%BC%E3%82%B9"
     ],
     [
+      "game-mobile-millionarthur-a99afd96e6ee5d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%97%87%E8%89%B2%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%E3%82%BF%E3%83%AA%E3%82%A8%E3%82%B7%E3%83%B3%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-aa094741f352a7",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%BA%83%E5%A0%B4%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%A2%A8%E8%A3%85%E5%9E%8B%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-ab05117ae03a68",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E8%AD%B7%E7%B4%B3%E5%A3%AB%E3%80%91%E7%B4%B3%E5%A3%AB%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E5%89%A3%E8%A1%93%E3%81%AE%E5%9F%8E%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ab76ff90ab4b72",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E8%85%95%E7%A0%B4%E5%A3%8A%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%89%84%E6%8B%B3%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-ab9e801b3c12b1",
@@ -1188,14 +3249,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%BA%83%E5%A0%B4%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E9%A2%A8%E8%A3%85%E5%9E%8B%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-ae1898ff4ea068",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E6%A7%8D%E7%84%A1%E5%8F%8C%E3%80%91%E8%81%96%E6%A7%8D%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ae280110f3e58c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%A1%80%E7%AD%8B%E3%82%92%E7%B9%8B%E3%81%90%E8%80%85%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E9%A2%A8%E9%96%93%E5%8D%83%E6%99%AF%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-aed98a8c0cdd68",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%AA%E3%83%88%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-af41e79bb1917d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%B4%94%E7%99%BD%E3%81%AE%E5%8F%8C%E5%AE%9D%E7%9F%B3%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%EF%BE%90%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BD%B0%EF%BE%99%EF%BC%86%EF%BD%B4%EF%BD%B0%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BE%9D%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-afbe5b76f8ac7c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%96%E7%95%8C%E5%B9%B3%E5%92%8C%E3%81%AE%E6%AD%8C%E3%80%91%E6%AD%8C%E5%8A%87%E5%9E%8B%20%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-b0bd531f9d47bf",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%87%8E%E5%BF%83%E3%81%AE%E8%B2%A1%E9%96%A5%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%96%A3%E4%B8%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-b116fe8455845d",
@@ -1208,9 +3289,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%AA%93%E7%B4%84%E3%81%AE%E5%8F%8C%E7%82%8E%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-b191c13443acd1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%8A%E5%B9%B4%E7%8E%89%E5%8F%8E%E9%9B%86%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%EF%BC%86%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-b3fa3c3de7360a",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9E%E3%83%AD%E3%83%BC%E3%82%B9"
+    ],
+    [
+      "game-mobile-millionarthur-b43bec38d7691b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E6%80%A7%E3%81%AE%E8%96%94%E8%96%87%E3%80%91%E7%BE%8E%E5%A7%AB%E5%9E%8B%E3%83%AD%E3%82%A6%E3%82%A8%E3%83%8A%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-b5a510190a9fcf",
@@ -1223,6 +3314,31 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%87%E8%B7%A1%E3%81%AE%E6%84%9B%E7%9B%97%E3%82%8B%E3%80%91%E5%AD%A6%E5%BE%92%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-b74fb3be597f16",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E8%85%95%E7%A0%B4%E5%A3%8A%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%89%84%E6%8B%B3%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-b76b2b2651d15a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%89%93%E5%80%92%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%E3%80%91%E6%AD%8C%E5%8A%87%E5%9E%8B%EF%BE%8C%EF%BD%AA%EF%BD%B2%EF%BC%86%EF%BE%98%EF%BD%B0%EF%BE%8C%EF%BD%AA%EF%BC%86%EF%BD%B4%EF%BE%99%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-b7e94188431ac0",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A5%9E%E7%A7%98%E3%81%AE%E5%A6%96%E7%B2%BE%E5%A6%BB%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%83%89%E3%83%A2%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%A4%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-b7ed11a8e23d14",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%9B%E9%80%86%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-b98d16bbc2cd0d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A6%96%E7%B2%BE%E5%9B%BD%E6%8E%A2%E6%B1%82%E8%80%85%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A2%E3%83%8F%20-%E5%B9%BC%E9%AD%94%E5%A5%B3-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-b9d0523bd52627",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%A9%E3%82%A4%E3%83%88%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
@@ -1233,9 +3349,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%A9%B6%E6%A5%B5%E3%81%AE%E5%89%A3%E6%8A%80%E3%80%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E5%89%A3%E8%A1%93%E3%81%AE%E5%9F%8E"
     ],
     [
+      "game-mobile-millionarthur-baaeff14c4f984",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%9B%E9%80%86%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-bb455b7d419449",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%BB%85%E4%BA%A1%E3%81%AE%E8%A6%87%E8%80%85%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-bb6570dd679a7a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-bb898473ba68c9",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%83%87%E3%82%A3%E3%83%BC%E3%83%88%E3%83%AA%E3%83%92"
+    ],
+    [
+      "game-mobile-millionarthur-bc746662233376",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E7%9D%80%E3%81%AE%E5%B0%8F%E6%82%AA%E9%AD%94%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%B6%BC%E9%A2%A8%E9%9D%92%E8%91%89%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-bc94f5d3ca0b61",
@@ -1253,9 +3389,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%93%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B4%E3%83%AC%E3%83%83%E3%83%88"
     ],
     [
+      "game-mobile-millionarthur-bd97af3e77a58a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%81%9D%E3%81%AA%E3%81%9F%E3%81%AE%E3%81%9F%E3%82%81%E3%80%91%E7%99%BD%E6%81%8B%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E5%89%A3%E8%A1%93%E3%81%AE%E5%9F%8E"
+    ],
+    [
       "game-mobile-millionarthur-be8154b9b4475c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%8C%E5%A7%AB%E3%81%AB%E6%8D%A7%E3%81%92%E3%82%8B%E3%80%91%E5%A3%B0%E6%8F%B4%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-be90f3b9199678",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B1%8A%E3%81%8B%E3%81%AC%E6%83%B3%E3%81%84%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%20%E9%87%91%E9%AB%AA%E3%81%AE%E3%82%A4%E3%82%BE%E3%83%AB%E3%83%87%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-bf5cdd4d87fa92",
@@ -1263,9 +3409,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%82%A2%E3%82%AD%E3%83%AC%E3%82%A6%E3%82%B9"
     ],
     [
+      "game-mobile-millionarthur-c08493575fb90f",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%AA%93%E7%B4%84%E3%81%AE%E5%8F%8C%E7%82%8E%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%E3%82%A8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-c0c9e857ad29da",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%83%A9%E3%83%96%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20-%E5%91%8A%E7%99%BD-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-c12cce8962faf7",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%B1%8A%E7%A9%A3%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%91%E3%83%BC%E3%82%B7%E3%83%B4%E3%82%A1%E3%83%AB%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-c24c9db86c3246",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%80%92%E3%82%8A%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%AC%E3%83%98%E3%83%AA%E3%82%B9"
+    ],
+    [
+      "game-mobile-millionarthur-c281f95d0ea84e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%99%BD%E9%B3%A5%E3%81%AE%E5%A5%B3%E7%A5%9E%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%82%B7%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-c287caa1c93581",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%99%B9%E9%9C%93%E4%BE%8D%E5%BE%93%E5%A6%96%E7%B2%BE%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-c4402ee28c66d2",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E5%8F%8C%E3%81%AE%E8%8B%B1%E5%82%91%E3%80%91%E8%81%96%E9%A8%8E%E5%9E%8B%E3%82%AC%E3%83%AC%E3%82%B9%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-c5aa759d5f4a88",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%89%E8%83%BD%EF%BC%9F%E3%82%B5%E3%83%9D%E5%A6%96%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%82%BF%E3%83%88%E3%82%B9%E3%82%AF%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-c74097c92148c6",
@@ -1278,9 +3459,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%80%E3%83%BC%E3%82%AF%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-c7876aa0404f21",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E9%AC%BC%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%81%97%E3%81%9A%E3%81%8F%EF%BC%86%EF%BD%B8%EF%BE%98%EF%BD%BD%EF%BE%83%EF%BD%A8%EF%BD%B0%EF%BE%85"
+    ],
+    [
+      "game-mobile-millionarthur-c7da16d4aa1e7d",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B5%AE%E3%81%8D%E3%81%9F%E3%81%A4%E5%BF%83%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A92018%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-c8a79c6eaa46eb",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%88%86%E7%9D%A1%E8%A6%81%E6%B3%A8%E6%84%8F%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC"
+    ],
+    [
       "game-mobile-millionarthur-c8d80999eee3e8",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ca148c60ba2c54",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%92%E7%8C%AB%E5%A8%98%E3%81%AE%E6%82%AA%E6%88%AF%E3%80%91%E9%AD%94%E5%89%B5%E5%9E%8B%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-cb268567cb2558",
@@ -1288,9 +3489,24 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E3%81%A4%E9%A2%A8%E3%81%AE%E5%89%A3%E5%A7%AB%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%BA%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-cb8270c4680c11",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%88%A6%E5%A3%AB%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%99%E3%83%87%E3%82%A3%E3%83%B4%E3%82%A3%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-cc71e2671054e6",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%A9%B6%E6%A5%B5%E3%81%AE%E5%A4%A7%E5%AF%8C%E8%B1%AA%E3%80%91%E8%B1%AA%E5%95%86%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ccc97ce1ec6404",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E3%83%A9%E3%83%96%E3%83%8F%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20-%E5%91%8A%E7%99%BD-%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ccd8174251606c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E3%81%A4%E9%A2%A8%E3%81%AE%E5%89%A3%E5%A7%AB%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%BA%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-cdf7350dc2c223",
@@ -1298,14 +3514,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E5%89%8B%E6%A1%9C%E7%A5%9E%E3%83%8E%E5%88%80%E3%80%91%E5%A4%A9%E5%89%8B%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%B7%E3%82%A8-%E5%BE%92%E6%A1%9C-"
     ],
     [
+      "game-mobile-millionarthur-ce8ab59da02c81",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%96%B0%E4%B8%96%E7%95%8C%E3%81%AE%E5%B0%8E%E8%80%85%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-cec0331ccdee53",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%8A%E7%B4%9A%E8%81%B7%E3%83%88%E3%83%AA%E3%82%AA%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BD%B1%EF%BD%B8%EF%BD%B1%EF%BC%86%E3%82%81%E3%81%90%E3%81%BF%E3%82%93%EF%BC%86%EF%BE%80%EF%BE%9E%EF%BD%B8%EF%BE%88%EF%BD%BD%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-cf12fd3815b953",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E9%82%AA%E6%B0%97%E3%81%AA%E7%9D%A1%E7%9C%A0%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BA%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-cf260205715f8b",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E7%A5%9E%E3%81%AE%E7%A7%8B%E4%BC%91%E3%81%BF%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d1dbffc63f2009",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%9C%9F%E3%83%BB%E8%81%96%E6%9D%AF%E3%81%AE%E7%8E%8B%E3%80%91%E7%B5%B1%E5%90%88%E5%9E%8B%E3%82%AC%E3%83%A9%E3%83%8F%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-d3083d164b5f67",
@@ -1323,14 +3554,44 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E7%9D%80%E3%81%AE%E5%B0%8F%E6%82%AA%E9%AD%94%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%B6%BC%E9%A2%A8%E9%9D%92%E8%91%89%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-d4033970e36355",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%A5%B5%E5%85%89%E7%8E%8B%E4%BD%8D%E5%A6%96%E7%B2%BE%E3%80%91%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%AD%E3%83%83%E3%83%89%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-d464c6f13c32fc",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%B9%B8%E3%81%9B%E3%81%AE%E6%89%8B%E5%BC%95%E6%9B%B8%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A8%E3%83%AB%E3%83%95%E3%82%A3%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-d47c0a10c6a56a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%B1%8A%E3%81%8B%E3%81%AC%E6%83%B3%E3%81%84%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%20%E9%87%91%E9%AB%AA%E3%81%AE%E3%82%A4%E3%82%BE%E3%83%AB%E3%83%87%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d53b7af3dbadc6",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%93%AC%E6%85%8B%E6%8A%80%E5%B7%A7%E3%81%AE%E5%A0%B4%E3%80%91%E4%BA%A4%E7%95%8C%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BD%B1%EF%BD%B0%EF%BD%BB%EF%BD%B0%20-%E6%8A%80%E5%B7%A7%E3%81%AE%E5%A0%B4-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-d5bc69808971de",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%AC%91%E9%A1%94%E3%81%AE%E5%A5%B3%E7%A5%9E%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E5%A5%B3%E7%A5%9E%E3%83%98%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d5d86aff560716",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%87%E8%B7%A1%E3%81%AE%E6%84%9B%E7%9B%97%E3%82%8B%E3%80%91%E5%AD%A6%E5%BE%92%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d63af381c91c4e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%81%BD%E3%82%8A%E3%81%AE%E8%81%96%E7%8E%8B%E3%80%91%E5%BD%B1%E7%8E%8B%E5%9E%8B%E3%82%B3%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%86%E3%82%A3%E3%83%B3%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d64d11473ba591",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E3%81%AA%E3%82%8B%E5%A5%AA%E5%8F%96%E3%80%91%E8%81%96%E5%A4%9C%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-d6ce3862338d52",
@@ -1343,6 +3604,11 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%89%E4%BB%95%E3%81%AE%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%96%E3%83%A9%E3%83%B3%E3%82%AF%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3"
     ],
     [
+      "game-mobile-millionarthur-d71ab795044db2",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A6%96%E7%B2%BE%E3%81%AE%E8%89%B2%E6%B0%97%E3%80%91%E6%9C%AA%E6%9D%A5%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-d76ebdb9d09cf0",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%81%AB%E5%90%8D%E5%A3%B0%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%83%A1%E3%83%80%E3%83%AA%E3%83%BC"
@@ -1353,14 +3619,39 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%AA%E3%83%8D%E3%83%83%E3%83%88"
     ],
     [
+      "game-mobile-millionarthur-d7a973a8308579",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E5%89%A3%E3%81%AE%E5%8A%9B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%EF%BE%97%EF%BE%9D%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BC%86%EF%BE%8C%EF%BE%9F%EF%BE%98%EF%BE%91%EF%BC%86%EF%BE%8E%EF%BE%9F%EF%BE%8E%EF%BE%9F%EF%BD%B2%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d7c2b209adf5e8",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E6%A7%8D%E7%84%A1%E5%8F%8C%E3%80%91%E8%81%96%E6%A7%8D%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-d859a415767a96",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%89%B9%E7%95%B0%E5%9E%8B%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3"
     ],
     [
+      "game-mobile-millionarthur-d8b0a7b113edf1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B8%85%E6%8E%83%E3%83%A1%E3%82%A4%E3%83%89%E3%80%91%E4%BE%8D%E5%BE%93%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-d8de5edd7a22fe",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%96%91%E4%BC%BC%E5%A4%A9%E7%84%B6%E5%A6%96%E7%B2%BE%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%82%AF%E3%83%BC%E3%83%94%E3%83%BC"
+    ],
+    [
       "game-mobile-millionarthur-d8f449a7e2a1ce",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%88%E3%83%AA%E3%82%B9%E3%83%88%E3%83%A9%E3%83%A0%EF%BC%88HN%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-dad63bb58e74cf",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%81%96%E8%AD%B7%E7%B4%B3%E5%A3%AB%E3%80%91%E7%B4%B3%E5%A3%AB%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E5%89%A3%E8%A1%93%E3%81%AE%E5%9F%8E%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-dc091820430a59",
@@ -1371,6 +3662,11 @@
       "game-mobile-millionarthur-dc7e86ccd42894",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%82%A8%E3%83%8B%E3%83%BC%E3%83%89"
+    ],
+    [
+      "game-mobile-millionarthur-dd10d28638f765",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E4%BD%8D%E3%82%92%E7%9B%97%E3%82%80%E8%80%85%E3%80%91%E7%BE%A9%E8%B3%8A%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-dd2ca6e12dfc50",
@@ -1388,9 +3684,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%B5%AE%E3%81%8D%E3%81%9F%E3%81%A4%E5%BF%83%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%82%B7%E3%83%A7%E3%82%B3%E3%83%A92018%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-dd9318fe62bb7c",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%A1%98%E3%81%84%E3%81%AE%E8%A1%8C%E6%96%B9%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%20%E5%82%AD%E5%85%B5%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-de28577117e79c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%94%BB%E6%92%83%E9%96%8B%E5%A7%8B%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%B9%E3%82%AB%EF%BC%86%E3%83%AC%E3%82%A4%20-%E7%8E%8B%E4%BD%8D-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-de3c1652335f18",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%85%90%E6%95%97%E3%81%AE%E9%AD%94%E7%AB%9C%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%83%90%E3%83%8F%E3%83%A0%E3%83%BC%E3%83%88%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-df2e84d001d0f4",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%85%88%E6%84%9B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E8%8F%AF%E6%81%8B%E5%9E%8B%E3%83%89%E3%83%A2%E3%83%B4%E3%82%A9%E3%83%BC%E3%82%A4%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-df47feced239a8",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%89%E8%83%BD%EF%BC%9F%E3%82%B5%E3%83%9D%E5%A6%96%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%82%BF%E3%83%88%E3%82%B9%E3%82%AF%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-dfa1e6157cc1a6",
@@ -1403,9 +3719,24 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%85%90%E6%95%97%E3%81%AE%E9%AD%94%E7%AB%9C%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%83%90%E3%83%8F%E3%83%A0%E3%83%BC%E3%83%88%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-e19bb14a61bcbd",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%A6%9A%E9%86%92%E3%81%AE%E7%8D%85%E5%AD%90%E7%8E%8B%E3%80%91%E5%86%86%E5%8D%93%E5%9E%8B%E3%83%A6%E3%83%BC%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-e1a14258a91cdc",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-e1eb21e9813a06",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%BF%9C%E6%8F%B4%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%81%E3%82%A2%E3%83%AA%E3%83%BC"
+    ],
+    [
+      "game-mobile-millionarthur-e2f0bde3219e21",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%AD%8C%E5%A7%AB%E3%81%AB%E6%8D%A7%E3%81%92%E3%82%8B%E3%80%91%E5%A3%B0%E6%8F%B4%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-e3ee2ca912748b",
@@ -1413,9 +3744,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%AC%E5%BD%93%E3%81%AE%E6%83%B3%E3%81%84%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%83%AB%E3%83%86%E3%83%A9%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-e4cf0502316f19",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%B6%E6%94%BF%E5%A9%A6%E6%9C%88%E5%A7%AB%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-e4d23ab23e436c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E4%BD%8D%E7%B5%B1%E6%8B%AC%E8%80%85%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E5%9B%A3%E9%95%B7%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-e5c5a63ac92bec",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%87%8D%E7%81%AB%E5%8A%9B%E6%AD%A6%E8%A3%85%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E5%B1%B1%E7%8C%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-e5d72c65ac10b6",
@@ -1428,9 +3769,29 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%AE%E3%83%95%E3%83%AC%E3%82%A4%E3%82%B9"
     ],
     [
+      "game-mobile-millionarthur-e6ef725784a809",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%BB%84%E9%87%91%E3%82%AC%E3%83%B3%E3%83%8A%E3%83%BC%E3%80%91%E7%B4%8D%E6%B6%BC%E5%9E%8B%20%E5%AF%8C%E8%B1%AA%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-e6f21d64a7256a",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%88%9B%E6%BC%AB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%80%91%E6%96%B0%E6%98%A5%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F"
+    ],
+    [
+      "game-mobile-millionarthur-e75f45eaf6a840",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9D%BE%E6%98%8E%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%82%A2%E3%82%B0%E3%83%A9%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%B3%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-e83e99389d10a0",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%99%B9%E8%89%B2%E3%83%A9%E3%82%B8%E3%82%AA%E3%80%91%E9%9B%BB%E6%B3%A2%E5%9E%8B%E3%83%91%E3%83%BC%E3%82%BD%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BA"
+    ],
+    [
+      "game-mobile-millionarthur-e9077d7c13eed6",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B5%B7%E5%B2%B8%E7%B7%9A%E3%81%AE%E6%81%8B%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%20%E7%9B%97%E8%B3%8A%EF%BC%86%E6%AD%8C%E5%A7%AB%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-e93781a3f62a83",
@@ -1458,9 +3819,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%B0%8F%E5%8B%95%E7%89%A9%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E6%BB%9D%E6%9C%AC%E3%81%B2%E3%81%B5%E3%81%BF%20-%E6%B0%B4%E7%9D%80-%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-ec6fdb2161565b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%99%B9%E9%9C%93%E4%BE%8D%E5%BE%93%E5%A6%96%E7%B2%BE%E3%80%91%E8%A4%87%E8%A3%BD%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-ecbf1b7ff88f9a",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E6%94%AF%E6%8F%B4%E5%9E%8B%E3%83%AD%E3%83%BC%E3%83%87%E3%82%A3%E3%83%BC%E3%83%8D"
+    ],
+    [
+      "game-mobile-millionarthur-ed6b4c5996da45",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8E%8B%E3%81%AE%E5%BD%B1%E3%80%91%E6%B5%B8%E9%A3%9F%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-edadf8bca5778c",
@@ -1468,9 +3839,34 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E8%9E%BA%E6%97%8B%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%AD%E3%83%A9%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-edcf900c9868f5",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%89%9B%E8%85%95%E7%A0%B4%E5%A3%8A%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%89%84%E6%8B%B3%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ee1cc89bc7aa1b",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%B0%B4%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%B3%E3%80%91%E4%BA%A4%E9%9F%BF%E5%9E%8B%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-ee5ac4606d89f2",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%84%9F%E8%AC%9D%E3%82%92%E4%B9%97%E3%81%9B%E3%81%A6%E3%80%91%E6%84%9F%E8%AC%9D%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%20-Boys-"
+    ],
+    [
+      "game-mobile-millionarthur-ee5fbdfe8a8510",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E3%81%A4%E9%A2%A8%E3%81%AE%E5%89%A3%E5%A7%AB%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%E3%82%A2%E3%82%A4%E3%82%BA%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-eeb1a82d67b17c",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E5%89%8B%E3%81%AE%E6%A1%9C%E5%90%B9%E9%9B%AA%E3%80%91%E5%A4%A9%E5%89%8B%E5%9E%8B%E3%82%BB%E3%83%AA%E3%82%B7%E3%82%A8"
+    ],
+    [
+      "game-mobile-millionarthur-ef8e08e31a0059",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%AD%94%E5%89%A3%E6%8A%9C%E5%88%80%E5%B0%91%E5%A5%B3%E3%80%91%E5%8F%AF%E6%86%90%E5%9E%8B%E3%83%A2%E3%83%BC%E3%83%89%E3%83%AC%E3%83%83%E3%83%89-cute-%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-f0f82fca01a3d6",
@@ -1483,9 +3879,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%AE%B6%E6%94%BF%E5%A9%A6%E6%9C%88%E5%A7%AB%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-f397f978fb5531",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%89%93%E5%80%92%E3%82%A6%E3%82%A2%E3%82%B5%E3%83%8F%E3%80%91%E6%AD%8C%E5%8A%87%E5%9E%8B%EF%BE%8C%EF%BD%AA%EF%BD%B2%EF%BC%86%EF%BE%98%EF%BD%B0%EF%BE%8C%EF%BD%AA%EF%BC%86%EF%BD%B4%EF%BE%99%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-f3cbbd741cf845",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%B8%85%E6%8E%83%E3%83%A1%E3%82%A4%E3%83%89%E3%80%91%E4%BE%8D%E5%BE%93%E5%9E%8B%20%E7%9B%97%E8%B3%8A%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-f4367fcafccb97",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E4%B8%80%E5%A4%8F%E3%81%AE%E9%AD%94%E5%A5%B3%E3%80%91%E7%82%8E%E5%A4%8F%E5%9E%8B%E3%82%B9%E3%82%AB%E3%82%A2%E3%83%8F"
     ],
     [
       "game-mobile-millionarthur-f48449524fbc3d",
@@ -1493,9 +3899,24 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E6%95%99%E5%B8%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%B4%E3%83%AB%E3%83%8D%E3%83%9E%E3%83%B3%E3%83%88"
     ],
     [
+      "game-mobile-millionarthur-f4870d705e6173",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%8F%9B%E9%80%86%E3%81%AE%E7%89%A9%E8%AA%9E%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%E3%82%BA%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-f5512c0fa0fe2b",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%B3"
+    ],
+    [
+      "game-mobile-millionarthur-f6dc0ac78a8470",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%A7%80%E6%89%8D%E3%81%AE%E9%8C%AC%E9%87%91%E7%8E%8B%E3%80%91%E5%8F%9B%E9%80%86%E5%9E%8B%20%E9%8C%AC%E9%87%91%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-f796217e0e99a1",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%8B%90%E3%81%AE%E5%AB%81%E5%85%A5%E3%82%8A%E3%80%91%E7%95%B0%E7%95%8C%E5%9E%8B%20%E7%8E%89%E8%97%BB%E3%81%AE%E5%89%8D%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-f7c0e46f4df8bf",
@@ -1508,9 +3929,19 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%BC%A9%E7%B4%9A%E3%81%AE%E7%9C%BC%E9%8F%A1%E3%80%91%E5%AD%A6%E5%BE%92%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
     ],
     [
+      "game-mobile-millionarthur-f800cbd27da8a2",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%A2%A8%E5%A1%B5%E6%8B%9B%E6%9D%A5%E3%80%91%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%AB%E3%82%BF%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-f869a76fc30cd6",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E7%B4%94%E7%99%BD%E3%81%AE%E5%8F%8C%E5%AE%9D%E7%9F%B3%E3%80%91%E7%B4%94%E7%99%BD%E5%9E%8B%EF%BE%90%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BD%B0%EF%BE%99%EF%BC%86%EF%BD%B4%EF%BD%B0%EF%BE%83%EF%BE%9E%EF%BD%A8%EF%BE%9D%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-f96a33d8929ed9",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E5%A5%B3%E7%A5%9E%E3%81%AE%E7%A7%8B%E4%BC%91%E3%81%BF%E3%80%91%E7%A7%81%E8%A3%85%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ],
     [
       "game-mobile-millionarthur-f9c11fad84b6ef",
@@ -1528,6 +3959,21 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E5%A4%A9%E9%AD%94%E6%BB%85%E7%81%BC%E3%80%91%E8%99%9A%E7%84%A1%E5%9E%8B%E3%82%A8%E3%82%BF%E3%83%BC%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%95%E3%83%AC%E3%82%A4%E3%83%A0"
     ],
     [
+      "game-mobile-millionarthur-fbbfaf8546c04e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%BC%86%E9%BB%92%E3%81%AE%E5%88%88%E9%AD%82%E8%80%85%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%83%9A%E3%83%AA%E3%83%89%E3%83%83%E3%83%89%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-fc1896f1775ff0",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E8%85%90%E6%95%97%E3%81%AE%E9%AD%94%E7%AB%9C%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%83%90%E3%83%8F%E3%83%A0%E3%83%BC%E3%83%88%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-fc8ffccd99add4",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E6%9C%88%E5%85%89%E9%AD%94%E8%A1%93%E7%8E%8B%E3%80%91%E5%AE%B5%E6%9C%88%E5%9E%8B%E3%82%A2%E3%83%BC%E3%82%B5%E3%83%BC%20%E9%AD%94%E6%B3%95%E3%81%AE%E6%B4%BE%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-fcf1276eb275ce",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%A8%8E%E5%A3%AB%E3%80%91%E7%AC%AC%E4%BA%8C%E5%9E%8B%E3%82%B4%E3%83%AB%E3%83%8D%E3%83%9E%E3%83%B3%E3%83%88"
@@ -1538,20 +3984,30 @@
       "https://million-arthurs.gamerch.com/%E3%80%90%E9%97%87%E5%90%8D%E5%A3%B0%E3%81%AE%E5%A6%96%E7%B2%BE%E3%80%91%E3%83%80%E3%83%BC%E3%82%AF%E3%83%A1%E3%83%80%E3%83%AA%E3%83%BC"
     ],
     [
+      "game-mobile-millionarthur-fd60417d0f48f5",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E7%84%A1%E9%82%AA%E6%B0%97%E3%81%AA%E7%9D%A1%E7%9C%A0%E3%80%91%E6%B7%BB%E5%AF%9D%E5%9E%8B%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BA%EF%BC%88%E7%9B%97%E8%B3%8A%EF%BC%89"
+    ],
+    [
       "game-mobile-millionarthur-fde38803049057",
       "profile",
       "https://million-arthurs.gamerch.com/%E3%80%90%E6%BB%85%E4%BA%A1%E3%81%AE%E8%A6%87%E8%80%85%E3%80%91%E9%97%87%E5%A0%95%E5%9E%8B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B5%E3%83%AA%E3%82%A2%EF%BC%88%E5%82%AD%E5%85%B5%EF%BC%89"
+    ],
+    [
+      "game-mobile-millionarthur-fe6b926ee3399e",
+      "profile",
+      "https://million-arthurs.gamerch.com/%E3%80%90%E9%A2%A8%E5%A1%B5%E6%8B%9B%E6%9D%A5%E3%80%91%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%AB%E3%82%BF%EF%BC%88%E5%AF%8C%E8%B1%AA%EF%BC%89"
     ]
   ],
   "method": "기존 일본판 4,352개 카드 명단의 공개 개별 URL을 순서대로 조회하고, 저장된 전체 카드 판본명과 실제 페이지 og:title 및 canonical이 정확히 일치하는 경우의 プロフィール 필드만 읽었다. 개인 카드 URL의 실제 본문이 있는 판본만 profile로 기록한다. 같은 카드군이라는 이유로 기본형의 속성을 전파하지 않는다. 성격·행동 태그는 개별 원문을 읽어 승인한 한국어 요약만 기록하고, 다른 카드에도 각자의 페이지를 실제로 조회했으며 소개문 전체가 동일한 경우에만 동일 판정을 재사용한다. 직업·역할·일반 관계·전투 수치·타인 설명·추측 및 성적 속성은 부여하지 않았다.",
   "stats": {
     "assigned": 4352,
-    "requested": 286,
-    "profile": 201,
-    "invalid": 85,
-    "remaining": 4151,
-    "assignments": 46,
-    "taggedCards": 40
+    "requested": 896,
+    "profile": 469,
+    "invalid": 427,
+    "remaining": 3883,
+    "assignments": 149,
+    "taggedCards": 123
   },
   "limitations": [
     "전체 4,352개를 모두 조회했다는 뜻이 아니다. stats.requested와 profile이 현재 실제 확보 범위이며 나머지 ID는 기존 수준을 유지한다.",

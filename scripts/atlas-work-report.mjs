@@ -7,6 +7,8 @@ export {sourceNames};
 sourceNames['work-mal']='MyAnimeList 인물 소개 보관본';
 sourceNames['work-conan']='명탐정 코난 회차별 인물 정보표';
 sourceNames['work-azur']='벽람항로 함선별 인게임 소개';
+sourceNames['work-mal-full']='MyAnimeList 작품별 출연표·캐릭터 소개';
+sourceNames['work-vn']='애니 원작 비주얼 노벨의 인물 정보';
 const counters=()=>({total:0,profile:0,excerpt:0,roster:0,tagged:0,added:0});
 const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const number=value=>value.toLocaleString('ko-KR');

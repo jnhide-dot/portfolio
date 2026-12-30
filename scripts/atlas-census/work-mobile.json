@@ -1,6 +1,66 @@
 {
   "terms": [
     {
+      "name": "웨딩드레스",
+      "category": "복장",
+      "description": "이 카드에서 꽃 장식 웨딩드레스를 입었다고 명시됨.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "Eir: Until Death · Heroes 카드별 소개",
+          "url": "https://fireemblemwiki.org/wiki/Eir:_Until_Death"
+        }
+      ]
+    },
+    {
+      "name": "낙천적",
+      "category": "성격·행동",
+      "description": "상황을 긍정적으로 받아들이고 희망적인 쪽을 바라보는 성향.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "月岡 恋鐘 · 공식 캐릭터 소개",
+          "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+        }
+      ]
+    },
+    {
+      "name": "자유분방",
+      "category": "성격·행동",
+      "description": "형식에 매이지 않고 자유분방하게 행동하는 성향.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "三峰 結華 · 공식 캐릭터 소개",
+          "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+        }
+      ]
+    },
+    {
+      "name": "승부욕",
+      "category": "성격·행동",
+      "description": "경쟁에서 지기 싫어하거나 이기고자 하는 마음이 개인 소개에 명시된 성향.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "花海 咲季 · 공식 캐릭터 소개",
+          "url": "https://gakuen.idolmaster-official.jp/idol/"
+        }
+      ]
+    },
+    {
+      "name": "갸루",
+      "category": "외형",
+      "description": "개인 소개에서 갸루 스타일 또는 갸루 캐릭터로 명시된 표현.",
+      "aliases": [],
+      "sources": [
+        {
+          "title": "紫雲 清夏 · 공식 캐릭터 소개",
+          "url": "https://gakuen.idolmaster-official.jp/idol/sumika/"
+        }
+      ]
+    },
+    {
       "name": "우아함",
       "category": "성격·행동",
       "description": "태도와 몸가짐이 우아하다고 소개되는 인물.",
@@ -653,6 +713,56 @@
         "url": "https://bandori.fandom.com/wiki/Wakana_Rei"
       },
       "evidence": "와카나 레이 / 레이야: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-df39321ae72b47",
+      "tag": "덜렁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Felicia: Confidently Cold · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Felicia:_Confidently_Cold"
+      },
+      "evidence": "펠리시아 — 추위에 꺾이지 않는 마음: 평소 덜렁대는 성격으로 묘사됨."
+    },
+    {
+      "id": "game-mobile-feh-e49f43e951c27e",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kana: Rising Dragon · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Kana:_Rising_Dragon"
+      },
+      "evidence": "칸나 — 신년의 떠오르는 용: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-mobile-feh-1fc4fd3a35f5c5",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kana: Rising Sunlight · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Kana:_Rising_Sunlight"
+      },
+      "evidence": "칸나 — 미소의 해돋이: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-mobile-feh-47307bc0662059",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tsubasa: Summoned Girl · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Tsubasa:_Summoned_Girl"
+      },
+      "evidence": "츠바사 — 외치는 여고생: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-mobile-feh-66b62678c9a8fc",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Cai: Child of Ribeira · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Cai:_Child_of_Ribeira"
+      },
+      "evidence": "카이 — 히베이라 마을의 소년: 활기차거나 명랑한 성격으로 묘사됨."
     },
     {
       "id": "game-wave4-echocalypse-f4b17a04c02aff",
@@ -1555,6 +1665,526 @@
       "evidence": "Idia: 내성적인 성격으로 묘사됨."
     },
     {
+      "id": "game-wave3-d4dj-1986a783b9b3f9",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rinku Aimoto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Aimoto_Rinku"
+      },
+      "evidence": "Rinku Aimoto: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-1986a783b9b3f9",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rinku Aimoto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Aimoto_Rinku"
+      },
+      "evidence": "Rinku Aimoto: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-1986a783b9b3f9",
+      "tag": "적안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rinku Aimoto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Aimoto_Rinku"
+      },
+      "evidence": "Rinku Aimoto: 외형 소개에 적안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-1986a783b9b3f9",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rinku Aimoto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Aimoto_Rinku"
+      },
+      "evidence": "Rinku Aimoto: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-d4dj-1a036f2c76a56d",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Maho Akashi · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Akashi_Maho"
+      },
+      "evidence": "Maho Akashi: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-5438a37a589935",
+      "tag": "금안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Muni Ohnaruto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Ohnaruto_Muni"
+      },
+      "evidence": "Muni Ohnaruto: 외형 소개에 금안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-5438a37a589935",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Muni Ohnaruto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Ohnaruto_Muni"
+      },
+      "evidence": "Muni Ohnaruto: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-5438a37a589935",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Muni Ohnaruto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Ohnaruto_Muni"
+      },
+      "evidence": "Muni Ohnaruto: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-1204a9fcb061d8",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kyoko Yamate · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Yamate_Kyoko"
+      },
+      "evidence": "Kyoko Yamate: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-169edb9db5cc85",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shinobu Inuyose · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Inuyose_Shinobu"
+      },
+      "evidence": "Shinobu Inuyose: 외형 소개에 분홍머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a7951653648871",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "시미즈 에소라 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shimizu_Esora"
+      },
+      "evidence": "시미즈 에소라: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a7951653648871",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "시미즈 에소라 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shimizu_Esora"
+      },
+      "evidence": "시미즈 에소라: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a7951653648871",
+      "tag": "녹발",
+      "status": "출처 확인",
+      "source": {
+        "title": "시미즈 에소라 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shimizu_Esora"
+      },
+      "evidence": "시미즈 에소라: 외형 소개에 녹발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-c0b2b6c1fc8a08",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ibuki Niijima · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Niijima_Ibuki"
+      },
+      "evidence": "Ibuki Niijima: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-c0b2b6c1fc8a08",
+      "tag": "회색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ibuki Niijima · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Niijima_Ibuki"
+      },
+      "evidence": "Ibuki Niijima: 외형 소개에 회색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-07ac527e6792f5",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "하나마키 토와 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Hanamaki_Towa"
+      },
+      "evidence": "하나마키 토와: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-07ac527e6792f5",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "하나마키 토와 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Hanamaki_Towa"
+      },
+      "evidence": "하나마키 토와: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-07ac527e6792f5",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "하나마키 토와 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Hanamaki_Towa"
+      },
+      "evidence": "하나마키 토와: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-d4dj-de445f816d557f",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Noa Fukushima · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Fukushima_Noa"
+      },
+      "evidence": "Noa Fukushima: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-b34e2664090d5f",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rika Seto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Seto_Rika"
+      },
+      "evidence": "Rika Seto: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-b34e2664090d5f",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rika Seto · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Seto_Rika"
+      },
+      "evidence": "Rika Seto: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-0ff9478e37c0f6",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Marika Mizushima · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Mizushima_Marika"
+      },
+      "evidence": "Marika Mizushima: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-0ff9478e37c0f6",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Marika Mizushima · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Mizushima_Marika"
+      },
+      "evidence": "Marika Mizushima: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-0ff9478e37c0f6",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Marika Mizushima · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Mizushima_Marika"
+      },
+      "evidence": "Marika Mizushima: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-f941bd53322f65",
+      "tag": "보라색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Saori Hidaka · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Hidaka_Saori"
+      },
+      "evidence": "Saori Hidaka: 외형 소개에 보라색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-f941bd53322f65",
+      "tag": "청록눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Saori Hidaka · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Hidaka_Saori"
+      },
+      "evidence": "Saori Hidaka: 외형 소개에 청록눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-055a1502cf4553",
+      "tag": "백발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Dalia Matsuyama · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Matsuyama_Dalia"
+      },
+      "evidence": "Dalia Matsuyama: 외형 소개에 백발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-5ac9a18727c844",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tsubaki Aoyagi · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Aoyagi_Tsubaki"
+      },
+      "evidence": "Tsubaki Aoyagi: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a0620a420b05c8",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Nagisa Tsukimiyama · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Tsukimiyama_Nagisa"
+      },
+      "evidence": "Nagisa Tsukimiyama: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a0620a420b05c8",
+      "tag": "금안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Nagisa Tsukimiyama · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Tsukimiyama_Nagisa"
+      },
+      "evidence": "Nagisa Tsukimiyama: 외형 소개에 금안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-27affd1be8f5f7",
+      "tag": "금안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Aoi Miyake · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Miyake_Aoi"
+      },
+      "evidence": "Aoi Miyake: 외형 소개에 금안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-78534057b63043",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "시라토리 쿠루미 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shiratori_Kurumi"
+      },
+      "evidence": "시라토리 쿠루미: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-78534057b63043",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "시라토리 쿠루미 · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shiratori_Kurumi"
+      },
+      "evidence": "시라토리 쿠루미: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a879a7fba12095",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Miiko Takeshita · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Takeshita_Miiko"
+      },
+      "evidence": "Miiko Takeshita: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a879a7fba12095",
+      "tag": "바보털",
+      "status": "출처 확인",
+      "source": {
+        "title": "Miiko Takeshita · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Takeshita_Miiko"
+      },
+      "evidence": "Miiko Takeshita: 외형 소개에 바보털 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a879a7fba12095",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Miiko Takeshita · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Takeshita_Miiko"
+      },
+      "evidence": "Miiko Takeshita: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-90ee9def7f3da1",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Michiru Kaibara · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Kaibara_Michiru"
+      },
+      "evidence": "Michiru Kaibara: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-90ee9def7f3da1",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Michiru Kaibara · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Kaibara_Michiru"
+      },
+      "evidence": "Michiru Kaibara: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-34eee81921b009",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Michiru Kaibara · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Kaibara_Michiru"
+      },
+      "evidence": "Michiru Kaibara: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-34eee81921b009",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Michiru Kaibara · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Kaibara_Michiru"
+      },
+      "evidence": "Michiru Kaibara: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-f9c32eabdf5266",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Lumina Ichihoshi · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Ichihoshi_Lumina"
+      },
+      "evidence": "Lumina Ichihoshi: 외형 소개에 분홍머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-28b0684ff061c3",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Lumina Ichihoshi · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Ichihoshi_Lumina"
+      },
+      "evidence": "Lumina Ichihoshi: 외형 소개에 분홍머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-c7b26bdc37bb98",
+      "tag": "갈색눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kokoa Shinomiya · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shinomiya_Kokoa"
+      },
+      "evidence": "Kokoa Shinomiya: 외형 소개에 갈색눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-c7b26bdc37bb98",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kokoa Shinomiya · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shinomiya_Kokoa"
+      },
+      "evidence": "Kokoa Shinomiya: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-ace84f8f99746d",
+      "tag": "갈색눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kokoa Shinomiya · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shinomiya_Kokoa"
+      },
+      "evidence": "Kokoa Shinomiya: 외형 소개에 갈색눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-ace84f8f99746d",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kokoa Shinomiya · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shinomiya_Kokoa"
+      },
+      "evidence": "Kokoa Shinomiya: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-30985431afd32c",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Neo · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Neo"
+      },
+      "evidence": "Neo: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-e08c1b0103fb31",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Weronika · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Weronika"
+      },
+      "evidence": "Weronika: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-371556e475bc7b",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Hare Kanda · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Kanda_Hare"
+      },
+      "evidence": "Hare Kanda: 외형 소개에 적발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-43de14623c8de0",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Raika Shiodome · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shiodome_Raika"
+      },
+      "evidence": "Raika Shiodome: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-43de14623c8de0",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Raika Shiodome · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Shiodome_Raika"
+      },
+      "evidence": "Raika Shiodome: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-d4dj-912401afb8cb49",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Jiu Tanimachi · 개별 캐릭터 소개",
+        "url": "https://d4dj.fandom.com/wiki/Tanimachi_Jiu"
+      },
+      "evidence": "Jiu Tanimachi: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
       "id": "game-hsr-arlan",
       "tag": "분홍눈",
       "status": "출처 확인",
@@ -2135,6 +2765,56 @@
       "evidence": "운리: 외형 소개에 금안 모습이 명시됨."
     },
     {
+      "id": "game-wave3-hypmic-2",
+      "tag": "다혈질",
+      "status": "출처 확인",
+      "source": {
+        "title": "Jiro Yamada · 개별 캐릭터 소개",
+        "url": "https://hypnosis-mic.fandom.com/wiki/Jiro_Yamada"
+      },
+      "evidence": "Jiro Yamada: 쉽게 흥분하거나 화를 내는 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-hypmic-3",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Saburo Yamada · 개별 캐릭터 소개",
+        "url": "https://hypnosis-mic.fandom.com/wiki/Saburo_Yamada"
+      },
+      "evidence": "Saburo Yamada: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-hypmic-3",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "Saburo Yamada · 개별 캐릭터 소개",
+        "url": "https://hypnosis-mic.fandom.com/wiki/Saburo_Yamada"
+      },
+      "evidence": "Saburo Yamada: 외형 소개에서 교복 착용이 명시됨."
+    },
+    {
+      "id": "game-wave3-hypmic-11",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Hifumi Izanami · 개별 캐릭터 소개",
+        "url": "https://hypnosis-mic.fandom.com/wiki/Hifumi_Izanami"
+      },
+      "evidence": "Hifumi Izanami: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-hypmic-26",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ichijiku Kadenokoji · 개별 캐릭터 소개",
+        "url": "https://hypnosis-mic.fandom.com/wiki/Ichijiku_Kadenokoji"
+      },
+      "evidence": "Ichijiku Kadenokoji: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
       "id": "game-mobile-cinderella-9d2c783de380dd",
       "tag": "활발함",
       "status": "출처 확인",
@@ -2163,6 +2843,1936 @@
         "url": "https://idolmaster.fandom.com/wiki/Clarice"
       },
       "evidence": "Clarice: 내성적인 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b105cd7a1e9834",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 호노카 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Honoka_Kosaka"
+      },
+      "evidence": "코우사카 호노카: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b105cd7a1e9834",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "코우사카 호노카 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Honoka_Kosaka"
+      },
+      "evidence": "코우사카 호노카: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d0c44142eba06b",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "아야세 에리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Eli_Ayase"
+      },
+      "evidence": "아야세 에리: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d0c44142eba06b",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "아야세 에리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Eli_Ayase"
+      },
+      "evidence": "아야세 에리: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d0c44142eba06b",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "아야세 에리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Eli_Ayase"
+      },
+      "evidence": "아야세 에리: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-97a3a8ba92b4a4",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "미나미 코토리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kotori_Minami"
+      },
+      "evidence": "미나미 코토리: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-71e9194c3cbf1b",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "소노다 우미 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Umi_Sonoda"
+      },
+      "evidence": "소노다 우미: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ab83187d5be0d3",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "호시조라 린 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rin_Hoshizora"
+      },
+      "evidence": "호시조라 린: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ab83187d5be0d3",
+      "tag": "주황머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "호시조라 린 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rin_Hoshizora"
+      },
+      "evidence": "호시조라 린: 외형 소개에 주황머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-567c5d2ae80178",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "니시키노 마키 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Maki_Nishikino"
+      },
+      "evidence": "니시키노 마키: 외형 소개에 적발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-567c5d2ae80178",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "니시키노 마키 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Maki_Nishikino"
+      },
+      "evidence": "니시키노 마키: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-44735ebf375833",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "토죠 노조미 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Nozomi_Tojo"
+      },
+      "evidence": "토죠 노조미: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-44735ebf375833",
+      "tag": "보라색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "토죠 노조미 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Nozomi_Tojo"
+      },
+      "evidence": "토죠 노조미: 외형 소개에 보라색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-44735ebf375833",
+      "tag": "청록눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "토죠 노조미 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Nozomi_Tojo"
+      },
+      "evidence": "토죠 노조미: 외형 소개에 청록눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d53b0119f054b5",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "코이즈미 하나요 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Hanayo_Koizumi"
+      },
+      "evidence": "코이즈미 하나요: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d53b0119f054b5",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "코이즈미 하나요 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Hanayo_Koizumi"
+      },
+      "evidence": "코이즈미 하나요: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ed3b4addf99211",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "야자와 니코 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Nico_Yazawa"
+      },
+      "evidence": "야자와 니코: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ed3b4addf99211",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "야자와 니코 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Nico_Yazawa"
+      },
+      "evidence": "야자와 니코: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ed3b4addf99211",
+      "tag": "적안",
+      "status": "출처 확인",
+      "source": {
+        "title": "야자와 니코 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Nico_Yazawa"
+      },
+      "evidence": "야자와 니코: 외형 소개에 적안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7ae5bc5558b229",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카미 치카 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Chika_Takami"
+      },
+      "evidence": "타카미 치카: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7ae5bc5558b229",
+      "tag": "주황머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카미 치카 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Chika_Takami"
+      },
+      "evidence": "타카미 치카: 외형 소개에 주황머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7ae5bc5558b229",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "타카미 치카 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Chika_Takami"
+      },
+      "evidence": "타카미 치카: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-f0a0087c4e795c",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "사쿠라우치 리코 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Riko_Sakurauchi"
+      },
+      "evidence": "사쿠라우치 리코: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d3c6dff7dae7d2",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "마츠우라 카난 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanan_Matsuura"
+      },
+      "evidence": "마츠우라 카난: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d3c6dff7dae7d2",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "마츠우라 카난 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanan_Matsuura"
+      },
+      "evidence": "마츠우라 카난: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d3c6dff7dae7d2",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "마츠우라 카난 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanan_Matsuura"
+      },
+      "evidence": "마츠우라 카난: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a5f8cf3a31724e",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠로사와 다이아 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Dia_Kurosawa"
+      },
+      "evidence": "쿠로사와 다이아: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a5f8cf3a31724e",
+      "tag": "청록눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠로사와 다이아 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Dia_Kurosawa"
+      },
+      "evidence": "쿠로사와 다이아: 외형 소개에 청록눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a3fa5ecb6f4f14",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "와타나베 요우 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/You_Watanabe"
+      },
+      "evidence": "와타나베 요우: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a3fa5ecb6f4f14",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "와타나베 요우 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/You_Watanabe"
+      },
+      "evidence": "와타나베 요우: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-6980a6fdcc3a4a",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠시마 요시코 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Yoshiko_Tsushima"
+      },
+      "evidence": "츠시마 요시코: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-6980a6fdcc3a4a",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "츠시마 요시코 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Yoshiko_Tsushima"
+      },
+      "evidence": "츠시마 요시코: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-350f0f62a1225e",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "오하라 마리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mari_Ohara"
+      },
+      "evidence": "오하라 마리: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-350f0f62a1225e",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "오하라 마리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mari_Ohara"
+      },
+      "evidence": "오하라 마리: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-350f0f62a1225e",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "오하라 마리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mari_Ohara"
+      },
+      "evidence": "오하라 마리: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-350f0f62a1225e",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "오하라 마리 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mari_Ohara"
+      },
+      "evidence": "오하라 마리: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-e67bc575f24b21",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠로사와 루비 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ruby_Kurosawa"
+      },
+      "evidence": "쿠로사와 루비: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-e67bc575f24b21",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠로사와 루비 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ruby_Kurosawa"
+      },
+      "evidence": "쿠로사와 루비: 외형 소개에 적발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-e67bc575f24b21",
+      "tag": "청록눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "쿠로사와 루비 · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ruby_Kurosawa"
+      },
+      "evidence": "쿠로사와 루비: 외형 소개에 청록눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-425fcbeb12ebb1",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ayumu Uehara · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ayumu_Uehara"
+      },
+      "evidence": "Ayumu Uehara: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-61a680942e1935",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shizuku Osaka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Shizuku_Osaka"
+      },
+      "evidence": "Shizuku Osaka: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-61a680942e1935",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shizuku Osaka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Shizuku_Osaka"
+      },
+      "evidence": "Shizuku Osaka: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-61a680942e1935",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shizuku Osaka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Shizuku_Osaka"
+      },
+      "evidence": "Shizuku Osaka: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-2348b622a0c68e",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Karin Asaka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Karin_Asaka"
+      },
+      "evidence": "Karin Asaka: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-2348b622a0c68e",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Karin Asaka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Karin_Asaka"
+      },
+      "evidence": "Karin Asaka: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-040759b854df5a",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kanata Konoe · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanata_Konoe"
+      },
+      "evidence": "Kanata Konoe: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-040759b854df5a",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kanata Konoe · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanata_Konoe"
+      },
+      "evidence": "Kanata Konoe: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-432f1c3ad8789e",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Setsuna Yuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Setsuna_Yuki"
+      },
+      "evidence": "Setsuna Yuki: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-432f1c3ad8789e",
+      "tag": "회색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Setsuna Yuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Setsuna_Yuki"
+      },
+      "evidence": "Setsuna Yuki: 외형 소개에 회색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-432f1c3ad8789e",
+      "tag": "회색눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Setsuna Yuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Setsuna_Yuki"
+      },
+      "evidence": "Setsuna Yuki: 외형 소개에 회색눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-432f1c3ad8789e",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Setsuna Yuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Setsuna_Yuki"
+      },
+      "evidence": "Setsuna Yuki: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-0b4fdc057a5d8c",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Emma Verde · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Emma_Verde"
+      },
+      "evidence": "Emma Verde: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-0b4fdc057a5d8c",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Emma Verde · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Emma_Verde"
+      },
+      "evidence": "Emma Verde: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-0b4fdc057a5d8c",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Emma Verde · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Emma_Verde"
+      },
+      "evidence": "Emma Verde: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-0b4fdc057a5d8c",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Emma Verde · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Emma_Verde"
+      },
+      "evidence": "Emma Verde: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-54f74ccef5efec",
+      "tag": "금안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rina Tennoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rina_Tennoji"
+      },
+      "evidence": "Rina Tennoji: 외형 소개에 금안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-54f74ccef5efec",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rina Tennoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rina_Tennoji"
+      },
+      "evidence": "Rina Tennoji: 외형 소개에 분홍머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-fcdf8c75b73706",
+      "tag": "녹발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shioriko Mifune · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Shioriko_Mifune"
+      },
+      "evidence": "Shioriko Mifune: 외형 소개에 녹발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-10b0f840cfa08e",
+      "tag": "은발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mia Taylor · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mia_Taylor"
+      },
+      "evidence": "Mia Taylor: 외형 소개에 은발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-10b0f840cfa08e",
+      "tag": "회색눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mia Taylor · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mia_Taylor"
+      },
+      "evidence": "Mia Taylor: 외형 소개에 회색눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-08328934e46f0b",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Lanzhu Zhong · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Lanzhu_Zhong"
+      },
+      "evidence": "Lanzhu Zhong: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b5bc3e9dbc4239",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kanon Shibuya · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanon_Shibuya"
+      },
+      "evidence": "Kanon Shibuya: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b5bc3e9dbc4239",
+      "tag": "주황머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kanon Shibuya · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kanon_Shibuya"
+      },
+      "evidence": "Kanon Shibuya: 외형 소개에 주황머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-04ca1a22c93e02",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Keke Tang · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Keke_Tang"
+      },
+      "evidence": "Keke Tang: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-04ca1a22c93e02",
+      "tag": "회색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Keke Tang · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Keke_Tang"
+      },
+      "evidence": "Keke Tang: 외형 소개에 회색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ff19aee19768c6",
+      "tag": "백발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Chisato Arashi · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Chisato_Arashi"
+      },
+      "evidence": "Chisato Arashi: 외형 소개에 백발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ff19aee19768c6",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Chisato Arashi · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Chisato_Arashi"
+      },
+      "evidence": "Chisato Arashi: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-8d487a27661410",
+      "tag": "히메컷",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sumire Heanna · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sumire_Heanna"
+      },
+      "evidence": "Sumire Heanna: 외형 소개에 히메컷 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-8d487a27661410",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sumire Heanna · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sumire_Heanna"
+      },
+      "evidence": "Sumire Heanna: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-8d487a27661410",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sumire Heanna · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sumire_Heanna"
+      },
+      "evidence": "Sumire Heanna: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a6b7c594ab98e7",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ren Hazuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ren_Hazuki"
+      },
+      "evidence": "Ren Hazuki: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a6b7c594ab98e7",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ren Hazuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ren_Hazuki"
+      },
+      "evidence": "Ren Hazuki: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-288b1471c061e3",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kinako Sakurakoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kinako_Sakurakoji"
+      },
+      "evidence": "Kinako Sakurakoji: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-288b1471c061e3",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kinako Sakurakoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kinako_Sakurakoji"
+      },
+      "evidence": "Kinako Sakurakoji: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-288b1471c061e3",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kinako Sakurakoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kinako_Sakurakoji"
+      },
+      "evidence": "Kinako Sakurakoji: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-09109d3b04382d",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mei Yoneme · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mei_Yoneme"
+      },
+      "evidence": "Mei Yoneme: 외형 소개에 적발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-09109d3b04382d",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mei Yoneme · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mei_Yoneme"
+      },
+      "evidence": "Mei Yoneme: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-eb2373bf442fef",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shiki Wakana · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Shiki_Wakana"
+      },
+      "evidence": "Shiki Wakana: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-56c0552fe70938",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Natsumi Onitsuka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Natsumi_Onitsuka"
+      },
+      "evidence": "Natsumi Onitsuka: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-56c0552fe70938",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Natsumi Onitsuka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Natsumi_Onitsuka"
+      },
+      "evidence": "Natsumi Onitsuka: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-2cc9fdfb93b13b",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Margarete Wien · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Wien_Margarete"
+      },
+      "evidence": "Margarete Wien: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-2cc9fdfb93b13b",
+      "tag": "보라색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Margarete Wien · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Wien_Margarete"
+      },
+      "evidence": "Margarete Wien: 외형 소개에 보라색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-35b78e884bada6",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tomari Onitsuka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Tomari_Onitsuka"
+      },
+      "evidence": "Tomari Onitsuka: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-35b78e884bada6",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tomari Onitsuka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Tomari_Onitsuka"
+      },
+      "evidence": "Tomari Onitsuka: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-35b78e884bada6",
+      "tag": "분홍눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tomari Onitsuka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Tomari_Onitsuka"
+      },
+      "evidence": "Tomari Onitsuka: 외형 소개에 분홍눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-35b78e884bada6",
+      "tag": "녹발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tomari Onitsuka · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Tomari_Onitsuka"
+      },
+      "evidence": "Tomari Onitsuka: 외형 소개에 녹발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-2be016a9f3151c",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sayaka Murano · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sayaka_Murano"
+      },
+      "evidence": "Sayaka Murano: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-2be016a9f3151c",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sayaka Murano · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sayaka_Murano"
+      },
+      "evidence": "Sayaka Murano: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b23ab78e0477e6",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kozue Otomune · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kozue_Otomune"
+      },
+      "evidence": "Kozue Otomune: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b23ab78e0477e6",
+      "tag": "보라색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kozue Otomune · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kozue_Otomune"
+      },
+      "evidence": "Kozue Otomune: 외형 소개에 보라색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-b23ab78e0477e6",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kozue Otomune · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kozue_Otomune"
+      },
+      "evidence": "Kozue Otomune: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-dd3c9b50ac2285",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rurino Osawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rurino_Osawa"
+      },
+      "evidence": "Rurino Osawa: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-dd3c9b50ac2285",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rurino Osawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rurino_Osawa"
+      },
+      "evidence": "Rurino Osawa: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-dd3c9b50ac2285",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rurino Osawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rurino_Osawa"
+      },
+      "evidence": "Rurino Osawa: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-dd3c9b50ac2285",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rurino Osawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Rurino_Osawa"
+      },
+      "evidence": "Rurino Osawa: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-dddc00683f4387",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Megumi Fujishima · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Megumi_Fujishima"
+      },
+      "evidence": "Megumi Fujishima: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-dddc00683f4387",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Megumi Fujishima · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Megumi_Fujishima"
+      },
+      "evidence": "Megumi Fujishima: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ecf5a16f493825",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ginko Momose · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ginko_Momose"
+      },
+      "evidence": "Ginko Momose: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-960805e849acdb",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kosuzu Kachimachi · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kosuzu_Kachimachi"
+      },
+      "evidence": "Kosuzu Kachimachi: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-960805e849acdb",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Kosuzu Kachimachi · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Kosuzu_Kachimachi"
+      },
+      "evidence": "Kosuzu Kachimachi: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d3ead98c501028",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Hime Anyoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Hime_Anyoji"
+      },
+      "evidence": "Hime Anyoji: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d3ead98c501028",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Hime Anyoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Hime_Anyoji"
+      },
+      "evidence": "Hime Anyoji: 외형 소개에 분홍머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-d3ead98c501028",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Hime Anyoji · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Hime_Anyoji"
+      },
+      "evidence": "Hime Anyoji: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-e89d0e9c1bd04c",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Ceras Yanagida Lilienfeld · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Ceras_Yanagida_Lilienfeld"
+      },
+      "evidence": "Ceras Yanagida Lilienfeld: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-0c3bf1364ad761",
+      "tag": "적발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Maika Kinjo · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Maika_Kinjo"
+      },
+      "evidence": "Maika Kinjo: 외형 소개에 적발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-0c3bf1364ad761",
+      "tag": "청안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Maika Kinjo · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Maika_Kinjo"
+      },
+      "evidence": "Maika Kinjo: 외형 소개에 청안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7b407b73046acd",
+      "tag": "땋은머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Aoi Reisawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Aoi_Reisawa"
+      },
+      "evidence": "Aoi Reisawa: 외형 소개에 땋은머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7b407b73046acd",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Aoi Reisawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Aoi_Reisawa"
+      },
+      "evidence": "Aoi Reisawa: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7b407b73046acd",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Aoi Reisawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Aoi_Reisawa"
+      },
+      "evidence": "Aoi Reisawa: 활기차거나 명랑한 성격으로 묘사됨."
+    },
+    {
+      "id": "game-wave3-lovelive-9c27e8d4d1fc08",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mion Shinowa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mion_Shinowa"
+      },
+      "evidence": "Mion Shinowa: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-9c27e8d4d1fc08",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mion Shinowa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mion_Shinowa"
+      },
+      "evidence": "Mion Shinowa: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-9c27e8d4d1fc08",
+      "tag": "교복",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mion Shinowa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mion_Shinowa"
+      },
+      "evidence": "Mion Shinowa: 외형 소개에서 교복 착용이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-be485143d58975",
+      "tag": "트윈테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Leah Kazuno · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Leah_Kazuno"
+      },
+      "evidence": "Leah Kazuno: 외형 소개에 트윈테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-be485143d58975",
+      "tag": "적안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Leah Kazuno · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Leah_Kazuno"
+      },
+      "evidence": "Leah Kazuno: 외형 소개에 적안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-fbaa67262ae7fc",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sarah Kazuno · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sarah_Kazuno"
+      },
+      "evidence": "Sarah Kazuno: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-fbaa67262ae7fc",
+      "tag": "적안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sarah Kazuno · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Sarah_Kazuno"
+      },
+      "evidence": "Sarah Kazuno: 외형 소개에 적안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-7637469a4b8a45",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Tsubasa Kira · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Tsubasa_Kira"
+      },
+      "evidence": "Tsubasa Kira: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-e69269b0ae43fa",
+      "tag": "청록눈",
+      "status": "출처 확인",
+      "source": {
+        "title": "Erena Todo · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Erena_Todo"
+      },
+      "evidence": "Erena Todo: 외형 소개에 청록눈 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-1401cd51848248",
+      "tag": "자안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Anju Yuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Anju_Yuki"
+      },
+      "evidence": "Anju Yuki: 외형 소개에 자안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-1401cd51848248",
+      "tag": "주황머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Anju Yuki · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Anju_Yuki"
+      },
+      "evidence": "Anju Yuki: 외형 소개에 주황머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-a38709f87f913e",
+      "tag": "보라색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mao Hiiragi · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Mao_Hiiragi"
+      },
+      "evidence": "Mao Hiiragi: 외형 소개에 보라색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ed5cb03d44f94a",
+      "tag": "포니테일",
+      "status": "출처 확인",
+      "source": {
+        "title": "Yuuna Hijirisawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Yuna_Hijirisawa"
+      },
+      "evidence": "Yuuna Hijirisawa: 외형 소개에 포니테일 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-lovelive-ed5cb03d44f94a",
+      "tag": "녹안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Yuuna Hijirisawa · 개별 캐릭터 소개",
+        "url": "https://love-live.fandom.com/wiki/Yuna_Hijirisawa"
+      },
+      "evidence": "Yuuna Hijirisawa: 외형 소개에 녹안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-c4053bf4d75bc0",
+      "tag": "흑발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Lucifer · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Lucifer"
+      },
+      "evidence": "Lucifer: 외형 소개에 흑발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-e2f1e0ffac9f6f",
+      "tag": "백발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Mammon · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Mammon"
+      },
+      "evidence": "Mammon: 외형 소개에 백발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-0cd79aa87f15ed",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Satan · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Satan"
+      },
+      "evidence": "Satan: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-e00aecc5b2a489",
+      "tag": "분홍머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Asmodeus · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Asmodeus"
+      },
+      "evidence": "Asmodeus: 외형 소개에 분홍머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-4f15722582e27c",
+      "tag": "주황머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Beelzebub · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Beelzebub"
+      },
+      "evidence": "Beelzebub: 외형 소개에 주황머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-55b558d4acdb02",
+      "tag": "청발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Belphegor · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Belphegor"
+      },
+      "evidence": "Belphegor: 외형 소개에 청발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-57a620690bff6a",
+      "tag": "녹발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Barbatos · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Barbatos"
+      },
+      "evidence": "Barbatos: 외형 소개에 녹발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-98b7d070c723ea",
+      "tag": "금안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Little D. No. 2 · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Little_D._No._2"
+      },
+      "evidence": "Little D. No. 2: 외형 소개에 금안 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-97c7b9ed8fcc70",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Luke · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Luke"
+      },
+      "evidence": "Luke: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-7eaf0d6492501c",
+      "tag": "갈색머리",
+      "status": "출처 확인",
+      "source": {
+        "title": "Simeon · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Simeon"
+      },
+      "evidence": "Simeon: 외형 소개에 갈색머리 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-8de8190b98b952",
+      "tag": "금발",
+      "status": "출처 확인",
+      "source": {
+        "title": "Raphael · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Raphael"
+      },
+      "evidence": "Raphael: 외형 소개에 금발 모습이 명시됨."
+    },
+    {
+      "id": "game-wave3-obey-a6510240eb8d63",
+      "tag": "금안",
+      "status": "출처 확인",
+      "source": {
+        "title": "Cerberus · 개별 캐릭터 소개",
+        "url": "https://obeymewiki.com/wiki/Cerberus"
+      },
+      "evidence": "Cerberus: 외형 소개에 금안 모습이 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-4dd2fb728f3c2a",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Sharena: Sea of Hope · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Sharena:_Sea_of_Hope"
+      },
+      "evidence": "샤론 — 희망의 바다로: 늘 명랑하고 활기찬 성격으로 카드 소개에 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-42a759b7d1e3cc",
+      "tag": "웨딩드레스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Eir: Until Death · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Eir:_Until_Death"
+      },
+      "evidence": "에일 — 생명을 다할 때까지 함께: 이 카드에서 꽃 장식 웨딩드레스를 입었다고 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-4af9dd14524808",
+      "tag": "웨딩드레스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Embla: Closed-Off Bride · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Embla:_Closed-Off_Bride"
+      },
+      "evidence": "엠블라 — 마음을 닫는 신부: 이 카드의 차림이 웨딩드레스로 소개됨."
+    },
+    {
+      "id": "game-mobile-feh-ae2e0fb8d23e9a",
+      "tag": "내성적",
+      "status": "출처 확인",
+      "source": {
+        "title": "Höðr: Dusk Shadow God · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/H%C3%B6%C3%B0r:_Dusk_Shadow_God"
+      },
+      "evidence": "회두르 — 석양의 신: 내성적인 성격으로 카드 소개에 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-c3bb97b00dfd43",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "Höðr: Twilight Breeze · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/H%C3%B6%C3%B0r:_Twilight_Breeze"
+      },
+      "evidence": "회두르 — 석양에 부는 바닷바람: 이 카드에서 수영복을 입었다고 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-cf450f2a41207f",
+      "tag": "수영복",
+      "status": "출처 확인",
+      "source": {
+        "title": "Olivia: Wavecrest Dancer · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Olivia:_Wavecrest_Dancer"
+      },
+      "evidence": "올리비에 — 마음이 춤추는 파도: 이 카드에서 춤출 때의 수영복 차림이 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-42e2621e8d443d",
+      "tag": "부끄럼쟁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Inigo: Flower Picker · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Inigo:_Flower_Picker"
+      },
+      "evidence": "아주르 — 꽃피는 미소: 본래 수줍은 성격으로 카드 소개에 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-f5697d28c22209",
+      "tag": "부끄럼쟁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Bernadetta: Sheltered Loner · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Bernadetta:_Sheltered_Loner"
+      },
+      "evidence": "베르나데타 — 심창에 틀어박힌 자: 수줍음이 많아 방에서 혼자 지내기를 선호한다고 명시됨."
+    },
+    {
+      "id": "game-mobile-feh-8cea8e02c201b7",
+      "tag": "웨딩드레스",
+      "status": "출처 확인",
+      "source": {
+        "title": "Nel: Stoic Bride · Heroes 카드별 소개",
+        "url": "https://fireemblemwiki.org/wiki/Nel:_Stoic_Bride"
+      },
+      "evidence": "엘 — 성심의 신부: 이 카드에서 신부 드레스를 입었다고 명시됨."
+    },
+    {
+      "id": "game-mobile-shiny-9608941a8914be",
+      "tag": "성실함",
+      "status": "출처 확인",
+      "source": {
+        "title": "風野 灯織 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "風野 灯織: 납득할 때까지 꾸준히 노력하는 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-4dfc45fec7405a",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "櫻木 真乃 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "櫻木 真乃: 마음씨가 상냥한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-4dfc45fec7405a",
+      "tag": "내성적",
+      "status": "출처 확인",
+      "source": {
+        "title": "櫻木 真乃 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "櫻木 真乃: 다소 내성적인 면이 있다고 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-1aac6d7567ff2c",
+      "tag": "운동 취미",
+      "status": "출처 확인",
+      "source": {
+        "title": "八宮 めぐる · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "八宮 めぐる: 몸을 움직이는 활동을 좋아한다고 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-4817a964d29d94",
+      "tag": "귀차니즘",
+      "status": "출처 확인",
+      "source": {
+        "title": "田中 摩美々 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "田中 摩美々: 번거로운 일을 싫어하는 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-4e08682e2d48ff",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "幽谷 霧子 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "幽谷 霧子: 마음씨가 상냥하다고 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-ae8d694fc4a03d",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "月岡 恋鐘 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "月岡 恋鐘: 언제나 밝고 웃음이 많은 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-ae8d694fc4a03d",
+      "tag": "낙천적",
+      "status": "출처 확인",
+      "source": {
+        "title": "月岡 恋鐘 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "月岡 恋鐘: 실패해도 빠르게 회복하는 긍정적인 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-bda4b803a4abae",
+      "tag": "자유분방",
+      "status": "출처 확인",
+      "source": {
+        "title": "三峰 結華 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "三峰 結華: 자유분방한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-e81c48cf15052d",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "園田 智代子 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "園田 智代子: 밝고 친근한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-e81c48cf15052d",
+      "tag": "디저트 좋아함",
+      "status": "출처 확인",
+      "source": {
+        "title": "園田 智代子 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "園田 智代子: 단 음식을 매우 좋아한다고 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-2f183b0fec925f",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "小宮 果穂 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "小宮 果穂: 순수함과 활력을 함께 지닌 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-dece2ea317ac33",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "西城 樹里 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "西城 樹里: 외견이나 말투와 별개로 성격은 상냥하다고 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-f420bbc8ebd166",
+      "tag": "성실함",
+      "status": "출처 확인",
+      "source": {
+        "title": "有栖川 夏葉 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "有栖川 夏葉: 레슨과 훈련을 꾸준히 하는 노력가로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-ec266d5ae7003b",
+      "tag": "침착함",
+      "status": "출처 확인",
+      "source": {
+        "title": "桑山 千雪 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "桑山 千雪: 온화하고 차분한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-8e51906b07321b",
+      "tag": "게임 취미",
+      "status": "출처 확인",
+      "source": {
+        "title": "大崎 甜花 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "大崎 甜花: 게임을 비롯한 실내 취미를 좋아한다고 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-29bdcc45464aa3",
+      "tag": "낙천적",
+      "status": "출처 확인",
+      "source": {
+        "title": "和泉 愛依 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "和泉 愛依: 낙천적인 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-75e5b8dad42fb5",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "市川 雛菜 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "市川 雛菜: 자신의 리듬과 행복을 중시하는 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-75e5b8dad42fb5",
+      "tag": "자유분방",
+      "status": "출처 확인",
+      "source": {
+        "title": "市川 雛菜 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "市川 雛菜: 자유분방한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-966a73e3282f15",
+      "tag": "성실함",
+      "status": "출처 확인",
+      "source": {
+        "title": "福丸 小糸 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "福丸 小糸: 진지하고 공부에 힘쓰는 노력가로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-966a73e3282f15",
+      "tag": "내성적",
+      "status": "출처 확인",
+      "source": {
+        "title": "福丸 小糸 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "福丸 小糸: 낯선 사람과 말하기를 어려워하는 내성적인 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-7f2db2e59400d9",
+      "tag": "완벽주의",
+      "status": "출처 확인",
+      "source": {
+        "title": "緋田 美琴 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "緋田 美琴: 공연의 완벽함에 집착하며 연습하는 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-shiny-b9cffb650fbe4c",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "鈴木 羽那 · 공식 캐릭터 소개",
+        "url": "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+      },
+      "evidence": "鈴木 羽那: 밝고 순수한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-b59950f9db3aba",
+      "tag": "승부욕",
+      "status": "출처 확인",
+      "source": {
+        "title": "花海 咲季 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/"
+      },
+      "evidence": "花海 咲季: 경쟁에서 지기 싫어하는 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-23ef979cda0c93",
+      "tag": "귀차니즘",
+      "status": "출처 확인",
+      "source": {
+        "title": "月村 手毬 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/temari/"
+      },
+      "evidence": "月村 手毬: 게으른 면을 지닌 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-735feb8fac0ddf",
+      "tag": "성실함",
+      "status": "출처 확인",
+      "source": {
+        "title": "葛城 リーリヤ · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/lilja/"
+      },
+      "evidence": "葛城 リーリヤ: 상당한 노력가로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-4027596a8228f4",
+      "tag": "오죠사마",
+      "status": "출처 확인",
+      "source": {
+        "title": "倉本 千奈 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/china/"
+      },
+      "evidence": "倉本 千奈: 상류층 아가씨로 자란 배경과 격식 있는 아가씨 말투가 함께 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-f1fce7ff83f030",
+      "tag": "갸루",
+      "status": "출처 확인",
+      "source": {
+        "title": "紫雲 清夏 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/sumika/"
+      },
+      "evidence": "紫雲 清夏: 공식 소개에서 갸루 스타일로 명시됨."
+    },
+    {
+      "id": "game-mobile-gakuen-f1fce7ff83f030",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "紫雲 清夏 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/sumika/"
+      },
+      "evidence": "紫雲 清夏: 활기차고 밝은 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-f86907032f98f5",
+      "tag": "천재",
+      "status": "출처 확인",
+      "source": {
+        "title": "篠澤 広 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/hiro/"
+      },
+      "evidence": "篠澤 広: 공식 개인 소개에서 천재 소녀로 명시됨."
+    },
+    {
+      "id": "game-mobile-gakuen-392259d68181cf",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "姫崎 莉波 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/rinami/"
+      },
+      "evidence": "姫崎 莉波: 상냥하고 주변을 잘 돌보는 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-38689258365236",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "花海 佑芽 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/ume/"
+      },
+      "evidence": "花海 佑芽: 기운이 넘치는 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-dc6e760f58fc0c",
+      "tag": "마이페이스",
+      "status": "출처 확인",
+      "source": {
+        "title": "秦谷 美鈴 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/misuzu/"
+      },
+      "evidence": "秦谷 美鈴: 느긋하게 자기 리듬을 따르는 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-mobile-gakuen-dc6e760f58fc0c",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "秦谷 美鈴 · 공식 캐릭터 소개",
+        "url": "https://gakuen.idolmaster-official.jp/idol/misuzu/"
+      },
+      "evidence": "秦谷 美鈴: 자신과 다른 사람에게 상냥한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-1986a783b9b3f9",
+      "tag": "낙천적",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rinku Aimoto · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/happy-around/?id=rinku-aimoto"
+      },
+      "evidence": "Rinku Aimoto: 낙천적인 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-169edb9db5cc85",
+      "tag": "게임 취미",
+      "status": "출처 확인",
+      "source": {
+        "title": "Shinobu Inuyose · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/peakyp-key/?id=shinobu-inuyose"
+      },
+      "evidence": "Shinobu Inuyose: 온라인 게임을 취미로 즐긴다고 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-33c43be3ad6e34",
+      "tag": "과묵",
+      "status": "출처 확인",
+      "source": {
+        "title": "Saki Izumo · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/photon-maiden/?id=saki-izumo"
+      },
+      "evidence": "Saki Izumo: 말수가 적은 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-de445f816d557f",
+      "tag": "수다쟁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Noa Fukushima · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/photon-maiden/?id=noa-fukushima"
+      },
+      "evidence": "Noa Fukushima: 자신이 좋아하는 주제에 관해 말이 많다고 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-b34e2664090d5f",
+      "tag": "낙천적",
+      "status": "출처 확인",
+      "source": {
+        "title": "Rika Seto · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/merm4id/?id=rika-seto"
+      },
+      "evidence": "Rika Seto: 즐겁게 살자는 신조의 긍정적인 생활 태도로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-0ff9478e37c0f6",
+      "tag": "침착함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Marika Mizushima · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/merm4id/?id=marika-mizushima"
+      },
+      "evidence": "Marika Mizushima: 차분한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a0620a420b05c8",
+      "tag": "부끄럼쟁이",
+      "status": "출처 확인",
+      "source": {
+        "title": "Nagisa Tsukimiyama · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/rondo/?id=nagisa-tsukimiyama"
+      },
+      "evidence": "Nagisa Tsukimiyama: 평소 수줍은 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-15dd35e0a542d4",
+      "tag": "상냥함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Miyu Sakurada · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/lyrical-lily/?id=miyu-sakurada"
+      },
+      "evidence": "Miyu Sakurada: 마음씨가 상냥한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-8f136aef7a39dc",
+      "tag": "성실함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Haruna Kasuga · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/lyrical-lily/?id=haruna-kasuga"
+      },
+      "evidence": "Haruna Kasuga: 진지하고 성실한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-78534057b63043",
+      "tag": "장난꾸러기",
+      "status": "출처 확인",
+      "source": {
+        "title": "시라토리 쿠루미 · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/lyrical-lily/?id=kurumi-shiratori"
+      },
+      "evidence": "시라토리 쿠루미: 다른 사람에게 장난치는 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-a879a7fba12095",
+      "tag": "활발함",
+      "status": "출처 확인",
+      "source": {
+        "title": "Miiko Takeshita · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/lyrical-lily/?id=miiko-takeshita"
+      },
+      "evidence": "Miiko Takeshita: 늘 명랑한 성격으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-e08c1b0103fb31",
+      "tag": "다혈질",
+      "status": "출처 확인",
+      "source": {
+        "title": "Weronika · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/abyssmare/?id=weronika"
+      },
+      "evidence": "Weronika: 쉽게 발끈하는 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-371556e475bc7b",
+      "tag": "식탐",
+      "status": "출처 확인",
+      "source": {
+        "title": "Hare Kanda · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/egoegg/?id=hare-kanda"
+      },
+      "evidence": "Hare Kanda: 항상 배고파하는 성향으로 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-912401afb8cb49",
+      "tag": "호전적",
+      "status": "출처 확인",
+      "source": {
+        "title": "Jiu Tanimachi · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/egoegg/?id=jiu-tanimachi"
+      },
+      "evidence": "Jiu Tanimachi: 전력을 다하는 대결 자체를 갈망한다고 공식 소개됨."
+    },
+    {
+      "id": "game-wave3-d4dj-912401afb8cb49",
+      "tag": "갸루",
+      "status": "출처 확인",
+      "source": {
+        "title": "Jiu Tanimachi · 공식 캐릭터 소개",
+        "url": "https://en.d4dj-pj.com/character/egoegg/?id=jiu-tanimachi"
+      },
+      "evidence": "Jiu Tanimachi: 공식 소개에서 갸루 스타일로 명시됨."
     },
     {
       "id": "game-genshin-ayaka",
@@ -4480,6 +7090,1716 @@
       "game-mobile-feh-b134e7d217390b",
       "profile",
       "https://fireemblemwiki.org/wiki/Rune:_Source_of_Wisdom"
+    ],
+    [
+      "game-mobile-feh-c2ea42af6ca3b3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marth:_Of_Beginnings"
+    ],
+    [
+      "game-mobile-feh-8daf6d6bffb3de",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marth:_Love_and_Courage"
+    ],
+    [
+      "game-mobile-feh-0613c11da9531f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marth:_Timeless_Warmth"
+    ],
+    [
+      "game-mobile-feh-902368a5cba43f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Caeda:_Marth%27s_Faithful"
+    ],
+    [
+      "game-mobile-feh-521a0d3bf8a869",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Caeda:_Cleansed_Princess"
+    ],
+    [
+      "game-mobile-feh-f16a44f81a73fa",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ogma:_Former_Gladiator"
+    ],
+    [
+      "game-mobile-feh-58455c7fdd29fe",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Castor:_Loving_Son"
+    ],
+    [
+      "game-mobile-feh-daa95c96524088",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Minerva:_Above_the_Stars"
+    ],
+    [
+      "game-mobile-feh-f0c53cf3d5edfc",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lena:_Bereft_Angel"
+    ],
+    [
+      "game-mobile-feh-d3bec7cf8a9a28",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Merric:_Wind_Pontifex"
+    ],
+    [
+      "game-mobile-feh-e3e12b1c9fa00d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Arlen:_Mage_of_Khadein"
+    ],
+    [
+      "game-mobile-feh-3c8dbe51d649bb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sedgar:_Festive_Horseman"
+    ],
+    [
+      "game-mobile-feh-69cc125c802574",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yuliya:_Princess_of_Grust"
+    ],
+    [
+      "game-mobile-feh-48433bec0f58b2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tiki:_Dragon%27s_Progeny"
+    ],
+    [
+      "game-mobile-feh-95ae2f9bb2c5f3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nagi:_Hopeful_Eternity"
+    ],
+    [
+      "game-mobile-feh-92beb3a94287c0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Gotoh:_Apostle_of_Naga"
+    ],
+    [
+      "game-mobile-feh-d790241cdc74e6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Xane:_Fickle_Dragon"
+    ],
+    [
+      "game-mobile-feh-fae9d2884e38bb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Malice:_Blooming_Blade"
+    ],
+    [
+      "game-mobile-feh-b7623e83655e65",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Naga:_Ruler_of_Dragons"
+    ],
+    [
+      "game-mobile-feh-c014d8cbac115e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Medeus:_Last_Earth_Dragon"
+    ],
+    [
+      "game-mobile-feh-5bd7b777bc2c7c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alm:_Powerful_Resolve"
+    ],
+    [
+      "game-mobile-feh-46940f6cebd68b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alm:_For_Others%27_Sake"
+    ],
+    [
+      "game-mobile-feh-86ad9c0e2ee633",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Celica:_Of_Echoes"
+    ],
+    [
+      "game-mobile-feh-dbd05d5ec13181",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Celica:_Sunlit_Priestesses"
+    ],
+    [
+      "game-mobile-feh-b6b6c5396e4210",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Celica:_With_Grace"
+    ],
+    [
+      "game-mobile-feh-327235bf85c035",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Mae:_Spring_Cheer"
+    ],
+    [
+      "game-mobile-feh-7cc7976f4a0efe",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Saber:_Dune_Walker"
+    ],
+    [
+      "game-mobile-feh-cbc83638c6eba5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Palla:_Soaring_Summer"
+    ],
+    [
+      "game-mobile-feh-92913ffeb07c93",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Jesse:_Blithe_Mercenary"
+    ],
+    [
+      "game-mobile-feh-8d6e7cbe891aa4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sonya:_Beautiful_Mage"
+    ],
+    [
+      "game-mobile-feh-6f50d1f4f5be6d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Mycen:_Zofia%27s_Champion"
+    ],
+    [
+      "game-mobile-feh-9298dcb343689a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nomah:_Priest_of_Mila"
+    ],
+    [
+      "game-mobile-feh-e0adf8f91259c7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Jedah:_Priest_of_Duma"
+    ],
+    [
+      "game-mobile-feh-ea982c6844a595",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marla:_Duma%27s_Witch"
+    ],
+    [
+      "game-mobile-feh-7dd1ebe724dbc9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hestia:_Duma%27s_Witch"
+    ],
+    [
+      "game-mobile-feh-41650d9cede373",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nuibaba:_Mistress_of_Fear"
+    ],
+    [
+      "game-mobile-feh-76afc0907059f2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sigurd:_Of_the_Holy_War"
+    ],
+    [
+      "game-mobile-feh-f8ac4e4cb1cb74",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sigurd:_Honorable_Nobles"
+    ],
+    [
+      "game-mobile-feh-a66ede149a2aea",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sigurd:_Legacy_of_Justice"
+    ],
+    [
+      "game-mobile-feh-c588d5fe377b32",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Naoise:_Crimson_Chivalry"
+    ],
+    [
+      "game-mobile-feh-72236a9c13eaf8",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Brigid:_Awakened_Bow"
+    ],
+    [
+      "game-mobile-feh-78412313a090b2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edain:_Lady_of_Yngvi"
+    ],
+    [
+      "game-mobile-feh-757420784b89e5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Midir:_Archer_of_Yngvi"
+    ],
+    [
+      "game-mobile-feh-08f90d1ab9a9cc",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Claud:_Priest_of_Edda"
+    ],
+    [
+      "game-mobile-feh-1633270696005d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ayra:_Supreme_Astra"
+    ],
+    [
+      "game-mobile-feh-132794b1eb8736",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Chulainn:_Unbeaten_Warrior"
+    ],
+    [
+      "game-mobile-feh-4db23b0229d00d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Chulainn:_Leading_Gladiator"
+    ],
+    [
+      "game-mobile-feh-091ab6fb0f9278",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lachesis:_Loving_Sister"
+    ],
+    [
+      "game-mobile-feh-a6b95141cdd4b5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dew:_Benevolent_Thief"
+    ],
+    [
+      "game-mobile-feh-42020d7c925907",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lamia:_Hellspawn"
+    ],
+    [
+      "game-mobile-feh-91980957a5f639",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Seliph:_Light%27s_Legacy"
+    ],
+    [
+      "game-mobile-feh-78ab8b162dc207",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lana:_Benevolent_Bride"
+    ],
+    [
+      "game-mobile-feh-72966913ff73e6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tine:_Determined_Bride"
+    ],
+    [
+      "game-mobile-feh-69aca809a0d9b9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Julia:_Brides_of_Light"
+    ],
+    [
+      "game-mobile-feh-44dc9b5a511509",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leif:_Sworn_to_Country"
+    ],
+    [
+      "game-mobile-feh-1415619cc399e5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leif:_Of_Genealogy"
+    ],
+    [
+      "game-mobile-feh-023bbfa72f8497",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Finn:_Devoted_Service"
+    ],
+    [
+      "game-mobile-feh-2e024871953a00",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dagdar:_Reformed_Bandit"
+    ],
+    [
+      "game-mobile-feh-6bdcf3db04626a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Linoan:_Lady_of_Tarrah"
+    ],
+    [
+      "game-mobile-feh-f5fbe2960d8866",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Safy:_Font_of_Piety"
+    ],
+    [
+      "game-mobile-feh-15074d3b64ec2e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tina:_Playful_Scamp"
+    ],
+    [
+      "game-mobile-feh-fd2a545264b463",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Machyua:_Blade_of_Gales"
+    ],
+    [
+      "game-mobile-feh-573a614cf5ecbf",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lara:_Step_Lively"
+    ],
+    [
+      "game-mobile-feh-6c1f30e1ee709e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Reinhardt:_Thrud_Reborn"
+    ],
+    [
+      "game-mobile-feh-0f40168a6b56c0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Canis:_Ill_Portent"
+    ],
+    [
+      "game-mobile-feh-c7d6073f302190",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Perne:_Dacian_Scoundrel"
+    ],
+    [
+      "game-mobile-feh-b6c3b86d896c15",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Homer:_Traveling_Bard"
+    ],
+    [
+      "game-mobile-feh-2e0ddfff98cd2a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Roy:_Of_Binding"
+    ],
+    [
+      "game-mobile-feh-1a85255f99707f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lilina:_Brilliant_Flame"
+    ],
+    [
+      "game-mobile-feh-e180398997c948",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Bors:_Ostia%27s_Bastion"
+    ],
+    [
+      "game-mobile-feh-b2a3b0c6730b85",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ogier:_Ostia%27s_New_Blade"
+    ],
+    [
+      "game-mobile-feh-e24bafcfb2cef1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Zeiss:_Ebon_Bolt"
+    ],
+    [
+      "game-mobile-feh-242ec9ce7da3c5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Juno:_Nimble_Grace"
+    ],
+    [
+      "game-mobile-feh-09d1f13b4b62ca",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Thea:_Wings_of_Winter"
+    ],
+    [
+      "game-mobile-feh-5aac5c88d0793b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Fir:_Dual_Warriors"
+    ],
+    [
+      "game-mobile-feh-66254a4ceed1b6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Elffin:_Truth_Beholden"
+    ],
+    [
+      "game-mobile-feh-05ba8406a070b5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Igrene:_Sworn_Protectors"
+    ],
+    [
+      "game-mobile-feh-19a35501679c37",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Eliwood:_Noble_Ablaze"
+    ],
+    [
+      "game-mobile-feh-fa2d12df4b5fd4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lyn:_Of_Blazing"
+    ],
+    [
+      "game-mobile-feh-8cd8f85f4658f2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lyn:_Plains_Wind"
+    ],
+    [
+      "game-mobile-feh-369d0bf6c190a7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lyn:_Glitters_of_Hope"
+    ],
+    [
+      "game-mobile-feh-3706baae4b431c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lyn:_Earth_and_Sky"
+    ],
+    [
+      "game-mobile-feh-822adc526094e4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hector:_Steel_Warrior"
+    ],
+    [
+      "game-mobile-feh-2ed2a10957d6a7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hector:_Into_the_Fray"
+    ],
+    [
+      "game-mobile-feh-334c6231fc89b3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marcus:_Knight_of_Pherae"
+    ],
+    [
+      "game-mobile-feh-1f8aca0ec055b2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Harken:_Troubled_Warrior"
+    ],
+    [
+      "game-mobile-feh-144d1998801a14",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Isadora:_Escort_of_Pherae"
+    ],
+    [
+      "game-mobile-feh-28397a73eca836",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lowen:_Apprentice_Knight"
+    ],
+    [
+      "game-mobile-feh-2c47c3dff63307",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Uther:_Frugal_Militarist"
+    ],
+    [
+      "game-mobile-feh-a43778551aada4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Oswin:_Impregnable_Knight"
+    ],
+    [
+      "game-mobile-feh-b48a0bb14ad44e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leila:_Superb_Shadow"
+    ],
+    [
+      "game-mobile-feh-ba46bad7049086",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Wallace:_Crag_of_Caelin"
+    ],
+    [
+      "game-mobile-feh-70f4c20a22dcc0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Wil:_Unequaled_Archer"
+    ],
+    [
+      "game-mobile-feh-706c3485e72bc2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Rebecca:_In_the_Sun%27s_Rays"
+    ],
+    [
+      "game-mobile-feh-5807e4a0f19158",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Vaida:_Dracofang_General"
+    ],
+    [
+      "game-mobile-feh-2a40c8f066f7ea",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hawkeye:_Taciturn_Guardian"
+    ],
+    [
+      "game-mobile-feh-cfb3e0d690bc4e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ninian:_Heartfelt_Dancer"
+    ],
+    [
+      "game-mobile-feh-86c734c82423c5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nils:_Snowflake_Melody"
+    ],
+    [
+      "game-mobile-feh-600fdc2a7adca8",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nergal:_Traitor_to_Nabata"
+    ],
+    [
+      "game-mobile-feh-4d30f41f09ca99",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lloyd:_Vengeful_Wolf"
+    ],
+    [
+      "game-mobile-feh-f0d6778a42d289",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ursula:_Blackened_Crow"
+    ],
+    [
+      "game-mobile-feh-3da37c175c1899",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nino:_Fang%27s_Heart"
+    ],
+    [
+      "game-mobile-feh-2996fac23ea5f6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nino:_Burst_of_Summer"
+    ],
+    [
+      "game-mobile-feh-daceafa44ddf95",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Fargus:_Badon_Buccaneer"
+    ],
+    [
+      "game-mobile-feh-25ac77a6038922",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Athos:_Omniscient_One"
+    ],
+    [
+      "game-mobile-feh-cbd96e58322b29",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Eirika:_Resolute_Princess"
+    ],
+    [
+      "game-mobile-feh-078f33c8f09ac8",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Eirika:_Of_the_Sacred"
+    ],
+    [
+      "game-mobile-feh-cdeaffea033ec0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Eirika:_Spring_Company"
+    ],
+    [
+      "game-mobile-feh-8905d08e80a1d0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ephraim:_Ardent_Prince"
+    ],
+    [
+      "game-mobile-feh-8ddf1993fb339e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Kyle:_Zealous_Knight"
+    ],
+    [
+      "game-mobile-feh-2b115d38e023b5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Forde:_Unfettered_Knight"
+    ],
+    [
+      "game-mobile-feh-093696a03b1d80",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Franz:_The_Faithful"
+    ],
+    [
+      "game-mobile-feh-833849ac77d876",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lute:_Limitless_Curiosity"
+    ],
+    [
+      "game-mobile-feh-10122bfd3b5f84",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Garcia:_Warrior_Reborn"
+    ],
+    [
+      "game-mobile-feh-65b672636cac1d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Innes:_New_Year%27s_Aim"
+    ],
+    [
+      "game-mobile-feh-b3e903b069392e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tana:_Soaring_New_Year"
+    ],
+    [
+      "game-mobile-feh-8a5c437ea9343f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Vigarde:_Warmhearted_Sire"
+    ],
+    [
+      "game-mobile-feh-c6676aa101fe95",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lyon:_Esteemed_Royals"
+    ],
+    [
+      "game-mobile-feh-366303e1fe5ddc",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lyon:_Twilight_Amends"
+    ],
+    [
+      "game-mobile-feh-1108ab1ae892ec",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Selena:_Admiring_General"
+    ],
+    [
+      "game-mobile-feh-84a598be9d6e8c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Glen:_Sunstone"
+    ],
+    [
+      "game-mobile-feh-61507e4fc5bf5c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Amelia:_Blossoming_Talent"
+    ],
+    [
+      "game-mobile-feh-b0b46081846997",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marisa:_Willful_Blades"
+    ],
+    [
+      "game-mobile-feh-c61bec502d6fa7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tethys:_Dancing_Sands"
+    ],
+    [
+      "game-mobile-feh-58fa9f87fc98f3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/L%27Arachel:_Justice-Armed"
+    ],
+    [
+      "game-mobile-feh-9ee8978676d253",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Morva:_Darkling_Warden"
+    ],
+    [
+      "game-mobile-feh-4d36fa72ff4c03",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Myrrh:_Adored_Dragon"
+    ],
+    [
+      "game-mobile-feh-571aae8d1e66b4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Fomortiis:_Dark_of_Night"
+    ],
+    [
+      "game-mobile-feh-82cedc4ecaf8a9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ike:_Desert_Mercenary"
+    ],
+    [
+      "game-mobile-feh-2851f543c54f13",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ike:_Zealous_Inheritors"
+    ],
+    [
+      "game-mobile-feh-26991016d5cba6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ike:_Full-Tilt_Merc"
+    ],
+    [
+      "game-mobile-feh-65d2bb773fb4ff",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Soren:_Isolated_Strategist"
+    ],
+    [
+      "game-mobile-feh-d343c38a207502",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Boyd:_Intrepid_Warrior"
+    ],
+    [
+      "game-mobile-feh-1b01f324ec00af",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Mia:_Summer_Slice"
+    ],
+    [
+      "game-mobile-feh-728c5bf0f9f136",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Elincia:_Hearts_of_Purity"
+    ],
+    [
+      "game-mobile-feh-174112fa623617",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lucia:_Loyalty_Enrobed"
+    ],
+    [
+      "game-mobile-feh-c8b3b3e9d7cdb5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nephenee:_Festival_Harmony"
+    ],
+    [
+      "game-mobile-feh-477d638b13ebf2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Stefan:_No-Man%27s-Blade"
+    ],
+    [
+      "game-mobile-feh-0d1dd0fd8ddd59",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Gromell:_Bolt_Axe_General"
+    ],
+    [
+      "game-mobile-feh-439f3df80f5db0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Micaiah:_Dawning_Maiden"
+    ],
+    [
+      "game-mobile-feh-3ac7cbc7bb2942",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Micaiah:_Of_Dawn"
+    ],
+    [
+      "game-mobile-feh-fd1cd1c78d03a2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Micaiah:_Beyond_Conflict"
+    ],
+    [
+      "game-mobile-feh-394b6e1fe5b853",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sothe:_Dawning_Zephyr"
+    ],
+    [
+      "game-mobile-feh-d3382c86323529",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sothe:_In_the_Breeze"
+    ],
+    [
+      "game-mobile-feh-d0a14a6cb99db0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edward:_Blade_of_Justice"
+    ],
+    [
+      "game-mobile-feh-250423ed6cb402",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leonardo:_Freedom%27s_Arrow"
+    ],
+    [
+      "game-mobile-feh-5d52efdcab1387",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Mia:_Zenith_Challenger"
+    ],
+    [
+      "game-mobile-feh-7b6801bb24efc3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ike:_Of_Radiance"
+    ],
+    [
+      "game-mobile-feh-14a266bed17f0c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Heather:_Wandering_Ninja"
+    ],
+    [
+      "game-mobile-feh-b849bddb5491ef",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Skrimir:_Echoing_Howl"
+    ],
+    [
+      "game-mobile-feh-2d4a7d1b61ea1a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ranulf:_Considerate_Gaze"
+    ],
+    [
+      "game-mobile-feh-acd0ea8362eedb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lethe:_Cat_Attack"
+    ],
+    [
+      "game-mobile-feh-e87fca5175687e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tibarn:_Storm_King"
+    ],
+    [
+      "game-mobile-feh-36cd1b1658a4fd",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Janaff:_Treat_or_Talon"
+    ],
+    [
+      "game-mobile-feh-7fdae8216a1697",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tormod:_Indomitable_Will"
+    ],
+    [
+      "game-mobile-feh-1ddf2f6ade62ed",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Altina:_Unrivaled_Dawn"
+    ],
+    [
+      "game-mobile-feh-bd7e3de54332bd",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sanaki:_Dawnsworn_Ninja"
+    ],
+    [
+      "game-mobile-feh-24a92a9bb2b7e7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Zelgius:_Ninja_Knight"
+    ],
+    [
+      "game-mobile-feh-154db586c286d0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Black_Knight:_Mortal_Legend"
+    ],
+    [
+      "game-mobile-feh-eb81c6da04cadd",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Jarod:_Nevassa_General"
+    ],
+    [
+      "game-mobile-feh-2d255cbefc1c75",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Chrom:_Pivotal_Blow"
+    ],
+    [
+      "game-mobile-feh-f6cecbab75ac71",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Chrom:_Revitalized_Fate"
+    ],
+    [
+      "game-mobile-feh-65c2fb5211082e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Robin:_Fated_Vessel"
+    ],
+    [
+      "game-mobile-feh-b5e6ee008ff77a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Robin:_Vessels_of_Fate"
+    ],
+    [
+      "game-mobile-feh-c7af65eda3a217",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Robin:_Exalt%27s_Right_Hand"
+    ],
+    [
+      "game-mobile-feh-e1281f8a8365d8",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Robin:_Onsen_Tactician"
+    ],
+    [
+      "game-mobile-feh-b1bbb694ec3f32",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lissa:_Littlest_Princess"
+    ],
+    [
+      "game-mobile-feh-71fbba5beece35",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Emmeryn:_Selfless_Exalt"
+    ],
+    [
+      "game-mobile-feh-c4625582b17be1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Frederick:_Youth_in_Service"
+    ],
+    [
+      "game-mobile-feh-61a696e4d38c6e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Vaike:_Sunbaked_Stunner"
+    ],
+    [
+      "game-mobile-feh-c8489803a240c4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Kellam:_Pumpkin_Knight"
+    ],
+    [
+      "game-mobile-feh-71377817975cb3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lon%27qu:_Spring_Jitters"
+    ],
+    [
+      "game-mobile-feh-cf450f2a41207f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Olivia:_Wavecrest_Dancer"
+    ],
+    [
+      "game-mobile-feh-e52de80b5e3a70",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tharja:_Shadow_Ninja"
+    ],
+    [
+      "game-mobile-feh-7b41acd6b2076b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tharja:_Gloomy_Mage"
+    ],
+    [
+      "game-mobile-feh-618bc0e2dc9008",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tharja:_Dour_Cheer"
+    ],
+    [
+      "game-mobile-feh-3a64c1c262a3de",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Grima:_Tyrant_of_Ruin"
+    ],
+    [
+      "game-mobile-feh-3508689c4a36ee",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Grima:_Tyrant_of_Despair"
+    ],
+    [
+      "game-mobile-feh-dd98ad6e0997ab",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Validar:_Fell_Architect"
+    ],
+    [
+      "game-mobile-feh-ebec1250ba5dac",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tiki:_Everlasting_Voice"
+    ],
+    [
+      "game-mobile-feh-259937962e7fc7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lucina:_Fate%27s_Resolve"
+    ],
+    [
+      "game-mobile-feh-a5d5c17b2040ec",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lucina:_Shadows_of_Fate"
+    ],
+    [
+      "game-mobile-feh-fd0b0ec9c337e4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marth:_Masked_Gladiator"
+    ],
+    [
+      "game-mobile-feh-3862e0b37cd80a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lucina:_Of_Awakening"
+    ],
+    [
+      "game-mobile-feh-42e2621e8d443d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Inigo:_Flower_Picker"
+    ],
+    [
+      "game-mobile-feh-449d5140e8fad6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yarne:_Trick_or_Taguel"
+    ],
+    [
+      "game-mobile-feh-a244d3a36d5c1a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Laurent:_The_Elucidator"
+    ],
+    [
+      "game-mobile-feh-8ee0856fe63b2c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Severa:_Secret_Dreamer"
+    ],
+    [
+      "game-mobile-feh-f5345418c5aae5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Noire:_Demurely_Deft"
+    ],
+    [
+      "game-mobile-feh-872e7b3b64eea1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Noire:_Of_Two_Minds"
+    ],
+    [
+      "game-mobile-feh-8fe1ca21d802c4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nah:_Grateful_One"
+    ],
+    [
+      "game-mobile-feh-291bdbdf7d4004",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Corrin:_Young_Kinship"
+    ],
+    [
+      "game-mobile-feh-707d4dbd419bfc",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Corrin:_Of_Fates"
+    ],
+    [
+      "game-mobile-feh-c3691f65f072cb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Azura:_Song%27s_Reflection"
+    ],
+    [
+      "game-mobile-feh-146da8cfb5ad48",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Azura:_Lady_of_the_Sky"
+    ],
+    [
+      "game-mobile-feh-5cd291a1dafb61",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Azura:_Lady_of_Reflection"
+    ],
+    [
+      "game-mobile-feh-df39321ae72b47",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Felicia:_Confidently_Cold"
+    ],
+    [
+      "game-mobile-feh-26d5b80799dcb3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ryoma:_Warrior_of_Bonds"
+    ],
+    [
+      "game-mobile-feh-5290ad210a4054",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Saizo:_Hoshido%27s_Flame"
+    ],
+    [
+      "game-mobile-feh-e6b8bdb2dab399",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hinoka:_Warrior_of_Gusto"
+    ],
+    [
+      "game-mobile-feh-5f7d8afd35b0a2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Takumi:_Wishful_Spark"
+    ],
+    [
+      "game-mobile-feh-5667f6ee9a8db2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Takumi:_Divine_Bow_Prince"
+    ],
+    [
+      "game-mobile-feh-f18c472e615cfe",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sakura:_In_Full_Bloom"
+    ],
+    [
+      "game-mobile-feh-25263821ea43ad",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Reina:_Sanguine_Shinobi"
+    ],
+    [
+      "game-mobile-feh-eb2e19fe16c59a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yukimura:_Puppet_Master"
+    ],
+    [
+      "game-mobile-feh-c8f6974e32f3ec",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Haitaka:_Persistent_General"
+    ],
+    [
+      "game-mobile-feh-a1ced66921968c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Mozu:_Tragic_Start"
+    ],
+    [
+      "game-mobile-feh-530a7b713e628b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hayato:_Diviner_of_Reppu"
+    ],
+    [
+      "game-mobile-feh-e0dadf38184c3d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Xander:_Focused_Firstborn"
+    ],
+    [
+      "game-mobile-feh-4145559703b217",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Camilla:_Alluring_Darkness"
+    ],
+    [
+      "game-mobile-feh-8486db61534316",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Camilla:_Young_Beauty"
+    ],
+    [
+      "game-mobile-feh-c8ba037bf5cfd2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leo:_Festival_Bonds"
+    ],
+    [
+      "game-mobile-feh-0562831144ad9a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leo:_Dark_Sprout"
+    ],
+    [
+      "game-mobile-feh-6aaefb875eb1b2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Elise:_Sparkling_Smile"
+    ],
+    [
+      "game-mobile-feh-053aa0f165a784",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Elise:_Sincere_Sister"
+    ],
+    [
+      "game-mobile-feh-908ea99ab39e08",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Flora:_Polar-Perfect"
+    ],
+    [
+      "game-mobile-feh-212a45dcaa28a7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shura:_Righteous_Rebel"
+    ],
+    [
+      "game-mobile-feh-157ed604e12e8e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Scarlet:_Rebellious_Streak"
+    ],
+    [
+      "game-mobile-feh-e9ae9ecaa11faa",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Candace:_Sly_Snatcher"
+    ],
+    [
+      "game-mobile-feh-e49f43e951c27e",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Kana:_Rising_Dragon"
+    ],
+    [
+      "game-mobile-feh-1fc4fd3a35f5c5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Kana:_Rising_Sunlight"
+    ],
+    [
+      "game-mobile-feh-80c8b6b2157932",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Byleth:_Frosty_Professors"
+    ],
+    [
+      "game-mobile-feh-3cbf52751e8872",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Byleth:_Anchor_of_Hope"
+    ],
+    [
+      "game-mobile-feh-7442da0c1525ed",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Byleth:_Of_the_Academy"
+    ],
+    [
+      "game-mobile-feh-70e9de0568cbfd",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Byleth:_Ashen_Nightmare"
+    ],
+    [
+      "game-mobile-feh-34d2e6370bd53f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Byleth:_Cheer_Power"
+    ],
+    [
+      "game-mobile-feh-acbd4615422ff9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Rhea:_Aura_of_Love"
+    ],
+    [
+      "game-mobile-feh-fea7f26df8fd8b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Rhea:_The_Final_Child"
+    ],
+    [
+      "game-mobile-feh-d3698362ea111f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edelgard:_Snowfall_Future"
+    ],
+    [
+      "game-mobile-feh-e4b1dc7cd39dd7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edelgard:_Adorned_Eagle"
+    ],
+    [
+      "game-mobile-feh-6815ce16c7d13c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edelgard:_Of_Rivals"
+    ],
+    [
+      "game-mobile-feh-2debd0a5e0b8de",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edelgard:_Promising_Path"
+    ],
+    [
+      "game-mobile-feh-89ff60127c32bc",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Edelgard:_Beyond_Bounds"
+    ],
+    [
+      "game-mobile-feh-4b6a171c8707a5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hubert:_Crimson_Schemer"
+    ],
+    [
+      "game-mobile-feh-f82125680bf2ae",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Linhardt:_Spring_Snoozer"
+    ],
+    [
+      "game-mobile-feh-232b3a4499c68a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Caspar:_Hotheaded_Inciter"
+    ],
+    [
+      "game-mobile-feh-f5697d28c22209",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Bernadetta:_Sheltered_Loner"
+    ],
+    [
+      "game-mobile-feh-319e9aecd022b2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dorothea:_Daring_Ex-Singer"
+    ],
+    [
+      "game-mobile-feh-4919352d056811",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dorothea:_Rosy_Songstress"
+    ],
+    [
+      "game-mobile-feh-73f15b1a9e8c86",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Petra:_Faraway_Sun"
+    ],
+    [
+      "game-mobile-feh-b23547477d4096",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dimitri:_Blessed_Protector"
+    ],
+    [
+      "game-mobile-feh-72f6f54ba5273d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dimitri:_Stargazing_Lion"
+    ],
+    [
+      "game-mobile-feh-98bcaeb0e96aee",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dimitri:_Dual_Idealists"
+    ],
+    [
+      "game-mobile-feh-077a325fb1fada",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dedue:_Loyal_Life_Guard"
+    ],
+    [
+      "game-mobile-feh-23ebc08dd5b606",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dedue:_Dauntless_Beast"
+    ],
+    [
+      "game-mobile-feh-ae6f44814ad260",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Felix:_Sword_Savant"
+    ],
+    [
+      "game-mobile-feh-e95c4fb25851aa",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Felix:_Savant%27s_Service"
+    ],
+    [
+      "game-mobile-feh-c67a06b095f3c3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Felix:_Zealous_Yearning"
+    ],
+    [
+      "game-mobile-feh-78f9b8b4ebb1e9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ashe:_Chivalric_Amends"
+    ],
+    [
+      "game-mobile-feh-0652b6e7eda41b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sylvain:_Spring_Flingster"
+    ],
+    [
+      "game-mobile-feh-836cdd09e91763",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sylvain:_Ladies%27_Knight"
+    ],
+    [
+      "game-mobile-feh-7d1f573304a127",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ingrid:_Cordial_Teatime"
+    ],
+    [
+      "game-mobile-feh-59509f3939120c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ingrid:_Chivalrous_Heart"
+    ],
+    [
+      "game-mobile-feh-da3eb009e9e261",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Claude:_Yuletide_Schemer"
+    ],
+    [
+      "game-mobile-feh-4303aa2edb543b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Claude:_Distant_Deer"
+    ],
+    [
+      "game-mobile-feh-0b74645d4a16f5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Claude:_Budding_Ambition"
+    ],
+    [
+      "game-mobile-feh-014812c2a259d5",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lorenz:_Red-Rose_Noble"
+    ],
+    [
+      "game-mobile-feh-94775037a1ac2a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Raphael:_Beast_of_Leicester"
+    ],
+    [
+      "game-mobile-feh-e7ebec64e8762c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ignatz:_Worldly_Artist"
+    ],
+    [
+      "game-mobile-feh-fda5d382a58151",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lysithea:_Duality_Prodigy"
+    ],
+    [
+      "game-mobile-feh-2f7c59da94ba8f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marianne:_Cursed_Blessing"
+    ],
+    [
+      "game-mobile-feh-f396c0cb3c8d54",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hilda:_Skyward_Wings"
+    ],
+    [
+      "game-mobile-feh-2dc351cb662443",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yuri:_Tropical_Wolf"
+    ],
+    [
+      "game-mobile-feh-1b94c30d8a516a",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Balthus:_Summer%27s_Big_Bet"
+    ],
+    [
+      "game-mobile-feh-1992908c104e01",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hapi:_Eternal_Sunlit_Pair"
+    ],
+    [
+      "game-mobile-feh-fb438b6347777d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Flayn:_Silly_Kitty-Cat"
+    ],
+    [
+      "game-mobile-feh-1dfb533a6f0036",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shamir:_Sniper%27s_Path"
+    ],
+    [
+      "game-mobile-feh-eda8c653e91241",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Rodrigue:_Faerghus_Shield"
+    ],
+    [
+      "game-mobile-feh-980be51fc4cede",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Gatekeeper:_Midwinter_Toil"
+    ],
+    [
+      "game-mobile-feh-db72124d0bbe7d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Miklan:_Destitute_Rebel"
+    ],
+    [
+      "game-mobile-feh-885309f2ea8ad0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Metodey:_Shrewd_Braggart"
+    ],
+    [
+      "game-mobile-feh-52a5a725e9c901",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shez:_Dual_Sword_Master"
+    ],
+    [
+      "game-mobile-feh-f25fe3433e8135",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shez:_Ninja_Mercenary"
+    ],
+    [
+      "game-mobile-feh-5f8359fe6fc50c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shez:_Snowfield_Envoy"
+    ],
+    [
+      "game-mobile-feh-cfc59eb99d8305",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shez:_Covert_Mercenary"
+    ],
+    [
+      "game-mobile-feh-47307bc0662059",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Tsubasa:_Summoned_Girl"
+    ],
+    [
+      "game-mobile-feh-b4f45a27f8960d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_Engaging_Fire"
+    ],
+    [
+      "game-mobile-feh-5afd0fc1002645",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_Gifted_Dragons"
+    ],
+    [
+      "game-mobile-feh-0c4deed8584218",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_Fell_Dragon_Child"
+    ],
+    [
+      "game-mobile-feh-d00d82e9c3b9d7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_And_Sommie!"
+    ],
+    [
+      "game-mobile-feh-97ec87288d149d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_Seaside_Dragon"
+    ],
+    [
+      "game-mobile-feh-802a357f15c417",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_Red_Days_Past"
+    ],
+    [
+      "game-mobile-feh-78b056fd078354",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alear:_Casual_Duelist"
+    ],
+    [
+      "game-mobile-feh-d334558fdb14e0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lumera:_In_Distant_Skies"
+    ],
+    [
+      "game-mobile-feh-6b2984267fd080",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lumera:_Corrupted_Dragon"
+    ],
+    [
+      "game-mobile-feh-1ddd943cc023fb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Clanne:_Summer_Fan"
+    ],
+    [
+      "game-mobile-feh-f88982cf309efb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Framme:_Spring_Fangirl"
+    ],
+    [
+      "game-mobile-feh-a0122a7d0290ab",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alfred:_Joyous_Snowdrop"
+    ],
+    [
+      "game-mobile-feh-ee11dffe1d4b2b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Boucheron:_Big_Softy"
+    ],
+    [
+      "game-mobile-feh-6bbd966a50c068",
+      "profile",
+      "https://fireemblemwiki.org/wiki/C%C3%A9line:_Teatime_Ninja"
+    ],
+    [
+      "game-mobile-feh-917816bbfc1932",
+      "profile",
+      "https://fireemblemwiki.org/wiki/C%C3%A9line:_Blissful_Tea_Party"
+    ],
+    [
+      "game-mobile-feh-df916d2bcd6b35",
+      "profile",
+      "https://fireemblemwiki.org/wiki/C%C3%A9line:_Love%27s_Aroma"
+    ],
+    [
+      "game-mobile-feh-7dbe9d76efe86f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Louis:_Petal_Knight"
+    ],
+    [
+      "game-mobile-feh-a56b40d8cd21e1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Chlo%C3%A9:_Spring_Wings"
+    ],
+    [
+      "game-mobile-feh-006ae63895441c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Diamant:_Gallant_Ninja"
+    ],
+    [
+      "game-mobile-feh-ce6e60e4edacbe",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Diamant:_Fortified_King"
+    ],
+    [
+      "game-mobile-feh-a69f84f7a7f822",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Jade:_Iron_Wall"
+    ],
+    [
+      "game-mobile-feh-197ea335db4417",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Alcryst:_Tender_Groom"
+    ],
+    [
+      "game-mobile-feh-c7d0fe6e37500b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lapis:_Mighty_Bride"
+    ],
+    [
+      "game-mobile-feh-206227ee19cc8c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Lapis:_Forager_of_the_Sea"
+    ],
+    [
+      "game-mobile-feh-0f36f2e86c9070",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ivy:_Snow_Queen"
+    ],
+    [
+      "game-mobile-feh-d030c29678d6a1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ivy:_Flurry_Embrace"
+    ],
+    [
+      "game-mobile-feh-36f7f6535173e7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Ivy:_Bewitching_Ruler"
+    ],
+    [
+      "game-mobile-feh-fe5fd56ac38475",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Zelkov:_Winter_Shadow"
+    ],
+    [
+      "game-mobile-feh-32d33d04c9a1cb",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Kagetsu:_Onigiri_Samurai"
+    ],
+    [
+      "game-mobile-feh-72725c9872a685",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hortensia:_Little_Charmer"
+    ],
+    [
+      "game-mobile-feh-687f3c78fbbbf1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hortensia:_Winter%27s_Dearest"
+    ],
+    [
+      "game-mobile-feh-080da1fc69447c",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Hortensia:_Cutesplosion"
+    ],
+    [
+      "game-mobile-feh-9750876c630b5d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Rosado:_Adorable_Artist"
+    ],
+    [
+      "game-mobile-feh-1a5bf174ea33c4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Goldmary:_Coy_Beach_Divas"
+    ],
+    [
+      "game-mobile-feh-70df739ecc3224",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Goldmary:_Darling_Demon"
+    ],
+    [
+      "game-mobile-feh-025c85ea4615f4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Timerra:_Trick_or_Meat"
+    ],
+    [
+      "game-mobile-feh-ec54d05149fb46",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Timerra:_Desert_Warrior"
+    ],
+    [
+      "game-mobile-feh-a80344ce07d8f6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Merrin:_Suave_Knight"
+    ],
+    [
+      "game-mobile-feh-43696a8ec311e6",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Panette:_Classy_Brawler"
+    ],
+    [
+      "game-mobile-feh-639c7566fdb317",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Fogado:_Affable_Prince"
+    ],
+    [
+      "game-mobile-feh-189a54899ef1b0",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Fogado:_Summer_of_Bliss"
+    ],
+    [
+      "game-mobile-feh-79b0bd9367dcf9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Pandreo:_Party_Priest"
+    ],
+    [
+      "game-mobile-feh-143f9a9bdc368d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Anna:_Twice_the_Anna"
+    ],
+    [
+      "game-mobile-feh-2737e0cf8e37df",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yunaka:_Spirited_Envoy"
+    ],
+    [
+      "game-mobile-feh-a2fa46bf399a90",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yunaka:_Hidden_Mask"
+    ],
+    [
+      "game-mobile-feh-22e49c7b982566",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Yunaka:_Stealthy_Imitator"
+    ],
+    [
+      "game-mobile-feh-d353d44cd065c9",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Seadall:_Misfortune-Teller"
+    ],
+    [
+      "game-mobile-feh-519ede8cf3afad",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Sombron:_Fell_Dragon_King"
+    ],
+    [
+      "game-mobile-feh-32382faa49f543",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Veyle:_Gentle_Dragon"
+    ],
+    [
+      "game-mobile-feh-6f00ea780ef171",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Veyle:_Fell_Successor"
+    ],
+    [
+      "game-mobile-feh-96d4c47df8629d",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Veyle:_Spring_Tranquility"
+    ],
+    [
+      "game-mobile-feh-e316367a7b706b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Veyle:_Sister_Dragons"
+    ],
+    [
+      "game-mobile-feh-0cdf9366701dc8",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Zelestia:_Loving_Leader"
+    ],
+    [
+      "game-mobile-feh-8387fda720e307",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Mauvier:_Penitent_Knight"
+    ],
+    [
+      "game-mobile-feh-5ec21878ac8376",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Griss:_Indulging_Pain"
+    ],
+    [
+      "game-mobile-feh-f03f589ccada3f",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Marni:_Pining_for_Praise"
+    ],
+    [
+      "game-mobile-feh-8cea8e02c201b7",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nel:_Stoic_Bride"
+    ],
+    [
+      "game-mobile-feh-8ff9852e1ee131",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Nel:_Stoic_Dragon"
+    ],
+    [
+      "game-mobile-feh-d387de5011830b",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Rafal:_Atoning_Dragon"
+    ],
+    [
+      "game-mobile-feh-0a61b217b83cd4",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Kurt:_Light_Seekers"
+    ],
+    [
+      "game-mobile-feh-e5c8377bbc11df",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Shea:_Guide_to_Bounty"
+    ],
+    [
+      "game-mobile-feh-ce1aa4faaa6330",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Eshmel:_Pale_Raven_Herald"
+    ],
+    [
+      "game-mobile-feh-66b62678c9a8fc",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Cai:_Child_of_Ribeira"
+    ],
+    [
+      "game-mobile-feh-63283b568630e1",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Dietrich:_Alluring_Killer"
+    ],
+    [
+      "game-mobile-feh-ea92d879accdd3",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Theodora:_Mighty_Queen"
+    ],
+    [
+      "game-mobile-feh-9151c9822f80b2",
+      "profile",
+      "https://fireemblemwiki.org/wiki/Leda:_Rose_of_Caelus"
     ],
     [
       "game-wave4-echocalypse-ea9d13ce1c1cab",
@@ -8002,6 +12322,201 @@
       "https://counter-side.fandom.com/wiki/Dash"
     ],
     [
+      "game-wave3-d4dj-1986a783b9b3f9",
+      "profile",
+      "https://en.d4dj-pj.com/character/happy-around/?id=rinku-aimoto"
+    ],
+    [
+      "game-wave3-d4dj-1a036f2c76a56d",
+      "profile",
+      "https://en.d4dj-pj.com/character/happy-around/?id=maho-akashi"
+    ],
+    [
+      "game-wave3-d4dj-5438a37a589935",
+      "profile",
+      "https://en.d4dj-pj.com/character/happy-around/?id=muni-ohnaruto"
+    ],
+    [
+      "game-wave3-d4dj-0eab0a67c69c43",
+      "profile",
+      "https://en.d4dj-pj.com/character/happy-around/?id=rei-togetsu"
+    ],
+    [
+      "game-wave3-d4dj-1204a9fcb061d8",
+      "profile",
+      "https://en.d4dj-pj.com/character/peakyp-key/?id=kyoko-yamate"
+    ],
+    [
+      "game-wave3-d4dj-169edb9db5cc85",
+      "profile",
+      "https://en.d4dj-pj.com/character/peakyp-key/?id=shinobu-inuyose"
+    ],
+    [
+      "game-wave3-d4dj-a7951653648871",
+      "profile",
+      "https://en.d4dj-pj.com/character/peakyp-key/?id=esora-shimizu"
+    ],
+    [
+      "game-wave3-d4dj-33c43be3ad6e34",
+      "profile",
+      "https://en.d4dj-pj.com/character/photon-maiden/?id=saki-izumo"
+    ],
+    [
+      "game-wave3-d4dj-c0b2b6c1fc8a08",
+      "profile",
+      "https://en.d4dj-pj.com/character/photon-maiden/?id=ibuki-niijima"
+    ],
+    [
+      "game-wave3-d4dj-07ac527e6792f5",
+      "profile",
+      "https://en.d4dj-pj.com/character/photon-maiden/?id=towa-hanamaki"
+    ],
+    [
+      "game-wave3-d4dj-de445f816d557f",
+      "profile",
+      "https://en.d4dj-pj.com/character/photon-maiden/?id=noa-fukushima"
+    ],
+    [
+      "game-wave3-d4dj-b34e2664090d5f",
+      "profile",
+      "https://en.d4dj-pj.com/character/merm4id/?id=rika-seto"
+    ],
+    [
+      "game-wave3-d4dj-0ff9478e37c0f6",
+      "profile",
+      "https://en.d4dj-pj.com/character/merm4id/?id=marika-mizushima"
+    ],
+    [
+      "game-wave3-d4dj-f941bd53322f65",
+      "profile",
+      "https://en.d4dj-pj.com/character/merm4id/?id=saori-hidaka"
+    ],
+    [
+      "game-wave3-d4dj-055a1502cf4553",
+      "profile",
+      "https://en.d4dj-pj.com/character/merm4id/?id=dalia-matsuyama"
+    ],
+    [
+      "game-wave3-d4dj-5ac9a18727c844",
+      "profile",
+      "https://en.d4dj-pj.com/character/rondo/?id=tsubaki-aoyagi"
+    ],
+    [
+      "game-wave3-d4dj-a0620a420b05c8",
+      "profile",
+      "https://en.d4dj-pj.com/character/rondo/?id=nagisa-tsukimiyama"
+    ],
+    [
+      "game-wave3-d4dj-ab1643d703ca36",
+      "profile",
+      "https://en.d4dj-pj.com/character/rondo/?id=hiro-yano"
+    ],
+    [
+      "game-wave3-d4dj-27affd1be8f5f7",
+      "profile",
+      "https://en.d4dj-pj.com/character/rondo/?id=aoi-miyake"
+    ],
+    [
+      "game-wave3-d4dj-15dd35e0a542d4",
+      "profile",
+      "https://en.d4dj-pj.com/character/lyrical-lily/?id=miyu-sakurada"
+    ],
+    [
+      "game-wave3-d4dj-8f136aef7a39dc",
+      "profile",
+      "https://en.d4dj-pj.com/character/lyrical-lily/?id=haruna-kasuga"
+    ],
+    [
+      "game-wave3-d4dj-78534057b63043",
+      "profile",
+      "https://en.d4dj-pj.com/character/lyrical-lily/?id=kurumi-shiratori"
+    ],
+    [
+      "game-wave3-d4dj-a879a7fba12095",
+      "profile",
+      "https://en.d4dj-pj.com/character/lyrical-lily/?id=miiko-takeshita"
+    ],
+    [
+      "game-wave3-d4dj-90ee9def7f3da1",
+      "profile",
+      "https://en.d4dj-pj.com/character/unichord/?id=michiru-kaibara"
+    ],
+    [
+      "game-wave3-d4dj-34eee81921b009",
+      "profile",
+      "https://d4dj.fandom.com/wiki/Kaibara_Michiru"
+    ],
+    [
+      "game-wave3-d4dj-f9c32eabdf5266",
+      "profile",
+      "https://en.d4dj-pj.com/character/unichord/?id=lumina-ichihoshi"
+    ],
+    [
+      "game-wave3-d4dj-28b0684ff061c3",
+      "profile",
+      "https://d4dj.fandom.com/wiki/Ichihoshi_Lumina"
+    ],
+    [
+      "game-wave3-d4dj-c7b26bdc37bb98",
+      "profile",
+      "https://en.d4dj-pj.com/character/unichord/?id=kokoa-shinomiya"
+    ],
+    [
+      "game-wave3-d4dj-ace84f8f99746d",
+      "profile",
+      "https://d4dj.fandom.com/wiki/Shinomiya_Kokoa"
+    ],
+    [
+      "game-wave3-d4dj-94ae8993e2498e",
+      "profile",
+      "https://en.d4dj-pj.com/character/unichord/?id=hayate-tendo"
+    ],
+    [
+      "game-wave3-d4dj-9fa02acc3010bf",
+      "profile",
+      "https://d4dj.fandom.com/wiki/Tendo_Hayate"
+    ],
+    [
+      "game-wave3-d4dj-30985431afd32c",
+      "profile",
+      "https://en.d4dj-pj.com/character/abyssmare/?id=neo"
+    ],
+    [
+      "game-wave3-d4dj-b1dc75024bb120",
+      "profile",
+      "https://en.d4dj-pj.com/character/abyssmare/?id=sophia"
+    ],
+    [
+      "game-wave3-d4dj-038558206612bd",
+      "profile",
+      "https://en.d4dj-pj.com/character/abyssmare/?id=elsie"
+    ],
+    [
+      "game-wave3-d4dj-e08c1b0103fb31",
+      "profile",
+      "https://en.d4dj-pj.com/character/abyssmare/?id=weronika"
+    ],
+    [
+      "game-wave3-d4dj-371556e475bc7b",
+      "profile",
+      "https://en.d4dj-pj.com/character/egoegg/?id=hare-kanda"
+    ],
+    [
+      "game-wave3-d4dj-43de14623c8de0",
+      "profile",
+      "https://en.d4dj-pj.com/character/egoegg/?id=raika-shiodome"
+    ],
+    [
+      "game-wave3-d4dj-912401afb8cb49",
+      "profile",
+      "https://en.d4dj-pj.com/character/egoegg/?id=jiu-tanimachi"
+    ],
+    [
+      "game-wave3-d4dj-d6037914a739a3",
+      "profile",
+      "https://en.d4dj-pj.com/character/egoegg/?id=mikumo-ichinohashi"
+    ],
+    [
       "game-epic7-achates",
       "profile",
       "https://epic-seven.fandom.com/wiki/Achates"
@@ -8967,6 +13482,246 @@
       "https://epic-seven.fandom.com/wiki/Zio"
     ],
     [
+      "game-mobile-etheria-restart-asshu",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Asshu"
+    ],
+    [
+      "game-mobile-etheria-restart-beyontin",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Beyontin"
+    ],
+    [
+      "game-mobile-etheria-restart-borgne",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Borgne"
+    ],
+    [
+      "game-mobile-etheria-restart-cachi",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Cachi"
+    ],
+    [
+      "game-mobile-etheria-restart-chiaki",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Chiaki"
+    ],
+    [
+      "game-mobile-etheria-restart-dinah",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Dinah"
+    ],
+    [
+      "game-mobile-etheria-restart-diting",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Diting"
+    ],
+    [
+      "game-mobile-etheria-restart-dokidoki",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/DokiDoki"
+    ],
+    [
+      "game-mobile-etheria-restart-dorothy",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Dorothy"
+    ],
+    [
+      "game-mobile-etheria-restart-fangus",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Fangus"
+    ],
+    [
+      "game-mobile-etheria-restart-freya",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Freya"
+    ],
+    [
+      "game-mobile-etheria-restart-gray",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Gray"
+    ],
+    [
+      "game-mobile-etheria-restart-heinrich",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Heinrich"
+    ],
+    [
+      "game-mobile-etheria-restart-helkid",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Helkid"
+    ],
+    [
+      "game-mobile-etheria-restart-kazami-kazuyo",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Kazami_Kazuyo"
+    ],
+    [
+      "game-mobile-etheria-restart-khloros",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Khloros"
+    ],
+    [
+      "game-mobile-etheria-restart-kloss",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Kloss"
+    ],
+    [
+      "game-mobile-etheria-restart-kokardi",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Kokardi"
+    ],
+    [
+      "game-mobile-etheria-restart-kraken",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Kraken"
+    ],
+    [
+      "game-mobile-etheria-restart-lian",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Lian"
+    ],
+    [
+      "game-mobile-etheria-restart-lilith",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Lilith"
+    ],
+    [
+      "game-mobile-etheria-restart-lily",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Lily"
+    ],
+    [
+      "game-mobile-etheria-restart-lingluo",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Lingluo"
+    ],
+    [
+      "game-mobile-etheria-restart-marvell",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Marvell"
+    ],
+    [
+      "game-mobile-etheria-restart-massiah",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Massiah"
+    ],
+    [
+      "game-mobile-etheria-restart-mia",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Mia"
+    ],
+    [
+      "game-mobile-etheria-restart-obol",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Obol"
+    ],
+    [
+      "game-mobile-etheria-restart-oboro",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Oboro"
+    ],
+    [
+      "game-mobile-etheria-restart-plume",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Plume"
+    ],
+    [
+      "game-mobile-etheria-restart-rahu",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Rahu"
+    ],
+    [
+      "game-mobile-etheria-restart-rc-77",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/RC-77"
+    ],
+    [
+      "game-mobile-etheria-restart-rilmocha",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Rilmocha"
+    ],
+    [
+      "game-mobile-etheria-restart-rin",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Rin"
+    ],
+    [
+      "game-mobile-etheria-restart-rosa",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Rosa"
+    ],
+    [
+      "game-mobile-etheria-restart-sania",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Sania"
+    ],
+    [
+      "game-mobile-etheria-restart-sybil",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Sybil"
+    ],
+    [
+      "game-mobile-etheria-restart-tiamat",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Tiamat"
+    ],
+    [
+      "game-mobile-etheria-restart-tsukiyo-mi",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Tsukiyo_Mi"
+    ],
+    [
+      "game-mobile-etheria-restart-tsutomu",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Tsutomu"
+    ],
+    [
+      "game-mobile-etheria-restart-turandot",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Turandot"
+    ],
+    [
+      "game-mobile-etheria-restart-valerian",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Valerian"
+    ],
+    [
+      "game-mobile-etheria-restart-veronika",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Veronika"
+    ],
+    [
+      "game-mobile-etheria-restart-vice",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Vice"
+    ],
+    [
+      "game-mobile-etheria-restart-victor",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Victor"
+    ],
+    [
+      "game-mobile-etheria-restart-viper",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Viper"
+    ],
+    [
+      "game-mobile-etheria-restart-xiada",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Xiada"
+    ],
+    [
+      "game-mobile-etheria-restart-yang",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Yang"
+    ],
+    [
+      "game-mobile-etheria-restart-yeli",
+      "profile",
+      "https://etheriarestart.fandom.com/wiki/Yeli"
+    ],
+    [
       "game-hsr-acheron",
       "profile",
       "https://honkai-star-rail.fandom.com/wiki/Acheron%2FLore"
@@ -9360,6 +14115,111 @@
       "game-hsr-yunli",
       "profile",
       "https://honkai-star-rail.fandom.com/wiki/Yunli%2FLore"
+    ],
+    [
+      "game-wave3-hypmic-1",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Ichiro_Yamada"
+    ],
+    [
+      "game-wave3-hypmic-2",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Jiro_Yamada"
+    ],
+    [
+      "game-wave3-hypmic-3",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Saburo_Yamada"
+    ],
+    [
+      "game-wave3-hypmic-4",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Samatoki_Aohitsugi"
+    ],
+    [
+      "game-wave3-hypmic-5",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Jyuto_Iruma"
+    ],
+    [
+      "game-wave3-hypmic-6",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Rio_Mason_Busujima"
+    ],
+    [
+      "game-wave3-hypmic-7",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Ramuda_Amemura"
+    ],
+    [
+      "game-wave3-hypmic-8",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Gentaro_Yumeno"
+    ],
+    [
+      "game-wave3-hypmic-9",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Dice_Arisugawa"
+    ],
+    [
+      "game-wave3-hypmic-10",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Jakurai_Jinguji"
+    ],
+    [
+      "game-wave3-hypmic-11",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Hifumi_Izanami"
+    ],
+    [
+      "game-wave3-hypmic-12",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Doppo_Kannonzaka"
+    ],
+    [
+      "game-wave3-hypmic-16",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Sasara_Nurude"
+    ],
+    [
+      "game-wave3-hypmic-17",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Rosho_Tsutsujimori"
+    ],
+    [
+      "game-wave3-hypmic-18",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Rei_Amayado"
+    ],
+    [
+      "game-wave3-hypmic-19",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Kuko_Harai"
+    ],
+    [
+      "game-wave3-hypmic-20",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Jyushi_Aimono"
+    ],
+    [
+      "game-wave3-hypmic-21",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Hitoya_Amaguni"
+    ],
+    [
+      "game-wave3-hypmic-25",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Otome_Tohoten"
+    ],
+    [
+      "game-wave3-hypmic-26",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Ichijiku_Kadenokoji"
+    ],
+    [
+      "game-wave3-hypmic-27",
+      "profile",
+      "https://hypnosis-mic.fandom.com/wiki/Nemu_Aohitsugi"
     ],
     [
       "game-mobile-cinderella-71861dfebb1212",
@@ -10292,6 +15152,511 @@
       "https://idolmaster.fandom.com/wiki/Kiyomi_Saejima"
     ],
     [
+      "game-wave3-lovelive-b105cd7a1e9834",
+      "profile",
+      "https://love-live.fandom.com/wiki/Honoka_Kosaka"
+    ],
+    [
+      "game-wave3-lovelive-d0c44142eba06b",
+      "profile",
+      "https://love-live.fandom.com/wiki/Eli_Ayase"
+    ],
+    [
+      "game-wave3-lovelive-97a3a8ba92b4a4",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kotori_Minami"
+    ],
+    [
+      "game-wave3-lovelive-71e9194c3cbf1b",
+      "profile",
+      "https://love-live.fandom.com/wiki/Umi_Sonoda"
+    ],
+    [
+      "game-wave3-lovelive-ab83187d5be0d3",
+      "profile",
+      "https://love-live.fandom.com/wiki/Rin_Hoshizora"
+    ],
+    [
+      "game-wave3-lovelive-567c5d2ae80178",
+      "profile",
+      "https://love-live.fandom.com/wiki/Maki_Nishikino"
+    ],
+    [
+      "game-wave3-lovelive-44735ebf375833",
+      "profile",
+      "https://love-live.fandom.com/wiki/Nozomi_Tojo"
+    ],
+    [
+      "game-wave3-lovelive-d53b0119f054b5",
+      "profile",
+      "https://love-live.fandom.com/wiki/Hanayo_Koizumi"
+    ],
+    [
+      "game-wave3-lovelive-ed3b4addf99211",
+      "profile",
+      "https://love-live.fandom.com/wiki/Nico_Yazawa"
+    ],
+    [
+      "game-wave3-lovelive-7ae5bc5558b229",
+      "profile",
+      "https://love-live.fandom.com/wiki/Chika_Takami"
+    ],
+    [
+      "game-wave3-lovelive-f0a0087c4e795c",
+      "profile",
+      "https://love-live.fandom.com/wiki/Riko_Sakurauchi"
+    ],
+    [
+      "game-wave3-lovelive-d3c6dff7dae7d2",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kanan_Matsuura"
+    ],
+    [
+      "game-wave3-lovelive-a5f8cf3a31724e",
+      "profile",
+      "https://love-live.fandom.com/wiki/Dia_Kurosawa"
+    ],
+    [
+      "game-wave3-lovelive-a3fa5ecb6f4f14",
+      "profile",
+      "https://love-live.fandom.com/wiki/You_Watanabe"
+    ],
+    [
+      "game-wave3-lovelive-6980a6fdcc3a4a",
+      "profile",
+      "https://love-live.fandom.com/wiki/Yoshiko_Tsushima"
+    ],
+    [
+      "game-wave3-lovelive-46b79341c2d3ac",
+      "profile",
+      "https://love-live.fandom.com/wiki/Hanamaru_Kunikida"
+    ],
+    [
+      "game-wave3-lovelive-350f0f62a1225e",
+      "profile",
+      "https://love-live.fandom.com/wiki/Mari_Ohara"
+    ],
+    [
+      "game-wave3-lovelive-e67bc575f24b21",
+      "profile",
+      "https://love-live.fandom.com/wiki/Ruby_Kurosawa"
+    ],
+    [
+      "game-wave3-lovelive-425fcbeb12ebb1",
+      "profile",
+      "https://love-live.fandom.com/wiki/Ayumu_Uehara"
+    ],
+    [
+      "game-wave3-lovelive-52041350420a71",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kasumi_Nakasu"
+    ],
+    [
+      "game-wave3-lovelive-61a680942e1935",
+      "profile",
+      "https://love-live.fandom.com/wiki/Shizuku_Osaka"
+    ],
+    [
+      "game-wave3-lovelive-2348b622a0c68e",
+      "profile",
+      "https://love-live.fandom.com/wiki/Karin_Asaka"
+    ],
+    [
+      "game-wave3-lovelive-d8c1313205459c",
+      "profile",
+      "https://love-live.fandom.com/wiki/Ai_Miyashita"
+    ],
+    [
+      "game-wave3-lovelive-040759b854df5a",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kanata_Konoe"
+    ],
+    [
+      "game-wave3-lovelive-432f1c3ad8789e",
+      "profile",
+      "https://love-live.fandom.com/wiki/Setsuna_Yuki"
+    ],
+    [
+      "game-wave3-lovelive-0b4fdc057a5d8c",
+      "profile",
+      "https://love-live.fandom.com/wiki/Emma_Verde"
+    ],
+    [
+      "game-wave3-lovelive-54f74ccef5efec",
+      "profile",
+      "https://love-live.fandom.com/wiki/Rina_Tennoji"
+    ],
+    [
+      "game-wave3-lovelive-fcdf8c75b73706",
+      "profile",
+      "https://love-live.fandom.com/wiki/Shioriko_Mifune"
+    ],
+    [
+      "game-wave3-lovelive-10b0f840cfa08e",
+      "profile",
+      "https://love-live.fandom.com/wiki/Mia_Taylor"
+    ],
+    [
+      "game-wave3-lovelive-08328934e46f0b",
+      "profile",
+      "https://love-live.fandom.com/wiki/Lanzhu_Zhong"
+    ],
+    [
+      "game-wave3-lovelive-b5bc3e9dbc4239",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kanon_Shibuya"
+    ],
+    [
+      "game-wave3-lovelive-04ca1a22c93e02",
+      "profile",
+      "https://love-live.fandom.com/wiki/Keke_Tang"
+    ],
+    [
+      "game-wave3-lovelive-ff19aee19768c6",
+      "profile",
+      "https://love-live.fandom.com/wiki/Chisato_Arashi"
+    ],
+    [
+      "game-wave3-lovelive-8d487a27661410",
+      "profile",
+      "https://love-live.fandom.com/wiki/Sumire_Heanna"
+    ],
+    [
+      "game-wave3-lovelive-a6b7c594ab98e7",
+      "profile",
+      "https://love-live.fandom.com/wiki/Ren_Hazuki"
+    ],
+    [
+      "game-wave3-lovelive-288b1471c061e3",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kinako_Sakurakoji"
+    ],
+    [
+      "game-wave3-lovelive-09109d3b04382d",
+      "profile",
+      "https://love-live.fandom.com/wiki/Mei_Yoneme"
+    ],
+    [
+      "game-wave3-lovelive-eb2373bf442fef",
+      "profile",
+      "https://love-live.fandom.com/wiki/Shiki_Wakana"
+    ],
+    [
+      "game-wave3-lovelive-56c0552fe70938",
+      "profile",
+      "https://love-live.fandom.com/wiki/Natsumi_Onitsuka"
+    ],
+    [
+      "game-wave3-lovelive-2cc9fdfb93b13b",
+      "profile",
+      "https://love-live.fandom.com/wiki/Wien_Margarete"
+    ],
+    [
+      "game-wave3-lovelive-35b78e884bada6",
+      "profile",
+      "https://love-live.fandom.com/wiki/Tomari_Onitsuka"
+    ],
+    [
+      "game-wave3-lovelive-14833d263795ba",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kaho_Hinoshita"
+    ],
+    [
+      "game-wave3-lovelive-2be016a9f3151c",
+      "profile",
+      "https://love-live.fandom.com/wiki/Sayaka_Murano"
+    ],
+    [
+      "game-wave3-lovelive-b23ab78e0477e6",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kozue_Otomune"
+    ],
+    [
+      "game-wave3-lovelive-aefaa1bac16735",
+      "profile",
+      "https://love-live.fandom.com/wiki/Tsuzuri_Yugiri"
+    ],
+    [
+      "game-wave3-lovelive-dd3c9b50ac2285",
+      "profile",
+      "https://love-live.fandom.com/wiki/Rurino_Osawa"
+    ],
+    [
+      "game-wave3-lovelive-dddc00683f4387",
+      "profile",
+      "https://love-live.fandom.com/wiki/Megumi_Fujishima"
+    ],
+    [
+      "game-wave3-lovelive-ecf5a16f493825",
+      "profile",
+      "https://love-live.fandom.com/wiki/Ginko_Momose"
+    ],
+    [
+      "game-wave3-lovelive-960805e849acdb",
+      "profile",
+      "https://love-live.fandom.com/wiki/Kosuzu_Kachimachi"
+    ],
+    [
+      "game-wave3-lovelive-d3ead98c501028",
+      "profile",
+      "https://love-live.fandom.com/wiki/Hime_Anyoji"
+    ],
+    [
+      "game-wave3-lovelive-e89d0e9c1bd04c",
+      "profile",
+      "https://love-live.fandom.com/wiki/Ceras_Yanagida_Lilienfeld"
+    ],
+    [
+      "game-wave3-lovelive-388a122713ea50",
+      "profile",
+      "https://love-live.fandom.com/wiki/Izumi_Katsuragi"
+    ],
+    [
+      "game-wave3-lovelive-0c3bf1364ad761",
+      "profile",
+      "https://love-live.fandom.com/wiki/Maika_Kinjo"
+    ],
+    [
+      "game-wave3-lovelive-7b407b73046acd",
+      "profile",
+      "https://love-live.fandom.com/wiki/Aoi_Reisawa"
+    ],
+    [
+      "game-wave3-lovelive-9c27e8d4d1fc08",
+      "profile",
+      "https://love-live.fandom.com/wiki/Mion_Shinowa"
+    ],
+    [
+      "game-wave3-lovelive-be485143d58975",
+      "profile",
+      "https://love-live.fandom.com/wiki/Leah_Kazuno"
+    ],
+    [
+      "game-wave3-lovelive-fbaa67262ae7fc",
+      "profile",
+      "https://love-live.fandom.com/wiki/Sarah_Kazuno"
+    ],
+    [
+      "game-wave3-lovelive-7637469a4b8a45",
+      "profile",
+      "https://love-live.fandom.com/wiki/Tsubasa_Kira"
+    ],
+    [
+      "game-wave3-lovelive-e69269b0ae43fa",
+      "profile",
+      "https://love-live.fandom.com/wiki/Erena_Todo"
+    ],
+    [
+      "game-wave3-lovelive-1401cd51848248",
+      "profile",
+      "https://love-live.fandom.com/wiki/Anju_Yuki"
+    ],
+    [
+      "game-wave3-lovelive-a38709f87f913e",
+      "profile",
+      "https://love-live.fandom.com/wiki/Mao_Hiiragi"
+    ],
+    [
+      "game-wave3-lovelive-ed5cb03d44f94a",
+      "profile",
+      "https://love-live.fandom.com/wiki/Yuna_Hijirisawa"
+    ],
+    [
+      "game-wave3-lovelive-caf2f14efeaa51",
+      "profile",
+      "https://love-live.fandom.com/wiki/Misato_Kawamoto"
+    ],
+    [
+      "game-wave3-obey-c4053bf4d75bc0",
+      "profile",
+      "https://obeymewiki.com/wiki/Lucifer"
+    ],
+    [
+      "game-wave3-obey-e2f1e0ffac9f6f",
+      "profile",
+      "https://obeymewiki.com/wiki/Mammon"
+    ],
+    [
+      "game-wave3-obey-ca03631cefd4c0",
+      "profile",
+      "https://obeymewiki.com/wiki/Leviathan"
+    ],
+    [
+      "game-wave3-obey-0cd79aa87f15ed",
+      "profile",
+      "https://obeymewiki.com/wiki/Satan"
+    ],
+    [
+      "game-wave3-obey-e00aecc5b2a489",
+      "profile",
+      "https://obeymewiki.com/wiki/Asmodeus"
+    ],
+    [
+      "game-wave3-obey-4f15722582e27c",
+      "profile",
+      "https://obeymewiki.com/wiki/Beelzebub"
+    ],
+    [
+      "game-wave3-obey-55b558d4acdb02",
+      "profile",
+      "https://obeymewiki.com/wiki/Belphegor"
+    ],
+    [
+      "game-wave3-obey-a309b374ab6d1f",
+      "profile",
+      "https://obeymewiki.com/wiki/Diavolo"
+    ],
+    [
+      "game-wave3-obey-57a620690bff6a",
+      "profile",
+      "https://obeymewiki.com/wiki/Barbatos"
+    ],
+    [
+      "game-wave3-obey-50f746b8d4fd37",
+      "profile",
+      "https://obeymewiki.com/wiki/Mephistopheles"
+    ],
+    [
+      "game-wave3-obey-98b7d070c723ea",
+      "profile",
+      "https://obeymewiki.com/wiki/Little_D._No._2"
+    ],
+    [
+      "game-wave3-obey-d09dcc961ce503",
+      "profile",
+      "https://obeymewiki.com/wiki/Demon_King"
+    ],
+    [
+      "game-wave3-obey-97c7b9ed8fcc70",
+      "profile",
+      "https://obeymewiki.com/wiki/Luke"
+    ],
+    [
+      "game-wave3-obey-7eaf0d6492501c",
+      "profile",
+      "https://obeymewiki.com/wiki/Simeon"
+    ],
+    [
+      "game-wave3-obey-8de8190b98b952",
+      "profile",
+      "https://obeymewiki.com/wiki/Raphael"
+    ],
+    [
+      "game-wave3-obey-6fd25de22458bf",
+      "profile",
+      "https://obeymewiki.com/wiki/Lilith"
+    ],
+    [
+      "game-wave3-obey-e5de06b0ebf5d3",
+      "profile",
+      "https://obeymewiki.com/wiki/Michael"
+    ],
+    [
+      "game-wave3-obey-181a9742bc0e72",
+      "profile",
+      "https://obeymewiki.com/wiki/Solomon"
+    ],
+    [
+      "game-wave3-obey-a5b08e847d4b1f",
+      "profile",
+      "https://obeymewiki.com/wiki/Main_Character"
+    ],
+    [
+      "game-wave3-obey-9c78601548018b",
+      "profile",
+      "https://obeymewiki.com/wiki/Zephyr"
+    ],
+    [
+      "game-wave3-obey-adbdebb927a7ac",
+      "profile",
+      "https://obeymewiki.com/wiki/Thirteen"
+    ],
+    [
+      "game-wave3-obey-0fdd49991abb60",
+      "profile",
+      "https://obeymewiki.com/wiki/Adam"
+    ],
+    [
+      "game-wave3-obey-a6510240eb8d63",
+      "profile",
+      "https://obeymewiki.com/wiki/Cerberus"
+    ],
+    [
+      "game-wave3-obey-a015f0a1fcc4ff",
+      "profile",
+      "https://obeymewiki.com/wiki/Grisella"
+    ],
+    [
+      "game-wave3-obey-95a7b0c80ef5de",
+      "profile",
+      "https://obeymewiki.com/wiki/Helene"
+    ],
+    [
+      "game-wave3-obey-a21668f2cb92ba",
+      "profile",
+      "https://obeymewiki.com/wiki/Henry_1.0"
+    ],
+    [
+      "game-wave3-obey-3af60fecef1b34",
+      "profile",
+      "https://obeymewiki.com/wiki/Henry_2.0"
+    ],
+    [
+      "game-wave3-obey-6e02baafa405e8",
+      "profile",
+      "https://obeymewiki.com/wiki/Lotan"
+    ],
+    [
+      "game-wave3-obey-0a093a9afef686",
+      "profile",
+      "https://obeymewiki.com/wiki/Maddi"
+    ],
+    [
+      "game-wave3-obey-a967e1b3c5a6a4",
+      "profile",
+      "https://obeymewiki.com/wiki/Miss_Em"
+    ],
+    [
+      "game-wave3-obey-e1e53710147e7c",
+      "profile",
+      "https://obeymewiki.com/wiki/Monster"
+    ],
+    [
+      "game-wave3-obey-1f317b908f4eb9",
+      "profile",
+      "https://obeymewiki.com/wiki/Nightbringer"
+    ],
+    [
+      "game-wave3-obey-b1bcde19403097",
+      "profile",
+      "https://obeymewiki.com/wiki/Noah"
+    ],
+    [
+      "game-wave3-obey-69e2efce4d5563",
+      "profile",
+      "https://obeymewiki.com/wiki/Queen_Rose"
+    ],
+    [
+      "game-wave3-obey-cff5ff28ae4601",
+      "profile",
+      "https://obeymewiki.com/wiki/Ruri-chan"
+    ],
+    [
+      "game-wave3-obey-1b799e7ae780d7",
+      "profile",
+      "https://obeymewiki.com/wiki/Santa"
+    ],
+    [
+      "game-wave3-obey-b3872a8784c1fd",
+      "profile",
+      "https://obeymewiki.com/wiki/Tiny_Fang"
+    ],
+    [
+      "game-wave3-obey-7a55b1a71cfa27",
+      "profile",
+      "https://obeymewiki.com/wiki/Lord_Valk"
+    ],
+    [
       "game-uma-hayakawatazuna",
       "profile",
       "https://umamusume.fandom.com/wiki/Tazuna_Hayakawa"
@@ -10445,6 +15810,806 @@
       "game-zzz-thestoryteller",
       "profile",
       "https://zenless-zone-zero.fandom.com/wiki/The_Storyteller"
+    ],
+    [
+      "game-zzz-alice",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Alice_Thymefield%2FLore"
+    ],
+    [
+      "game-zzz-anby",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Anby_Demara%2FLore"
+    ],
+    [
+      "game-zzz-anton",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Anton_Ivanov%2FLore"
+    ],
+    [
+      "game-zzz-aria",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Aria%2FLore"
+    ],
+    [
+      "game-zzz-astrayao",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Astra_Yao%2FLore"
+    ],
+    [
+      "game-zzz-banyue",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Banyue%2FLore"
+    ],
+    [
+      "game-zzz-ben",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Ben_Bigger%2FLore"
+    ],
+    [
+      "game-zzz-billy",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Billy_Kid%2FLore"
+    ],
+    [
+      "game-zzz-burnice",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Burnice_White%2FLore"
+    ],
+    [
+      "game-zzz-caesar",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Caesar_King%2FLore"
+    ],
+    [
+      "game-zzz-cissia",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Cissia%2FLore"
+    ],
+    [
+      "game-zzz-claret",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Claret_Flint%2FLore"
+    ],
+    [
+      "game-zzz-corin",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Corin_Wickes%2FLore"
+    ],
+    [
+      "game-zzz-dialyn",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Dialyn%2FLore"
+    ],
+    [
+      "game-zzz-ellen",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Ellen_Joe%2FLore"
+    ],
+    [
+      "game-zzz-evelyn",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Evelyn_Chevalier%2FLore"
+    ],
+    [
+      "game-zzz-grace",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Grace_Howard%2FLore"
+    ],
+    [
+      "game-zzz-harumasa",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Asaba_Harumasa%2FLore"
+    ],
+    [
+      "game-zzz-hugo",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Hugo_Vlad%2FLore"
+    ],
+    [
+      "game-zzz-janedoe",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Jane_Doe%2FLore"
+    ],
+    [
+      "game-zzz-jufufu",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Ju_Fufu%2FLore"
+    ],
+    [
+      "game-zzz-kafka",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Kafka%2FLore"
+    ],
+    [
+      "game-zzz-koleda",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Koleda_Belobog%2FLore"
+    ],
+    [
+      "game-zzz-lighter",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Lighter%2FLore"
+    ],
+    [
+      "game-zzz-lucia",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Lucia_Elowen%2FLore"
+    ],
+    [
+      "game-zzz-lucy",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Luciana_de_Montefio%2FLore"
+    ],
+    [
+      "game-zzz-lycaon",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Von_Lycaon%2FLore"
+    ],
+    [
+      "game-zzz-manato",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Komano_Manato%2FLore"
+    ],
+    [
+      "game-zzz-miyabi",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Hoshimi_Miyabi%2FLore"
+    ],
+    [
+      "game-zzz-nangongyu",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Nangong_Yu%2FLore"
+    ],
+    [
+      "game-zzz-nekomata",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Nekomiya_Mana%2FLore"
+    ],
+    [
+      "game-zzz-nicole",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Nicole_Demara%2FLore"
+    ],
+    [
+      "game-zzz-norma",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Norma_Hollowell%2FLore"
+    ],
+    [
+      "game-zzz-orphiemagus",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Orphie_Magnusson_%26_Magus%2FLore"
+    ],
+    [
+      "game-zzz-panyinhu",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Pan_Yinhu%2FLore"
+    ],
+    [
+      "game-zzz-phoenix",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Phoenix_Reffaella%2FLore"
+    ],
+    [
+      "game-zzz-piper",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Piper_Wheel%2FLore"
+    ],
+    [
+      "game-zzz-promeia",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Promeia%2FLore"
+    ],
+    [
+      "game-zzz-pulchra",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Pulchra_Fellini%2FLore"
+    ],
+    [
+      "game-zzz-pyrois",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Pyrois%2FLore"
+    ],
+    [
+      "game-zzz-qingyi",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Qingyi%2FLore"
+    ],
+    [
+      "game-zzz-remielle",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Remielle_Dan%2FLore"
+    ],
+    [
+      "game-zzz-rina",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Alexandrina_Sebastiane%2FLore"
+    ],
+    [
+      "game-zzz-robin",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Robin%2FLore"
+    ],
+    [
+      "game-zzz-roxy",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Roxy_Ifrita_Pryce%2FLore"
+    ],
+    [
+      "game-zzz-seed",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Seed%2FLore"
+    ],
+    [
+      "game-zzz-seth",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Seth_Lowell%2FLore"
+    ],
+    [
+      "game-zzz-sigrid",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Sigrid_de_L'Azur%2FLore"
+    ],
+    [
+      "game-zzz-soldier11",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Soldier_11%2FLore"
+    ],
+    [
+      "game-zzz-soukaku",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Soukaku%2FLore"
+    ],
+    [
+      "game-zzz-sunbringer",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Sunbringer%2FLore"
+    ],
+    [
+      "game-zzz-sunna",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Sunna%2FLore"
+    ],
+    [
+      "game-zzz-trigger",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Trigger%2FLore"
+    ],
+    [
+      "game-zzz-velina",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Velina_Airgid%2FLore"
+    ],
+    [
+      "game-zzz-vivian",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Vivian_Banshee%2FLore"
+    ],
+    [
+      "game-zzz-yanagi",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Tsukishiro_Yanagi%2FLore"
+    ],
+    [
+      "game-zzz-yeshunguang",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Ye_Shunguang%2FLore"
+    ],
+    [
+      "game-zzz-yidhari",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Yidhari_Murphy%2FLore"
+    ],
+    [
+      "game-zzz-yixuan",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Yixuan%2FLore"
+    ],
+    [
+      "game-zzz-yuzuha",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Ukinami_Yuzuha%2FLore"
+    ],
+    [
+      "game-zzz-zhao",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Zhao%2FLore"
+    ],
+    [
+      "game-zzz-zhuyuan",
+      "profile",
+      "https://zenless-zone-zero.fandom.com/wiki/Zhu_Yuan%2FLore"
+    ],
+    [
+      "game-wave4-starsavior-0f0ae4c9967a7f",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-ceb1abff3004ee",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-7a444cc51cd4e6",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-0140bb8bc8dc4b",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-971fd199c90453",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-19627bdaddc202",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-5dd1a0af82c81d",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-6a06c6cfc77a42",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-c8becd8015b8fa",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-456d5abfaf1e23",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-ee42e4512a1557",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-6e275280b26067",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-5cfb1afea97dce",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-f1df69b6ae414b",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-d001abac6560ba",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-d6b5c9853d1605",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-8839f4e9df06e6",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-316840a68e3a7d",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-154b327f5cd985",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-926d10c9790151",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-ff8143cae2bf87",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-db7f994de61f85",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-31f5765985d08a",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-710cbcbea4cfca",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-6fd8f99bf55efc",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-b7702f3fa86db4",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-81db3db3fbf7c3",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-21e467f3225513",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-78afbf69a9318a",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-fb39d364fa4d7d",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-a1bf40969e223d",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-7ce2744af617e1",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-e6a690171dc065",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-b71b17ec2c4bee",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-75b4d4b2f10e48",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-5bed46a34b7283",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-5b34ce70492981",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-30a5438d2a4be3",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-db877d324c13c0",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-9732ab062adaf3",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-229abaa657a9f8",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-134aa662b81daf",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-12010375f0d0a3",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-a236b0d77b8561",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-8bd014c1fbe936",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-f11a2f639be254",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-d28b3508b17284",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-ed07058ad77ff1",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-72214629806473",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-743c64281fd337",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-d7aa383af76cef",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-0b97caa61da578",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-16b1b3b6544161",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-faeb01ba63b4ef",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-31dcf72e1d62ce",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-785af53334112a",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-wave4-starsavior-0703df5909f13f",
+      "profile",
+      "https://starsavior-db.pages.dev/saviors/"
+    ],
+    [
+      "game-mobile-shiny-9608941a8914be",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-4dfc45fec7405a",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-1aac6d7567ff2c",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-4817a964d29d94",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-4e08682e2d48ff",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-ae8d694fc4a03d",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-bda4b803a4abae",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-9ffd6c72dfd6e0",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-a6f3189663daf8",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-e81c48cf15052d",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-2f183b0fec925f",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-dece2ea317ac33",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-f420bbc8ebd166",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-6bc407ee4d918d",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-ec266d5ae7003b",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-8e51906b07321b",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-7a32604a596364",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-afb188f2f648cf",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-29bdcc45464aa3",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-75e5b8dad42fb5",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-a2d16cd31505ff",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-ef9cf2e218905e",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-966a73e3282f15",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-03ef6e805c5e8c",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-7f2db2e59400d9",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-b9cffb650fbe4c",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-f9ddecffa87bfb",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-shiny-a5a81146b1ba88",
+      "profile",
+      "https://shinycolors-song-for-prism.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-gakuen-b59950f9db3aba",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/"
+    ],
+    [
+      "game-mobile-gakuen-23ef979cda0c93",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/temari/"
+    ],
+    [
+      "game-mobile-gakuen-30966c942cd86e",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/kotone/"
+    ],
+    [
+      "game-mobile-gakuen-41b46dda28e0c9",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/mao/"
+    ],
+    [
+      "game-mobile-gakuen-735feb8fac0ddf",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/lilja/"
+    ],
+    [
+      "game-mobile-gakuen-4027596a8228f4",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/china/"
+    ],
+    [
+      "game-mobile-gakuen-f1fce7ff83f030",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/sumika/"
+    ],
+    [
+      "game-mobile-gakuen-f86907032f98f5",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/hiro/"
+    ],
+    [
+      "game-mobile-gakuen-392259d68181cf",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/rinami/"
+    ],
+    [
+      "game-mobile-gakuen-38689258365236",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/ume/"
+    ],
+    [
+      "game-mobile-gakuen-dc6e760f58fc0c",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/misuzu/"
+    ],
+    [
+      "game-mobile-gakuen-75017af3662a4f",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/sena/"
+    ],
+    [
+      "game-mobile-gakuen-91779eeb2f2681",
+      "profile",
+      "https://gakuen.idolmaster-official.jp/idol/tsubame/"
     ],
     [
       "game-genshin-ayaka",
