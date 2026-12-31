@@ -25,6 +25,7 @@ const censusDir=path.join(root,'scripts','atlas-census');
 const censusNames=fs.readdirSync(censusDir).filter(file=>file.endsWith('.json')).sort();
 for(const required of ['anime.json','games.json','bangumi.json','supplement.json'])if(!censusNames.includes(required))throw Error('Missing census source: '+required);
 const versionInputs = [
+  path.join(root,'scripts','atlas-korean-titles.json'),
   ...['atlas-fandom.mjs','atlas-fandom.css',...artwork].map(file=>path.join(root,'scripts',file)),
   path.join(root,'scripts','atlas-moe.mjs'),
   fileURLToPath(import.meta.url),
@@ -58,7 +59,13 @@ function sanitize(value,key=''){
  return value;
 }
 const publicDB=sanitize(db),images=[];
+// Keep stable source titles for deep links, cross-references and original-language search.
+const localizedWorks=JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-korean-titles.json'),'utf8'));
+Object.assign(publicDB.labels.works,localizedWorks);
 const discovery = enrichAtlas(publicDB, path.join(root,'scripts'), output, generated);
+for(const c of publicDB.characters)for(const [i,raw] of c.works.entries()){
+  if(!/[가-힣]/.test(localizedWorks[raw]||'')||localizedWorks[raw]!==c.displayWorks[i])throw Error('Missing Korean work title: '+raw);
+}
 const traitBundles=Object.fromEntries(Object.entries(traitFiles).map(([label,name])=>[
   label,JSON.parse(fs.readFileSync(path.join(root,'scripts','atlas-traits',name+'.json'),'utf8').replace(/^\uFEFF/,''))]));
 const traitReport=mergeAtlasTraits(publicDB,traitBundles,
@@ -137,6 +144,11 @@ app=app.replace("const original=safeUrl(c.originalImageUrl),url=(", "const origi
 app=app.replace("listTags(c).map(tagName).join(' | '),c.imageUrl,notes[c.id]", "listTags(c).map(tagName).join(' | '),safeUrl(c.imageAssetUrl||c.imageUrl),notes[c.id]");
 if(!app.includes('safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)')||!app.includes('safeUrl(c.imageAssetUrl||c.imageUrl)'))throw Error('Reader adapter no longer matches source');
 app=app.replaceAll('>속성 추가</option>','>모에속성 추가</option>');
+app=app.replace(/<a class="research-link"[^<\n]*<\/a>/g,'')
+ .replace(/const researchBase=.*?;\s*/,'')
+ .replace("confirmedTag(t)?'출처 확인'","confirmedTag(t)?'확인'")
+ .replace('작은 원본 이미지라 확대하지 않고 표시합니다.','화질 유지를 위해 작은 이미지는 확대하지 않습니다.');
+if(app.includes('researchBase')||app.includes('원본·출처 보기'))throw Error('Reader still exposes source links');
 write('app.js',fs.readFileSync(path.join(root,'scripts/atlas-fan-discovery.js'),'utf8')+'\n'+app);
 let research=fs.readFileSync(path.join(source,'research.js'),'utf8');
 const surveyHeading="+ '<h3>모에속성 근거</h3>'";
@@ -176,6 +188,9 @@ for(const [filename,mode]of [['index.html','reader'],['research.html','research'
  if(mode==='research')html=html.replace('<nav id="research-tabs"','<p><a href="works.html">작품별 프로필 조사</a> · <a href="census.html">모에속성 전수조사 결과와 전체 조사표</a></p><nav id="research-tabs"');
  html=html.replace('추가 교차검증은 사용자 요청에 따라 생략했습니다.','출처와 수집 범위는 각 기록에서 확인할 수 있습니다.');
  html=html.replaceAll('href="style.css"','href="style.css?v='+version+'"').replace(/src="(data|app|research)\.js"/g,'src="$1.js?v='+version+'"');
+ if(mode==='reader')html=html.replace('출처로 확인된 속성만','확인된 속성만')
+   .replace(' 출처·수집 범위는 별도 자료실에 보관합니다.','')
+   .replace('공식 자료 또는 캐릭터 프로필에 명시된 속성으로 찾습니다.','확인된 모에속성만 검색합니다.');
  write(filename,mode==='reader'?decorate(html,version):html);
 }
 // Re-read emitted shards to verify they are complete, ordered, and decodable.
