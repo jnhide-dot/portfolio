@@ -294,7 +294,7 @@ function configureTraitOptions(counts) {
     if(!categories.has(label)) categories.set(label,[]);
     categories.get(label).push([key,count]);
   }
-  $('#tag').innerHTML='<option value="">속성 추가</option>'+[...categories]
+  $('#tag').innerHTML='<option value="">모에속성 추가</option>'+[...categories]
     .sort((a,b)=>compare(a[0],b[0])).map(([label,terms])=>
       '<optgroup label="'+esc(label)+'">'+terms.sort((a,b)=>compare(a[0],b[0])).map(([key,count])=>
         '<option value="'+esc(key)+'">'+esc(key)+' · '+fmt(count)+'</option>').join('')+'</optgroup>').join('');

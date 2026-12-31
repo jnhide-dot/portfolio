@@ -9,6 +9,7 @@ import {applyCensus,levelNames,writeCensusFiles} from './atlas-census.mjs';
 import {censusPage,characterSurveySection} from './atlas-census-page.mjs';
 import {writeWorkReport} from './atlas-work-report.mjs';
 import {applyProfiles,profileFiles} from './atlas-profiles.mjs';
+import {artwork,decorate} from './atlas-fandom.mjs';
 
 // Publish a separate derived package. The source atlas and its offline HTML are never changed.
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -24,6 +25,7 @@ const censusDir=path.join(root,'scripts','atlas-census');
 const censusNames=fs.readdirSync(censusDir).filter(file=>file.endsWith('.json')).sort();
 for(const required of ['anime.json','games.json','bangumi.json','supplement.json'])if(!censusNames.includes(required))throw Error('Missing census source: '+required);
 const versionInputs = [
+  ...['atlas-fandom.mjs','atlas-fandom.css',...artwork].map(file=>path.join(root,'scripts',file)),
   path.join(root,'scripts','atlas-moe.mjs'),
   fileURLToPath(import.meta.url),
   ...['atlas-census.mjs','atlas-census-page.mjs','atlas-work-report.mjs','atlas-work-scope.json','atlas-profiles.mjs',...profileFiles].map(name=>path.join(root,'scripts',name)),...censusNames.map(name=>path.join(censusDir,name)),
@@ -134,6 +136,7 @@ app=app.replace("const safeUrl=v=>{try", "const safeUrl=v=>{if(typeof v!=='strin
 app=app.replace("const original=safeUrl(c.originalImageUrl),url=(", "const original=safeUrl(c.fallbackAsset)||safeUrl(c.originalImageUrl),url=safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)||(");
 app=app.replace("listTags(c).map(tagName).join(' | '),c.imageUrl,notes[c.id]", "listTags(c).map(tagName).join(' | '),safeUrl(c.imageAssetUrl||c.imageUrl),notes[c.id]");
 if(!app.includes('safeUrl(eager&&c.detailAsset)||safeUrl(c.imageAssetUrl)')||!app.includes('safeUrl(c.imageAssetUrl||c.imageUrl)'))throw Error('Reader adapter no longer matches source');
+app=app.replaceAll('>속성 추가</option>','>모에속성 추가</option>');
 write('app.js',fs.readFileSync(path.join(root,'scripts/atlas-fan-discovery.js'),'utf8')+'\n'+app);
 let research=fs.readFileSync(path.join(source,'research.js'),'utf8');
 const surveyHeading="+ '<h3>모에속성 근거</h3>'";
@@ -162,6 +165,7 @@ const css=fs.readFileSync(path.join(source,'style.css'),'utf8')+String.raw`
 .atlas-loading{position:fixed;z-index:1000;top:20px;left:50%;transform:translateX(-50%);width:min(520px,calc(100% - 32px));padding:20px 24px;border:1px solid #d7d0c8;border-radius:14px;background:#fffaf4;color:#34302c;box-shadow:0 10px 38px #0002}.atlas-loading[hidden]{display:none}.atlas-loading p{margin:0 0 12px;font-weight:650}.atlas-loading progress{display:block;width:100%;height:8px;accent-color:#b86b45}.atlas-loading button{margin-top:14px;padding:8px 14px;cursor:pointer}.atlas-is-loading #collection,.atlas-is-loading #research-tabs,.atlas-is-loading .research-page .search-box{pointer-events:none;opacity:.55}.portfolio-back{display:block;margin:10px 0 14px;font-size:13px;text-decoration:none}.research-page .portfolio-back{display:inline-block;margin:0 14px 0 0}
 `;
 write('style.css',css);
+for(const file of [...artwork,'atlas-fandom.css'])write(file,fs.readFileSync(path.join(root,'scripts',file)));
 const loading='<div id="atlas-load" class="atlas-loading" role="status" aria-live="polite"><p id="atlas-load-label">자료를 준비하고 있습니다…</p><progress id="atlas-load-progress" max="100" value="0" aria-label="자료 불러오기 진행률"></progress><button id="atlas-load-retry" hidden>다시 불러오기</button></div>';
 for(const [filename,mode]of [['index.html','reader'],['research.html','research']]){
  let html=fs.readFileSync(path.join(source,filename),'utf8').replace(/<body([^>]*)>/,'<body$1 data-atlas-mode="'+mode+'" class="'+(mode==='research'?'research-page ':'')+'atlas-is-loading">'+loading);
@@ -172,7 +176,7 @@ for(const [filename,mode]of [['index.html','reader'],['research.html','research'
  if(mode==='research')html=html.replace('<nav id="research-tabs"','<p><a href="works.html">작품별 프로필 조사</a> · <a href="census.html">모에속성 전수조사 결과와 전체 조사표</a></p><nav id="research-tabs"');
  html=html.replace('추가 교차검증은 사용자 요청에 따라 생략했습니다.','출처와 수집 범위는 각 기록에서 확인할 수 있습니다.');
  html=html.replaceAll('href="style.css"','href="style.css?v='+version+'"').replace(/src="(data|app|research)\.js"/g,'src="$1.js?v='+version+'"');
- write(filename,html);
+ write(filename,mode==='reader'?decorate(html,version):html);
 }
 // Re-read emitted shards to verify they are complete, ordered, and decodable.
 const readPart=p=>JSON.parse(gunzipSync(fs.readFileSync(path.join(output,p.path))));
